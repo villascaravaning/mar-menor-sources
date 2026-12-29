@@ -1,0 +1,488 @@
+{
+  "checked_at": "2026-12-29T19:43:02.571246+00:00",
+  "scope": "Manual bounded API and portal diagnostics; no data publication or ingestion approval",
+  "geometry_reference": "metadata/zenodo-25014052-geography.json",
+  "results": [
+    {
+      "source_id": "chs-piezometry-series",
+      "url": "https://www.chsegura.es/server/rest/services/VISOR_CHSIC3/VISOR_PUBLICO_ETRS89_v5_vectorial_dinamico/MapServer/1",
+      "status": "related_api_pass",
+      "evidence": {
+        "service": {
+          "http_status": 200,
+          "content_type": "application/json",
+          "bytes": 62803,
+          "sha256": "072f89ee8466d11d9c163eb87af40c7e735648ed74f9580c00b015bcf2d10c59"
+        },
+        "layer": {
+          "http_status": 200,
+          "content_type": "application/json",
+          "bytes": 4273,
+          "sha256": "bb7362170297888536e795fc920730e67a4b94add0af181de2273a53bb438049"
+        },
+        "count": {
+          "http_status": 200,
+          "content_type": "application/json",
+          "bytes": 12,
+          "sha256": "593fb7a18dcb19999a056526e0f2f8e8379fee202193dc8217f963e2baa2a197"
+        }
+      },
+      "summary": {
+        "layer": 1,
+        "layer_name": "Piezometría",
+        "query": "https://www.chsegura.es/server/rest/services/VISOR_CHSIC3/VISOR_PUBLICO_ETRS89_v5_vectorial_dinamico/MapServer/1/query?f=json&where=CodMasa%3D%27070.052%27&returnCountOnly=true",
+        "fields_checked": [
+          "CodMasa",
+          "MSBT_Nombre",
+          "Series_cota",
+          "Series_prof"
+        ],
+        "count": 36,
+        "scope": "station-layer records only; no historical series"
+      }
+    },
+    {
+      "source_id": "chs-coastal-groundwater",
+      "url": "https://www.chsegura.es/server/rest/services/VISOR_CHSIC3/VISOR_PUBLICO_ETRS89_v5_vectorial_dinamico/MapServer/3",
+      "status": "related_api_pass",
+      "evidence": {
+        "layer": {
+          "http_status": 200,
+          "content_type": "application/json",
+          "bytes": 5856,
+          "sha256": "b0e9579ebed643827af3815a63890fa3ce2e474a77949e8aae1bf8ea99b97d24"
+        },
+        "count": {
+          "http_status": 200,
+          "content_type": "application/json",
+          "bytes": 12,
+          "sha256": "b34cbb225708a765ceca6544d037fd67954047d77308854225bd82a38e5d7659"
+        }
+      },
+      "summary": {
+        "layer": 3,
+        "layer_name": "Calidad subterranea",
+        "query": "https://www.chsegura.es/server/rest/services/VISOR_CHSIC3/VISOR_PUBLICO_ETRS89_v5_vectorial_dinamico/MapServer/3/query?f=json&where=CodMasa%3D%27070.052%27&returnCountOnly=true",
+        "fields_checked": [
+          "CodMasa",
+          "NombreMasa",
+          "VisorSeries"
+        ],
+        "count": 66,
+        "scope": "related CHS groundwater layer; not the registered coastal viewer or its time series"
+      }
+    },
+    {
+      "source_id": "chs-saih",
+      "url": "https://www.chsegura.es/server/rest/services/VISOR_CHSIC3/VISOR_PUBLICO_ETRS89_v5_vectorial_dinamico/MapServer/10",
+      "status": "related_api_pass",
+      "evidence": {
+        "layer": {
+          "http_status": 200,
+          "content_type": "application/json",
+          "bytes": 4908,
+          "sha256": "21b019fecab2b6f1707c033932b64fa98c367b1e3e8e5a5f615e765801e2d932"
+        },
+        "count": {
+          "http_status": 200,
+          "content_type": "application/json",
+          "bytes": 11,
+          "sha256": "1fb6f6be8607ab15c04198cba240a52c2ae4524e5d0d79068813f1972f29054c"
+        }
+      },
+      "summary": {
+        "layer": 10,
+        "layer_name": "Caudal de cauces y canales",
+        "query": "https://www.chsegura.es/server/rest/services/VISOR_CHSIC3/VISOR_PUBLICO_ETRS89_v5_vectorial_dinamico/MapServer/10/query?f=json&where=DenominacionPtoMedicion+LIKE+%27%25Albuj%25%27&returnCountOnly=true",
+        "fields_checked": [
+          "CodPuntoMedicion",
+          "DenominacionPtoMedicion",
+          "DenominacionVariable",
+          "UnidadMedida",
+          "EnlaceWeb"
+        ],
+        "count": 6,
+        "scope": "name-matching candidate records, not distinct stations, flows or a validated catchment"
+      }
+    },
+    {
+      "source_id": "chs-nitrates-2021",
+      "url": "https://www.chsegura.es/server/rest/services/VISOR_CHSIC3/VISOR_PUBLICO_ETRS89_v5_vectorial_dinamico/MapServer/319",
+      "status": "related_api_pass",
+      "evidence": {
+        "layer": {
+          "http_status": 200,
+          "content_type": "application/json",
+          "bytes": 4443,
+          "sha256": "d0f38f07f16294b1c8cb2a12debf76ecad84ba5e5e653b3be3a28805bb9ea9c9"
+        },
+        "count": {
+          "http_status": 200,
+          "content_type": "application/json",
+          "bytes": 11,
+          "sha256": "618de7d9f46f3f697d827a1b6d84974760d5deda62e4e592adaa3c646602a94c"
+        }
+      },
+      "summary": {
+        "layer": 319,
+        "layer_name": "Aguas afectadas por nitratos (RD 47/2022) Fuente: «© MITECO»",
+        "query": "https://www.chsegura.es/server/rest/services/VISOR_CHSIC3/VISOR_PUBLICO_ETRS89_v5_vectorial_dinamico/MapServer/319/query?f=json&where=NomMasa+LIKE+%27%25Cartagena%25%27&returnCountOnly=true",
+        "fields_checked": [
+          "CodMasa",
+          "NomMasa",
+          "Media"
+        ],
+        "count": 0,
+        "scope": "separate RD47/2022 layer; zero name matches not absence of pollution; not the registered 2021 report"
+      }
+    },
+    {
+      "source_id": "zenodo-nautilus-11359174",
+      "url": "https://zenodo.org/api/records/11359174",
+      "status": "bounded_api_pass",
+      "evidence": {
+        "http_status": 200,
+        "attempts": 1
+      },
+      "summary": {
+        "record_id": 11359174,
+        "doi": "10.5281/zenodo.11359174",
+        "record_access": "public",
+        "file_access": "public",
+        "file_count": 2,
+        "rights_identifiers": [
+          "cc-by-4.0"
+        ],
+        "scope": "record metadata only; no files downloaded, license scope or scientific relevance established"
+      }
+    },
+    {
+      "source_id": "smartlagoon-swatplus-14929893",
+      "url": "https://zenodo.org/api/records/14929893",
+      "status": "bounded_api_pass",
+      "evidence": {
+        "http_status": 200,
+        "attempts": 1
+      },
+      "summary": {
+        "record_id": 14929893,
+        "doi": "10.5281/zenodo.14929893",
+        "record_access": "public",
+        "file_access": "public",
+        "file_count": 1,
+        "rights_identifiers": [
+          "cc-by-4.0"
+        ],
+        "scope": "record metadata only; no files downloaded, license scope or scientific relevance established"
+      },
+      "retry_at": "2026-12-29T19:43:34.769893+00:00",
+      "first_attempt": {
+        "status": "blocked",
+        "reason": "network_timeout"
+      }
+    },
+    {
+      "source_id": "zenodo-nitrate-14865102",
+      "url": "https://zenodo.org/api/records/14865102",
+      "status": "bounded_api_pass",
+      "evidence": {
+        "http_status": 200,
+        "attempts": 1
+      },
+      "summary": {
+        "record_id": 14865102,
+        "doi": "10.5281/zenodo.14865102",
+        "record_access": "public",
+        "file_access": "public",
+        "file_count": 2,
+        "rights_identifiers": [
+          "cc-by-4.0"
+        ],
+        "scope": "record metadata only; no files downloaded, license scope or scientific relevance established"
+      }
+    },
+    {
+      "source_id": "zenodo-ect-track-6798292",
+      "url": "https://zenodo.org/api/records/6798292",
+      "status": "bounded_api_pass",
+      "evidence": {
+        "http_status": 200,
+        "attempts": 1
+      },
+      "summary": {
+        "record_id": 6798292,
+        "doi": "10.5281/zenodo.6798292",
+        "record_access": "public",
+        "file_access": "public",
+        "file_count": 7,
+        "rights_identifiers": [
+          "cc-by-4.0"
+        ],
+        "scope": "record metadata only; no files downloaded, license scope or scientific relevance established"
+      }
+    },
+    {
+      "source_id": "zenodo-sediment-carbon-23170105",
+      "url": "https://zenodo.org/api/records/23170105",
+      "status": "bounded_api_pass",
+      "evidence": {
+        "http_status": 200,
+        "attempts": 1
+      },
+      "summary": {
+        "record_id": 23170105,
+        "doi": "10.5281/zenodo.23170105",
+        "record_access": "public",
+        "file_access": "public",
+        "file_count": 1,
+        "rights_identifiers": [
+          "cc-by-4.0"
+        ],
+        "scope": "record metadata only; no files downloaded, license scope or scientific relevance established"
+      }
+    },
+    {
+      "source_id": "zenodo-system-dynamics-7142764",
+      "url": "https://zenodo.org/api/records/7142764",
+      "status": "bounded_api_pass",
+      "evidence": {
+        "http_status": 200,
+        "attempts": 1
+      },
+      "summary": {
+        "record_id": 7142764,
+        "doi": "10.5281/zenodo.7142764",
+        "record_access": "public",
+        "file_access": "public",
+        "file_count": 1,
+        "rights_identifiers": [
+          "cc-by-4.0"
+        ],
+        "scope": "record metadata only; no files downloaded, license scope or scientific relevance established"
+      },
+      "retry_at": "2026-12-29T19:43:41.063544+00:00",
+      "first_attempt": {
+        "status": "blocked",
+        "reason": "network_timeout"
+      }
+    },
+    {
+      "source_id": "zenodo-sentinel-chl-18769187",
+      "url": "https://zenodo.org/api/records/18769187",
+      "status": "bounded_api_pass",
+      "evidence": {
+        "http_status": 200,
+        "attempts": 1
+      },
+      "summary": {
+        "record_id": 18769187,
+        "doi": "10.5281/zenodo.18769187",
+        "record_access": "public",
+        "file_access": "public",
+        "file_count": 4,
+        "rights_identifiers": [
+          "cc-by-4.0"
+        ],
+        "scope": "record metadata only; no files downloaded, license scope or scientific relevance established"
+      }
+    },
+    {
+      "source_id": "canal-dashboard",
+      "url": "https://canalmarmenor.carm.es/",
+      "status": "blocked",
+      "evidence": {
+        "http_status": 200,
+        "content_type": "text/html",
+        "bytes": 118369,
+        "sha256": "1034abddba768e3760fac2d8f00e4b6b3c3e120d459145518afb554258674173"
+      },
+      "summary": {
+        "reason": "access_challenge",
+        "page_title": "Radware Page"
+      }
+    },
+    {
+      "source_id": "canal-ctd",
+      "url": "https://canalmarmenor.carm.es/informacion-actualizada-sobre-los-parametros-ctd/",
+      "status": "portal_only",
+      "evidence": {
+        "http_status": 200,
+        "content_type": "text/html",
+        "bytes": 368937,
+        "sha256": "2835428836c92c4e71891b2f7f9adf006a447b4bff4e1ff29f85a616cc7a7fa6"
+      },
+      "summary": {
+        "page_title": "Información actualizada sobre los parámetros CTD - Canal Mar Menor",
+        "measurement_payload_verified": false,
+        "direct_csv_or_xlsx_links": 0
+      }
+    },
+    {
+      "source_id": "canal-imida-nutrients",
+      "url": "https://canalmarmenor.carm.es/laguna/informe-de-monitorizacion-del-imida-2/",
+      "status": "blocked",
+      "evidence": {
+        "http_status": 200,
+        "content_type": "text/html",
+        "bytes": 14564,
+        "sha256": "f74413c0153e1fa0c036c5c6941e4088ed8a05174c9df2064178da3be942a608"
+      },
+      "summary": {
+        "reason": "access_challenge",
+        "page_title": "Radware Captcha Page"
+      }
+    },
+    {
+      "source_id": "miteco-mapmm-projects",
+      "url": "https://www.miteco.gob.es/es/ministerio/planes-estrategias/mar-menor/mapa-actuaciones-prioritarias.html",
+      "status": "portal_only",
+      "evidence": {
+        "http_status": 200,
+        "content_type": "text/html",
+        "bytes": 114122,
+        "sha256": "d8bfdb59abf008fd34c25e4c0df547d621667adfbba9dad398b67b748244b1d9"
+      },
+      "summary": {
+        "page_title": "Proyectos del MAPMM",
+        "measurement_payload_verified": false,
+        "unique_project_detail_links": 9
+      }
+    },
+    {
+      "source_id": "miteco-mapmm-progress",
+      "url": "https://www.miteco.gob.es/es/ministerio/planes-estrategias/mar-menor/novedades-avances.html",
+      "status": "portal_only",
+      "evidence": {
+        "http_status": 200,
+        "content_type": "text/html",
+        "bytes": 143732,
+        "sha256": "1efb244ca69ce339b346c45898f420b424ff8e8ec113c86eafb7f0f312b9678f"
+      },
+      "summary": {
+        "page_title": "Avances",
+        "measurement_payload_verified": false,
+        "direct_csv_or_xlsx_links": 0
+      }
+    },
+    {
+      "source_id": "obis-occurrences",
+      "url": "https://api.obis.org/v3/occurrence?geometry=POLYGON%28%28-0.861+37.632%2C-0.718+37.632%2C-0.718+37.820%2C-0.861+37.820%2C-0.861+37.632%29%29&size=1",
+      "status": "bounded_api_pass",
+      "evidence": {
+        "http_status": 200,
+        "content_type": "application/json",
+        "bytes": 2181,
+        "sha256": "919eda32c02ba21df30f474e2aa7a227dbfb6ebca929f63481057b0fe6e302c8"
+      },
+      "summary": {
+        "rectangle_candidates": 3710,
+        "sample_count": 1,
+        "sample_polygon_classification": "inside",
+        "scope": "rectangle query; not exact lagoon occurrence count or population"
+      }
+    },
+    {
+      "source_id": "worms-taxonomy",
+      "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Hippocampus%20guttulatus?like=false&marine_only=true",
+      "status": "bounded_api_pass",
+      "evidence": {
+        "http_status": 200,
+        "content_type": "application/json",
+        "bytes": 950,
+        "sha256": "3cbc4465621f07cfa7dd418bf1288ffd6a2051cce8051ca88b7f38adbf6b313b"
+      },
+      "summary": {
+        "matched_records": 1,
+        "accepted_aphia_id": 154776,
+        "scope": "taxonomy only; no local occurrence"
+      }
+    },
+    {
+      "source_id": "openalex-works",
+      "url": "https://api.openalex.org/works?search=%22Mar+Menor%22&per-page=3&select=id%2Cdoi%2Ctitle%2Cpublication_year",
+      "status": "bounded_api_pass",
+      "evidence": {
+        "http_status": 200,
+        "content_type": "application/json",
+        "bytes": 1815,
+        "sha256": "6a8075eb8efc5208e2caf06bf62dfb53c383ddc0ede3031da07cc152c6532836"
+      },
+      "summary": {
+        "sample_records": 3,
+        "title_contains_mar_menor": 3,
+        "scope": "bibliographic candidates only"
+      }
+    },
+    {
+      "source_id": "pubmed-eutils",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=%22Mar+Menor%22%5BTitle%2FAbstract%5D&retmax=3&retmode=json",
+      "status": "bounded_api_pass",
+      "evidence": {
+        "http_status": 200,
+        "content_type": "application/json",
+        "bytes": 221,
+        "sha256": "b0f69c4e9de5dc833481f67952bdcd949c9487f7d56462b3c4c821e4d4c68750"
+      },
+      "summary": {
+        "search_count": 133,
+        "sample_records": 3,
+        "scope": "bibliographic search only"
+      }
+    },
+    {
+      "source_id": "emodnet-bathymetry",
+      "url": "https://ows.emodnet-bathymetry.eu/wms?service=WMS&version=1.3.0&request=GetCapabilities",
+      "status": "bounded_api_pass",
+      "evidence": {
+        "http_status": 200,
+        "content_type": "text/xml",
+        "bytes": 52180,
+        "sha256": "ab190eaf0d9d15bd6fa1994e25b82a700d6b49769e1cdf3db693b2a411f2657d"
+      },
+      "summary": {
+        "named_layers": 16,
+        "mean_depth_layer_advertised": true,
+        "scope": "WMS capabilities only; no bathymetric values verified"
+      }
+    },
+    {
+      "source_id": "copernicus-dataspace",
+      "url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products?%24filter=Collection%2FName+eq+%27SENTINEL-2%27+and+ContentDate%2FStart+ge+2024-07-16T00%3A00%3A00.000Z+and+ContentDate%2FStart+lt+2024-07-19T00%3A00%3A00.000Z+and+OData.CSC.Intersects%28area%3Dgeography%27SRID%3D4326%3BPOINT%28-0.80+37.75%29%27%29&%24top=1",
+      "status": "bounded_api_pass",
+      "evidence": {
+        "http_status": 200,
+        "content_type": "application/json",
+        "bytes": 1789,
+        "sha256": "edd0de8f74fc93fd9e6fb3e1e506367f9e9d783c42bad9c436471fc64a693fda"
+      },
+      "summary": {
+        "sample_products": 1,
+        "scope": "Sentinel-2 catalogue product intersects query point; no pixels, cloud mask or lagoon coverage verified"
+      }
+    },
+    {
+      "source_id": "aemet-opendata",
+      "status": "not_tested",
+      "reason": "API key required"
+    },
+    {
+      "source_id": "socib-data",
+      "status": "not_tested",
+      "reason": "API key required"
+    },
+    {
+      "source_id": "copernicus-marine",
+      "status": "not_tested",
+      "reason": "authenticated product access not tested"
+    }
+  ],
+  "counts": {
+    "related_api_pass": 4,
+    "bounded_api_pass": 13,
+    "blocked": 2,
+    "portal_only": 3,
+    "not_tested": 3
+  },
+  "github_runner_verified": false,
+  "approved_sources_added": 0
+}
