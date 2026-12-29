@@ -1,0 +1,2212 @@
+{
+  "version_doi": "10.5281/zenodo.25014052",
+  "review_date": "2026-12-29",
+  "scope": "Strict point-in-polygon screening, not study-specific historical shorelines or independent station counts. Coordinate pairs deduplicated within each file only. Geographic lon/lat angular units interpreted as WGS84 for screening; exact datum/epoch not independently confirmed for every file. Polygon outside is not proof of Mediterranean location. Atmospheric, derived and catchment products are not lagoon water observations merely by location.",
+  "geometry": {
+    "catalogue": "https://www.miteco.gob.es/es/cartografia-y-sig/ide/descargas/agua/masas-de-agua-phc-2022-2027.html",
+    "download": "https://gis.miteco.gob.es/descargas/app/DescargaFichero?f=masas-agua-supp2022-27.zip",
+    "attribution": "© Ministerio para la Transición Ecológica y el Reto Demográfico",
+    "version": "2023-09-25",
+    "scale": "1:25000",
+    "water_body_id": "ES070MSPF010300050",
+    "source_crs": "EPSG:4258",
+    "calculation_crs": "EPSG:25830",
+    "geometry_type": "MULTIPOLYGON",
+    "valid": true,
+    "archive_sha256": "1acb66a18a4e25c383942badee403da565ed4e39eac4239f7696dbe48aa1e06e",
+    "publisher_checksum_available": false,
+    "archive_bytes": 82318775,
+    "zip_crc_passed": true,
+    "national_feature_count": 1334,
+    "feature_area_attribute_km2": 135.128,
+    "projected_area_km2": 135.146306,
+    "source_type": "LAGUNA COSTERA DEL MAR MENOR"
+  },
+  "summary": {
+    "files_screened": 147,
+    "unique_coordinate_pairs": 5579,
+    "inside_pairs": 5514,
+    "boundary_pairs": 0,
+    "outside_pairs": 65,
+    "coordinate_positions": 5579,
+    "valid_coordinate_positions": 5579,
+    "files_with_outside_pairs": 35,
+    "files_with_inside_pairs": 132,
+    "files_with_boundary_pairs": 0,
+    "files_mixed_inside_outside": 20,
+    "no_numeric_coordinates": 7
+  },
+  "verified_documentation": [
+    {
+      "name": "README.txt",
+      "size": 978,
+      "sha256": "7ea6f32f315ac211f449eae80b088c017863a5642012b895149589a27b0402ad",
+      "publisher_md5_match": true,
+      "status": "documentation_integrity_passed"
+    },
+    {
+      "name": "variables_description.csv",
+      "size": 2152,
+      "sha256": "0bb6f8b6aceb89cdac27525189e45989f600d037bb52aa60f52ad4a456983f79",
+      "publisher_md5_match": true,
+      "status": "documentation_integrity_passed"
+    },
+    {
+      "name": "measurement_and_analytical_methods.xlsx",
+      "size": 21272,
+      "sha256": "bdb2bc893baf08b442dca67b0e8e21ecdfc32ebb7bcb52fe2b4ce13acaaf552f",
+      "publisher_md5_match": true,
+      "status": "documentation_integrity_passed"
+    },
+    {
+      "name": "sampling_and_monitoring_locations.pdf",
+      "size": 2536129,
+      "sha256": "17c01465388faafe7624c728fde66b7ee757f18c8abe92ce7cf674e0dea70e33",
+      "publisher_md5_match": true,
+      "status": "documentation_integrity_passed"
+    }
+  ],
+  "siam": {
+    "classification_source": "Zenodo location PDF Table 1 and NetCDF catchment flags; independent catchment polygon not verified",
+    "station_count": 17,
+    "pdf_match": true,
+    "coordinate_tolerance_degrees": 1e-06,
+    "inside_catchment": {
+      "stations": 12,
+      "station_codes": [
+        "CA12",
+        "CA21",
+        "CA42",
+        "CA52",
+        "CA73",
+        "CA91",
+        "TP22",
+        "TP42",
+        "TP52",
+        "TP73",
+        "TP82",
+        "TP91"
+      ],
+      "nonmissing_finite_cells": 2170522,
+      "missing_cells": 985370
+    },
+    "outside_catchment": {
+      "stations": 5,
+      "station_codes": [
+        "AL41",
+        "AL52",
+        "MU31",
+        "MU52",
+        "MU62"
+      ],
+      "nonmissing_finite_cells": 1008050,
+      "missing_cells": 306905
+    }
+  },
+  "files": [
+    {
+      "file": "Biogeochemical/CHL/BELICH_SAT_BELA_MAPS_CHL.nc",
+      "dataset_id": "BELICH_SAT_BELA_MAPS",
+      "status": "screened",
+      "spatial_dimensions": [
+        "points"
+      ],
+      "coordinate_positions": 1556,
+      "valid_coordinate_positions": 1556,
+      "unique_coordinate_pairs": 1556,
+      "inside_pairs": 1554,
+      "boundary_pairs": 0,
+      "outside_pairs": 2
+    },
+    {
+      "file": "Biogeochemical/CHL/BELICH_SAT_BELA_TS_CHL.nc",
+      "dataset_id": "BELICH_SAT_BELA_TS",
+      "status": "screened",
+      "spatial_dimensions": [
+        "station"
+      ],
+      "coordinate_positions": 26,
+      "valid_coordinate_positions": 26,
+      "unique_coordinate_pairs": 26,
+      "inside_pairs": 26,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Biogeochemical/CHL/DMMEM_BELICH_CHL.nc",
+      "dataset_id": "DMMEM_BELICH",
+      "status": "screened",
+      "spatial_dimensions": [
+        "station_name"
+      ],
+      "coordinate_positions": 4,
+      "valid_coordinate_positions": 4,
+      "unique_coordinate_pairs": 4,
+      "inside_pairs": 4,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Biogeochemical/CHL/DMMEM_LAGOON_FEB2017_CHL.nc",
+      "dataset_id": "DMMEM",
+      "status": "screened",
+      "spatial_dimensions": [
+        "time"
+      ],
+      "coordinate_positions": 42,
+      "valid_coordinate_positions": 42,
+      "unique_coordinate_pairs": 42,
+      "inside_pairs": 42,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Biogeochemical/CHL/DMMEM_LAGOON_JUN2017_CHL.nc",
+      "dataset_id": "DMMEM",
+      "status": "screened",
+      "spatial_dimensions": [
+        "time"
+      ],
+      "coordinate_positions": 42,
+      "valid_coordinate_positions": 42,
+      "unique_coordinate_pairs": 42,
+      "inside_pairs": 42,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Biogeochemical/CHL/DMMEM_LAGOON_NOV2016_CHL.nc",
+      "dataset_id": "DMMEM",
+      "status": "screened",
+      "spatial_dimensions": [
+        "time"
+      ],
+      "coordinate_positions": 40,
+      "valid_coordinate_positions": 40,
+      "unique_coordinate_pairs": 40,
+      "inside_pairs": 40,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Biogeochemical/CHL/DMMEM_LAGOON_SEP2017_CHL.nc",
+      "dataset_id": "DMMEM",
+      "status": "screened",
+      "spatial_dimensions": [
+        "time"
+      ],
+      "coordinate_positions": 42,
+      "valid_coordinate_positions": 42,
+      "unique_coordinate_pairs": 42,
+      "inside_pairs": 42,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Biogeochemical/CHL/EUROGEL_CHL.nc",
+      "dataset_id": "EUROGEL",
+      "status": "screened",
+      "spatial_dimensions": [
+        "station_name"
+      ],
+      "coordinate_positions": 6,
+      "valid_coordinate_positions": 6,
+      "unique_coordinate_pairs": 6,
+      "inside_pairs": 6,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Biogeochemical/CHL/IEO_COMUHIST_1_CHL.nc",
+      "dataset_id": "IEO_COMUHIST_1",
+      "status": "screened",
+      "spatial_dimensions": [
+        "station_name"
+      ],
+      "coordinate_positions": 3,
+      "valid_coordinate_positions": 3,
+      "unique_coordinate_pairs": 3,
+      "inside_pairs": 3,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Biogeochemical/CHL/IEO_COMUHIST_2_CHL.nc",
+      "dataset_id": "IEO_COMUHIST_2",
+      "status": "screened",
+      "spatial_dimensions": [
+        "station_name"
+      ],
+      "coordinate_positions": 3,
+      "valid_coordinate_positions": 3,
+      "unique_coordinate_pairs": 3,
+      "inside_pairs": 3,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Biogeochemical/CHL/IEO_COMUHIST_3_CHL.nc",
+      "dataset_id": "IEO_COMUHIST_3",
+      "status": "screened",
+      "spatial_dimensions": [
+        "station_name"
+      ],
+      "coordinate_positions": 4,
+      "valid_coordinate_positions": 4,
+      "unique_coordinate_pairs": 4,
+      "inside_pairs": 4,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Biogeochemical/CHL/IEO_SAT_CORR_CHL.nc",
+      "dataset_id": "IEO_SAT_CORR",
+      "status": "no_numeric_coordinate_pair"
+    },
+    {
+      "file": "Biogeochemical/CHL/IMIDA_CTD_CHL.nc",
+      "dataset_id": "IMIDA_CTD",
+      "status": "screened",
+      "spatial_dimensions": [
+        "station"
+      ],
+      "coordinate_positions": 21,
+      "valid_coordinate_positions": 21,
+      "unique_coordinate_pairs": 21,
+      "inside_pairs": 19,
+      "boundary_pairs": 0,
+      "outside_pairs": 2
+    },
+    {
+      "file": "Biogeochemical/CHL/SMLG_CHL.nc",
+      "dataset_id": null,
+      "status": "screened",
+      "spatial_dimensions": [
+        "station"
+      ],
+      "coordinate_positions": 1,
+      "valid_coordinate_positions": 1,
+      "unique_coordinate_pairs": 1,
+      "inside_pairs": 1,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Biogeochemical/DIN/DMMEM_BELICH_DIN.nc",
+      "dataset_id": "DMMEM_BELICH",
+      "status": "screened",
+      "spatial_dimensions": [
+        "station_name"
+      ],
+      "coordinate_positions": 4,
+      "valid_coordinate_positions": 4,
+      "unique_coordinate_pairs": 4,
+      "inside_pairs": 4,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Biogeochemical/NH4/DMMEM_BELICH_NH4.nc",
+      "dataset_id": "DMMEM_BELICH",
+      "status": "screened",
+      "spatial_dimensions": [
+        "station_name"
+      ],
+      "coordinate_positions": 4,
+      "valid_coordinate_positions": 4,
+      "unique_coordinate_pairs": 4,
+      "inside_pairs": 4,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Biogeochemical/NH4/EUROGEL_NH4.nc",
+      "dataset_id": "EUROGEL",
+      "status": "screened",
+      "spatial_dimensions": [
+        "station_name"
+      ],
+      "coordinate_positions": 25,
+      "valid_coordinate_positions": 25,
+      "unique_coordinate_pairs": 25,
+      "inside_pairs": 23,
+      "boundary_pairs": 0,
+      "outside_pairs": 2
+    },
+    {
+      "file": "Biogeochemical/NO2/DECOMAR_NO2.nc",
+      "dataset_id": "DECOMAR",
+      "status": "screened",
+      "spatial_dimensions": [
+        "station_name"
+      ],
+      "coordinate_positions": 31,
+      "valid_coordinate_positions": 31,
+      "unique_coordinate_pairs": 31,
+      "inside_pairs": 31,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Biogeochemical/NO2/DMMEM_BELICH_NO2.nc",
+      "dataset_id": "DMMEM_BELICH",
+      "status": "screened",
+      "spatial_dimensions": [
+        "station_name"
+      ],
+      "coordinate_positions": 4,
+      "valid_coordinate_positions": 4,
+      "unique_coordinate_pairs": 4,
+      "inside_pairs": 4,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Biogeochemical/NO2/EUROGEL_NO2.nc",
+      "dataset_id": "EUROGEL",
+      "status": "screened",
+      "spatial_dimensions": [
+        "station_name"
+      ],
+      "coordinate_positions": 25,
+      "valid_coordinate_positions": 25,
+      "unique_coordinate_pairs": 25,
+      "inside_pairs": 23,
+      "boundary_pairs": 0,
+      "outside_pairs": 2
+    },
+    {
+      "file": "Biogeochemical/NO2/IEO_COMUHIST_1_NO2.nc",
+      "dataset_id": "IEO_COMUHIST_1",
+      "status": "screened",
+      "spatial_dimensions": [
+        "station"
+      ],
+      "coordinate_positions": 3,
+      "valid_coordinate_positions": 3,
+      "unique_coordinate_pairs": 3,
+      "inside_pairs": 3,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Biogeochemical/NO2_OX/IEO_COMUHIST_1_NO2_OX.nc",
+      "dataset_id": "IEO_COMUHIST_1",
+      "status": "screened",
+      "spatial_dimensions": [
+        "station"
+      ],
+      "coordinate_positions": 3,
+      "valid_coordinate_positions": 3,
+      "unique_coordinate_pairs": 3,
+      "inside_pairs": 3,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Biogeochemical/NO3/DECOMAR_NO3.nc",
+      "dataset_id": "DECOMAR",
+      "status": "screened",
+      "spatial_dimensions": [
+        "station_name"
+      ],
+      "coordinate_positions": 31,
+      "valid_coordinate_positions": 31,
+      "unique_coordinate_pairs": 31,
+      "inside_pairs": 31,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Biogeochemical/NO3/DMMEM_BELICH_NO3.nc",
+      "dataset_id": "DMMEM_BELICH",
+      "status": "screened",
+      "spatial_dimensions": [
+        "station_name"
+      ],
+      "coordinate_positions": 4,
+      "valid_coordinate_positions": 4,
+      "unique_coordinate_pairs": 4,
+      "inside_pairs": 4,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Biogeochemical/NO3/EUROGEL_NO3.nc",
+      "dataset_id": "EUROGEL",
+      "status": "screened",
+      "spatial_dimensions": [
+        "station_name"
+      ],
+      "coordinate_positions": 25,
+      "valid_coordinate_positions": 25,
+      "unique_coordinate_pairs": 25,
+      "inside_pairs": 23,
+      "boundary_pairs": 0,
+      "outside_pairs": 2
+    },
+    {
+      "file": "Biogeochemical/NO3/IEO_COMUHIST_1_NO3.nc",
+      "dataset_id": "IEO_COMUHIST_1",
+      "status": "screened",
+      "spatial_dimensions": [
+        "station"
+      ],
+      "coordinate_positions": 3,
+      "valid_coordinate_positions": 3,
+      "unique_coordinate_pairs": 3,
+      "inside_pairs": 3,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Biogeochemical/NO3_OX/IEO_COMUHIST_1_NO3_OX.nc",
+      "dataset_id": "IEO_COMUHIST_1",
+      "status": "screened",
+      "spatial_dimensions": [
+        "station"
+      ],
+      "coordinate_positions": 3,
+      "valid_coordinate_positions": 3,
+      "unique_coordinate_pairs": 3,
+      "inside_pairs": 3,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Biogeochemical/NPR/DMMEM_BELICH_NPR.nc",
+      "dataset_id": "DMMEM_BELICH",
+      "status": "screened",
+      "spatial_dimensions": [
+        "station_name"
+      ],
+      "coordinate_positions": 4,
+      "valid_coordinate_positions": 4,
+      "unique_coordinate_pairs": 4,
+      "inside_pairs": 4,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Biogeochemical/OXY/DECOMAR_OXY.nc",
+      "dataset_id": "DECOMAR",
+      "status": "screened",
+      "spatial_dimensions": [
+        "station_name"
+      ],
+      "coordinate_positions": 31,
+      "valid_coordinate_positions": 31,
+      "unique_coordinate_pairs": 31,
+      "inside_pairs": 31,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Biogeochemical/OXY/DMMEM_BELICH_OXY.nc",
+      "dataset_id": "DMMEM_BELICH",
+      "status": "screened",
+      "spatial_dimensions": [
+        "station"
+      ],
+      "coordinate_positions": 4,
+      "valid_coordinate_positions": 4,
+      "unique_coordinate_pairs": 4,
+      "inside_pairs": 4,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Biogeochemical/OXY/DMMEM_LAGOON_FEB2017_OXY.nc",
+      "dataset_id": "DMMEM",
+      "status": "screened",
+      "spatial_dimensions": [
+        "time"
+      ],
+      "coordinate_positions": 42,
+      "valid_coordinate_positions": 42,
+      "unique_coordinate_pairs": 42,
+      "inside_pairs": 42,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Biogeochemical/OXY/DMMEM_LAGOON_JUN2017_OXY.nc",
+      "dataset_id": "DMMEM",
+      "status": "screened",
+      "spatial_dimensions": [
+        "time"
+      ],
+      "coordinate_positions": 42,
+      "valid_coordinate_positions": 42,
+      "unique_coordinate_pairs": 42,
+      "inside_pairs": 42,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Biogeochemical/OXY/DMMEM_LAGOON_NOV2016_OXY.nc",
+      "dataset_id": "DMMEM",
+      "status": "screened",
+      "spatial_dimensions": [
+        "time"
+      ],
+      "coordinate_positions": 40,
+      "valid_coordinate_positions": 40,
+      "unique_coordinate_pairs": 40,
+      "inside_pairs": 40,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Biogeochemical/OXY/DMMEM_LAGOON_SEP2017_OXY.nc",
+      "dataset_id": "DMMEM",
+      "status": "screened",
+      "spatial_dimensions": [
+        "time"
+      ],
+      "coordinate_positions": 42,
+      "valid_coordinate_positions": 42,
+      "unique_coordinate_pairs": 42,
+      "inside_pairs": 42,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Biogeochemical/OXY/EUROGEL_OXY.nc",
+      "dataset_id": "EUROGEL",
+      "status": "screened",
+      "spatial_dimensions": [
+        "station_name"
+      ],
+      "coordinate_positions": 24,
+      "valid_coordinate_positions": 24,
+      "unique_coordinate_pairs": 24,
+      "inside_pairs": 23,
+      "boundary_pairs": 0,
+      "outside_pairs": 1
+    },
+    {
+      "file": "Biogeochemical/OXY/IEO_COMUHIST_2_OXY.nc",
+      "dataset_id": "IEO_COMUHIST_2",
+      "status": "screened",
+      "spatial_dimensions": [
+        "station_name"
+      ],
+      "coordinate_positions": 3,
+      "valid_coordinate_positions": 3,
+      "unique_coordinate_pairs": 3,
+      "inside_pairs": 3,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Biogeochemical/OXY/IEO_COMUHIST_3_OXY.nc",
+      "dataset_id": "IEO_COMUHIST_3",
+      "status": "screened",
+      "spatial_dimensions": [
+        "station_name"
+      ],
+      "coordinate_positions": 4,
+      "valid_coordinate_positions": 4,
+      "unique_coordinate_pairs": 4,
+      "inside_pairs": 4,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Biogeochemical/OXY/IMIDA_CTD_OXY.nc",
+      "dataset_id": "IMIDA_CTD",
+      "status": "screened",
+      "spatial_dimensions": [
+        "station"
+      ],
+      "coordinate_positions": 21,
+      "valid_coordinate_positions": 21,
+      "unique_coordinate_pairs": 21,
+      "inside_pairs": 19,
+      "boundary_pairs": 0,
+      "outside_pairs": 2
+    },
+    {
+      "file": "Biogeochemical/OXY/SMLG_OXY.nc",
+      "dataset_id": "SMLG",
+      "status": "screened",
+      "spatial_dimensions": [
+        "station"
+      ],
+      "coordinate_positions": 1,
+      "valid_coordinate_positions": 1,
+      "unique_coordinate_pairs": 1,
+      "inside_pairs": 1,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Biogeochemical/OXY_SAT/EUROGEL_OXY_SAT.nc",
+      "dataset_id": "EUROGEL",
+      "status": "screened",
+      "spatial_dimensions": [
+        "station_name"
+      ],
+      "coordinate_positions": 24,
+      "valid_coordinate_positions": 24,
+      "unique_coordinate_pairs": 24,
+      "inside_pairs": 23,
+      "boundary_pairs": 0,
+      "outside_pairs": 1
+    },
+    {
+      "file": "Biogeochemical/OXY_SAT/IEO_COMUHIST_2_OXY_SAT.nc",
+      "dataset_id": "IEO_COMUHIST_2",
+      "status": "screened",
+      "spatial_dimensions": [
+        "station_name"
+      ],
+      "coordinate_positions": 3,
+      "valid_coordinate_positions": 3,
+      "unique_coordinate_pairs": 3,
+      "inside_pairs": 3,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Biogeochemical/OXY_SAT/SMLG_OXY_SAT.nc",
+      "dataset_id": "SMLG",
+      "status": "screened",
+      "spatial_dimensions": [
+        "station"
+      ],
+      "coordinate_positions": 1,
+      "valid_coordinate_positions": 1,
+      "unique_coordinate_pairs": 1,
+      "inside_pairs": 1,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Biogeochemical/pH/DECOMAR_pH.nc",
+      "dataset_id": "DECOMAR",
+      "status": "screened",
+      "spatial_dimensions": [
+        "station_name"
+      ],
+      "coordinate_positions": 31,
+      "valid_coordinate_positions": 31,
+      "unique_coordinate_pairs": 31,
+      "inside_pairs": 31,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Biogeochemical/pH/DMMEM_BELICH_pH.nc",
+      "dataset_id": "DMMEM_BELICH",
+      "status": "screened",
+      "spatial_dimensions": [
+        "station"
+      ],
+      "coordinate_positions": 4,
+      "valid_coordinate_positions": 4,
+      "unique_coordinate_pairs": 4,
+      "inside_pairs": 4,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Biogeochemical/pH/DMMEM_LAGOON_FEB2017_pH.nc",
+      "dataset_id": "DMMEM",
+      "status": "screened",
+      "spatial_dimensions": [
+        "time"
+      ],
+      "coordinate_positions": 42,
+      "valid_coordinate_positions": 42,
+      "unique_coordinate_pairs": 42,
+      "inside_pairs": 42,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Biogeochemical/pH/DMMEM_LAGOON_JUN2017_pH.nc",
+      "dataset_id": "DMMEM",
+      "status": "screened",
+      "spatial_dimensions": [
+        "time"
+      ],
+      "coordinate_positions": 42,
+      "valid_coordinate_positions": 42,
+      "unique_coordinate_pairs": 42,
+      "inside_pairs": 42,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Biogeochemical/pH/DMMEM_LAGOON_NOV2016_pH.nc",
+      "dataset_id": "DMMEM",
+      "status": "screened",
+      "spatial_dimensions": [
+        "time"
+      ],
+      "coordinate_positions": 40,
+      "valid_coordinate_positions": 40,
+      "unique_coordinate_pairs": 40,
+      "inside_pairs": 40,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Biogeochemical/pH/DMMEM_LAGOON_SEP2017_pH.nc",
+      "dataset_id": "DMMEM",
+      "status": "screened",
+      "spatial_dimensions": [
+        "time"
+      ],
+      "coordinate_positions": 42,
+      "valid_coordinate_positions": 42,
+      "unique_coordinate_pairs": 42,
+      "inside_pairs": 42,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Biogeochemical/pH/IEO_COMUHIST_3_pH.nc",
+      "dataset_id": "IEO_COMUHIST_3",
+      "status": "screened",
+      "spatial_dimensions": [
+        "station_name"
+      ],
+      "coordinate_positions": 4,
+      "valid_coordinate_positions": 4,
+      "unique_coordinate_pairs": 4,
+      "inside_pairs": 4,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Biogeochemical/PO4/DECOMAR_PO4.nc",
+      "dataset_id": "DECOMAR",
+      "status": "screened",
+      "spatial_dimensions": [
+        "station_name"
+      ],
+      "coordinate_positions": 31,
+      "valid_coordinate_positions": 31,
+      "unique_coordinate_pairs": 31,
+      "inside_pairs": 31,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Biogeochemical/PO4/DMMEM_BELICH_PO4.nc",
+      "dataset_id": "DMMEM_BELICH",
+      "status": "screened",
+      "spatial_dimensions": [
+        "station_name"
+      ],
+      "coordinate_positions": 4,
+      "valid_coordinate_positions": 4,
+      "unique_coordinate_pairs": 4,
+      "inside_pairs": 4,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Biogeochemical/PO4/EUROGEL_PO4.nc",
+      "dataset_id": "EUROGEL",
+      "status": "screened",
+      "spatial_dimensions": [
+        "station_name"
+      ],
+      "coordinate_positions": 25,
+      "valid_coordinate_positions": 25,
+      "unique_coordinate_pairs": 25,
+      "inside_pairs": 23,
+      "boundary_pairs": 0,
+      "outside_pairs": 2
+    },
+    {
+      "file": "Biogeochemical/PO4/IEO_COMUHIST_1_PO4.nc",
+      "dataset_id": "IEO_COMUHIST_1",
+      "status": "screened",
+      "spatial_dimensions": [
+        "station"
+      ],
+      "coordinate_positions": 3,
+      "valid_coordinate_positions": 3,
+      "unique_coordinate_pairs": 3,
+      "inside_pairs": 3,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Biogeochemical/PO4_OX/IEO_COMUHIST_1_PO4_OX.nc",
+      "dataset_id": "IEO_COMUHIST_1",
+      "status": "screened",
+      "spatial_dimensions": [
+        "station"
+      ],
+      "coordinate_positions": 3,
+      "valid_coordinate_positions": 3,
+      "unique_coordinate_pairs": 3,
+      "inside_pairs": 3,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Biogeochemical/REDOX/DMMEM_BELICH_REDOX.nc",
+      "dataset_id": "DMMEM_BELICH",
+      "status": "screened",
+      "spatial_dimensions": [
+        "station"
+      ],
+      "coordinate_positions": 4,
+      "valid_coordinate_positions": 4,
+      "unique_coordinate_pairs": 4,
+      "inside_pairs": 4,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Biogeochemical/REDOX/DMMEM_LAGOON_FEB2017_REDOX.nc",
+      "dataset_id": "DMMEM",
+      "status": "screened",
+      "spatial_dimensions": [
+        "time"
+      ],
+      "coordinate_positions": 42,
+      "valid_coordinate_positions": 42,
+      "unique_coordinate_pairs": 42,
+      "inside_pairs": 42,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Biogeochemical/REDOX/DMMEM_LAGOON_JUN2017_REDOX.nc",
+      "dataset_id": "DMMEM",
+      "status": "screened",
+      "spatial_dimensions": [
+        "time"
+      ],
+      "coordinate_positions": 42,
+      "valid_coordinate_positions": 42,
+      "unique_coordinate_pairs": 42,
+      "inside_pairs": 42,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Biogeochemical/REDOX/DMMEM_LAGOON_NOV2016_REDOX.nc",
+      "dataset_id": "DMMEM",
+      "status": "screened",
+      "spatial_dimensions": [
+        "time"
+      ],
+      "coordinate_positions": 40,
+      "valid_coordinate_positions": 40,
+      "unique_coordinate_pairs": 40,
+      "inside_pairs": 40,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Biogeochemical/SiO4/DECOMAR_SiO4.nc",
+      "dataset_id": "DECOMAR",
+      "status": "screened",
+      "spatial_dimensions": [
+        "station_name"
+      ],
+      "coordinate_positions": 29,
+      "valid_coordinate_positions": 29,
+      "unique_coordinate_pairs": 29,
+      "inside_pairs": 29,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Biogeochemical/SiO4/DMMEM_BELICH_SiO4.nc",
+      "dataset_id": "DMMEM_BELICH",
+      "status": "screened",
+      "spatial_dimensions": [
+        "station_name"
+      ],
+      "coordinate_positions": 4,
+      "valid_coordinate_positions": 4,
+      "unique_coordinate_pairs": 4,
+      "inside_pairs": 4,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Biogeochemical/SiO4/EUROGEL_SiO4.nc",
+      "dataset_id": "EUROGEL",
+      "status": "screened",
+      "spatial_dimensions": [
+        "station_name"
+      ],
+      "coordinate_positions": 25,
+      "valid_coordinate_positions": 25,
+      "unique_coordinate_pairs": 25,
+      "inside_pairs": 23,
+      "boundary_pairs": 0,
+      "outside_pairs": 2
+    },
+    {
+      "file": "Biogeochemical/SiO4/IEO_COMUHIST_1_SiO4.nc",
+      "dataset_id": "IEO_COMUHIST_1",
+      "status": "screened",
+      "spatial_dimensions": [
+        "station"
+      ],
+      "coordinate_positions": 3,
+      "valid_coordinate_positions": 3,
+      "unique_coordinate_pairs": 3,
+      "inside_pairs": 3,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Biogeochemical/SiO4_OX/IEO_COMUHIST_1_SiO4_OX.nc",
+      "dataset_id": "IEO_COMUHIST_1",
+      "status": "screened",
+      "spatial_dimensions": [
+        "station"
+      ],
+      "coordinate_positions": 3,
+      "valid_coordinate_positions": 3,
+      "unique_coordinate_pairs": 3,
+      "inside_pairs": 3,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Oceanography/COND/IMIDA_CTD_COND.nc",
+      "dataset_id": null,
+      "status": "screened",
+      "spatial_dimensions": [
+        "station"
+      ],
+      "coordinate_positions": 21,
+      "valid_coordinate_positions": 21,
+      "unique_coordinate_pairs": 21,
+      "inside_pairs": 19,
+      "boundary_pairs": 0,
+      "outside_pairs": 2
+    },
+    {
+      "file": "Oceanography/COND/SMLG_COND.nc",
+      "dataset_id": "SMLG",
+      "status": "screened",
+      "spatial_dimensions": [
+        "station"
+      ],
+      "coordinate_positions": 1,
+      "valid_coordinate_positions": 1,
+      "unique_coordinate_pairs": 1,
+      "inside_pairs": 1,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Oceanography/COND/SMLG_COND_25C.nc",
+      "dataset_id": "SMLG",
+      "status": "screened",
+      "spatial_dimensions": [
+        "station"
+      ],
+      "coordinate_positions": 1,
+      "valid_coordinate_positions": 1,
+      "unique_coordinate_pairs": 1,
+      "inside_pairs": 1,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Oceanography/CURR/DMMEM_ESTACIO_FEB2017_CURR.nc",
+      "dataset_id": "DMMEM_ESTACIO",
+      "status": "screened",
+      "spatial_dimensions": [],
+      "coordinate_positions": 1,
+      "valid_coordinate_positions": 1,
+      "unique_coordinate_pairs": 1,
+      "inside_pairs": 0,
+      "boundary_pairs": 0,
+      "outside_pairs": 1
+    },
+    {
+      "file": "Oceanography/CURR/DMMEM_ESTACIO_JUN2017_CURR.nc",
+      "dataset_id": "DMMEM_ESTACIO",
+      "status": "screened",
+      "spatial_dimensions": [],
+      "coordinate_positions": 1,
+      "valid_coordinate_positions": 1,
+      "unique_coordinate_pairs": 1,
+      "inside_pairs": 0,
+      "boundary_pairs": 0,
+      "outside_pairs": 1
+    },
+    {
+      "file": "Oceanography/CURR/DMMEM_ESTACIO_SEP2017_CURR.nc",
+      "dataset_id": "DMMEM_ESTACIO",
+      "status": "screened",
+      "spatial_dimensions": [],
+      "coordinate_positions": 1,
+      "valid_coordinate_positions": 1,
+      "unique_coordinate_pairs": 1,
+      "inside_pairs": 0,
+      "boundary_pairs": 0,
+      "outside_pairs": 1
+    },
+    {
+      "file": "Oceanography/CURR/DMMEM_LAGOON_FEB2017_CURR.nc",
+      "dataset_id": "DMMEM_LAGOON",
+      "status": "screened",
+      "spatial_dimensions": [
+        "time"
+      ],
+      "coordinate_positions": 42,
+      "valid_coordinate_positions": 42,
+      "unique_coordinate_pairs": 42,
+      "inside_pairs": 42,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Oceanography/CURR/DMMEM_LAGOON_JUN2017_CURR.nc",
+      "dataset_id": "DMMEM_LAGOON",
+      "status": "screened",
+      "spatial_dimensions": [
+        "time"
+      ],
+      "coordinate_positions": 42,
+      "valid_coordinate_positions": 42,
+      "unique_coordinate_pairs": 42,
+      "inside_pairs": 42,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Oceanography/CURR/DMMEM_LAGOON_NOV2016_CURR.nc",
+      "dataset_id": "DMMEM_LAGOON",
+      "status": "screened",
+      "spatial_dimensions": [
+        "time"
+      ],
+      "coordinate_positions": 40,
+      "valid_coordinate_positions": 40,
+      "unique_coordinate_pairs": 40,
+      "inside_pairs": 40,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Oceanography/CURR/DMMEM_LAGOON_SEP2017_CURR.nc",
+      "dataset_id": "DMMEM_LAGOON",
+      "status": "screened",
+      "spatial_dimensions": [
+        "time"
+      ],
+      "coordinate_positions": 42,
+      "valid_coordinate_positions": 42,
+      "unique_coordinate_pairs": 42,
+      "inside_pairs": 42,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Oceanography/DENS/DMMEM_LAGOON_FEB2017_DENS.nc",
+      "dataset_id": "DMMEM",
+      "status": "screened",
+      "spatial_dimensions": [
+        "profile"
+      ],
+      "coordinate_positions": 42,
+      "valid_coordinate_positions": 42,
+      "unique_coordinate_pairs": 42,
+      "inside_pairs": 42,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Oceanography/DENS/DMMEM_LAGOON_JUN2017_DENS.nc",
+      "dataset_id": "DMMEM",
+      "status": "screened",
+      "spatial_dimensions": [
+        "profile"
+      ],
+      "coordinate_positions": 42,
+      "valid_coordinate_positions": 42,
+      "unique_coordinate_pairs": 42,
+      "inside_pairs": 42,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Oceanography/DENS/DMMEM_LAGOON_NOV2016_DENS.nc",
+      "dataset_id": "DMMEM",
+      "status": "screened",
+      "spatial_dimensions": [
+        "profile"
+      ],
+      "coordinate_positions": 40,
+      "valid_coordinate_positions": 40,
+      "unique_coordinate_pairs": 40,
+      "inside_pairs": 40,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Oceanography/DENS/DMMEM_LAGOON_SEP2017_DENS.nc",
+      "dataset_id": "DMMEM",
+      "status": "screened",
+      "spatial_dimensions": [
+        "profile"
+      ],
+      "coordinate_positions": 42,
+      "valid_coordinate_positions": 42,
+      "unique_coordinate_pairs": 42,
+      "inside_pairs": 42,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Oceanography/PTEMP/DMMEM_LAGOON_FEB2017_PTEMP.nc",
+      "dataset_id": "DMMEM",
+      "status": "screened",
+      "spatial_dimensions": [
+        "profile"
+      ],
+      "coordinate_positions": 42,
+      "valid_coordinate_positions": 42,
+      "unique_coordinate_pairs": 42,
+      "inside_pairs": 42,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Oceanography/PTEMP/DMMEM_LAGOON_JUN2017_PTEMP.nc",
+      "dataset_id": "DMMEM",
+      "status": "screened",
+      "spatial_dimensions": [
+        "profile"
+      ],
+      "coordinate_positions": 42,
+      "valid_coordinate_positions": 42,
+      "unique_coordinate_pairs": 42,
+      "inside_pairs": 42,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Oceanography/PTEMP/DMMEM_LAGOON_NOV2016_PTEMP.nc",
+      "dataset_id": "DMMEM",
+      "status": "screened",
+      "spatial_dimensions": [
+        "profile"
+      ],
+      "coordinate_positions": 40,
+      "valid_coordinate_positions": 40,
+      "unique_coordinate_pairs": 40,
+      "inside_pairs": 40,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Oceanography/PTEMP/DMMEM_LAGOON_SEP2017_PTEMP.nc",
+      "dataset_id": "DMMEM",
+      "status": "screened",
+      "spatial_dimensions": [
+        "profile"
+      ],
+      "coordinate_positions": 42,
+      "valid_coordinate_positions": 42,
+      "unique_coordinate_pairs": 42,
+      "inside_pairs": 42,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Oceanography/SAL/DECOMAR_SAL.nc",
+      "dataset_id": "DECOMAR",
+      "status": "screened",
+      "spatial_dimensions": [
+        "station_name"
+      ],
+      "coordinate_positions": 31,
+      "valid_coordinate_positions": 31,
+      "unique_coordinate_pairs": 31,
+      "inside_pairs": 31,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Oceanography/SAL/DMMEM_BELICH_SAL.nc",
+      "dataset_id": "DMMEM/BELICH",
+      "status": "screened",
+      "spatial_dimensions": [
+        "station_name"
+      ],
+      "coordinate_positions": 4,
+      "valid_coordinate_positions": 4,
+      "unique_coordinate_pairs": 4,
+      "inside_pairs": 4,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Oceanography/SAL/DMMEM_ESTACIO_FEB2017_SAL.nc",
+      "dataset_id": "DMMEM_ESTACIO",
+      "status": "screened",
+      "spatial_dimensions": [],
+      "coordinate_positions": 1,
+      "valid_coordinate_positions": 1,
+      "unique_coordinate_pairs": 1,
+      "inside_pairs": 0,
+      "boundary_pairs": 0,
+      "outside_pairs": 1
+    },
+    {
+      "file": "Oceanography/SAL/DMMEM_ESTACIO_JUN2017_SAL.nc",
+      "dataset_id": "DMMEM_ESTACIO",
+      "status": "screened",
+      "spatial_dimensions": [],
+      "coordinate_positions": 1,
+      "valid_coordinate_positions": 1,
+      "unique_coordinate_pairs": 1,
+      "inside_pairs": 0,
+      "boundary_pairs": 0,
+      "outside_pairs": 1
+    },
+    {
+      "file": "Oceanography/SAL/DMMEM_ESTACIO_SEP2017_SAL.nc",
+      "dataset_id": "DMMEM_ESTACIO",
+      "status": "screened",
+      "spatial_dimensions": [],
+      "coordinate_positions": 1,
+      "valid_coordinate_positions": 1,
+      "unique_coordinate_pairs": 1,
+      "inside_pairs": 0,
+      "boundary_pairs": 0,
+      "outside_pairs": 1
+    },
+    {
+      "file": "Oceanography/SAL/DMMEM_LAGOON_FEB2017_SAL.nc",
+      "dataset_id": "DMMEM",
+      "status": "screened",
+      "spatial_dimensions": [
+        "profile"
+      ],
+      "coordinate_positions": 42,
+      "valid_coordinate_positions": 42,
+      "unique_coordinate_pairs": 42,
+      "inside_pairs": 42,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Oceanography/SAL/DMMEM_LAGOON_JUN2017_SAL.nc",
+      "dataset_id": "DMMEM",
+      "status": "screened",
+      "spatial_dimensions": [
+        "profile"
+      ],
+      "coordinate_positions": 42,
+      "valid_coordinate_positions": 42,
+      "unique_coordinate_pairs": 42,
+      "inside_pairs": 42,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Oceanography/SAL/DMMEM_LAGOON_NOV2016_SAL.nc",
+      "dataset_id": "DMMEM",
+      "status": "screened",
+      "spatial_dimensions": [
+        "profile"
+      ],
+      "coordinate_positions": 40,
+      "valid_coordinate_positions": 40,
+      "unique_coordinate_pairs": 40,
+      "inside_pairs": 40,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Oceanography/SAL/DMMEM_LAGOON_SEP2017_SAL.nc",
+      "dataset_id": "DMMEM",
+      "status": "screened",
+      "spatial_dimensions": [
+        "profile"
+      ],
+      "coordinate_positions": 42,
+      "valid_coordinate_positions": 42,
+      "unique_coordinate_pairs": 42,
+      "inside_pairs": 42,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Oceanography/SAL/EUROGEL_SAL.nc",
+      "dataset_id": "EUROGEL",
+      "status": "screened",
+      "spatial_dimensions": [
+        "station_name"
+      ],
+      "coordinate_positions": 24,
+      "valid_coordinate_positions": 24,
+      "unique_coordinate_pairs": 24,
+      "inside_pairs": 23,
+      "boundary_pairs": 0,
+      "outside_pairs": 1
+    },
+    {
+      "file": "Oceanography/SAL/IEO_COMUHIST_1_SAL.nc",
+      "dataset_id": "IEO_COMUHIST_1",
+      "status": "screened",
+      "spatial_dimensions": [
+        "station_name"
+      ],
+      "coordinate_positions": 3,
+      "valid_coordinate_positions": 3,
+      "unique_coordinate_pairs": 3,
+      "inside_pairs": 3,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Oceanography/SAL/IEO_COMUHIST_2_SAL.nc",
+      "dataset_id": "IEO_COMUHIST_2",
+      "status": "screened",
+      "spatial_dimensions": [
+        "station_name"
+      ],
+      "coordinate_positions": 3,
+      "valid_coordinate_positions": 3,
+      "unique_coordinate_pairs": 3,
+      "inside_pairs": 3,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Oceanography/SAL/IMIDA_CTD_SAL.nc",
+      "dataset_id": null,
+      "status": "screened",
+      "spatial_dimensions": [
+        "station"
+      ],
+      "coordinate_positions": 21,
+      "valid_coordinate_positions": 21,
+      "unique_coordinate_pairs": 21,
+      "inside_pairs": 19,
+      "boundary_pairs": 0,
+      "outside_pairs": 2
+    },
+    {
+      "file": "Oceanography/SAL/OSMOGRASS_SAL.nc",
+      "dataset_id": "OSMOGRASS",
+      "status": "screened",
+      "spatial_dimensions": [],
+      "coordinate_positions": 1,
+      "valid_coordinate_positions": 1,
+      "unique_coordinate_pairs": 1,
+      "inside_pairs": 1,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Oceanography/SAL/SMLG_SAL.nc",
+      "dataset_id": "SMLG",
+      "status": "screened",
+      "spatial_dimensions": [
+        "station"
+      ],
+      "coordinate_positions": 1,
+      "valid_coordinate_positions": 1,
+      "unique_coordinate_pairs": 1,
+      "inside_pairs": 1,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Oceanography/SAL/SMLG_SAL_V2.nc",
+      "dataset_id": "SMLG",
+      "status": "screened",
+      "spatial_dimensions": [
+        "station"
+      ],
+      "coordinate_positions": 1,
+      "valid_coordinate_positions": 1,
+      "unique_coordinate_pairs": 1,
+      "inside_pairs": 1,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Oceanography/SL/VENOM_SL.nc",
+      "dataset_id": "VENOM",
+      "status": "screened",
+      "spatial_dimensions": [],
+      "coordinate_positions": 1,
+      "valid_coordinate_positions": 1,
+      "unique_coordinate_pairs": 1,
+      "inside_pairs": 1,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Oceanography/TEMP_SW/DECOMAR_TEMP_SW.nc",
+      "dataset_id": "DECOMAR",
+      "status": "screened",
+      "spatial_dimensions": [
+        "station_name"
+      ],
+      "coordinate_positions": 31,
+      "valid_coordinate_positions": 31,
+      "unique_coordinate_pairs": 31,
+      "inside_pairs": 31,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Oceanography/TEMP_SW/DMMEM_BELICH_TEMP_SW.nc",
+      "dataset_id": "DMMEM/BELICH",
+      "status": "screened",
+      "spatial_dimensions": [
+        "station_name"
+      ],
+      "coordinate_positions": 4,
+      "valid_coordinate_positions": 4,
+      "unique_coordinate_pairs": 4,
+      "inside_pairs": 4,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Oceanography/TEMP_SW/DMMEM_ESTACIO_FEB2017_TEMP_SW.nc",
+      "dataset_id": "DMMEM_ESTACIO",
+      "status": "screened",
+      "spatial_dimensions": [],
+      "coordinate_positions": 1,
+      "valid_coordinate_positions": 1,
+      "unique_coordinate_pairs": 1,
+      "inside_pairs": 0,
+      "boundary_pairs": 0,
+      "outside_pairs": 1
+    },
+    {
+      "file": "Oceanography/TEMP_SW/DMMEM_ESTACIO_JUN2017_TEMP_SW.nc",
+      "dataset_id": "DMMEM_ESTACIO",
+      "status": "screened",
+      "spatial_dimensions": [],
+      "coordinate_positions": 1,
+      "valid_coordinate_positions": 1,
+      "unique_coordinate_pairs": 1,
+      "inside_pairs": 0,
+      "boundary_pairs": 0,
+      "outside_pairs": 1
+    },
+    {
+      "file": "Oceanography/TEMP_SW/DMMEM_ESTACIO_SEP2017_TEMP_SW.nc",
+      "dataset_id": "DMMEM_ESTACIO",
+      "status": "screened",
+      "spatial_dimensions": [],
+      "coordinate_positions": 1,
+      "valid_coordinate_positions": 1,
+      "unique_coordinate_pairs": 1,
+      "inside_pairs": 0,
+      "boundary_pairs": 0,
+      "outside_pairs": 1
+    },
+    {
+      "file": "Oceanography/TEMP_SW/DMMEM_LAGOON_FEB2017_TEMP_SW.nc",
+      "dataset_id": "DMMEM",
+      "status": "screened",
+      "spatial_dimensions": [
+        "profile"
+      ],
+      "coordinate_positions": 42,
+      "valid_coordinate_positions": 42,
+      "unique_coordinate_pairs": 42,
+      "inside_pairs": 42,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Oceanography/TEMP_SW/DMMEM_LAGOON_JUN2017_TEMP_SW.nc",
+      "dataset_id": "DMMEM",
+      "status": "screened",
+      "spatial_dimensions": [
+        "profile"
+      ],
+      "coordinate_positions": 42,
+      "valid_coordinate_positions": 42,
+      "unique_coordinate_pairs": 42,
+      "inside_pairs": 42,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Oceanography/TEMP_SW/DMMEM_LAGOON_NOV2016_TEMP_SW.nc",
+      "dataset_id": "DMMEM",
+      "status": "screened",
+      "spatial_dimensions": [
+        "profile"
+      ],
+      "coordinate_positions": 40,
+      "valid_coordinate_positions": 40,
+      "unique_coordinate_pairs": 40,
+      "inside_pairs": 40,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Oceanography/TEMP_SW/DMMEM_LAGOON_SEP2017_TEMP_SW.nc",
+      "dataset_id": "DMMEM",
+      "status": "screened",
+      "spatial_dimensions": [
+        "profile"
+      ],
+      "coordinate_positions": 42,
+      "valid_coordinate_positions": 42,
+      "unique_coordinate_pairs": 42,
+      "inside_pairs": 42,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Oceanography/TEMP_SW/EUROGEL_TEMP_SW.nc",
+      "dataset_id": "EUROGEL",
+      "status": "screened",
+      "spatial_dimensions": [
+        "station_name"
+      ],
+      "coordinate_positions": 24,
+      "valid_coordinate_positions": 24,
+      "unique_coordinate_pairs": 24,
+      "inside_pairs": 23,
+      "boundary_pairs": 0,
+      "outside_pairs": 1
+    },
+    {
+      "file": "Oceanography/TEMP_SW/IEO_COMUHIST_1_TEMP_SW.nc",
+      "dataset_id": "IEO_COMUHIST_1",
+      "status": "screened",
+      "spatial_dimensions": [
+        "station_name"
+      ],
+      "coordinate_positions": 3,
+      "valid_coordinate_positions": 3,
+      "unique_coordinate_pairs": 3,
+      "inside_pairs": 3,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Oceanography/TEMP_SW/IEO_COMUHIST_2_TEMP_SW.nc",
+      "dataset_id": "IEO_COMUHIST_2",
+      "status": "screened",
+      "spatial_dimensions": [
+        "station_name"
+      ],
+      "coordinate_positions": 3,
+      "valid_coordinate_positions": 3,
+      "unique_coordinate_pairs": 3,
+      "inside_pairs": 3,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Oceanography/TEMP_SW/IEO_COMUHIST_3_TEMP_SW.nc",
+      "dataset_id": "IEO_COMUHIST_3",
+      "status": "screened",
+      "spatial_dimensions": [
+        "station_name"
+      ],
+      "coordinate_positions": 4,
+      "valid_coordinate_positions": 4,
+      "unique_coordinate_pairs": 4,
+      "inside_pairs": 4,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Oceanography/TEMP_SW/IEO_HOBO_TEMP_SW_V1.nc",
+      "dataset_id": "IEO_HOBO",
+      "status": "screened",
+      "spatial_dimensions": [],
+      "coordinate_positions": 1,
+      "valid_coordinate_positions": 1,
+      "unique_coordinate_pairs": 1,
+      "inside_pairs": 1,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Oceanography/TEMP_SW/IEO_HOBO_TEMP_SW_V2.nc",
+      "dataset_id": "IEO_HOBO",
+      "status": "screened",
+      "spatial_dimensions": [],
+      "coordinate_positions": 1,
+      "valid_coordinate_positions": 1,
+      "unique_coordinate_pairs": 1,
+      "inside_pairs": 1,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Oceanography/TEMP_SW/IEO_SAT_TEMP_SW.nc",
+      "dataset_id": "IEO_SAT",
+      "status": "no_numeric_coordinate_pair"
+    },
+    {
+      "file": "Oceanography/TEMP_SW/IMIDA_CTD_TEMP_SW.nc",
+      "dataset_id": null,
+      "status": "screened",
+      "spatial_dimensions": [
+        "station"
+      ],
+      "coordinate_positions": 21,
+      "valid_coordinate_positions": 21,
+      "unique_coordinate_pairs": 21,
+      "inside_pairs": 19,
+      "boundary_pairs": 0,
+      "outside_pairs": 2
+    },
+    {
+      "file": "Oceanography/TEMP_SW/SMLG_CND_TEMP_SW.nc",
+      "dataset_id": "SMLG",
+      "status": "screened",
+      "spatial_dimensions": [
+        "station"
+      ],
+      "coordinate_positions": 1,
+      "valid_coordinate_positions": 1,
+      "unique_coordinate_pairs": 1,
+      "inside_pairs": 1,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Oceanography/TEMP_SW/SMLG_CND_TEMP_SW_V2.nc",
+      "dataset_id": "SMLG",
+      "status": "screened",
+      "spatial_dimensions": [
+        "station"
+      ],
+      "coordinate_positions": 1,
+      "valid_coordinate_positions": 1,
+      "unique_coordinate_pairs": 1,
+      "inside_pairs": 1,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Oceanography/TEMP_SW/SMLG_DOX_TEMP_SW.nc",
+      "dataset_id": "SMLG",
+      "status": "screened",
+      "spatial_dimensions": [
+        "station"
+      ],
+      "coordinate_positions": 1,
+      "valid_coordinate_positions": 1,
+      "unique_coordinate_pairs": 1,
+      "inside_pairs": 1,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Oceanography/TEMP_SW/SMLG_THM_TEMP_SW.nc",
+      "dataset_id": "SMLG",
+      "status": "screened",
+      "spatial_dimensions": [
+        "station"
+      ],
+      "coordinate_positions": 1,
+      "valid_coordinate_positions": 1,
+      "unique_coordinate_pairs": 1,
+      "inside_pairs": 1,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Oceanography/TEMP_SW/SMLG_THM_TEMP_SW_V2.nc",
+      "dataset_id": "SMLG",
+      "status": "screened",
+      "spatial_dimensions": [
+        "station"
+      ],
+      "coordinate_positions": 1,
+      "valid_coordinate_positions": 1,
+      "unique_coordinate_pairs": 1,
+      "inside_pairs": 1,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Meteorology/ATM_TEMP/SMLG_ATM_TEMP.nc",
+      "dataset_id": "SMLG",
+      "status": "screened",
+      "spatial_dimensions": [
+        "station"
+      ],
+      "coordinate_positions": 1,
+      "valid_coordinate_positions": 1,
+      "unique_coordinate_pairs": 1,
+      "inside_pairs": 1,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Meteorology/ATM_TEMP/VENOM_ATM_TEMP.nc",
+      "dataset_id": "VENOM",
+      "status": "screened",
+      "spatial_dimensions": [],
+      "coordinate_positions": 1,
+      "valid_coordinate_positions": 1,
+      "unique_coordinate_pairs": 1,
+      "inside_pairs": 1,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Meteorology/RH/SMLG_RH.nc",
+      "dataset_id": "SMLG",
+      "status": "screened",
+      "spatial_dimensions": [
+        "station"
+      ],
+      "coordinate_positions": 1,
+      "valid_coordinate_positions": 1,
+      "unique_coordinate_pairs": 1,
+      "inside_pairs": 1,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Meteorology/SLP/VENOM_SLP.nc",
+      "dataset_id": "VENOM",
+      "status": "screened",
+      "spatial_dimensions": [],
+      "coordinate_positions": 1,
+      "valid_coordinate_positions": 1,
+      "unique_coordinate_pairs": 1,
+      "inside_pairs": 1,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Meteorology/VP/SMLG_VP.nc",
+      "dataset_id": "SMLG",
+      "status": "screened",
+      "spatial_dimensions": [
+        "station"
+      ],
+      "coordinate_positions": 1,
+      "valid_coordinate_positions": 1,
+      "unique_coordinate_pairs": 1,
+      "inside_pairs": 1,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Meteorology/WS/SMLG_WS.nc",
+      "dataset_id": "SMLG",
+      "status": "screened",
+      "spatial_dimensions": [
+        "station"
+      ],
+      "coordinate_positions": 1,
+      "valid_coordinate_positions": 1,
+      "unique_coordinate_pairs": 1,
+      "inside_pairs": 1,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Meteorology/WS_MAX/SMLG_WS_MAX.nc",
+      "dataset_id": "SMLG",
+      "status": "screened",
+      "spatial_dimensions": [
+        "station"
+      ],
+      "coordinate_positions": 1,
+      "valid_coordinate_positions": 1,
+      "unique_coordinate_pairs": 1,
+      "inside_pairs": 1,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Hydrology/COND/CARM_Albujon_COND.nc",
+      "dataset_id": "CARM_Albujon",
+      "status": "no_numeric_coordinate_pair"
+    },
+    {
+      "file": "Hydrology/COND/CHS_Albujon_COND.nc",
+      "dataset_id": "CHS",
+      "status": "screened",
+      "spatial_dimensions": [],
+      "coordinate_positions": 1,
+      "valid_coordinate_positions": 1,
+      "unique_coordinate_pairs": 1,
+      "inside_pairs": 0,
+      "boundary_pairs": 0,
+      "outside_pairs": 1
+    },
+    {
+      "file": "Hydrology/FLOW/CARM_Albujon_FLOW.nc",
+      "dataset_id": "CARM_Albujon",
+      "status": "no_numeric_coordinate_pair"
+    },
+    {
+      "file": "Hydrology/FLOW/CHS_Albujon_FLOW_DAILY.nc",
+      "dataset_id": "CHS",
+      "status": "screened",
+      "spatial_dimensions": [],
+      "coordinate_positions": 1,
+      "valid_coordinate_positions": 1,
+      "unique_coordinate_pairs": 1,
+      "inside_pairs": 0,
+      "boundary_pairs": 0,
+      "outside_pairs": 1
+    },
+    {
+      "file": "Hydrology/FLOW/CHS_Albujon_FLOW_HOURLY.nc",
+      "dataset_id": "CHS",
+      "status": "screened",
+      "spatial_dimensions": [],
+      "coordinate_positions": 1,
+      "valid_coordinate_positions": 1,
+      "unique_coordinate_pairs": 1,
+      "inside_pairs": 0,
+      "boundary_pairs": 0,
+      "outside_pairs": 1
+    },
+    {
+      "file": "Hydrology/NO3/CARM_Albujon_NO3.nc",
+      "dataset_id": "CARM_Albujon",
+      "status": "no_numeric_coordinate_pair"
+    },
+    {
+      "file": "Hydrology/NO3/CHS_Albujon_NO3.nc",
+      "dataset_id": "CHS",
+      "status": "screened",
+      "spatial_dimensions": [],
+      "coordinate_positions": 1,
+      "valid_coordinate_positions": 1,
+      "unique_coordinate_pairs": 1,
+      "inside_pairs": 0,
+      "boundary_pairs": 0,
+      "outside_pairs": 1
+    },
+    {
+      "file": "Hydrology/PO4/CARM_Albujon_PO4.nc",
+      "dataset_id": "CARM_Albujon",
+      "status": "no_numeric_coordinate_pair"
+    },
+    {
+      "file": "Hydrology/PO4/CHS_Albujon_PO4.nc",
+      "dataset_id": "CHS",
+      "status": "screened",
+      "spatial_dimensions": [],
+      "coordinate_positions": 1,
+      "valid_coordinate_positions": 1,
+      "unique_coordinate_pairs": 1,
+      "inside_pairs": 0,
+      "boundary_pairs": 0,
+      "outside_pairs": 1
+    },
+    {
+      "file": "Hydrology/PR/IEO_PR_ANNUAL.nc",
+      "dataset_id": "IEO_PR",
+      "status": "no_numeric_coordinate_pair"
+    },
+    {
+      "file": "Hydrology/PR/SIAM_PR.nc",
+      "dataset_id": "SIAM",
+      "status": "screened",
+      "spatial_dimensions": [
+        "station"
+      ],
+      "coordinate_positions": 17,
+      "valid_coordinate_positions": 17,
+      "unique_coordinate_pairs": 17,
+      "inside_pairs": 0,
+      "boundary_pairs": 0,
+      "outside_pairs": 17
+    },
+    {
+      "file": "Particles and Optics/IO_PERCENTAGE/DMMEM_BELICH_IO_PERCENTAGE.nc",
+      "dataset_id": "DMMEM_BELICH",
+      "status": "screened",
+      "spatial_dimensions": [
+        "station"
+      ],
+      "coordinate_positions": 4,
+      "valid_coordinate_positions": 4,
+      "unique_coordinate_pairs": 4,
+      "inside_pairs": 4,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Particles and Optics/KD/DMMEM_BELICH_KD.nc",
+      "dataset_id": "DMMEM_BELICH",
+      "status": "screened",
+      "spatial_dimensions": [
+        "station"
+      ],
+      "coordinate_positions": 4,
+      "valid_coordinate_positions": 4,
+      "unique_coordinate_pairs": 4,
+      "inside_pairs": 4,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Particles and Optics/KD/IEO_COMUHIST_2_KD.nc",
+      "dataset_id": "IEO_COMUHIST_2",
+      "status": "screened",
+      "spatial_dimensions": [
+        "station_name"
+      ],
+      "coordinate_positions": 3,
+      "valid_coordinate_positions": 3,
+      "unique_coordinate_pairs": 3,
+      "inside_pairs": 3,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Particles and Optics/PAR/BELICH_PAR.nc",
+      "dataset_id": "BELICH",
+      "status": "screened",
+      "spatial_dimensions": [
+        "station"
+      ],
+      "coordinate_positions": 4,
+      "valid_coordinate_positions": 4,
+      "unique_coordinate_pairs": 4,
+      "inside_pairs": 4,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Particles and Optics/PAR/EUROGEL_PAR.nc",
+      "dataset_id": "EUROGEL",
+      "status": "screened",
+      "spatial_dimensions": [
+        "station_name"
+      ],
+      "coordinate_positions": 24,
+      "valid_coordinate_positions": 24,
+      "unique_coordinate_pairs": 24,
+      "inside_pairs": 23,
+      "boundary_pairs": 0,
+      "outside_pairs": 1
+    },
+    {
+      "file": "Particles and Optics/PAR/IMIDA_CTD_PAR.nc",
+      "dataset_id": null,
+      "status": "screened",
+      "spatial_dimensions": [
+        "station"
+      ],
+      "coordinate_positions": 21,
+      "valid_coordinate_positions": 21,
+      "unique_coordinate_pairs": 21,
+      "inside_pairs": 19,
+      "boundary_pairs": 0,
+      "outside_pairs": 2
+    },
+    {
+      "file": "Particles and Optics/SPM/IEO_COMUHIST_2_SPM.nc",
+      "dataset_id": "IEO_COMUHIST_2",
+      "status": "screened",
+      "spatial_dimensions": [
+        "station_name"
+      ],
+      "coordinate_positions": 3,
+      "valid_coordinate_positions": 3,
+      "unique_coordinate_pairs": 3,
+      "inside_pairs": 3,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Particles and Optics/SPM/IEO_COMUHIST_3_SPM.nc",
+      "dataset_id": "IEO_COMUHIST_3",
+      "status": "screened",
+      "spatial_dimensions": [
+        "station_name"
+      ],
+      "coordinate_positions": 4,
+      "valid_coordinate_positions": 4,
+      "unique_coordinate_pairs": 4,
+      "inside_pairs": 4,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Particles and Optics/TURB/BELICH_SAT_TURB.nc",
+      "dataset_id": "BELICH_SAT",
+      "status": "screened",
+      "spatial_dimensions": [
+        "points"
+      ],
+      "coordinate_positions": 1556,
+      "valid_coordinate_positions": 1556,
+      "unique_coordinate_pairs": 1556,
+      "inside_pairs": 1554,
+      "boundary_pairs": 0,
+      "outside_pairs": 2
+    },
+    {
+      "file": "Particles and Optics/TURB/BELICH_TURB.nc",
+      "dataset_id": "BELICH",
+      "status": "screened",
+      "spatial_dimensions": [
+        "station"
+      ],
+      "coordinate_positions": 4,
+      "valid_coordinate_positions": 4,
+      "unique_coordinate_pairs": 4,
+      "inside_pairs": 4,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Particles and Optics/TURB/DMMEM_LAGOON_FEB2017_TURB.nc",
+      "dataset_id": "DMMEM",
+      "status": "screened",
+      "spatial_dimensions": [
+        "profile"
+      ],
+      "coordinate_positions": 42,
+      "valid_coordinate_positions": 42,
+      "unique_coordinate_pairs": 42,
+      "inside_pairs": 42,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Particles and Optics/TURB/DMMEM_LAGOON_NOV2016_TURB.nc",
+      "dataset_id": "DMMEM",
+      "status": "screened",
+      "spatial_dimensions": [
+        "profile"
+      ],
+      "coordinate_positions": 40,
+      "valid_coordinate_positions": 40,
+      "unique_coordinate_pairs": 40,
+      "inside_pairs": 40,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Particles and Optics/TURB/DMMEM_LAGOON_SEP2017_TURB.nc",
+      "dataset_id": "DMMEM",
+      "status": "screened",
+      "spatial_dimensions": [
+        "profile"
+      ],
+      "coordinate_positions": 42,
+      "valid_coordinate_positions": 42,
+      "unique_coordinate_pairs": 42,
+      "inside_pairs": 42,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    },
+    {
+      "file": "Particles and Optics/TURB/EUROGEL_TURB.nc",
+      "dataset_id": "EUROGEL",
+      "status": "screened",
+      "spatial_dimensions": [
+        "station_name"
+      ],
+      "coordinate_positions": 24,
+      "valid_coordinate_positions": 24,
+      "unique_coordinate_pairs": 24,
+      "inside_pairs": 23,
+      "boundary_pairs": 0,
+      "outside_pairs": 1
+    },
+    {
+      "file": "Particles and Optics/TURB/IMIDA_CTD_TURB.nc",
+      "dataset_id": null,
+      "status": "screened",
+      "spatial_dimensions": [
+        "station"
+      ],
+      "coordinate_positions": 21,
+      "valid_coordinate_positions": 21,
+      "unique_coordinate_pairs": 21,
+      "inside_pairs": 19,
+      "boundary_pairs": 0,
+      "outside_pairs": 2
+    },
+    {
+      "file": "Particles and Optics/TURB/SMLG_TURB.nc",
+      "dataset_id": "SMLG",
+      "status": "screened",
+      "spatial_dimensions": [
+        "station"
+      ],
+      "coordinate_positions": 1,
+      "valid_coordinate_positions": 1,
+      "unique_coordinate_pairs": 1,
+      "inside_pairs": 1,
+      "boundary_pairs": 0,
+      "outside_pairs": 0
+    }
+  ],
+  "production_approved": false,
+  "documented_scopes": [
+    {
+      "dataset": "SIAM_PR",
+      "location_document": "page 4, Table 1",
+      "scope": "Catchment and surrounding meteorological stations; use catchment flag, not lagoon-water polygon."
+    },
+    {
+      "dataset": "IEO_HOBO",
+      "location_document": "page 9, Figure 8",
+      "scope": "Two locations before/after relocation 20 April 2023; do not merge. V1 includes 20 April timestamp, V2 begins 21 April; verify transition convention."
+    },
+    {
+      "dataset": "DMMEM_ESTACIO",
+      "location_document": "page 13, Figure 12",
+      "scope": "Connection channel; all nine files' points outside strict lagoon polygon; separate exchange monitoring."
+    },
+    {
+      "dataset": "CARM_Albujon",
+      "location_document": "page 14, Figure 13",
+      "scope": "Four files have no exact numeric pair. Source comments describe the final ~200 m of the channel, not an exact measurement point. No borrowed CHS coordinate."
+    },
+    {
+      "dataset": "CHS_Albujon",
+      "location_document": "page 6, Figure 5",
+      "scope": "Five files at gauging location outside lagoon-water polygon; tributary context, not total input from all ungauged/diverted flows."
+    },
+    {
+      "dataset": "VENOM",
+      "location_document": "page 20, Figure 19",
+      "scope": "Lo Pagán harbour tide gauge; sea-level/atmospheric variables distinct from lagoon water observations."
+    },
+    {
+      "dataset": "IEO_PR_ANNUAL",
+      "scope": "Historical annual P99 precipitation series; no exact numeric coordinates; not annual total rainfall."
+    },
+    {
+      "dataset": "IEO_SAT_TEMP_SW / IEO_SAT_CORR_CHL",
+      "scope": "Two spatially aggregated or corrected satellite series without numeric coordinates; verify aggregation footprint, not plot as stations."
+    },
+    {
+      "dataset": "BELICH_SAT_BELA_MAPS / BELICH_SAT_TURB",
+      "location_document": "page 19, Figure 18",
+      "scope": "Two grid positions per file outside strict polygon; satellite grid not direct station observation."
+    },
+    {
+      "dataset": "EUROGEL and IMIDA_CTD",
+      "location_document": "pages 5 and 16, Figures 4 and 15",
+      "scope": "Mixed inside/outside pairs; inspect station/depth and shoreline context before approval."
+    }
+  ]
+}
