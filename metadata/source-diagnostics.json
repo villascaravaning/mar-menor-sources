@@ -162,20 +162,21 @@
       "source_id": "historical-integrated-24086446",
       "category": "historical_science",
       "approval_status": "conditional",
-      "technical_status": "all_archives_integrity_passed_netcdf_arrays_screened_quality_review_required",
+      "technical_status": "all_9_files_integrity_passed_geographic_screening_review_required",
       "blockers": [
         "AUTOMATION_PERMISSION_UNVERIFIED",
         "VARIABLE_UNITS_AND_SEMANTICS_REVIEW_REQUIRED",
         "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED",
         "QUALITY_FLAG_CONFLICTS",
         "SCIENTIFIC_AND_CF_VALIDATION_PENDING",
-        "LOCATION_DOCUMENT_MISSING",
-        "UPSTREAM_RIGHTS_AND_PUBLIC_SCOPE_UNVERIFIED"
+        "UPSTREAM_RIGHTS_AND_PUBLIC_SCOPE_UNVERIFIED",
+        "CATCHMENT_BOUNDARY_NOT_INDEPENDENTLY_VERIFIED",
+        "PRODUCT_SPATIAL_SCOPE_REVIEW_REQUIRED"
       ],
       "actions": [
         "Review source-level flag conflicts and negative values; preserve raw archive and no imputation.",
         "Review file-level units, types, depth and station identifiers; separate observation, satellite and derived variables.",
-        "Obtain sampling_and_monitoring_locations.pdf, verify geographic boundaries and stations.",
+        "Review 35 files with outside coordinate pairs, 7 without numeric location, and source-specific shoreline/interface/aggregate/atmospheric scope; independently verify catchment geometry where needed.",
         "Verify provider-specific automated access in runtime and exact public redistribution scope.",
         "Approve individually scoped historical products only after method/CF validation and rights screening."
       ],
@@ -183,8 +184,9 @@
       "api_url": "https://zenodo.org/api/records/25014052",
       "metadata_checked_on": "2026-12-29",
       "payload_checked_on": "2026-12-29",
-      "notes": "Concept ID resolves to version record 25014052, published 2026-12-09; CC BY confirmed independently via DataCite API. 5 thematic ZIP files; README and variable description downloaded and MD5 matched record. ZIP payload not yet read; attempted Biogeochemical.zip download timed out. No numeric data imported. Point 7: official v4 record reconfirmed; Biogeochemical prior navigation displayed 504; smallest archive Hydrology also did not complete; remaining three ZIPs not individually download-tested in this pass. README and variable description checksum verified previously. No NetCDF opened; metadata CF-1.8 claim not independently checked. Offline integrity preflight prepared; full CF/units/date/coordinate and quality validation remains mandatory. Follow-up: five original publisher-matching archives received from user, all ZIP CRC and MD5 matched, 154 NetCDF files read, 188 measurement arrays screened; 7,694,403 nonmissing finite numeric cells (not independent observations or quality-approved). 42 missing cells flagged good; 75 unit-label differences including equivalents and separate variables. Seven files lack coordinate variables; location PDF not available. Actual date range through 2025-12-31 differs from broad publisher description. No raw measurement committed; formal CF/geo/unit/method/rights review still needed. Manual transfer resolved archive access for inspection only; automated runtime access unresolved.",
-      "audit_manifest": "metadata/zenodo-25014052-validation.json"
+      "notes": "Zenodo v4 version DOI 10.5281/zenodo.25014052. CC BY 4.0 confirmed by DataCite. All 9 publisher-listed files supplied locally: 5 ZIP archives and 4 documentation files match publisher MD5 and sizes. 154 NetCDF files and 188 arrays read; 7,694,403 nonmissing finite numeric cells, not independent/quality-approved observations; 42 missing cells flagged good, 75 differing unit labels. Numeric coordinates in 147 files screened against valid MITECO 2022–27 water-body polygon ES070MSPF010300050. 35 files include outside pairs; 20 mixed, 15 outside-only; 7 lack exact numeric pairs. SIAM PDF confirms 12 catchment and 5 external stations, not independently checked against catchment polygon. Source-specific outside/coastal/interface/aggregate and QC, formal CF, methodology, rights, automated runtime unresolved. No raw measurements committed; previous 504/timeouts resolved only for manual inspection.",
+      "audit_manifest": "metadata/zenodo-25014052-validation.json",
+      "geography_audit_manifest": "metadata/zenodo-25014052-geography.json"
     },
     {
       "source_id": "zenodo-nautilus-11359174",
