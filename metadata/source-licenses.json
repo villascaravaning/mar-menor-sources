@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": "1.0",
   "review_date": "2026-12-29",
   "licenses": [
     {
@@ -13,7 +13,7 @@
       "reviewed_on": "2026-12-29",
       "status": "conditional",
       "scope": "Only the identified resource or explicitly scoped metadata; not all third-party content",
-      "remarks": "L4 values are derived from interpolated L2; may represent lagoon averages, not individual direct measurements. Official catalogue links the file; payload could not be read by web retrieval, not proof of server outage. Confirm headers, dates, units, missing values and automated access before approval."
+      "remarks": "L4 values are derived from interpolated L2; may represent lagoon averages, not individual direct measurements. Official catalogue links the file; payload could not be read by web retrieval, not proof of server outage. Confirm headers, dates, units, missing values and automated access before approval. Browser download succeeded; file parsed locally; headers Fecha, Medias, Desviaciones. No unit metadata in CSV. 4 numerically identical repeat rows; deduplication rule requires validation. Last date 2024-07-18; do not call current."
     },
     {
       "source_id": "upct-l4-salinity",
@@ -26,7 +26,7 @@
       "reviewed_on": "2026-12-29",
       "status": "conditional",
       "scope": "Only the identified resource or explicitly scoped metadata; not all third-party content",
-      "remarks": "L4 values are derived from interpolated L2; may represent lagoon averages, not individual direct measurements. Official catalogue links the file; payload could not be read by web retrieval, not proof of server outage. Confirm headers, dates, units, missing values and automated access before approval."
+      "remarks": "L4 values are derived from interpolated L2; may represent lagoon averages, not individual direct measurements. Official catalogue links the file; payload could not be read by web retrieval, not proof of server outage. Confirm headers, dates, units, missing values and automated access before approval. Browser download succeeded; file parsed locally; headers Fecha, Medias, Desviaciones. No unit metadata in CSV. 4 numerically identical repeat rows; deduplication rule requires validation. Last date 2024-07-18; do not call current."
     },
     {
       "source_id": "upct-l4-oxygen",
@@ -39,7 +39,7 @@
       "reviewed_on": "2026-12-29",
       "status": "conditional",
       "scope": "Only the identified resource or explicitly scoped metadata; not all third-party content",
-      "remarks": "L4 values are derived from interpolated L2; may represent lagoon averages, not individual direct measurements. Official catalogue links the file; payload could not be read by web retrieval, not proof of server outage. Confirm headers, dates, units, missing values and automated access before approval."
+      "remarks": "L4 values are derived from interpolated L2; may represent lagoon averages, not individual direct measurements. Official catalogue links the file; payload could not be read by web retrieval, not proof of server outage. Confirm headers, dates, units, missing values and automated access before approval. Browser download succeeded; file parsed locally; headers Fecha, Medias, Desviaciones. No unit metadata in CSV. 4 numerically identical repeat rows; deduplication rule requires validation. Last date 2024-07-18; do not call current."
     },
     {
       "source_id": "upct-l4-turbidity",
@@ -52,7 +52,7 @@
       "reviewed_on": "2026-12-29",
       "status": "conditional",
       "scope": "Only the identified resource or explicitly scoped metadata; not all third-party content",
-      "remarks": "L4 values are derived from interpolated L2; may represent lagoon averages, not individual direct measurements. Official catalogue links the file; payload could not be read by web retrieval, not proof of server outage. Confirm headers, dates, units, missing values and automated access before approval."
+      "remarks": "L4 values are derived from interpolated L2; may represent lagoon averages, not individual direct measurements. Official catalogue links the file; payload could not be read by web retrieval, not proof of server outage. Confirm headers, dates, units, missing values and automated access before approval. Browser download succeeded; file parsed locally; headers Fecha, Medias, Desviaciones. No unit metadata in CSV. 4 numerically identical repeat rows; deduplication rule requires validation. Last date 2024-07-18; do not call current."
     },
     {
       "source_id": "upct-l4-transparency",
@@ -65,7 +65,7 @@
       "reviewed_on": "2026-12-29",
       "status": "conditional",
       "scope": "Only the identified resource or explicitly scoped metadata; not all third-party content",
-      "remarks": "L4 values are derived from interpolated L2; may represent lagoon averages, not individual direct measurements. Official catalogue links the file; payload could not be read by web retrieval, not proof of server outage. Confirm headers, dates, units, missing values and automated access before approval."
+      "remarks": "L4 values are derived from interpolated L2; may represent lagoon averages, not individual direct measurements. Official catalogue links the file; payload could not be read by web retrieval, not proof of server outage. Confirm headers, dates, units, missing values and automated access before approval. Browser download succeeded; file parsed locally; headers Fecha, Medias, Desviaciones. No unit metadata in CSV. All mean values negative; 3 dates contain differing values and rows are not chronological; verify sign/depth convention and duplicate interpretation before display. Last date 2024-07-18; do not call current."
     },
     {
       "source_id": "upct-l4-chlorophyll",
@@ -78,20 +78,20 @@
       "reviewed_on": "2026-12-29",
       "status": "conditional",
       "scope": "Only the identified resource or explicitly scoped metadata; not all third-party content",
-      "remarks": "L4 values are derived from interpolated L2; may represent lagoon averages, not individual direct measurements. Official catalogue links the file; payload could not be read by web retrieval, not proof of server outage. Confirm headers, dates, units, missing values and automated access before approval."
+      "remarks": "L4 values are derived from interpolated L2; may represent lagoon averages, not individual direct measurements. Official catalogue links the file; payload could not be read by web retrieval, not proof of server outage. Confirm headers, dates, units, missing values and automated access before approval. Browser download succeeded; file parsed locally; headers Fecha, Medias, Desviaciones. No unit metadata in CSV. 4 numerically identical repeat rows; deduplication rule requires validation. Last date 2024-07-18; do not call current."
     },
     {
       "source_id": "historical-integrated-24086446",
-      "license": null,
-      "license_url": null,
-      "attribution": null,
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "Jaca, J., Flores-Mateos, L., Martínez-Martínez, P., & Jordà, G. (2026), Zenodo DOI 10.5281/zenodo.25014052; cite original measurement programs as specified; identify changes.",
       "automated_access": null,
-      "redistribution": null,
-      "modification": null,
+      "redistribution": true,
+      "modification": true,
       "reviewed_on": "2026-12-29",
-      "status": "pending",
+      "status": "conditional",
       "scope": "Only the identified resource or explicitly scoped metadata; not all third-party content",
-      "remarks": "Peer-reviewed descriptor published 22 Dec 2026 documents harmonised archive spanning 1933–early 2025, most since 1981. Individual series vary and may be discontinuous. DOI/API could not be read; exact archive licence and file inventory pending."
+      "remarks": "Concept ID resolves to version record 25014052, published 2026-12-09; CC BY confirmed independently via DataCite API. 5 thematic ZIP files; README and variable description downloaded and MD5 matched record. ZIP payload not yet read; attempted Biogeochemical.zip download timed out. No numeric data imported."
     },
     {
       "source_id": "zenodo-nautilus-11359174",
@@ -117,7 +117,7 @@
       "reviewed_on": "2026-12-29",
       "status": "pending",
       "scope": "Only the identified resource or explicitly scoped metadata; not all third-party content",
-      "remarks": "L0 measurements after QC; password requested. Do not fetch without authorised access."
+      "remarks": "L0 measurements after QC; password requested. Do not fetch without authorised access. Catalog listing visible; does not establish access to file payloads."
     },
     {
       "source_id": "upct-l2",
@@ -130,7 +130,7 @@
       "reviewed_on": "2026-12-29",
       "status": "pending",
       "scope": "Only the identified resource or explicitly scoped metadata; not all third-party content",
-      "remarks": "Open download according to UPCT documentation, already interpolated. Specific variable files, dates and reuse terms pending."
+      "remarks": "Open download according to UPCT documentation, already interpolated. Specific variable files, dates and reuse terms pending. Eight named NetCDF products recorded separately as children; parent is discovery, not independent observations."
     },
     {
       "source_id": "upct-l3",
@@ -290,81 +290,81 @@
     },
     {
       "source_id": "chs-nitrates-2021",
-      "license": null,
-      "license_url": null,
-      "attribution": null,
+      "license": "CHS CC BY-SA 4.0 unless otherwise stated",
+      "license_url": "https://www.chsegura.es/es/aviso-legal/",
+      "attribution": "Confederación Hidrográfica del Segura; source date, licence, modifications; apply ShareAlike when required.",
       "automated_access": null,
-      "redistribution": null,
-      "modification": null,
+      "redistribution": true,
+      "modification": true,
       "reviewed_on": "2026-12-29",
       "status": "link_only",
       "scope": "Only the identified resource or explicitly scoped metadata; not all third-party content",
-      "remarks": "Aquifer-specific nitrate report; no data extraction until rights, values and dates checked."
+      "remarks": "Aquifer-specific nitrate report; no data extraction until rights, values and dates checked. CHS general portal terms CC BY-SA 4.0 unless otherwise stated; verify document/third-party exceptions; keep link-only until scoped rights check."
     },
     {
       "source_id": "chs-groundwater-2021",
-      "license": null,
-      "license_url": null,
-      "attribution": null,
+      "license": "CHS CC BY-SA 4.0 unless otherwise stated",
+      "license_url": "https://www.chsegura.es/es/aviso-legal/",
+      "attribution": "Confederación Hidrográfica del Segura; source date, licence, modifications; apply ShareAlike when required.",
       "automated_access": null,
-      "redistribution": null,
-      "modification": null,
+      "redistribution": true,
+      "modification": true,
       "reviewed_on": "2026-12-29",
       "status": "link_only",
       "scope": "Only the identified resource or explicitly scoped metadata; not all third-party content",
-      "remarks": "Use only relevant Campo de Cartagena groundwater body 070.052."
+      "remarks": "Use only relevant Campo de Cartagena groundwater body 070.052. CHS general portal terms CC BY-SA 4.0 unless otherwise stated; verify document/third-party exceptions; keep link-only until scoped rights check."
     },
     {
       "source_id": "chs-groundwater-2022",
-      "license": null,
-      "license_url": null,
-      "attribution": null,
+      "license": "CHS CC BY-SA 4.0 unless otherwise stated",
+      "license_url": "https://www.chsegura.es/es/aviso-legal/",
+      "attribution": "Confederación Hidrográfica del Segura; source date, licence, modifications; apply ShareAlike when required.",
       "automated_access": null,
-      "redistribution": null,
-      "modification": null,
+      "redistribution": true,
+      "modification": true,
       "reviewed_on": "2026-12-29",
       "status": "link_only",
       "scope": "Only the identified resource or explicitly scoped metadata; not all third-party content",
-      "remarks": "Filter to relevant groundwater body; do not aggregate entire Segura basin."
+      "remarks": "Filter to relevant groundwater body; do not aggregate entire Segura basin. CHS general portal terms CC BY-SA 4.0 unless otherwise stated; verify document/third-party exceptions; keep link-only until scoped rights check."
     },
     {
       "source_id": "chs-piezometry",
-      "license": null,
-      "license_url": null,
-      "attribution": null,
+      "license": "CHS CC BY-SA 4.0 unless otherwise stated",
+      "license_url": "https://www.chsegura.es/es/aviso-legal/",
+      "attribution": "Confederación Hidrográfica del Segura; source date, licence, modifications; apply ShareAlike when required.",
       "automated_access": null,
-      "redistribution": null,
-      "modification": null,
+      "redistribution": true,
+      "modification": true,
       "reviewed_on": "2026-12-29",
       "status": "link_only",
       "scope": "Only the identified resource or explicitly scoped metadata; not all third-party content",
-      "remarks": "Historical piezometric records shown in assessment; station access and raw series pending."
+      "remarks": "Historical piezometric records shown in assessment; station access and raw series pending. CHS general portal terms CC BY-SA 4.0 unless otherwise stated; verify document/third-party exceptions; keep link-only until scoped rights check."
     },
     {
       "source_id": "chs-saih",
-      "license": null,
-      "license_url": null,
-      "attribution": null,
+      "license": "CHS CC BY-SA 4.0 unless otherwise stated",
+      "license_url": "https://www.chsegura.es/es/aviso-legal/",
+      "attribution": "Confederación Hidrográfica del Segura; source date, licence, modifications; apply ShareAlike when required.",
       "automated_access": null,
-      "redistribution": null,
-      "modification": null,
+      "redistribution": true,
+      "modification": true,
       "reviewed_on": "2026-12-29",
       "status": "link_only",
       "scope": "Only the identified resource or explicitly scoped metadata; not all third-party content",
-      "remarks": "Documents real-time measurement sites including Albujón. Exact public endpoint and station numbers pending."
+      "remarks": "Documents real-time measurement sites including Albujón. Exact public endpoint and station numbers pending. CHS general portal terms CC BY-SA 4.0 unless otherwise stated; verify document/third-party exceptions; keep link-only until scoped rights check."
     },
     {
       "source_id": "chs-albujon-2025",
-      "license": null,
-      "license_url": null,
-      "attribution": null,
+      "license": "CHS CC BY-SA 4.0 unless otherwise stated",
+      "license_url": "https://www.chsegura.es/es/aviso-legal/",
+      "attribution": "Confederación Hidrográfica del Segura; source date, licence, modifications; apply ShareAlike when required.",
       "automated_access": null,
-      "redistribution": null,
-      "modification": null,
+      "redistribution": true,
+      "modification": true,
       "reviewed_on": "2026-12-29",
       "status": "link_only",
       "scope": "Only the identified resource or explicitly scoped metadata; not all third-party content",
-      "remarks": "Discharge at the mouth; flow and nitrate context, no transcribed data yet."
+      "remarks": "Discharge at the mouth; flow and nitrate context, no transcribed data yet. CHS general portal terms CC BY-SA 4.0 unless otherwise stated; verify document/third-party exceptions; keep link-only until scoped rights check."
     },
     {
       "source_id": "igme-gr009",
@@ -624,7 +624,7 @@
       "reviewed_on": "2026-12-29",
       "status": "conditional",
       "scope": "Only the identified resource or explicitly scoped metadata; not all third-party content",
-      "remarks": "Gridded reanalysis, not local direct observations; noncommercial free tier with limits. Check provider attribution and no inference about lagoon conditions from grid cell alone."
+      "remarks": "Gridded reanalysis, not local direct observations; noncommercial free tier with limits. Check provider attribution and no inference about lagoon conditions from grid cell alone. Browser query on 2026-12-29 returned HTTP 502 Bad Gateway (nginx); exact origin/cause unresolved."
     },
     {
       "source_id": "cds-era5",
@@ -719,16 +719,16 @@
     },
     {
       "source_id": "gbif-seahorse",
-      "license": null,
-      "license_url": "https://training.gbif.org/en/data-use/gbif-mediated-data-principles",
-      "attribution": null,
+      "license": "CC BY-NC 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "attribution": "Vivas Salvador M, Gil Fernándes V, Oliver J A (2026), Asociación Hippocampus, DOI 10.15470/8ekle2 (v2.3).",
       "automated_access": null,
-      "redistribution": null,
-      "modification": null,
+      "redistribution": true,
+      "modification": true,
       "reviewed_on": "2026-12-29",
-      "status": "pending",
+      "status": "conditional",
       "scope": "Only the identified resource or explicitly scoped metadata; not all third-party content",
-      "remarks": "Study extent 2006–2025; record licence and actual occurrence download not retrieved. Counts of records are not population estimates."
+      "remarks": "Actual GBIF metadata JSON version 2.3 returned; historical project started 2006 but metadata temporalCoverage is 2011-03-10 to 2025-10-30. Noncommercial licence; occurrence/event archive not yet validated. Exclude contact details and sensitive exact locations. Use effort-adjusted indices, not record counts; review methodological changes."
     },
     {
       "source_id": "gbif-occurrences",
@@ -806,7 +806,7 @@
       "reviewed_on": "2026-12-29",
       "status": "conditional",
       "scope": "Only the identified resource or explicitly scoped metadata; not all third-party content",
-      "remarks": "Metadata facts reusable; exclude abstracts and publisher-owned content unless separately licensed. Filter actual relevance to lagoon."
+      "remarks": "Metadata facts reusable; exclude abstracts and publisher-owned content unless separately licensed. Filter actual relevance to lagoon. A one-record browser JSON query succeeded; broad query returned unrelated candidates as well; relevance filtering and rate-limit policy pending."
     },
     {
       "source_id": "datacite-metadata",
@@ -819,7 +819,7 @@
       "reviewed_on": "2026-12-29",
       "status": "conditional",
       "scope": "Only the identified resource or explicitly scoped metadata; not all third-party content",
-      "remarks": "CC0 public data file; use relevant metadata only; linked research files have separate licences."
+      "remarks": "CC0 public data file; use relevant metadata only; linked research files have separate licences. Version DOI 10.5281/zenodo.25014052 returned a valid metadata record; scope metadata only."
     },
     {
       "source_id": "openaire-graph",
@@ -950,6 +950,435 @@
       "status": "conditional",
       "scope": "Only the identified resource or explicitly scoped metadata; not all third-party content",
       "remarks": "Discovery route, not a separate source of environmental measurements; linked datasets have independent rights."
+    },
+    {
+      "source_id": "upct-l2-cdom",
+      "license": null,
+      "license_url": null,
+      "attribution": null,
+      "automated_access": null,
+      "redistribution": null,
+      "modification": null,
+      "reviewed_on": "2026-12-29",
+      "status": "pending",
+      "scope": "Only the identified resource or explicitly scoped metadata; not all third-party content",
+      "remarks": "Catalog file and OPeNDAP HTML schema read. 168 time indices, 10 depth levels, 200×200 grid; no measurement data retrieved. Time coordinates and actual coverage unverified. Interpolated, not direct observations. Dataset-specific reuse terms pending."
+    },
+    {
+      "source_id": "upct-l2-clorofila",
+      "license": null,
+      "license_url": null,
+      "attribution": null,
+      "automated_access": null,
+      "redistribution": null,
+      "modification": null,
+      "reviewed_on": "2026-12-29",
+      "status": "pending",
+      "scope": "Only the identified resource or explicitly scoped metadata; not all third-party content",
+      "remarks": "File listed in L2 catalog. HTML schema unavailable through web retrieval. Interpolated; exact units, dates and reuse terms pending."
+    },
+    {
+      "source_id": "upct-l2-oxigeno",
+      "license": null,
+      "license_url": null,
+      "attribution": null,
+      "automated_access": null,
+      "redistribution": null,
+      "modification": null,
+      "reviewed_on": "2026-12-29",
+      "status": "pending",
+      "scope": "Only the identified resource or explicitly scoped metadata; not all third-party content",
+      "remarks": "Catalog file and OPeNDAP HTML schema read. 388 time indices, 10 depth levels, 200×200 grid; no measurement data retrieved. Time coordinates and actual coverage unverified. Interpolated, not direct observations. Dataset-specific reuse terms pending."
+    },
+    {
+      "source_id": "upct-l2-pe",
+      "license": null,
+      "license_url": null,
+      "attribution": null,
+      "automated_access": null,
+      "redistribution": null,
+      "modification": null,
+      "reviewed_on": "2026-12-29",
+      "status": "pending",
+      "scope": "Only the identified resource or explicitly scoped metadata; not all third-party content",
+      "remarks": "File listed in L2 catalog. HTML schema unavailable through web retrieval. Interpolated; exact units, dates and reuse terms pending."
+    },
+    {
+      "source_id": "upct-l2-salinidad",
+      "license": null,
+      "license_url": null,
+      "attribution": null,
+      "automated_access": null,
+      "redistribution": null,
+      "modification": null,
+      "reviewed_on": "2026-12-29",
+      "status": "pending",
+      "scope": "Only the identified resource or explicitly scoped metadata; not all third-party content",
+      "remarks": "Catalog file and OPeNDAP HTML schema read. 388 time indices, 10 depth levels, 200×200 grid; no measurement data retrieved. Time coordinates and actual coverage unverified. Interpolated, not direct observations. Dataset-specific reuse terms pending."
+    },
+    {
+      "source_id": "upct-l2-temperatura",
+      "license": null,
+      "license_url": null,
+      "attribution": null,
+      "automated_access": null,
+      "redistribution": null,
+      "modification": null,
+      "reviewed_on": "2026-12-29",
+      "status": "pending",
+      "scope": "Only the identified resource or explicitly scoped metadata; not all third-party content",
+      "remarks": "Catalog file and OPeNDAP HTML schema read. 388 time indices, 10 depth levels, 200×200 grid; no measurement data retrieved. Time coordinates and actual coverage unverified. Interpolated, not direct observations. Dataset-specific reuse terms pending."
+    },
+    {
+      "source_id": "upct-l2-transparency",
+      "license": null,
+      "license_url": null,
+      "attribution": null,
+      "automated_access": null,
+      "redistribution": null,
+      "modification": null,
+      "reviewed_on": "2026-12-29",
+      "status": "pending",
+      "scope": "Only the identified resource or explicitly scoped metadata; not all third-party content",
+      "remarks": "File listed in L2 catalog. HTML schema unavailable through web retrieval. Interpolated; exact units, dates and reuse terms pending."
+    },
+    {
+      "source_id": "upct-l2-turbidez",
+      "license": null,
+      "license_url": null,
+      "attribution": null,
+      "automated_access": null,
+      "redistribution": null,
+      "modification": null,
+      "reviewed_on": "2026-12-29",
+      "status": "pending",
+      "scope": "Only the identified resource or explicitly scoped metadata; not all third-party content",
+      "remarks": "Catalog file and OPeNDAP HTML schema read. 388 time indices, 10 depth levels, 200×200 grid; no measurement data retrieved. Time coordinates and actual coverage unverified. Interpolated, not direct observations. Dataset-specific reuse terms pending."
+    },
+    {
+      "source_id": "upct-l4-pe",
+      "license": null,
+      "license_url": null,
+      "attribution": null,
+      "automated_access": null,
+      "redistribution": null,
+      "modification": null,
+      "reviewed_on": "2026-12-29",
+      "status": "pending",
+      "scope": "Only the identified resource or explicitly scoped metadata; not all third-party content",
+      "remarks": "Found in official THREDDS catalogue, not part of the six documented regional open-data catalogue entries; source-specific licence and units unverified. Browser download succeeded; file parsed locally; headers Fecha, Medias, Desviaciones. No unit metadata in CSV. No repeated dates detected. Last date 2024-07-18; do not call current."
+    },
+    {
+      "source_id": "upct-l4-cdom",
+      "license": null,
+      "license_url": null,
+      "attribution": null,
+      "automated_access": null,
+      "redistribution": null,
+      "modification": null,
+      "reviewed_on": "2026-12-29",
+      "status": "pending",
+      "scope": "Only the identified resource or explicitly scoped metadata; not all third-party content",
+      "remarks": "Found in official THREDDS catalogue, not part of the six documented regional open-data catalogue entries; source-specific licence and units unverified. Browser download succeeded; file parsed locally; headers Fecha, Medias, Desviaciones. No unit metadata in CSV. No repeated dates detected. Last date 2024-07-18; do not call current."
+    },
+    {
+      "source_id": "upct-l1-serviciodepesca",
+      "license": null,
+      "license_url": null,
+      "attribution": null,
+      "automated_access": null,
+      "redistribution": null,
+      "modification": null,
+      "reviewed_on": "2026-12-29",
+      "status": "pending",
+      "scope": "Only the identified resource or explicitly scoped metadata; not all third-party content",
+      "remarks": "Public folder listing readable; L1 access protection documented. No raw file retrieved or access control bypassed. Authorised access and reuse licence required."
+    },
+    {
+      "source_id": "upct-l1-secchi",
+      "license": null,
+      "license_url": null,
+      "attribution": null,
+      "automated_access": null,
+      "redistribution": null,
+      "modification": null,
+      "reviewed_on": "2026-12-29",
+      "status": "pending",
+      "scope": "Only the identified resource or explicitly scoped metadata; not all third-party content",
+      "remarks": "Public folder listing readable; L1 access protection documented. No raw file retrieved or access control bypassed. Authorised access and reuse licence required."
+    },
+    {
+      "source_id": "upct-l1-oisma",
+      "license": null,
+      "license_url": null,
+      "attribution": null,
+      "automated_access": null,
+      "redistribution": null,
+      "modification": null,
+      "reviewed_on": "2026-12-29",
+      "status": "pending",
+      "scope": "Only the identified resource or explicitly scoped metadata; not all third-party content",
+      "remarks": "Public folder listing readable; L1 access protection documented. No raw file retrieved or access control bypassed. Authorised access and reuse licence required."
+    },
+    {
+      "source_id": "upct-current-model",
+      "license": null,
+      "license_url": null,
+      "attribution": null,
+      "automated_access": null,
+      "redistribution": null,
+      "modification": null,
+      "reviewed_on": "2026-12-29",
+      "status": "pending",
+      "scope": "Only the identified resource or explicitly scoped metadata; not all third-party content",
+      "remarks": "Numerical current model, multiple large files and hourly products. Do not mix with observations. Model time span, validation, exact product and licence pending."
+    },
+    {
+      "source_id": "csic-sgd-general",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "Credit creators and CSIC; cite handle 10261/402365, licence and modifications.",
+      "automated_access": null,
+      "redistribution": true,
+      "modification": true,
+      "reviewed_on": "2026-12-29",
+      "status": "conditional",
+      "scope": "Only the identified resource or explicitly scoped metadata; not all third-party content",
+      "remarks": "Official catalogue identifies 237.02 KB ZIP and CC BY 4.0. Web retrieval could not read ZIP; file-level dates, units and location types to verify. Date string in catalogue is ambiguous; no inferred exact dates."
+    },
+    {
+      "source_id": "zenodo-ect-track-6798292",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "Credit original authors; cite DOI 10.5281/zenodo.6798292; indicate changes.",
+      "automated_access": null,
+      "redistribution": true,
+      "modification": true,
+      "reviewed_on": "2026-12-29",
+      "status": "conditional",
+      "scope": "Only the identified resource or explicitly scoped metadata; not all third-party content",
+      "remarks": "Record includes DB_Mar Menor.csv.csv; record is a journal article with attached data and software; CSV not read. Screen GPS traces for personal data. Do not import software archives."
+    },
+    {
+      "source_id": "cora-sediment-metals",
+      "license": null,
+      "license_url": null,
+      "attribution": null,
+      "automated_access": null,
+      "redistribution": null,
+      "modification": null,
+      "reviewed_on": "2026-12-29",
+      "status": "pending",
+      "scope": "Only the identified resource or explicitly scoped metadata; not all third-party content",
+      "remarks": "University record describes sediment core sections and metal concentrations. DOI 10.34810/data1894; DOI could not be opened by web retrieval. Do not use depth as calendar year; age model and licence required."
+    },
+    {
+      "source_id": "zenodo-sediment-carbon-23170105",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "Credit dataset authors and cite version DOI 10.5281/zenodo.23170105.",
+      "automated_access": null,
+      "redistribution": true,
+      "modification": true,
+      "reviewed_on": "2026-12-29",
+      "status": "conditional",
+      "scope": "Only the identified resource or explicitly scoped metadata; not all third-party content",
+      "remarks": "UPCT research catalogue documents CC BY 4.0 and version DOI 10.5281/zenodo.23170105. Record files and units not inspected."
+    },
+    {
+      "source_id": "csic-sgd-microbial-supplement",
+      "license": null,
+      "license_url": null,
+      "attribution": null,
+      "automated_access": null,
+      "redistribution": null,
+      "modification": null,
+      "reviewed_on": "2026-12-29",
+      "status": "pending",
+      "scope": "Only the identified resource or explicitly scoped metadata; not all third-party content",
+      "remarks": "Candidate supplementary dataset in national catalogue; verify original record, licence, and overlap with general SGD dataset before adding any values."
+    },
+    {
+      "source_id": "zenodo-system-dynamics-7142764",
+      "license": null,
+      "license_url": null,
+      "attribution": null,
+      "automated_access": null,
+      "redistribution": null,
+      "modification": null,
+      "reviewed_on": "2026-12-29",
+      "status": "pending",
+      "scope": "Only the identified resource or explicitly scoped metadata; not all third-party content",
+      "remarks": "Research model describing catchment-lagoon interactions; licence page not retrievable through web tool. Not an observational series."
+    },
+    {
+      "source_id": "zenodo-sentinel-chl-18769187",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "Credit Martínez-Ibarra et al.; DOI 10.5281/zenodo.18769187; indicate changes.",
+      "automated_access": null,
+      "redistribution": true,
+      "modification": true,
+      "reviewed_on": "2026-12-29",
+      "status": "conditional",
+      "scope": "Only the identified resource or explicitly scoped metadata; not all third-party content",
+      "remarks": "CC BY 4.0 record includes a 775.5 MB ZIP; not downloaded. Predicted chlorophyll from remote sensing and models, not direct measurements. Preprint status and publication/validation must be clearly disclosed."
+    },
+    {
+      "source_id": "chs-piezometry-series",
+      "license": "CHS CC BY-SA 4.0 unless otherwise stated",
+      "license_url": "https://www.chsegura.es/es/aviso-legal/",
+      "attribution": "Confederación Hidrográfica del Segura; source date, licence, modifications; apply ShareAlike when required.",
+      "automated_access": null,
+      "redistribution": true,
+      "modification": true,
+      "reviewed_on": "2026-12-29",
+      "status": "conditional",
+      "scope": "Only the identified resource or explicitly scoped metadata; not all third-party content",
+      "remarks": "Official form exposes water level relative to datum or depth, up to 10 points and date range. No public machine endpoint verified. Respect access constraints; confirm dataset-specific exceptions."
+    },
+    {
+      "source_id": "chs-coastal-groundwater",
+      "license": "CHS CC BY-SA 4.0 unless otherwise stated",
+      "license_url": "https://www.chsegura.es/es/aviso-legal/",
+      "attribution": "Confederación Hidrográfica del Segura; source date, licence, modifications; apply ShareAlike when required.",
+      "automated_access": null,
+      "redistribution": true,
+      "modification": true,
+      "reviewed_on": "2026-12-29",
+      "status": "conditional",
+      "scope": "Only the identified resource or explicitly scoped metadata; not all third-party content",
+      "remarks": "CHS network page links this viewer and documents CSV export from piezometry attribute table. Interactive viewer verified; no machine data request established. Confirm separate viewer terms."
+    },
+    {
+      "source_id": "canal-imida-nutrients",
+      "license": null,
+      "license_url": null,
+      "attribution": null,
+      "automated_access": null,
+      "redistribution": null,
+      "modification": null,
+      "reviewed_on": "2026-12-29",
+      "status": "link_only",
+      "scope": "Only the identified resource or explicitly scoped metadata; not all third-party content",
+      "remarks": "Official page describes 12 lagoon sampling points and weekly reports including Dec 2026; conductivity, ammonia, nitrate, nitrite and orthophosphate. Direct structured series and reuse terms not established."
+    },
+    {
+      "source_id": "miteco-mapmm-projects",
+      "license": null,
+      "license_url": null,
+      "attribution": null,
+      "automated_access": null,
+      "redistribution": null,
+      "modification": null,
+      "reviewed_on": "2026-12-29",
+      "status": "link_only",
+      "scope": "Only the identified resource or explicitly scoped metadata; not all third-party content",
+      "remarks": "Official project catalogue by action line. Do not treat announced or planned projects as completed; event-level dates and official status required."
+    },
+    {
+      "source_id": "miteco-mapmm-progress",
+      "license": null,
+      "license_url": null,
+      "attribution": null,
+      "automated_access": null,
+      "redistribution": null,
+      "modification": null,
+      "reviewed_on": "2026-12-29",
+      "status": "link_only",
+      "scope": "Only the identified resource or explicitly scoped metadata; not all third-party content",
+      "remarks": "Official progress report series; distinguish committed, awarded, executed and paid amounts. Rights for copying reports/charts not verified."
+    },
+    {
+      "source_id": "iepnb-marmenor-geoportal",
+      "license": null,
+      "license_url": null,
+      "attribution": null,
+      "automated_access": null,
+      "redistribution": null,
+      "modification": null,
+      "reviewed_on": "2026-12-29",
+      "status": "pending",
+      "scope": "Only the identified resource or explicitly scoped metadata; not all third-party content",
+      "remarks": "Official page lists interactive cartographic viewer for Mar Menor catchment/lagoon. Need exact layers, service, CRS, licence and geometric validation."
+    },
+    {
+      "source_id": "boe-stc-142-2024",
+      "license": null,
+      "license_url": null,
+      "attribution": null,
+      "automated_access": null,
+      "redistribution": null,
+      "modification": null,
+      "reviewed_on": "2026-12-29",
+      "status": "link_only",
+      "scope": "Only the identified resource or explicitly scoped metadata; not all third-party content",
+      "remarks": "Original Constitutional Court judgment; supersedes press-note-only analysis. Link to original; separate legal review before summary."
+    },
+    {
+      "source_id": "boe-stc-126-2023",
+      "license": null,
+      "license_url": null,
+      "attribution": null,
+      "automated_access": null,
+      "redistribution": null,
+      "modification": null,
+      "reviewed_on": "2026-12-29",
+      "status": "link_only",
+      "scope": "Only the identified resource or explicitly scoped metadata; not all third-party content",
+      "remarks": "Original judgment about regional amendment of Ley 3/2020. Confirm scope and operative part before timeline."
+    },
+    {
+      "source_id": "boe-stc-112-2021",
+      "license": null,
+      "license_url": null,
+      "attribution": null,
+      "automated_access": null,
+      "redistribution": null,
+      "modification": null,
+      "reviewed_on": "2026-12-29",
+      "status": "link_only",
+      "scope": "Only the identified resource or explicitly scoped metadata; not all third-party content",
+      "remarks": "Original constitutional judgment regarding agricultural restrictions; confirm operative part and later legal changes."
+    },
+    {
+      "source_id": "boe-rd-118-2024",
+      "license": null,
+      "license_url": null,
+      "attribution": null,
+      "automated_access": null,
+      "redistribution": null,
+      "modification": null,
+      "reviewed_on": "2026-12-29",
+      "status": "link_only",
+      "scope": "Only the identified resource or explicitly scoped metadata; not all third-party content",
+      "remarks": "Official law; confirm current version, geographical scope and dates."
+    },
+    {
+      "source_id": "borm-repeal-dl-3-2023",
+      "license": null,
+      "license_url": null,
+      "attribution": null,
+      "automated_access": null,
+      "redistribution": null,
+      "modification": null,
+      "reviewed_on": "2026-12-29",
+      "status": "link_only",
+      "scope": "Only the identified resource or explicitly scoped metadata; not all third-party content",
+      "remarks": "Official repeal resolution, not current binding amendment. Maintain legislative version history."
+    },
+    {
+      "source_id": "umu-monitoring-2023",
+      "license": null,
+      "license_url": null,
+      "attribution": null,
+      "automated_access": null,
+      "redistribution": null,
+      "modification": null,
+      "reviewed_on": "2026-12-29",
+      "status": "link_only",
+      "scope": "Only the identified resource or explicitly scoped metadata; not all third-party content",
+      "remarks": "Scientific monitoring of lagoon water quality, plankton, currents and weather. Contains internal and open-ocean reference stations; do not mix. Link only; rights and raw series pending."
     }
   ]
 }
