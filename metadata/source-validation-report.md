@@ -1,7 +1,7 @@
 # Mar Menor Surveillance – fase 2: validering før dataindsamling
 Dato: 2026-12-29. Status: STOP før etablering af produktions-collectors og automatisering.
 ## Omfang
-Rekonstrueret register med 106 registreringer: 33 konkrete datasæt, 9 samlinger, 23 tjenester, 30 dokumenter og 11 portaler. Den oprindelige liste med 106 poster er ikke fundet; vi har tilføjet 33 dokumenterede ressourcer til de 73 tidligere. Overordnede kataloger og underliggende produkter er særskilte registreringer, men må aldrig tælles som uafhængige observationer. 31 betingede, 38 afventende, 37 link-only, 0 endeligt godkendte. Se `source-diagnostics.json` for individuel status og handling per registrering.
+Rekonstrueret register med 106 registreringer: 33 konkrete datasæt, 9 samlinger, 23 tjenester, 30 dokumenter og 11 portaler. Den oprindelige liste med 106 poster er ikke fundet; vi har tilføjet 33 dokumenterede ressourcer til de 73 tidligere. Overordnede kataloger og underliggende produkter er særskilte registreringer, men må aldrig tælles som uafhængige observationer. 31 betingede, 38 afventende, 37 link-only, 0 endeligt godkendte ved den første gennemgang (se punkt 7 nedenfor for den opdaterede status). Se `source-diagnostics.json` for individuel status og handling per registrering.
 ## Verificeret adgang
 - Browserhentning via det officielle [UPCT L4-katalog](https://marmenor.upct.es/thredds/catalog/L4/catalog.html): 8 CSV-filer downloadet og analyseret lokalt, i alt 2.606 datarækker. SHA-256 og resultater i kilderegisteret. Ingen måleværdier er lagt på offentlig GitHub.
 - [UPCT L2-katalog](https://marmenor.upct.es/thredds/catalog/L2/catalog.html): 8 navngivne NetCDF-produkter; HTML OPeNDAP-schema læst for temperatur, ilt, salinitet, turbiditet og CDOM. Ingen observationsarrays hentet.
@@ -51,3 +51,41 @@ Rekonstrueret register med 106 registreringer: 33 konkrete datasæt, 9 samlinger
 - [GitHub repository visibility](https://docs.github.com/en/repositories/creating-and-managing-repositories/about-repositories) – offentlig adgang er uforenelig med løfte om at blokere enhver ekstern hentning. Kun brugerfladen kan være uden eksportknap.
 ## Beslutning
 Ingen fuld source approval, ingen collector-scripts, ingen planlagte workflows, ingen måledata offentliggjort. Kun dokumentation og metadata. Sidste trin afventer brugerens gennemgang af ovenstående.
+
+## Punkt 7 – opfølgende kontroller (2026-12-29)
+Status efter opfølgning: **34 betingede, 35 afventende, 37 link-only, 0 endeligt godkendte**. Ingen produktionsindsamling. De 106 registreringer er fortsat det rekonstruerede register, ikke den oprindelige liste.
+### 7.1 Nyere overvågning og transparens
+- [Regionens officielle ugentlige rapportindex](https://canalmarmenor.carm.es/informe-semanal-consejo-de-gobierno-2/) lister rapporter til 23. december 2026 og beskriver bl.a. ilt, temperatur, transparens, salinitet, klorofyl og vandføring. Denne dato er rapportens indgang i indekset, ikke den seneste måledato. Rapporterne er selvstændig kontekst; ingen PDF-graf digitaliseret, ingen nyere tal importeret.
+- [UPCT's metodevejledning](https://marmenor.upct.es/docs/) bekræfter L2-interpolation og L4-afledning, Secchi-metoden samt adskilte stationsnet for OISMA og Servicio de Pesca. Den beskriver generelle enheder for flere variabler og viser stationskoordinater; den fastlægger ikke i sig selv hver L4-filsemantik, referenceramme, fortegn, tidsaggregation, konfliktdubletter eller seneste filopdatering. Alle L4-filer forbliver blokeret.
+- [NEREIDAS' tjenestebeskrivelse](https://nereidas.um.es/services) angiver en integreret fysisk-kemisk visning fra cirka midt 2017 til slut 2024 baseret på UPCT/IMIDA og særskilt AI-klorofylmodellering. Ikke en verificeret nyere måleserie. Ingen modeller må præsenteres som direkte observationer.
+- Spørg UPCT/CARM om nyere maskinlæsbare serier, den konkrete definition af Medias og Desviaciones, transparensens fortegn/enhed, årsag til de tre konfliktdatoer og regler for aggregering/deduplicering. Ingen henvendelse sendt; spørgsmålene er næste manuelle handling.
+
+### 7.2 Zenodo / IEO-CSIC version v4
+[Post](https://zenodo.org/records/25014052) · [REST metadata](https://zenodo.org/api/records/25014052) · [versions-DOI](https://doi.org/10.5281/zenodo.25014052). Udgivers deklarerede dækning 1933–tidligt 2025, hovedparten fra 1981. Dækningen per variabel og station er ikke selvstændigt valideret. Rettighedsmetadata: CC BY 4.0, men dokumentér upstream-proveniens og metodik i de konkrete filer.
+| Arkiv | Forventede bytes (udgiver) | Faktisk kontrol |
+|---|---:|---|
+| Biogeochemical.zip | 4164122 | Tidligere download-timeout; browserfane viste 504 Gateway Time-out |
+| Hydrology.zip | 2165471 | Downloadhændelse udeblev inden 18 sekunder; slut-HTTP-status ukendt |
+| Meteorology.zip | 4329907 | Ikke individuelt downloadtestet i denne omgang |
+| Oceanography.zip | 9710763 | Ikke individuelt downloadtestet i denne omgang |
+| Particles and Optics.zip | 6377279 | Ikke individuelt downloadtestet i denne omgang |
+README.txt og variables_description.csv genkontrolleret lokalt med det nye preflight-script: udgivers MD5 og filstørrelse matchede. To øvrige dokumentationsfiler mangler lokalt. Ingen af de fem målearkiver er åbnet. NetCDF/CF-1.8 er udgivers oplysning, ikke vores egen gennemgang. En 504 eller timeout dokumenterer en observeret adgangsfejl, ikke korrupte data eller generelt nedbrud.
+- Offline-kommando fra repositoryroden: `python -m scripts.validators.validate_historical_archive /sti/til/zenodo-filer`. Bevar udgivers præcise filnavne. Scriptet sammenholder størrelser og MD5, beregner SHA-256, undersøger ZIP-stier, duplicate members, CRC samt mulige NetCDF-signaturer og begrænser dekomprimeringsstørrelse. Ingen automatisk download eller udpakning. Manglende/afviste filer giver exit 1. Signatur og CRC er ikke bevis for korrekt CF-schema, enheder, variabeldækning eller kvalitet.
+- Efter filintegritet: læs faktiske NetCDF-arrays med passende CF-læser, kontrollér enheder, tidskalender og mangler, stations-/dybdereference, geografiske masker, årsintervaller og sampling/proveniens; hold opland og lagune adskilt. Først derefter kan et afgrænset datasæt godkendes.
+
+### 7.3 Rettigheds- og adgangskontrol
+| Kilde | Fund / afgørelse |
+|---|---|
+| [AEMET OpenData](https://www.aemet.es/es/datos_abiertos/AEMET_OpenData) | Programmeret API-brug dokumenteret. [OpenAPI](https://opendata.aemet.es/dist/) beskriver ISO-8859-15 for midlertidige download-URL'er. Nøgle, stationsvalg og konkrete filbetingelser uafklarede. |
+| [Open-Meteo](https://open-meteo.com/en/terms) | CC BY 4.0 data adskilles fra free API-vilkår: ikke-kommercielt brug og under 10.000 kald/døgn, 5.000/time, 600/min. Tidligere 502 uløst. |
+| [ERA5 time-series](https://cds.climate.copernicus.eu/datasets/reanalysis-era5-single-levels-timeseries?tab=download) | Produktets katalog viser CC-BY licence, DOI 10.24381/1cf1ad76. Flyttes til betinget; fulde vilkår skal gennemgås/accepteres i egen CDS-konto; ingen payload. |
+| [AgERA5 time-series](https://cds.climate.copernicus.eu/datasets/sis-agrometeorological-indicators-timeseries?tab=download) | Produktets katalog viser CC-BY licence, DOI 10.24381/f9c1f09d. Betinget, samme adgangsforbehold. Reanalyse, ikke stationsmåling. |
+| [Copernicus Sentinel](https://cds.climate.copernicus.eu/licences/ec-sentinel) | Tilladelse til genbrug og bearbejdning af Sentinel-data, med betingelser og kildeangivelse; [platformvilkår](https://dataspace.copernicus.eu/terms-and-conditions) skelner andre ressourcer. Katalogregistreringen betinget, ikke ethvert produkt godkendt. |
+| [Copernicus Marine](https://help.marine.copernicus.eu/en/articles/4444611-citing-copernicus-marine-products-and-services) | Attributionsvejledning fundet, men eksakt aftale og produkt-DOI stadig nødvendige. |
+| [EEA ICM 2023](https://sdi.eea.europa.eu/catalogue/datahub/api/records/beb570c1-4dd3-4edd-973c-9fe912cfaca5/formatters/xsl-view?approved=true&language=eng&output=pdf) | CC BY 4.0 ses for særskilt 2023-post, ikke den registrerede UUID. Ingen licens overføres mellem poster. |
+Ingen kontoaftaler accepteret, ingen API-nøgler oprettet, ingen ekstern kontakt. Det er en kildeafgrænset juridisk screening, ikke endelig juridisk godkendelse af alle 106.
+
+### 7.4 Skærpet validator
+`python -m scripts.validators.validate_sources` sammenholder register, licensmanifest, diagnostik og status, også under `python -O`. Samtlige 106 ID'er kontrolleret. Approval kræver bl.a. konkret HTTPS-endpoint, payloadhash og størrelse, datoer, dataart, enheder, afgrænset rettigheds- og geografiomfang, positivt dokumenteret kontrol af payload, runtimeadgang, skema, kvalitet, privacy og public-repo scope. Diagnostikken skal matche og have nul blokerende forhold. For nutidsvisning kræves en dokumenteret aktualitetsgrænse. Gate validerer dokumentationens struktur og interne konsistens, ikke sandhed af en indtastet godkendelse eller nye måledata. En fremtidig collector skal genkontrollere reelt indhold og friskhed for hver kørsel. `python -m unittest discover -s tests -v`: 15 bestået, både normal Python og `python -O`. Syntetiske testfixtures er kun i testkode, aldrig måledata.
+### 7.5 Stopkriterium
+Før production collector eller GitHub Actions: fuldfør actual payload/CF-kontrol, løs UPCT-problemer, indhent adgangsaftaler/nøgler hvor nødvendigt, verificér aktuelle lagune-/oplandspolygoner og kilde-specifikke tilladelser. Kræv mindst én selvstændigt og afgrænset godkendt kilde før planlagt indsamling. Ingen website-publicering, eksportfunktion eller rådata lagt i repo ved denne opfølgning.
