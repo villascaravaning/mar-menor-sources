@@ -104,7 +104,9 @@
       "reviewed_on": "2026-12-29",
       "status": "conditional",
       "scope": "Only the identified resource or explicitly scoped metadata; not all third-party content",
-      "remarks": "Measured depth/time, dissolved oxygen, conductivity and other profiler variables. Record licence confirmed; data file not parsed."
+      "remarks": "Measured depth/time, dissolved oxygen, conductivity and other profiler variables. Record licence confirmed; data file not parsed. Secondary manual probe 2026-12-29: Matched record ID 11359174, DOI 10.5281/zenodo.11359174, public metadata and file access, 2 advertised files, metadata rights cc-by-4.0; no file contents or full rights scope verified. GitHub Actions runtime and full approval remain unverified.",
+      "secondary_api_probe_manifest": "metadata/secondary-api-test-results.json",
+      "secondary_api_probe_status": "bounded_api_pass"
     },
     {
       "source_id": "upct-l1",
@@ -182,7 +184,9 @@
       "reviewed_on": "2026-12-29",
       "status": "conditional",
       "scope": "Only the identified resource or explicitly scoped metadata; not all third-party content",
-      "remarks": "260.1 MB model setup, not an observational time series. Only use if a documented lagoon-related model result is relevant; no model projections presented as observations."
+      "remarks": "260.1 MB model setup, not an observational time series. Only use if a documented lagoon-related model result is relevant; no model projections presented as observations. Secondary manual probe 2026-12-29: Matched record ID 14929893, DOI 10.5281/zenodo.14929893, public metadata and file access, 1 advertised files, metadata rights cc-by-4.0; no file contents or full rights scope verified. Initial network timeout; one manual retry passed. GitHub Actions runtime and full approval remain unverified.",
+      "secondary_api_probe_manifest": "metadata/secondary-api-test-results.json",
+      "secondary_api_probe_status": "bounded_api_pass"
     },
     {
       "source_id": "nereidas",
@@ -208,7 +212,9 @@
       "reviewed_on": "2026-12-29",
       "status": "link_only",
       "scope": "Only the identified resource or explicitly scoped metadata; not all third-party content",
-      "remarks": "Official reference, display may not match the latest L4 CSV. Do not scrape or treat displayed date as entire file coverage. Official weekly reports list 23 Dec 2026; include salinity, temperature, dissolved oxygen, chlorophyll, transparency, turbidity and flows. The report date is NOT an exact measurement timestamp. No machine-readable numeric series or reuse permission verified."
+      "remarks": "Official reference, display may not match the latest L4 CSV. Do not scrape or treat displayed date as entire file coverage. Official weekly reports list 23 Dec 2026; include salinity, temperature, dissolved oxygen, chlorophyll, transparency, turbidity and flows. The report date is NOT an exact measurement timestamp. No machine-readable numeric series or reuse permission verified. Secondary manual probe 2026-12-29: Automated HTTP response was an access challenge; no bypass attempted. Original portal may be usable by a human; no data payload verified. GitHub Actions runtime and full approval remain unverified.",
+      "secondary_api_probe_manifest": "metadata/secondary-api-test-results.json",
+      "secondary_api_probe_status": "blocked"
     },
     {
       "source_id": "canal-ctd",
@@ -221,7 +227,9 @@
       "reviewed_on": "2026-12-29",
       "status": "link_only",
       "scope": "Only the identified resource or explicitly scoped metadata; not all third-party content",
-      "remarks": "Official monitoring notes for contextual comparison."
+      "remarks": "Official monitoring notes for contextual comparison. Secondary manual probe 2026-12-29: Official HTML portal available; no measured values verified. No direct CSV/XLSX links identified in tested HTML. GitHub Actions runtime and full approval remain unverified.",
+      "secondary_api_probe_manifest": "metadata/secondary-api-test-results.json",
+      "secondary_api_probe_status": "portal_only"
     },
     {
       "source_id": "murcia-annual-2025",
@@ -299,7 +307,9 @@
       "reviewed_on": "2026-12-29",
       "status": "link_only",
       "scope": "Only the identified resource or explicitly scoped metadata; not all third-party content",
-      "remarks": "Aquifer-specific nitrate report; no data extraction until rights, values and dates checked. CHS general portal terms CC BY-SA 4.0 unless otherwise stated; verify document/third-party exceptions; keep link-only until scoped rights check."
+      "remarks": "Aquifer-specific nitrate report; no data extraction until rights, values and dates checked. CHS general portal terms CC BY-SA 4.0 unless otherwise stated; verify document/third-party exceptions; keep link-only until scoped rights check. Secondary manual probe 2026-12-29: Related public CHS MapServer layer 319 (Aguas afectadas por nitratos (RD 47/2022) Fuente: «© MITECO») count-only query returned 0 matching records. separate RD47/2022 layer; zero name matches not absence of pollution; not the registered 2021 report. No timeseries, measurements or registered report payload verified. GitHub Actions runtime and full approval remain unverified.",
+      "secondary_api_probe_manifest": "metadata/secondary-api-test-results.json",
+      "secondary_api_probe_status": "related_api_pass"
     },
     {
       "source_id": "chs-groundwater-2021",
@@ -351,7 +361,9 @@
       "reviewed_on": "2026-12-29",
       "status": "link_only",
       "scope": "Only the identified resource or explicitly scoped metadata; not all third-party content",
-      "remarks": "Documents real-time measurement sites including Albujón. Exact public endpoint and station numbers pending. CHS general portal terms CC BY-SA 4.0 unless otherwise stated; verify document/third-party exceptions; keep link-only until scoped rights check."
+      "remarks": "Documents real-time measurement sites including Albujón. Exact public endpoint and station numbers pending. CHS general portal terms CC BY-SA 4.0 unless otherwise stated; verify document/third-party exceptions; keep link-only until scoped rights check. Secondary manual probe 2026-12-29: Related public CHS MapServer layer 10 (Caudal de cauces y canales) count-only query returned 6 matching records. name-matching candidate records, not distinct stations, flows or a validated catchment. No timeseries, measurements or registered report payload verified. GitHub Actions runtime and full approval remain unverified.",
+      "secondary_api_probe_manifest": "metadata/secondary-api-test-results.json",
+      "secondary_api_probe_status": "related_api_pass"
     },
     {
       "source_id": "chs-albujon-2025",
@@ -403,7 +415,9 @@
       "reviewed_on": "2026-12-29",
       "status": "pending",
       "scope": "Only the identified resource or explicitly scoped metadata; not all third-party content",
-      "remarks": "2021 IDW-interpolated map. Record description body inconsistently mentions Ebro; require README and raster validation before use. Exact licence not retrieved."
+      "remarks": "2021 IDW-interpolated map. Record description body inconsistently mentions Ebro; require README and raster validation before use. Exact licence not retrieved. Secondary manual probe 2026-12-29: Matched record ID 14865102, DOI 10.5281/zenodo.14865102, public metadata and file access, 2 advertised files, metadata rights cc-by-4.0; no file contents or full rights scope verified. GitHub Actions runtime and full approval remain unverified.",
+      "secondary_api_probe_manifest": "metadata/secondary-api-test-results.json",
+      "secondary_api_probe_status": "bounded_api_pass"
     },
     {
       "source_id": "eea-waterbase",
@@ -611,7 +625,9 @@
       "reviewed_on": "2026-12-29",
       "status": "conditional",
       "scope": "Only the identified resource or explicitly scoped metadata; not all third-party content",
-      "remarks": "API key required for relevant endpoints; official permitted reproduction with attribution. Confirm exact station IDs, data terms, limits and coverage. Official documentation explicitly supports scheduled API use for OpenData catalogue; OpenAPI lists ISO-8859-15 encoding for temporary data/metadata links. Specific endpoint, station IDs, API key and exact scoped terms still required."
+      "remarks": "API key required for relevant endpoints; official permitted reproduction with attribution. Confirm exact station IDs, data terms, limits and coverage. Official documentation explicitly supports scheduled API use for OpenData catalogue; OpenAPI lists ISO-8859-15 encoding for temporary data/metadata links. Specific endpoint, station IDs, API key and exact scoped terms still required. Secondary manual probe 2026-12-29: API key required; no authenticated probe performed. GitHub Actions runtime and full approval remain unverified.",
+      "secondary_api_probe_manifest": "metadata/secondary-api-test-results.json",
+      "secondary_api_probe_status": "not_tested"
     },
     {
       "source_id": "open-meteo-historical",
@@ -663,7 +679,9 @@
       "reviewed_on": "2026-12-29",
       "status": "conditional",
       "scope": "Only the identified resource or explicitly scoped metadata; not all third-party content",
-      "remarks": "Select suitable daytime Sentinel-2 scenes, cloud mask, product and licence; no generic marine pixels or arbitrary visual search images. Official legal notice permits reproduction, distribution and adaptation of Sentinel data, subject to exceptions; CDSE portal content and third-party data have separate rules. No individual product retrieved; no catalogue endpoint or geographic mask verified."
+      "remarks": "Select suitable daytime Sentinel-2 scenes, cloud mask, product and licence; no generic marine pixels or arbitrary visual search images. Official legal notice permits reproduction, distribution and adaptation of Sentinel data, subject to exceptions; CDSE portal content and third-party data have separate rules. No individual product retrieved; no catalogue endpoint or geographic mask verified. Secondary manual probe 2026-12-29: One Sentinel-2 catalogue product for 2024-07-16 through 2024-07-18 intersects query point; no pixels, cloud masks or exact lagoon coverage verified. GitHub Actions runtime and full approval remain unverified.",
+      "secondary_api_probe_manifest": "metadata/secondary-api-test-results.json",
+      "secondary_api_probe_status": "bounded_api_pass"
     },
     {
       "source_id": "copernicus-marine",
@@ -676,7 +694,9 @@
       "reviewed_on": "2026-12-29",
       "status": "pending",
       "scope": "Only the identified resource or explicitly scoped metadata; not all third-party content",
-      "remarks": "Catalogue and documented access; verify individual product extent and resolution. A Mediterranean grid may not resolve the lagoon. Current citation guidance distinguishes publication, derivative product, and redistribution. Exact licence agreement and product DOI still required; no rights blanket-confirmed."
+      "remarks": "Catalogue and documented access; verify individual product extent and resolution. A Mediterranean grid may not resolve the lagoon. Current citation guidance distinguishes publication, derivative product, and redistribution. Exact licence agreement and product DOI still required; no rights blanket-confirmed. Secondary manual probe 2026-12-29: authenticated product access not tested; no authenticated probe performed. GitHub Actions runtime and full approval remain unverified.",
+      "secondary_api_probe_manifest": "metadata/secondary-api-test-results.json",
+      "secondary_api_probe_status": "not_tested"
     },
     {
       "source_id": "emodnet-bathymetry",
@@ -689,7 +709,9 @@
       "reviewed_on": "2026-12-29",
       "status": "pending",
       "scope": "Only the identified resource or explicitly scoped metadata; not all third-party content",
-      "remarks": "Confirm lagoon mask and coverage, resolution, source-specific limitations and credits."
+      "remarks": "Confirm lagoon mask and coverage, resolution, source-specific limitations and credits. Secondary manual probe 2026-12-29: WMS capabilities parsed; 16 named layers; mean layer advertised. No depth values verified. GitHub Actions runtime and full approval remain unverified.",
+      "secondary_api_probe_manifest": "metadata/secondary-api-test-results.json",
+      "secondary_api_probe_status": "bounded_api_pass"
     },
     {
       "source_id": "portuscopia",
@@ -715,7 +737,9 @@
       "reviewed_on": "2026-12-29",
       "status": "pending",
       "scope": "Only the identified resource or explicitly scoped metadata; not all third-party content",
-      "remarks": "Documented discovery API; lagoon-specific dataset and licence not yet established."
+      "remarks": "Documented discovery API; lagoon-specific dataset and licence not yet established. Secondary manual probe 2026-12-29: API key required; no authenticated probe performed. GitHub Actions runtime and full approval remain unverified.",
+      "secondary_api_probe_manifest": "metadata/secondary-api-test-results.json",
+      "secondary_api_probe_status": "not_tested"
     },
     {
       "source_id": "gbif-seahorse",
@@ -754,7 +778,9 @@
       "reviewed_on": "2026-12-29",
       "status": "conditional",
       "scope": "Only the identified resource or explicitly scoped metadata; not all third-party content",
-      "remarks": "Licence per dataset; DOI/source citation, sensitive coordinates and local polygon verification required. No local record payload tested."
+      "remarks": "Licence per dataset; DOI/source citation, sensitive coordinates and local polygon verification required. No local record payload tested. Secondary manual probe 2026-12-29: 3710 rectangle candidate records; one occurrence sample classified inside against reviewed local MITECO water polygon. Not a lagoon count or population, no raw coordinates retained. GitHub Actions runtime and full approval remain unverified.",
+      "secondary_api_probe_manifest": "metadata/secondary-api-test-results.json",
+      "secondary_api_probe_status": "bounded_api_pass"
     },
     {
       "source_id": "worms-taxonomy",
@@ -767,7 +793,9 @@
       "reviewed_on": "2026-12-29",
       "status": "pending",
       "scope": "Only the identified resource or explicitly scoped metadata; not all third-party content",
-      "remarks": "Taxonomic name verification only; not evidence of local occurrence. CC BY applies to site text; check database content terms separately."
+      "remarks": "Taxonomic name verification only; not evidence of local occurrence. CC BY applies to site text; check database content terms separately. Secondary manual probe 2026-12-29: One exact taxonomic match, accepted AphiaID 154776; not local occurrence. GitHub Actions runtime and full approval remain unverified.",
+      "secondary_api_probe_manifest": "metadata/secondary-api-test-results.json",
+      "secondary_api_probe_status": "bounded_api_pass"
     },
     {
       "source_id": "iucn-redlist",
@@ -793,7 +821,9 @@
       "reviewed_on": "2026-12-29",
       "status": "conditional",
       "scope": "Only the identified resource or explicitly scoped metadata; not all third-party content",
-      "remarks": "CC0 records; API key/budget rules. Limit to lagoon-relevant titles, dates, DOIs and bibliographic facts; no full text."
+      "remarks": "CC0 records; API key/budget rules. Limit to lagoon-relevant titles, dates, DOIs and bibliographic facts; no full text. Secondary manual probe 2026-12-29: 3 search candidates, 3 titles contain Mar Menor; bibliographic only. GitHub Actions runtime and full approval remain unverified.",
+      "secondary_api_probe_manifest": "metadata/secondary-api-test-results.json",
+      "secondary_api_probe_status": "bounded_api_pass"
     },
     {
       "source_id": "crossref-works",
@@ -858,7 +888,9 @@
       "reviewed_on": "2026-12-29",
       "status": "conditional",
       "scope": "Only the identified resource or explicitly scoped metadata; not all third-party content",
-      "remarks": "Search metadata by Mar Menor; respect NCBI request rules and exclude copyrighted abstracts/full text. Review privacy."
+      "remarks": "Search metadata by Mar Menor; respect NCBI request rules and exclude copyrighted abstracts/full text. Review privacy. Secondary manual probe 2026-12-29: 133 phrase query candidates, 3 sample IDs; no article or abstract contents. GitHub Actions runtime and full approval remain unverified.",
+      "secondary_api_probe_manifest": "metadata/secondary-api-test-results.json",
+      "secondary_api_probe_status": "bounded_api_pass"
     },
     {
       "source_id": "ine-statistics",
@@ -1157,7 +1189,9 @@
       "reviewed_on": "2026-12-29",
       "status": "conditional",
       "scope": "Only the identified resource or explicitly scoped metadata; not all third-party content",
-      "remarks": "Record includes DB_Mar Menor.csv.csv; record is a journal article with attached data and software; CSV not read. Screen GPS traces for personal data. Do not import software archives."
+      "remarks": "Record includes DB_Mar Menor.csv.csv; record is a journal article with attached data and software; CSV not read. Screen GPS traces for personal data. Do not import software archives. Secondary manual probe 2026-12-29: Matched record ID 6798292, DOI 10.5281/zenodo.6798292, public metadata and file access, 7 advertised files, metadata rights cc-by-4.0; no file contents or full rights scope verified. GitHub Actions runtime and full approval remain unverified.",
+      "secondary_api_probe_manifest": "metadata/secondary-api-test-results.json",
+      "secondary_api_probe_status": "bounded_api_pass"
     },
     {
       "source_id": "cora-sediment-metals",
@@ -1183,7 +1217,9 @@
       "reviewed_on": "2026-12-29",
       "status": "conditional",
       "scope": "Only the identified resource or explicitly scoped metadata; not all third-party content",
-      "remarks": "UPCT research catalogue documents CC BY 4.0 and version DOI 10.5281/zenodo.23170105. Record files and units not inspected."
+      "remarks": "UPCT research catalogue documents CC BY 4.0 and version DOI 10.5281/zenodo.23170105. Record files and units not inspected. Secondary manual probe 2026-12-29: Matched record ID 23170105, DOI 10.5281/zenodo.23170105, public metadata and file access, 1 advertised files, metadata rights cc-by-4.0; no file contents or full rights scope verified. GitHub Actions runtime and full approval remain unverified.",
+      "secondary_api_probe_manifest": "metadata/secondary-api-test-results.json",
+      "secondary_api_probe_status": "bounded_api_pass"
     },
     {
       "source_id": "csic-sgd-microbial-supplement",
@@ -1209,7 +1245,9 @@
       "reviewed_on": "2026-12-29",
       "status": "pending",
       "scope": "Only the identified resource or explicitly scoped metadata; not all third-party content",
-      "remarks": "Research model describing catchment-lagoon interactions; licence page not retrievable through web tool. Not an observational series."
+      "remarks": "Research model describing catchment-lagoon interactions; licence page not retrievable through web tool. Not an observational series. Secondary manual probe 2026-12-29: Matched record ID 7142764, DOI 10.5281/zenodo.7142764, public metadata and file access, 1 advertised files, metadata rights cc-by-4.0; no file contents or full rights scope verified. Initial network timeout; one manual retry passed. GitHub Actions runtime and full approval remain unverified.",
+      "secondary_api_probe_manifest": "metadata/secondary-api-test-results.json",
+      "secondary_api_probe_status": "bounded_api_pass"
     },
     {
       "source_id": "zenodo-sentinel-chl-18769187",
@@ -1222,7 +1260,9 @@
       "reviewed_on": "2026-12-29",
       "status": "conditional",
       "scope": "Only the identified resource or explicitly scoped metadata; not all third-party content",
-      "remarks": "CC BY 4.0 record includes a 775.5 MB ZIP; not downloaded. Predicted chlorophyll from remote sensing and models, not direct measurements. Preprint status and publication/validation must be clearly disclosed."
+      "remarks": "CC BY 4.0 record includes a 775.5 MB ZIP; not downloaded. Predicted chlorophyll from remote sensing and models, not direct measurements. Preprint status and publication/validation must be clearly disclosed. Secondary manual probe 2026-12-29: Matched record ID 18769187, DOI 10.5281/zenodo.18769187, public metadata and file access, 4 advertised files, metadata rights cc-by-4.0; no file contents or full rights scope verified. GitHub Actions runtime and full approval remain unverified.",
+      "secondary_api_probe_manifest": "metadata/secondary-api-test-results.json",
+      "secondary_api_probe_status": "bounded_api_pass"
     },
     {
       "source_id": "chs-piezometry-series",
@@ -1235,7 +1275,9 @@
       "reviewed_on": "2026-12-29",
       "status": "conditional",
       "scope": "Only the identified resource or explicitly scoped metadata; not all third-party content",
-      "remarks": "Official form exposes water level relative to datum or depth, up to 10 points and date range. No public machine endpoint verified. Respect access constraints; confirm dataset-specific exceptions."
+      "remarks": "Official form exposes water level relative to datum or depth, up to 10 points and date range. No public machine endpoint verified. Respect access constraints; confirm dataset-specific exceptions. Secondary manual probe 2026-12-29: Related public CHS MapServer layer 1 (Piezometría) count-only query returned 36 matching records. station-layer records only; no historical series. No timeseries, measurements or registered report payload verified. GitHub Actions runtime and full approval remain unverified.",
+      "secondary_api_probe_manifest": "metadata/secondary-api-test-results.json",
+      "secondary_api_probe_status": "related_api_pass"
     },
     {
       "source_id": "chs-coastal-groundwater",
@@ -1248,7 +1290,9 @@
       "reviewed_on": "2026-12-29",
       "status": "conditional",
       "scope": "Only the identified resource or explicitly scoped metadata; not all third-party content",
-      "remarks": "CHS network page links this viewer and documents CSV export from piezometry attribute table. Interactive viewer verified; no machine data request established. Confirm separate viewer terms."
+      "remarks": "CHS network page links this viewer and documents CSV export from piezometry attribute table. Interactive viewer verified; no machine data request established. Confirm separate viewer terms. Secondary manual probe 2026-12-29: Related public CHS MapServer layer 3 (Calidad subterranea) count-only query returned 66 matching records. related CHS groundwater layer; not the registered coastal viewer or its time series. No timeseries, measurements or registered report payload verified. GitHub Actions runtime and full approval remain unverified.",
+      "secondary_api_probe_manifest": "metadata/secondary-api-test-results.json",
+      "secondary_api_probe_status": "related_api_pass"
     },
     {
       "source_id": "canal-imida-nutrients",
@@ -1261,7 +1305,9 @@
       "reviewed_on": "2026-12-29",
       "status": "link_only",
       "scope": "Only the identified resource or explicitly scoped metadata; not all third-party content",
-      "remarks": "Official page describes 12 lagoon sampling points and weekly reports including Dec 2026; conductivity, ammonia, nitrate, nitrite and orthophosphate. Direct structured series and reuse terms not established."
+      "remarks": "Official page describes 12 lagoon sampling points and weekly reports including Dec 2026; conductivity, ammonia, nitrate, nitrite and orthophosphate. Direct structured series and reuse terms not established. Secondary manual probe 2026-12-29: Automated HTTP response was an access challenge; no bypass attempted. Original portal may be usable by a human; no data payload verified. GitHub Actions runtime and full approval remain unverified.",
+      "secondary_api_probe_manifest": "metadata/secondary-api-test-results.json",
+      "secondary_api_probe_status": "blocked"
     },
     {
       "source_id": "miteco-mapmm-projects",
@@ -1274,7 +1320,9 @@
       "reviewed_on": "2026-12-29",
       "status": "link_only",
       "scope": "Only the identified resource or explicitly scoped metadata; not all third-party content",
-      "remarks": "Official project catalogue by action line. Do not treat announced or planned projects as completed; event-level dates and official status required."
+      "remarks": "Official project catalogue by action line. Do not treat announced or planned projects as completed; event-level dates and official status required. Secondary manual probe 2026-12-29: Official HTML portal available; no measured values verified. 9 distinct project-detail links under the tested URL prefix, not verified project status or completeness. GitHub Actions runtime and full approval remain unverified.",
+      "secondary_api_probe_manifest": "metadata/secondary-api-test-results.json",
+      "secondary_api_probe_status": "portal_only"
     },
     {
       "source_id": "miteco-mapmm-progress",
@@ -1287,7 +1335,9 @@
       "reviewed_on": "2026-12-29",
       "status": "link_only",
       "scope": "Only the identified resource or explicitly scoped metadata; not all third-party content",
-      "remarks": "Official progress report series; distinguish committed, awarded, executed and paid amounts. Rights for copying reports/charts not verified."
+      "remarks": "Official progress report series; distinguish committed, awarded, executed and paid amounts. Rights for copying reports/charts not verified. Secondary manual probe 2026-12-29: Official HTML portal available; no measured values verified. No direct CSV/XLSX links identified in tested HTML. GitHub Actions runtime and full approval remain unverified.",
+      "secondary_api_probe_manifest": "metadata/secondary-api-test-results.json",
+      "secondary_api_probe_status": "portal_only"
     },
     {
       "source_id": "iepnb-marmenor-geoportal",
