@@ -177,16 +177,18 @@
         "Review source-level flag conflicts and negative values; preserve raw archive and no imputation.",
         "Review file-level units, types, depth and station identifiers; separate observation, satellite and derived variables.",
         "Review 35 files with outside coordinate pairs, 7 without numeric location, and source-specific shoreline/interface/aggregate/atmospheric scope; independently verify catchment geometry where needed.",
-        "Verify provider-specific automated access in runtime and exact public redistribution scope.",
+        "Manual live API access and all nine file checksums passed in project execution environment; still verify future GitHub runtime and provider-specific automated access/rights and public redistribution scope.",
         "Approve individually scoped historical products only after method/CF validation and rights screening."
       ],
       "source_url": "https://zenodo.org/records/25014052",
       "api_url": "https://zenodo.org/api/records/25014052",
       "metadata_checked_on": "2026-12-29",
       "payload_checked_on": "2026-12-29",
-      "notes": "Zenodo v4 version DOI 10.5281/zenodo.25014052. CC BY 4.0 confirmed by DataCite. All 9 publisher-listed files supplied locally: 5 ZIP archives and 4 documentation files match publisher MD5 and sizes. 154 NetCDF files and 188 arrays read; 7,694,403 nonmissing finite numeric cells, not independent/quality-approved observations; 42 missing cells flagged good, 75 differing unit labels. Numeric coordinates in 147 files screened against valid MITECO 2022–27 water-body polygon ES070MSPF010300050. 35 files include outside pairs; 20 mixed, 15 outside-only; 7 lack exact numeric pairs. SIAM PDF confirms 12 catchment and 5 external stations, not independently checked against catchment polygon. Source-specific outside/coastal/interface/aggregate and QC, formal CF, methodology, rights, automated runtime unresolved. No raw measurements committed; previous 504/timeouts resolved only for manual inspection.",
+      "notes": "Zenodo v4 version DOI 10.5281/zenodo.25014052. CC BY 4.0 confirmed by DataCite. All 9 publisher-listed files supplied locally: 5 ZIP archives and 4 documentation files match publisher MD5 and sizes. 154 NetCDF files and 188 arrays read; 7,694,403 nonmissing finite numeric cells, not independent/quality-approved observations; 42 missing cells flagged good, 75 differing unit labels. Numeric coordinates in 147 files screened against valid MITECO 2022–27 water-body polygon ES070MSPF010300050. 35 files include outside pairs; 20 mixed, 15 outside-only; 7 lack exact numeric pairs. SIAM PDF confirms 12 catchment and 5 external stations, not independently checked against catchment polygon. Source-specific outside/coastal/interface/aggregate and QC, formal CF, methodology, rights, automated runtime unresolved. No raw measurements committed; previous 504/timeouts resolved only for manual inspection. Follow-up API probe 2026-12-29: live HTTP JSON with explicit InvenioRDM media type confirmed pinned and latest v4 record 25014052. All 9 files (29,308,073 bytes, 154 NetCDF candidates) downloaded directly without access token, matched publisher size/MD5 and previously verified SHA-256, ZIP checks passed; each first attempt. Test occurred in project execution environment, not GitHub Actions production runner; automated usage/rights, scientific quality and public-data approval remain unresolved. No raw files committed.",
       "audit_manifest": "metadata/zenodo-25014052-validation.json",
-      "geography_audit_manifest": "metadata/zenodo-25014052-geography.json"
+      "geography_audit_manifest": "metadata/zenodo-25014052-geography.json",
+      "api_probe_manifest": "metadata/zenodo-api-test-results.json",
+      "api_probe_status": "manual_live_api_download_integrity_passed"
     },
     {
       "source_id": "zenodo-nautilus-11359174",
