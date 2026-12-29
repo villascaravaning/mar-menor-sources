@@ -1,2 +1,8 @@
 # Data rights
-No external datasets are approved yet. Public access is not permission to redistribute. Record exact dataset-specific license, attribution, automated access and modification rights before publishing. No blanket license is granted for third-party content.
+No external datasets are approved for ingestion yet. Public access is not permission to redistribute. Check the exact dataset-specific license, attribution, automated access terms, and modification rights before publishing. No blanket license is granted for third-party content.
+
+## Source-specific approvals
+- Keep the data licence distinct from the service/API access agreement, third-party content, and privacy/sensitive-location requirements. Record restrictions and exact product DOI/version. CC BY requires attribution and indication of changes; CC BY-SA carries share-alike requirements for adapted licensed material; CC BY-NC requires noncommercial scope confirmed. Apply the relevant licence rather than assuming a portal's general terms apply to each resource.
+- The portal's no-reuse-without-permission policy is confined to its own independently copyrightable material, not third-party licence rights or statutory exceptions. Do not promise to prevent copying accessible third-party data. The absence of a portal export feature cannot make public GitHub files inaccessible to others.
+- Public repository: commit only approved, geographically and legally scoped derivatives, attribution and provenance; exclude raw/sensitive material, credentials and unnecessary personal data. Validate current freshness, quality and permissions before production collection; no production workflow currently exists.
+- See metadata/source-licenses.json and metadata/source-validation-report.md for source-specific screening. No credentials or acceptance of external account terms recorded here.
