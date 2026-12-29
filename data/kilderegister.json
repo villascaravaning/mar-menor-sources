@@ -411,7 +411,7 @@
       "last_verified": null,
       "technical_status": "all_9_files_integrity_passed_geographic_screening_review_required",
       "approval_status": "conditional",
-      "notes": "Zenodo v4 version DOI 10.5281/zenodo.25014052. CC BY 4.0 confirmed by DataCite. All 9 publisher-listed files supplied locally: 5 ZIP archives and 4 documentation files match publisher MD5 and sizes. 154 NetCDF files and 188 arrays read; 7,694,403 nonmissing finite numeric cells, not independent/quality-approved observations; 42 missing cells flagged good, 75 differing unit labels. Numeric coordinates in 147 files screened against valid MITECO 2022–27 water-body polygon ES070MSPF010300050. 35 files include outside pairs; 20 mixed, 15 outside-only; 7 lack exact numeric pairs. SIAM PDF confirms 12 catchment and 5 external stations, not independently checked against catchment polygon. Source-specific outside/coastal/interface/aggregate and QC, formal CF, methodology, rights, automated runtime unresolved. No raw measurements committed; previous 504/timeouts resolved only for manual inspection.",
+      "notes": "Zenodo v4 version DOI 10.5281/zenodo.25014052. CC BY 4.0 confirmed by DataCite. All 9 publisher-listed files supplied locally: 5 ZIP archives and 4 documentation files match publisher MD5 and sizes. 154 NetCDF files and 188 arrays read; 7,694,403 nonmissing finite numeric cells, not independent/quality-approved observations; 42 missing cells flagged good, 75 differing unit labels. Numeric coordinates in 147 files screened against valid MITECO 2022–27 water-body polygon ES070MSPF010300050. 35 files include outside pairs; 20 mixed, 15 outside-only; 7 lack exact numeric pairs. SIAM PDF confirms 12 catchment and 5 external stations, not independently checked against catchment polygon. Source-specific outside/coastal/interface/aggregate and QC, formal CF, methodology, rights, automated runtime unresolved. No raw measurements committed; previous 504/timeouts resolved only for manual inspection. Follow-up API probe 2026-12-29: live HTTP JSON with explicit InvenioRDM media type confirmed pinned and latest v4 record 25014052. All 9 files (29,308,073 bytes, 154 NetCDF candidates) downloaded directly without access token, matched publisher size/MD5 and previously verified SHA-256, ZIP checks passed; each first attempt. Test occurred in project execution environment, not GitHub Actions production runner; automated usage/rights, scientific quality and public-data approval remain unresolved. No raw files committed.",
       "documentation_url": "https://www.nature.com/articles/s41597-026-09151-6",
       "concept_doi": "10.5281/zenodo.24086446",
       "version_doi": "10.5281/zenodo.25014052",
@@ -549,7 +549,9 @@
         "files_with_boundary_pairs": 0,
         "files_mixed_inside_outside": 20,
         "no_numeric_coordinates": 7
-      }
+      },
+      "api_probe_manifest": "metadata/zenodo-api-test-results.json",
+      "api_probe_status": "manual_live_api_download_integrity_passed"
     },
     {
       "source_id": "zenodo-nautilus-11359174",
