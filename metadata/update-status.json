@@ -1,14 +1,20 @@
 {
-  "status": "source_documentation_review_started",
+  "status": "pre_ingestion_review_blocked_pending_user_review",
   "last_success": null,
   "reviewed_on": "2026-12-29",
-  "source_count": 73,
+  "source_count": 106,
+  "original_106_list_recovered": false,
   "approved_sources": 0,
-  "conditional_sources": 23,
-  "link_only_sources": 28,
-  "pending_sources": 22,
-  "payloads_parsed": 0,
-  "source_endpoint_tests": "11 requests attempted via web retrieval; no readable payload returned; not evidence of provider outage",
+  "conditional_sources": 31,
+  "link_only_sources": 37,
+  "pending_sources": 38,
+  "payloads_parsed": 8,
+  "api_metadata_responses_returned": 4,
+  "documentation_files_checksum_validated": 2,
+  "raw_measurement_rows_parsed_locally": 2606,
+  "source_endpoint_tests": "Browser method resolved previous web retrieval limitation for 4 API JSON responses and 8 CSV downloads. Open-Meteo returned HTTP 502; historical Biogeochemical ZIP timed out; source-wide outages not inferred.",
   "automation_enabled": false,
-  "website_published": false
+  "website_published": false,
+  "source_diagnostics": "metadata/source-diagnostics.json",
+  "review_report": "metadata/source-validation-report.md"
 }
