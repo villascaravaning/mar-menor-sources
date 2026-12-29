@@ -13,7 +13,7 @@
       "reviewed_on": "2026-12-29",
       "status": "conditional",
       "scope": "Only the identified resource or explicitly scoped metadata; not all third-party content",
-      "remarks": "L4 values are derived from interpolated L2; may represent lagoon averages, not individual direct measurements. Official catalogue links the file; payload could not be read by web retrieval, not proof of server outage. Confirm headers, dates, units, missing values and automated access before approval. Browser download succeeded; file parsed locally; headers Fecha, Medias, Desviaciones. No unit metadata in CSV. 4 numerically identical repeat rows; deduplication rule requires validation. Last date 2024-07-18; do not call current."
+      "remarks": "L4 values are derived from interpolated L2; may represent lagoon averages, not individual direct measurements. Official catalogue links the file; payload could not be read by web retrieval, not proof of server outage. Confirm headers, dates, units, missing values and automated access before approval. Browser download succeeded; file parsed locally; headers Fecha, Medias, Desviaciones. No unit metadata in CSV. 4 numerically identical repeat rows; deduplication rule requires validation. Last date 2024-07-18; do not call current. Point 7: UPCT describes L4 as derived from interpolated L2; the official monitoring report index lists reports through 2026-12-23. This is report publication, not confirmed observation date or continuation of L4. No newer structured L4 payload identified. Do not mix series."
     },
     {
       "source_id": "upct-l4-salinity",
@@ -26,7 +26,7 @@
       "reviewed_on": "2026-12-29",
       "status": "conditional",
       "scope": "Only the identified resource or explicitly scoped metadata; not all third-party content",
-      "remarks": "L4 values are derived from interpolated L2; may represent lagoon averages, not individual direct measurements. Official catalogue links the file; payload could not be read by web retrieval, not proof of server outage. Confirm headers, dates, units, missing values and automated access before approval. Browser download succeeded; file parsed locally; headers Fecha, Medias, Desviaciones. No unit metadata in CSV. 4 numerically identical repeat rows; deduplication rule requires validation. Last date 2024-07-18; do not call current."
+      "remarks": "L4 values are derived from interpolated L2; may represent lagoon averages, not individual direct measurements. Official catalogue links the file; payload could not be read by web retrieval, not proof of server outage. Confirm headers, dates, units, missing values and automated access before approval. Browser download succeeded; file parsed locally; headers Fecha, Medias, Desviaciones. No unit metadata in CSV. 4 numerically identical repeat rows; deduplication rule requires validation. Last date 2024-07-18; do not call current. Point 7: UPCT describes L4 as derived from interpolated L2; the official monitoring report index lists reports through 2026-12-23. This is report publication, not confirmed observation date or continuation of L4. No newer structured L4 payload identified. Do not mix series."
     },
     {
       "source_id": "upct-l4-oxygen",
@@ -39,7 +39,7 @@
       "reviewed_on": "2026-12-29",
       "status": "conditional",
       "scope": "Only the identified resource or explicitly scoped metadata; not all third-party content",
-      "remarks": "L4 values are derived from interpolated L2; may represent lagoon averages, not individual direct measurements. Official catalogue links the file; payload could not be read by web retrieval, not proof of server outage. Confirm headers, dates, units, missing values and automated access before approval. Browser download succeeded; file parsed locally; headers Fecha, Medias, Desviaciones. No unit metadata in CSV. 4 numerically identical repeat rows; deduplication rule requires validation. Last date 2024-07-18; do not call current."
+      "remarks": "L4 values are derived from interpolated L2; may represent lagoon averages, not individual direct measurements. Official catalogue links the file; payload could not be read by web retrieval, not proof of server outage. Confirm headers, dates, units, missing values and automated access before approval. Browser download succeeded; file parsed locally; headers Fecha, Medias, Desviaciones. No unit metadata in CSV. 4 numerically identical repeat rows; deduplication rule requires validation. Last date 2024-07-18; do not call current. Point 7: UPCT describes L4 as derived from interpolated L2; the official monitoring report index lists reports through 2026-12-23. This is report publication, not confirmed observation date or continuation of L4. No newer structured L4 payload identified. Do not mix series."
     },
     {
       "source_id": "upct-l4-turbidity",
@@ -52,7 +52,7 @@
       "reviewed_on": "2026-12-29",
       "status": "conditional",
       "scope": "Only the identified resource or explicitly scoped metadata; not all third-party content",
-      "remarks": "L4 values are derived from interpolated L2; may represent lagoon averages, not individual direct measurements. Official catalogue links the file; payload could not be read by web retrieval, not proof of server outage. Confirm headers, dates, units, missing values and automated access before approval. Browser download succeeded; file parsed locally; headers Fecha, Medias, Desviaciones. No unit metadata in CSV. 4 numerically identical repeat rows; deduplication rule requires validation. Last date 2024-07-18; do not call current."
+      "remarks": "L4 values are derived from interpolated L2; may represent lagoon averages, not individual direct measurements. Official catalogue links the file; payload could not be read by web retrieval, not proof of server outage. Confirm headers, dates, units, missing values and automated access before approval. Browser download succeeded; file parsed locally; headers Fecha, Medias, Desviaciones. No unit metadata in CSV. 4 numerically identical repeat rows; deduplication rule requires validation. Last date 2024-07-18; do not call current. Point 7: UPCT describes L4 as derived from interpolated L2; the official monitoring report index lists reports through 2026-12-23. This is report publication, not confirmed observation date or continuation of L4. No newer structured L4 payload identified. Do not mix series."
     },
     {
       "source_id": "upct-l4-transparency",
@@ -65,7 +65,7 @@
       "reviewed_on": "2026-12-29",
       "status": "conditional",
       "scope": "Only the identified resource or explicitly scoped metadata; not all third-party content",
-      "remarks": "L4 values are derived from interpolated L2; may represent lagoon averages, not individual direct measurements. Official catalogue links the file; payload could not be read by web retrieval, not proof of server outage. Confirm headers, dates, units, missing values and automated access before approval. Browser download succeeded; file parsed locally; headers Fecha, Medias, Desviaciones. No unit metadata in CSV. All mean values negative; 3 dates contain differing values and rows are not chronological; verify sign/depth convention and duplicate interpretation before display. Last date 2024-07-18; do not call current."
+      "remarks": "L4 values are derived from interpolated L2; may represent lagoon averages, not individual direct measurements. Official catalogue links the file; payload could not be read by web retrieval, not proof of server outage. Confirm headers, dates, units, missing values and automated access before approval. Browser download succeeded; file parsed locally; headers Fecha, Medias, Desviaciones. No unit metadata in CSV. All mean values negative; 3 dates contain differing values and rows are not chronological; verify sign/depth convention and duplicate interpretation before display. Last date 2024-07-18; do not call current. Point 7: UPCT describes L4 as derived from interpolated L2; the official monitoring report index lists reports through 2026-12-23. This is report publication, not confirmed observation date or continuation of L4. No newer structured L4 payload identified. Do not mix series. UPCT explicitly describes Secchi disc depth and a single observation per water column with maps per date; the L4 sign convention, specific units and three conflicting duplicated dates are not explained. No sign flip or deduplication authorized."
     },
     {
       "source_id": "upct-l4-chlorophyll",
@@ -78,7 +78,7 @@
       "reviewed_on": "2026-12-29",
       "status": "conditional",
       "scope": "Only the identified resource or explicitly scoped metadata; not all third-party content",
-      "remarks": "L4 values are derived from interpolated L2; may represent lagoon averages, not individual direct measurements. Official catalogue links the file; payload could not be read by web retrieval, not proof of server outage. Confirm headers, dates, units, missing values and automated access before approval. Browser download succeeded; file parsed locally; headers Fecha, Medias, Desviaciones. No unit metadata in CSV. 4 numerically identical repeat rows; deduplication rule requires validation. Last date 2024-07-18; do not call current."
+      "remarks": "L4 values are derived from interpolated L2; may represent lagoon averages, not individual direct measurements. Official catalogue links the file; payload could not be read by web retrieval, not proof of server outage. Confirm headers, dates, units, missing values and automated access before approval. Browser download succeeded; file parsed locally; headers Fecha, Medias, Desviaciones. No unit metadata in CSV. 4 numerically identical repeat rows; deduplication rule requires validation. Last date 2024-07-18; do not call current. Point 7: UPCT describes L4 as derived from interpolated L2; the official monitoring report index lists reports through 2026-12-23. This is report publication, not confirmed observation date or continuation of L4. No newer structured L4 payload identified. Do not mix series."
     },
     {
       "source_id": "historical-integrated-24086446",
@@ -91,7 +91,7 @@
       "reviewed_on": "2026-12-29",
       "status": "conditional",
       "scope": "Only the identified resource or explicitly scoped metadata; not all third-party content",
-      "remarks": "Concept ID resolves to version record 25014052, published 2026-12-09; CC BY confirmed independently via DataCite API. 5 thematic ZIP files; README and variable description downloaded and MD5 matched record. ZIP payload not yet read; attempted Biogeochemical.zip download timed out. No numeric data imported."
+      "remarks": "Concept ID resolves to version record 25014052, published 2026-12-09; CC BY confirmed independently via DataCite API. 5 thematic ZIP files; README and variable description downloaded and MD5 matched record. ZIP payload not yet read; attempted Biogeochemical.zip download timed out. No numeric data imported. Point 7: official v4 record reconfirmed; Biogeochemical prior navigation displayed 504; smallest archive Hydrology also did not complete; remaining three ZIPs not individually download-tested in this pass. README and variable description checksum verified previously. No NetCDF opened; metadata CF-1.8 claim not independently checked. Offline integrity preflight prepared; full CF/units/date/coordinate and quality validation remains mandatory."
     },
     {
       "source_id": "zenodo-nautilus-11359174",
@@ -195,7 +195,7 @@
       "reviewed_on": "2026-12-29",
       "status": "link_only",
       "scope": "Only the identified resource or explicitly scoped metadata; not all third-party content",
-      "remarks": "Project and digital twin documented; specific downloadable dataset and reuse terms unconfirmed. Link only."
+      "remarks": "Project and digital twin documented; specific downloadable dataset and reuse terms unconfirmed. Link only. Official services describe the integrated physical-chemical viewer (UPCT/IMIDA, mid-2017 to end-2024), and separately AI-based chlorophyll predictions. This does not establish a newer measured data series or permission to republish outputs."
     },
     {
       "source_id": "canal-dashboard",
@@ -208,7 +208,7 @@
       "reviewed_on": "2026-12-29",
       "status": "link_only",
       "scope": "Only the identified resource or explicitly scoped metadata; not all third-party content",
-      "remarks": "Official reference, display may not match the latest L4 CSV. Do not scrape or treat displayed date as entire file coverage."
+      "remarks": "Official reference, display may not match the latest L4 CSV. Do not scrape or treat displayed date as entire file coverage. Official weekly reports list 23 Dec 2026; include salinity, temperature, dissolved oxygen, chlorophyll, transparency, turbidity and flows. The report date is NOT an exact measurement timestamp. No machine-readable numeric series or reuse permission verified."
     },
     {
       "source_id": "canal-ctd",
@@ -416,7 +416,7 @@
       "reviewed_on": "2026-12-29",
       "status": "pending",
       "scope": "Only the identified resource or explicitly scoped metadata; not all third-party content",
-      "remarks": "European collection; Mar Menor-specific station and water-body coverage not yet confirmed. Check product licence, filter and station coordinates."
+      "remarks": "European collection; Mar Menor-specific station and water-body coverage not yet confirmed. Check product licence, filter and station coordinates. Official metadata for separate Waterbase ICM 2023 record lists CC BY 4.0, but not verified for exact registered record UUID fbf3717c-cd7b-4785-933a-d0cf510542e1; preserve pending rather than transferring licence from another record."
     },
     {
       "source_id": "wise-freshwater",
@@ -611,12 +611,12 @@
       "reviewed_on": "2026-12-29",
       "status": "conditional",
       "scope": "Only the identified resource or explicitly scoped metadata; not all third-party content",
-      "remarks": "API key required for relevant endpoints; official permitted reproduction with attribution. Confirm exact station IDs, data terms, limits and coverage."
+      "remarks": "API key required for relevant endpoints; official permitted reproduction with attribution. Confirm exact station IDs, data terms, limits and coverage. Official documentation explicitly supports scheduled API use for OpenData catalogue; OpenAPI lists ISO-8859-15 encoding for temporary data/metadata links. Specific endpoint, station IDs, API key and exact scoped terms still required."
     },
     {
       "source_id": "open-meteo-historical",
       "license": "CC BY 4.0 data; separate API terms",
-      "license_url": "https://open-meteo.com/",
+      "license_url": "https://open-meteo.com/en/terms",
       "attribution": "Open-Meteo and underlying providers as required; identify changes",
       "automated_access": true,
       "redistribution": true,
@@ -624,46 +624,46 @@
       "reviewed_on": "2026-12-29",
       "status": "conditional",
       "scope": "Only the identified resource or explicitly scoped metadata; not all third-party content",
-      "remarks": "Gridded reanalysis, not local direct observations; noncommercial free tier with limits. Check provider attribution and no inference about lagoon conditions from grid cell alone. Browser query on 2026-12-29 returned HTTP 502 Bad Gateway (nginx); exact origin/cause unresolved."
+      "remarks": "Gridded reanalysis, not local direct observations; noncommercial free tier with limits. Check provider attribution and no inference about lagoon conditions from grid cell alone. Browser query on 2026-12-29 returned HTTP 502 Bad Gateway (nginx); exact origin/cause unresolved. Official terms explicitly distinguish CC BY 4.0 data from non-commercial free API use and call limits; private hobby model appears compatible provided no commercial use, advertising or subscriptions. HTTP 502 remains unresolved; no measurement payload."
     },
     {
       "source_id": "cds-era5",
-      "license": null,
-      "license_url": null,
-      "attribution": null,
+      "license": "CC-BY licence (CDS product catalogue; full terms to verify at acceptance)",
+      "license_url": "https://cds.climate.copernicus.eu/datasets/reanalysis-era5-single-levels-timeseries?tab=download",
+      "attribution": "Copernicus Climate Change Service / ECMWF and product-specific citation 10.24381/1cf1ad76; verify attribution wording at acceptance",
       "automated_access": null,
       "redistribution": null,
       "modification": null,
       "reviewed_on": "2026-12-29",
-      "status": "pending",
+      "status": "conditional",
       "scope": "Only the identified resource or explicitly scoped metadata; not all third-party content",
-      "remarks": "Reanalysis, not direct observations. Dataset from 1940 onward; account and specific licence acceptance may be required. Filter to Mar Menor-relevant grid cells."
+      "remarks": "Reanalysis, not direct observations. Dataset from 1940 onward; account and specific licence acceptance may be required. Filter to Mar Menor-relevant grid cells. Exact time-series product catalogue lists CC-BY licence and DOI; login and licence acceptance are required before submitting request. No account terms accepted and no payload retrieved. Confirm full licence version and access rules rather than assuming a generic Copernicus licence."
     },
     {
       "source_id": "cds-agromet",
-      "license": null,
-      "license_url": null,
-      "attribution": null,
+      "license": "CC-BY licence (CDS product catalogue; full terms to verify at acceptance)",
+      "license_url": "https://cds.climate.copernicus.eu/datasets/sis-agrometeorological-indicators-timeseries?tab=download",
+      "attribution": "Copernicus Climate Change Service / ECMWF and product-specific citation 10.24381/f9c1f09d; verify attribution wording at acceptance",
       "automated_access": null,
       "redistribution": null,
       "modification": null,
       "reviewed_on": "2026-12-29",
-      "status": "pending",
+      "status": "conditional",
       "scope": "Only the identified resource or explicitly scoped metadata; not all third-party content",
-      "remarks": "1979 onward derived indicators; check licence and relevance to lagoon before use."
+      "remarks": "1979 onward derived indicators; check licence and relevance to lagoon before use. Exact time-series product catalogue lists CC-BY licence and DOI; login and licence acceptance are required before submitting request. No account terms accepted and no payload retrieved. Confirm full licence version and access rules rather than assuming a generic Copernicus licence."
     },
     {
       "source_id": "copernicus-dataspace",
-      "license": null,
-      "license_url": null,
-      "attribution": null,
+      "license": "Copernicus Sentinel Data and Service Information legal notice (only Sentinel data scope)",
+      "license_url": "https://cds.climate.copernicus.eu/licences/ec-sentinel",
+      "attribution": "Use mandatory Sentinel source notice including year and modification where relevant; verify exact product and notice.",
       "automated_access": null,
-      "redistribution": null,
-      "modification": null,
+      "redistribution": true,
+      "modification": true,
       "reviewed_on": "2026-12-29",
-      "status": "pending",
+      "status": "conditional",
       "scope": "Only the identified resource or explicitly scoped metadata; not all third-party content",
-      "remarks": "Select suitable daytime Sentinel-2 scenes, cloud mask, product and licence; no generic marine pixels or arbitrary visual search images."
+      "remarks": "Select suitable daytime Sentinel-2 scenes, cloud mask, product and licence; no generic marine pixels or arbitrary visual search images. Official legal notice permits reproduction, distribution and adaptation of Sentinel data, subject to exceptions; CDSE portal content and third-party data have separate rules. No individual product retrieved; no catalogue endpoint or geographic mask verified."
     },
     {
       "source_id": "copernicus-marine",
@@ -676,7 +676,7 @@
       "reviewed_on": "2026-12-29",
       "status": "pending",
       "scope": "Only the identified resource or explicitly scoped metadata; not all third-party content",
-      "remarks": "Catalogue and documented access; verify individual product extent and resolution. A Mediterranean grid may not resolve the lagoon."
+      "remarks": "Catalogue and documented access; verify individual product extent and resolution. A Mediterranean grid may not resolve the lagoon. Current citation guidance distinguishes publication, derivative product, and redistribution. Exact licence agreement and product DOI still required; no rights blanket-confirmed."
     },
     {
       "source_id": "emodnet-bathymetry",
@@ -1066,7 +1066,7 @@
       "reviewed_on": "2026-12-29",
       "status": "pending",
       "scope": "Only the identified resource or explicitly scoped metadata; not all third-party content",
-      "remarks": "Found in official THREDDS catalogue, not part of the six documented regional open-data catalogue entries; source-specific licence and units unverified. Browser download succeeded; file parsed locally; headers Fecha, Medias, Desviaciones. No unit metadata in CSV. No repeated dates detected. Last date 2024-07-18; do not call current."
+      "remarks": "Found in official THREDDS catalogue, not part of the six documented regional open-data catalogue entries; source-specific licence and units unverified. Browser download succeeded; file parsed locally; headers Fecha, Medias, Desviaciones. No unit metadata in CSV. No repeated dates detected. Last date 2024-07-18; do not call current. Point 7: UPCT describes L4 as derived from interpolated L2; the official monitoring report index lists reports through 2026-12-23. This is report publication, not confirmed observation date or continuation of L4. No newer structured L4 payload identified. Do not mix series."
     },
     {
       "source_id": "upct-l4-cdom",
@@ -1079,7 +1079,7 @@
       "reviewed_on": "2026-12-29",
       "status": "pending",
       "scope": "Only the identified resource or explicitly scoped metadata; not all third-party content",
-      "remarks": "Found in official THREDDS catalogue, not part of the six documented regional open-data catalogue entries; source-specific licence and units unverified. Browser download succeeded; file parsed locally; headers Fecha, Medias, Desviaciones. No unit metadata in CSV. No repeated dates detected. Last date 2024-07-18; do not call current."
+      "remarks": "Found in official THREDDS catalogue, not part of the six documented regional open-data catalogue entries; source-specific licence and units unverified. Browser download succeeded; file parsed locally; headers Fecha, Medias, Desviaciones. No unit metadata in CSV. No repeated dates detected. Last date 2024-07-18; do not call current. Point 7: UPCT describes L4 as derived from interpolated L2; the official monitoring report index lists reports through 2026-12-23. This is report publication, not confirmed observation date or continuation of L4. No newer structured L4 payload identified. Do not mix series."
     },
     {
       "source_id": "upct-l1-serviciodepesca",
