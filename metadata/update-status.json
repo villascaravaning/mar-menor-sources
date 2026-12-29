@@ -12,7 +12,7 @@
   "api_metadata_responses_returned": 4,
   "documentation_files_checksum_validated": 4,
   "raw_measurement_rows_parsed_locally": 2606,
-  "source_endpoint_tests": "Browser method resolved previous web retrieval limitation for 4 API JSON responses and 8 CSV downloads. Open-Meteo returned HTTP 502; historical Biogeochemical ZIP timed out; source-wide outages not inferred. Point 7: Zenodo previous Biogeochemical request showed 504; Hydrology did not complete in 18 seconds; no archive payload. Regional report index lists 2026-12-23, not current observation data. All five original archives manually supplied and publisher checksums matched; 154 NetCDF files parsed locally; automated runtime unresolved. All nine Zenodo files now supplied and checksum matched; MITECO geometry user-supplied, local SHA-256 and CRC checked, not independently publisher-checksummed.",
+  "source_endpoint_tests": "Browser method resolved previous web retrieval limitation for 4 API JSON responses and 8 CSV downloads. Open-Meteo returned HTTP 502; historical Biogeochemical ZIP timed out; source-wide outages not inferred. Point 7: Zenodo previous Biogeochemical request showed 504; Hydrology did not complete in 18 seconds; no archive payload. Regional report index lists 2026-12-23, not current observation data. All five original archives manually supplied and publisher checksums matched; 154 NetCDF files parsed locally; automated runtime unresolved. All nine Zenodo files now supplied and checksum matched; MITECO geometry user-supplied, local SHA-256 and CRC checked, not independently publisher-checksummed. Zenodo manual live API test passed with explicit InvenioRDM media type; latest v4 and all 9 downloads matched. Future GitHub runner not tested.",
   "automation_enabled": false,
   "website_published": false,
   "source_diagnostics": "metadata/source-diagnostics.json",
@@ -31,5 +31,11 @@
   "historical_geography_files_with_outside_pairs": 35,
   "historical_geography_files_without_numeric_coordinates": 7,
   "historical_catchment_geometry_independently_verified": false,
-  "historical_geography_full_approval": false
+  "historical_geography_full_approval": false,
+  "zenodo_api_test_manifest": "metadata/zenodo-api-test-results.json",
+  "zenodo_live_api_manual_download_verified": true,
+  "zenodo_live_api_files_integrity_passed": 9,
+  "zenodo_live_api_bytes": 29308073,
+  "zenodo_latest_checked_record": "25014052",
+  "zenodo_github_runner_verified": false
 }
