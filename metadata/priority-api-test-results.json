@@ -1,0 +1,1058 @@
+{
+  "scope": "Live read-only connection and bounded payload probes; no ingestion or production approval",
+  "source_count": 23,
+  "passed": 23,
+  "blocked": 0,
+  "results": [
+    {
+      "source_id": "upct-l4-temperature",
+      "endpoint": "https://marmenor.upct.es/thredds/fileServer/L4/Temperatura.csv",
+      "probe_kind": "full_derived_csv",
+      "production_approved": false,
+      "transport": {
+        "http_status": 200,
+        "attempts": 1,
+        "bytes": 18563,
+        "sha256": "cf8a4d40237fe0882fbe89a9cff588cde3f6f2e3de7c1dc8827edaac92067474",
+        "content_type": "application/octet-stream"
+      },
+      "result": {
+        "rows": 384,
+        "start": "2017-03-22",
+        "end": "2024-07-18",
+        "distinct_dates": 380,
+        "duplicate_date_rows": 4,
+        "identical_duplicate_rows": 4,
+        "conflicting_dates": [],
+        "invalid_rows": 0,
+        "missing_value_rows": 0,
+        "negative_means": 0,
+        "negative_sd": 0,
+        "ordered": true,
+        "units_declared": false
+      },
+      "status": "passed",
+      "matches_prior_sha256": true
+    },
+    {
+      "source_id": "upct-l4-salinity",
+      "endpoint": "https://marmenor.upct.es/thredds/fileServer/L4/Salinidad.csv",
+      "probe_kind": "full_derived_csv",
+      "production_approved": false,
+      "transport": {
+        "http_status": 200,
+        "attempts": 1,
+        "bytes": 18284,
+        "sha256": "fa2d5486bec3becc526ce6728659b09cee6f3cbdbe1b63c9bd53d1f4723b6bc2",
+        "content_type": "application/octet-stream"
+      },
+      "result": {
+        "rows": 384,
+        "start": "2017-03-22",
+        "end": "2024-07-18",
+        "distinct_dates": 380,
+        "duplicate_date_rows": 4,
+        "identical_duplicate_rows": 4,
+        "conflicting_dates": [],
+        "invalid_rows": 0,
+        "missing_value_rows": 0,
+        "negative_means": 0,
+        "negative_sd": 0,
+        "ordered": true,
+        "units_declared": false
+      },
+      "status": "passed",
+      "matches_prior_sha256": true
+    },
+    {
+      "source_id": "upct-l4-oxygen",
+      "endpoint": "https://marmenor.upct.es/thredds/fileServer/L4/Oxigeno.csv",
+      "probe_kind": "full_derived_csv",
+      "production_approved": false,
+      "transport": {
+        "http_status": 200,
+        "attempts": 1,
+        "bytes": 18206,
+        "sha256": "41afe0c37bda5c41e1a44f9bcf08ed174a1803939d4875bb3b0a75db026fdfc2",
+        "content_type": "application/octet-stream"
+      },
+      "result": {
+        "rows": 384,
+        "start": "2017-03-22",
+        "end": "2024-07-18",
+        "distinct_dates": 380,
+        "duplicate_date_rows": 4,
+        "identical_duplicate_rows": 4,
+        "conflicting_dates": [],
+        "invalid_rows": 0,
+        "missing_value_rows": 0,
+        "negative_means": 0,
+        "negative_sd": 0,
+        "ordered": true,
+        "units_declared": false
+      },
+      "status": "passed",
+      "matches_prior_sha256": true
+    },
+    {
+      "source_id": "upct-l4-turbidity",
+      "endpoint": "https://marmenor.upct.es/thredds/fileServer/L4/Turbidez.csv",
+      "probe_kind": "full_derived_csv",
+      "production_approved": false,
+      "transport": {
+        "http_status": 200,
+        "attempts": 1,
+        "bytes": 18315,
+        "sha256": "1ccf552bbd7ed19387a4c8c738eb542e5a7360ea04af49c51c5bc581a2f15d0e",
+        "content_type": "application/octet-stream"
+      },
+      "result": {
+        "rows": 384,
+        "start": "2017-03-22",
+        "end": "2024-07-18",
+        "distinct_dates": 380,
+        "duplicate_date_rows": 4,
+        "identical_duplicate_rows": 4,
+        "conflicting_dates": [],
+        "invalid_rows": 0,
+        "missing_value_rows": 0,
+        "negative_means": 0,
+        "negative_sd": 0,
+        "ordered": true,
+        "units_declared": false
+      },
+      "status": "passed",
+      "matches_prior_sha256": true
+    },
+    {
+      "source_id": "upct-l4-transparency",
+      "endpoint": "https://marmenor.upct.es/thredds/fileServer/L4/Transparencia.csv",
+      "probe_kind": "full_derived_csv",
+      "production_approved": false,
+      "transport": {
+        "http_status": 200,
+        "attempts": 1,
+        "bytes": 17193,
+        "sha256": "e283e1bb1ca7d4d4070fcc9dee5f85286412fafac64cf49c43e3b56e11601004",
+        "content_type": "application/octet-stream"
+      },
+      "result": {
+        "rows": 361,
+        "start": "2016-08-08",
+        "end": "2024-07-18",
+        "distinct_dates": 352,
+        "duplicate_date_rows": 9,
+        "identical_duplicate_rows": 6,
+        "conflicting_dates": [
+          "2023-01-25",
+          "2023-02-23",
+          "2023-04-20"
+        ],
+        "invalid_rows": 0,
+        "missing_value_rows": 0,
+        "negative_means": 361,
+        "negative_sd": 0,
+        "ordered": false,
+        "units_declared": false
+      },
+      "status": "passed",
+      "matches_prior_sha256": true
+    },
+    {
+      "source_id": "upct-l4-chlorophyll",
+      "endpoint": "https://marmenor.upct.es/thredds/fileServer/L4/Clorofila.csv",
+      "probe_kind": "full_derived_csv",
+      "production_approved": false,
+      "transport": {
+        "http_status": 200,
+        "attempts": 1,
+        "bytes": 18189,
+        "sha256": "200647005f83579da6677488768002720bcbe883c71fb722f9393ced37a671b1",
+        "content_type": "application/octet-stream"
+      },
+      "result": {
+        "rows": 378,
+        "start": "2017-05-19",
+        "end": "2024-07-18",
+        "distinct_dates": 374,
+        "duplicate_date_rows": 4,
+        "identical_duplicate_rows": 4,
+        "conflicting_dates": [],
+        "invalid_rows": 0,
+        "missing_value_rows": 0,
+        "negative_means": 0,
+        "negative_sd": 0,
+        "ordered": true,
+        "units_declared": false
+      },
+      "status": "passed",
+      "matches_prior_sha256": true
+    },
+    {
+      "source_id": "upct-l4-pe",
+      "endpoint": "https://marmenor.upct.es/thredds/fileServer/L4/PE.csv",
+      "probe_kind": "full_derived_csv",
+      "production_approved": false,
+      "transport": {
+        "http_status": 200,
+        "attempts": 1,
+        "bytes": 8107,
+        "sha256": "2b83bdc4cf0b6f7d2f04ea2f6b1c7b54cdae07bfb522e343368a3fe458bf203f",
+        "content_type": "application/octet-stream"
+      },
+      "result": {
+        "rows": 164,
+        "start": "2021-06-14",
+        "end": "2024-07-18",
+        "distinct_dates": 164,
+        "duplicate_date_rows": 0,
+        "identical_duplicate_rows": 0,
+        "conflicting_dates": [],
+        "invalid_rows": 0,
+        "missing_value_rows": 0,
+        "negative_means": 0,
+        "negative_sd": 0,
+        "ordered": true,
+        "units_declared": false
+      },
+      "status": "passed",
+      "matches_prior_sha256": true
+    },
+    {
+      "source_id": "upct-l4-cdom",
+      "endpoint": "https://marmenor.upct.es/thredds/fileServer/L4/CDOM.csv",
+      "probe_kind": "full_derived_csv",
+      "production_approved": false,
+      "transport": {
+        "http_status": 200,
+        "attempts": 1,
+        "bytes": 7857,
+        "sha256": "bc85ee4f7042b08c072643c9e961b58326ea0ae194fb5aea9473a4e7a2d749b0",
+        "content_type": "application/octet-stream"
+      },
+      "result": {
+        "rows": 167,
+        "start": "2021-05-25",
+        "end": "2024-07-18",
+        "distinct_dates": 167,
+        "duplicate_date_rows": 0,
+        "identical_duplicate_rows": 0,
+        "conflicting_dates": [],
+        "invalid_rows": 0,
+        "missing_value_rows": 0,
+        "negative_means": 0,
+        "negative_sd": 0,
+        "ordered": true,
+        "units_declared": false
+      },
+      "status": "passed",
+      "matches_prior_sha256": true
+    },
+    {
+      "source_id": "upct-l2-cdom",
+      "endpoint": "https://marmenor.upct.es/thredds/dodsC/L2/CDOM.nc",
+      "probe_kind": "dap_schema_and_axes_only",
+      "production_approved": false,
+      "steps": {
+        "dds": {
+          "http_status": 200,
+          "attempts": 1,
+          "bytes": 439,
+          "sha256": "fcc5e6fd28d267027107142820894741693c549578ea9a31dd31bc103b6ff20d",
+          "content_type": "text/plain"
+        },
+        "das": {
+          "http_status": 200,
+          "attempts": 1,
+          "bytes": 1079,
+          "sha256": "d4858550f13b2cfab8d35988cc2a0fb90ae7c1887599cad3626dc719a7e54f1f",
+          "content_type": "text/plain"
+        },
+        "coordinates": {
+          "http_status": 200,
+          "attempts": 1,
+          "bytes": 5962,
+          "sha256": "8af3db504f4040e4323607161316bda53575e0a7be138e9d86a0f5f41de1a7e6",
+          "content_type": "text/plain"
+        }
+      },
+      "schema": {
+        "variable": "CDOM",
+        "dimensions": {
+          "time": 168,
+          "level": 10,
+          "longitude": 200,
+          "latitude": 200
+        },
+        "units": "ppb",
+        "standard_name": "sea_water_chromophoric_dissolved_organic_matter",
+        "time_units": "days since 1970-01-01 00:00:00",
+        "calendar": "gregorian",
+        "latitude_units": "degrees_north",
+        "longitude_units": "degrees_east",
+        "latitude_axis": "latitude",
+        "longitude_axis": "longitude",
+        "depth_units": "m",
+        "depth_positive": "down",
+        "cf_declared": null
+      },
+      "coordinates": {
+        "time_indices": 168,
+        "zero_time_indices": 1,
+        "raw_time_min": 0,
+        "raw_time_max": 19922,
+        "duplicate_time_indices": 0,
+        "time_ordered": false,
+        "latitude_extent": [
+          37.62538,
+          37.829697
+        ],
+        "longitude_extent": [
+          -0.868477,
+          -0.705214
+        ],
+        "grid_water_mask_verified": false,
+        "measurement_arrays_downloaded": false,
+        "measurement_coverage_verified": false,
+        "time_start": "1970-01-01",
+        "time_end": "2024-07-18",
+        "time_conversion": "1970 epoch; zero value not assumed valid measurement",
+        "earliest_nonzero_time": "2021-05-25"
+      },
+      "status": "passed"
+    },
+    {
+      "source_id": "upct-l2-clorofila",
+      "endpoint": "https://marmenor.upct.es/thredds/dodsC/L2/Clorofila.nc",
+      "probe_kind": "dap_schema_and_axes_only",
+      "production_approved": false,
+      "steps": {
+        "dds": {
+          "http_status": 200,
+          "attempts": 1,
+          "bytes": 454,
+          "sha256": "93640ce98b5e5faa8328c448915018870d5f5f47913aa185746a66e5dee0b4da",
+          "content_type": "text/plain"
+        },
+        "das": {
+          "http_status": 200,
+          "attempts": 1,
+          "bytes": 1150,
+          "sha256": "d58a2b638de2c0f3e73417d131f17f75e2437f7afd490cbd40615a126d9e4fe0",
+          "content_type": "text/plain"
+        },
+        "coordinates": {
+          "http_status": 200,
+          "attempts": 1,
+          "bytes": 7465,
+          "sha256": "0f0a9a15f7fb5427871bc8d1e24a16314d51becae7a48b078d8fcff08ef16189",
+          "content_type": "text/plain"
+        }
+      },
+      "schema": {
+        "variable": "Clorofila",
+        "dimensions": {
+          "time": 382,
+          "level": 10,
+          "longitude": 200,
+          "latitude": 200
+        },
+        "units": "mg/m3",
+        "standard_name": "mass_concentration_of_chlorophyll_in_sea_water",
+        "time_units": "days since 1970-01-01 00:00:00",
+        "calendar": "gregorian",
+        "latitude_units": "degree_north",
+        "longitude_units": "degree_east",
+        "latitude_axis": "latitude",
+        "longitude_axis": "longitude",
+        "depth_units": "m",
+        "depth_positive": "down",
+        "cf_declared": "CF-1.6"
+      },
+      "coordinates": {
+        "time_indices": 382,
+        "zero_time_indices": 1,
+        "raw_time_min": 0,
+        "raw_time_max": 19922,
+        "duplicate_time_indices": 7,
+        "time_ordered": false,
+        "latitude_extent": [
+          37.62538,
+          37.829697
+        ],
+        "longitude_extent": [
+          -0.868477,
+          -0.705214
+        ],
+        "grid_water_mask_verified": false,
+        "measurement_arrays_downloaded": false,
+        "measurement_coverage_verified": false,
+        "time_start": "1970-01-01",
+        "time_end": "2024-07-18",
+        "time_conversion": "1970 epoch; zero value not assumed valid measurement",
+        "earliest_nonzero_time": "2017-05-19"
+      },
+      "status": "passed"
+    },
+    {
+      "source_id": "upct-l2-oxigeno",
+      "endpoint": "https://marmenor.upct.es/thredds/dodsC/L2/Oxigeno.nc",
+      "probe_kind": "dap_schema_and_axes_only",
+      "production_approved": false,
+      "steps": {
+        "dds": {
+          "http_status": 200,
+          "attempts": 1,
+          "bytes": 448,
+          "sha256": "eb43aec55bc331df59647e2e435c7c1e9831b7dad541da319d63a59eca90fb0d",
+          "content_type": "text/plain"
+        },
+        "das": {
+          "http_status": 200,
+          "attempts": 1,
+          "bytes": 1130,
+          "sha256": "ce3987a4f4cbf8290b536e8e64113fda4d654d59ef6cd360631c63be34493782",
+          "content_type": "text/plain"
+        },
+        "coordinates": {
+          "http_status": 200,
+          "attempts": 1,
+          "bytes": 7505,
+          "sha256": "a8ee47e655132c9e8b4c57fdd137dbece4f918d68d3bb33d884df13551e64f21",
+          "content_type": "text/plain"
+        }
+      },
+      "schema": {
+        "variable": "Oxigeno",
+        "dimensions": {
+          "time": 388,
+          "level": 10,
+          "longitude": 200,
+          "latitude": 200
+        },
+        "units": "mg/l",
+        "standard_name": "mass_concentration_of_oxygen_in_sea_water",
+        "time_units": "days since 1970-01-01 00:00:00",
+        "calendar": "gregorian",
+        "latitude_units": "degree_north",
+        "longitude_units": "degree_east",
+        "latitude_axis": "latitude",
+        "longitude_axis": "longitude",
+        "depth_units": "m",
+        "depth_positive": "down",
+        "cf_declared": "CF-1.6"
+      },
+      "coordinates": {
+        "time_indices": 388,
+        "zero_time_indices": 1,
+        "raw_time_min": 0,
+        "raw_time_max": 19922,
+        "duplicate_time_indices": 7,
+        "time_ordered": false,
+        "latitude_extent": [
+          37.62538,
+          37.829697
+        ],
+        "longitude_extent": [
+          -0.868477,
+          -0.705214
+        ],
+        "grid_water_mask_verified": false,
+        "measurement_arrays_downloaded": false,
+        "measurement_coverage_verified": false,
+        "time_start": "1970-01-01",
+        "time_end": "2024-07-18",
+        "time_conversion": "1970 epoch; zero value not assumed valid measurement",
+        "earliest_nonzero_time": "2017-03-22"
+      },
+      "status": "passed"
+    },
+    {
+      "source_id": "upct-l2-pe",
+      "endpoint": "https://marmenor.upct.es/thredds/dodsC/L2/PE.nc",
+      "probe_kind": "dap_schema_and_axes_only",
+      "production_approved": false,
+      "steps": {
+        "dds": {
+          "http_status": 200,
+          "attempts": 1,
+          "bytes": 433,
+          "sha256": "1953a77d7d4b31d1f332a8a325925f1e743f80980132c9eee35a28715caa54f8",
+          "content_type": "text/plain"
+        },
+        "das": {
+          "http_status": 200,
+          "attempts": 1,
+          "bytes": 1041,
+          "sha256": "f4327e7868fbaf9371063e2194ba7bea7fb56de3fc2166f1b595aa5778eedcda",
+          "content_type": "text/plain"
+        },
+        "coordinates": {
+          "http_status": 200,
+          "attempts": 1,
+          "bytes": 5939,
+          "sha256": "6261ce79e7a813f0de46cc192164a5c0dbc9664eb3a52db8edd1e60dc3d2d5d1",
+          "content_type": "text/plain"
+        }
+      },
+      "schema": {
+        "variable": "PE",
+        "dimensions": {
+          "time": 165,
+          "level": 10,
+          "longitude": 200,
+          "latitude": 200
+        },
+        "units": "ppm",
+        "standard_name": "sea_water_phycoerythrin",
+        "time_units": "days since 1970-01-01 00:00:00",
+        "calendar": "gregorian",
+        "latitude_units": "degrees_north",
+        "longitude_units": "degrees_east",
+        "latitude_axis": "latitude",
+        "longitude_axis": "longitude",
+        "depth_units": "m",
+        "depth_positive": "down",
+        "cf_declared": null
+      },
+      "coordinates": {
+        "time_indices": 165,
+        "zero_time_indices": 1,
+        "raw_time_min": 0,
+        "raw_time_max": 19922,
+        "duplicate_time_indices": 0,
+        "time_ordered": false,
+        "latitude_extent": [
+          37.62538,
+          37.829697
+        ],
+        "longitude_extent": [
+          -0.868477,
+          -0.705214
+        ],
+        "grid_water_mask_verified": false,
+        "measurement_arrays_downloaded": false,
+        "measurement_coverage_verified": false,
+        "time_start": "1970-01-01",
+        "time_end": "2024-07-18",
+        "time_conversion": "1970 epoch; zero value not assumed valid measurement",
+        "earliest_nonzero_time": "2021-06-14"
+      },
+      "status": "passed"
+    },
+    {
+      "source_id": "upct-l2-salinidad",
+      "endpoint": "https://marmenor.upct.es/thredds/dodsC/L2/Salinidad.nc",
+      "probe_kind": "dap_schema_and_axes_only",
+      "production_approved": false,
+      "steps": {
+        "dds": {
+          "http_status": 200,
+          "attempts": 1,
+          "bytes": 454,
+          "sha256": "96b1cc06b7c3a36227cfa8d7a31c45574b469d027033fdd4020667123fed0a03",
+          "content_type": "text/plain"
+        },
+        "das": {
+          "http_status": 200,
+          "attempts": 1,
+          "bytes": 1120,
+          "sha256": "4850180d292e31826972fda3f86dc26819c925a9bde1c095a25d82b3aac1fb77",
+          "content_type": "text/plain"
+        },
+        "coordinates": {
+          "http_status": 200,
+          "attempts": 1,
+          "bytes": 7507,
+          "sha256": "6b3d530f65eaf0e8585522be5ac14d5d0c048c4bacd0d984715009329cd4a5c2",
+          "content_type": "text/plain"
+        }
+      },
+      "schema": {
+        "variable": "Salinidad",
+        "dimensions": {
+          "time": 388,
+          "level": 10,
+          "longitude": 200,
+          "latitude": 200
+        },
+        "units": "PSU",
+        "standard_name": "sea_water_salinity",
+        "time_units": "days since 1970-01-01 00:00:00",
+        "calendar": "gregorian",
+        "latitude_units": "degree_north",
+        "longitude_units": "degree_east",
+        "latitude_axis": "latitude",
+        "longitude_axis": "longitude",
+        "depth_units": "m",
+        "depth_positive": "down",
+        "cf_declared": "CF-1.6"
+      },
+      "coordinates": {
+        "time_indices": 388,
+        "zero_time_indices": 1,
+        "raw_time_min": 0,
+        "raw_time_max": 19922,
+        "duplicate_time_indices": 7,
+        "time_ordered": false,
+        "latitude_extent": [
+          37.62538,
+          37.829697
+        ],
+        "longitude_extent": [
+          -0.868477,
+          -0.705214
+        ],
+        "grid_water_mask_verified": false,
+        "measurement_arrays_downloaded": false,
+        "measurement_coverage_verified": false,
+        "time_start": "1970-01-01",
+        "time_end": "2024-07-18",
+        "time_conversion": "1970 epoch; zero value not assumed valid measurement",
+        "earliest_nonzero_time": "2017-03-22"
+      },
+      "status": "passed"
+    },
+    {
+      "source_id": "upct-l2-temperatura",
+      "endpoint": "https://marmenor.upct.es/thredds/dodsC/L2/Temperatura.nc",
+      "probe_kind": "dap_schema_and_axes_only",
+      "production_approved": false,
+      "steps": {
+        "dds": {
+          "http_status": 200,
+          "attempts": 1,
+          "bytes": 460,
+          "sha256": "4930b32763f810619f72de935332fbcb88d31cc0d800bf731d8e17b57eddbbca",
+          "content_type": "text/plain"
+        },
+        "das": {
+          "http_status": 200,
+          "attempts": 1,
+          "bytes": 1135,
+          "sha256": "2ebfe106ca8ab410effec0dbc095be21fe8e75b4e2f17e4f149c0fa9298b5973",
+          "content_type": "text/plain"
+        },
+        "coordinates": {
+          "http_status": 200,
+          "attempts": 1,
+          "bytes": 7509,
+          "sha256": "9e17bb233dcbb913af09126fab2de23ed2fbdf2233a46a0d08c97aff063c6f58",
+          "content_type": "text/plain"
+        }
+      },
+      "schema": {
+        "variable": "Temperatura",
+        "dimensions": {
+          "time": 388,
+          "level": 10,
+          "longitude": 200,
+          "latitude": 200
+        },
+        "units": "C",
+        "standard_name": "sea_water_temperature",
+        "time_units": "days since 1970-01-01 00:00:00",
+        "calendar": "gregorian",
+        "latitude_units": "degree_north",
+        "longitude_units": "degree_east",
+        "latitude_axis": "latitude",
+        "longitude_axis": "longitude",
+        "depth_units": "m",
+        "depth_positive": "down",
+        "cf_declared": "CF-1.6"
+      },
+      "coordinates": {
+        "time_indices": 388,
+        "zero_time_indices": 1,
+        "raw_time_min": 0,
+        "raw_time_max": 19922,
+        "duplicate_time_indices": 7,
+        "time_ordered": false,
+        "latitude_extent": [
+          37.62538,
+          37.829697
+        ],
+        "longitude_extent": [
+          -0.868477,
+          -0.705214
+        ],
+        "grid_water_mask_verified": false,
+        "measurement_arrays_downloaded": false,
+        "measurement_coverage_verified": false,
+        "time_start": "1970-01-01",
+        "time_end": "2024-07-18",
+        "time_conversion": "1970 epoch; zero value not assumed valid measurement",
+        "earliest_nonzero_time": "2017-03-22"
+      },
+      "status": "passed"
+    },
+    {
+      "source_id": "upct-l2-transparency",
+      "endpoint": "https://marmenor.upct.es/thredds/dodsC/L2/Transparency.nc",
+      "probe_kind": "dap_schema_and_axes_only",
+      "production_approved": false,
+      "steps": {
+        "dds": {
+          "http_status": 200,
+          "attempts": 1,
+          "bytes": 314,
+          "sha256": "c4dba269cca2d9a23d2b73358b5eee2040d36822b680aba521692e8348566328",
+          "content_type": "text/plain"
+        },
+        "das": {
+          "http_status": 200,
+          "attempts": 1,
+          "bytes": 1558,
+          "sha256": "22e4e4a938d5e86d32c8af3557ca9b1830b24bebcb15f6a9d34d582c04d19e68",
+          "content_type": "text/plain"
+        },
+        "coordinates": {
+          "http_status": 200,
+          "attempts": 1,
+          "bytes": 7645,
+          "sha256": "c51c52c239c0bc4caf4d2452a9e65ed0f16431ca35cdb7a34e391771910d7c64",
+          "content_type": "text/plain"
+        }
+      },
+      "schema": {
+        "variable": "temp",
+        "dimensions": {
+          "time": 360,
+          "lat": 200,
+          "lon": 200
+        },
+        "units": "m",
+        "standard_name": "secchi_depth_of_sea_water",
+        "time_units": "days since 0001-1-2 0:0:0",
+        "calendar": "gregorian",
+        "latitude_units": "degree_north",
+        "longitude_units": "degree_east",
+        "latitude_axis": "lat",
+        "longitude_axis": "lon",
+        "depth_units": null,
+        "depth_positive": null,
+        "cf_declared": "CF-1.6"
+      },
+      "coordinates": {
+        "time_indices": 360,
+        "zero_time_indices": 0,
+        "raw_time_min": 736184,
+        "raw_time_max": 739085,
+        "duplicate_time_indices": 8,
+        "time_ordered": false,
+        "latitude_extent": [
+          37.62538,
+          37.829697
+        ],
+        "longitude_extent": [
+          -0.868477,
+          -0.705214
+        ],
+        "grid_water_mask_verified": false,
+        "measurement_arrays_downloaded": false,
+        "measurement_coverage_verified": false,
+        "time_start": null,
+        "time_end": null,
+        "time_conversion": "requires CF mixed Gregorian/Julian calendar conversion; no naive Python datetime conversion performed"
+      },
+      "status": "passed"
+    },
+    {
+      "source_id": "upct-l2-turbidez",
+      "endpoint": "https://marmenor.upct.es/thredds/dodsC/L2/Turbidez.nc",
+      "probe_kind": "dap_schema_and_axes_only",
+      "production_approved": false,
+      "steps": {
+        "dds": {
+          "http_status": 200,
+          "attempts": 1,
+          "bytes": 451,
+          "sha256": "29d680949305e492fc8e74b0c0509309f22d66d0dbba90872a7074953aceaa1b",
+          "content_type": "text/plain"
+        },
+        "das": {
+          "http_status": 200,
+          "attempts": 1,
+          "bytes": 1114,
+          "sha256": "f0bd76a194f0fbc3084be839350b4c531f5a914a0b360d7df3a157ed3205d32d",
+          "content_type": "text/plain"
+        },
+        "coordinates": {
+          "http_status": 200,
+          "attempts": 1,
+          "bytes": 7506,
+          "sha256": "7ce976d2a2b7443d15334b0e07dd5a462a6b1742f5e746ee1fc99bcf794b6505",
+          "content_type": "text/plain"
+        }
+      },
+      "schema": {
+        "variable": "Turbidez",
+        "dimensions": {
+          "time": 388,
+          "level": 10,
+          "longitude": 200,
+          "latitude": 200
+        },
+        "units": "FTU",
+        "standard_name": "sea_water_turbidity",
+        "time_units": "days since 1970-01-01 00:00:00",
+        "calendar": "gregorian",
+        "latitude_units": "degree_north",
+        "longitude_units": "degree_east",
+        "latitude_axis": "latitude",
+        "longitude_axis": "longitude",
+        "depth_units": "m",
+        "depth_positive": "down",
+        "cf_declared": "CF-1.6"
+      },
+      "coordinates": {
+        "time_indices": 388,
+        "zero_time_indices": 1,
+        "raw_time_min": 0,
+        "raw_time_max": 19922,
+        "duplicate_time_indices": 7,
+        "time_ordered": false,
+        "latitude_extent": [
+          37.62538,
+          37.829697
+        ],
+        "longitude_extent": [
+          -0.868477,
+          -0.705214
+        ],
+        "grid_water_mask_verified": false,
+        "measurement_arrays_downloaded": false,
+        "measurement_coverage_verified": false,
+        "time_start": "1970-01-01",
+        "time_end": "2024-07-18",
+        "time_conversion": "1970 epoch; zero value not assumed valid measurement",
+        "earliest_nonzero_time": "2017-03-22"
+      },
+      "status": "passed"
+    },
+    {
+      "source_id": "open-meteo-historical",
+      "endpoint": "https://archive-api.open-meteo.com/v1/archive?latitude=37.79169444&longitude=-0.81957778&start_date=2024-07-16&end_date=2024-07-18&daily=precipitation_sum%2Ctemperature_2m_mean&timezone=Europe%2FMadrid&models=era5_land&cell_selection=land",
+      "probe_kind": "bounded_reanalysis_sample",
+      "production_approved": false,
+      "transport": {
+        "http_status": 200,
+        "attempts": 1,
+        "bytes": 408,
+        "sha256": "bb233dabc87e1d727e3ae44f0c24a30d0dbfa2abb56d7b72d2485ff6ddd1a740",
+        "content_type": "application/json"
+      },
+      "result": {
+        "kind": "reanalysis",
+        "model_requested": "era5_land",
+        "period": [
+          "2024-07-16",
+          "2024-07-18"
+        ],
+        "returned_grid_latitude": 37.800003,
+        "returned_grid_longitude": -0.80000305,
+        "timezone": "Europe/Madrid",
+        "arrays": {
+          "temperature_2m_mean": {
+            "units": "°C",
+            "nonmissing": 3,
+            "missing": 0
+          },
+          "precipitation_sum": {
+            "units": "mm",
+            "nonmissing": 0,
+            "missing": 3
+          }
+        },
+        "direct_station_measurements": false
+      },
+      "status": "passed",
+      "alternate_model_probe": {
+        "source_id": "open-meteo-historical",
+        "endpoint": "https://archive-api.open-meteo.com/v1/archive?latitude=37.79169444&longitude=-0.81957778&start_date=2024-07-16&end_date=2024-07-18&daily=precipitation_sum%2Ctemperature_2m_mean&timezone=Europe%2FMadrid&models=era5&cell_selection=land",
+        "probe_kind": "bounded_reanalysis_sample",
+        "production_approved": false,
+        "transport": {
+          "http_status": 200,
+          "attempts": 1,
+          "bytes": 396,
+          "sha256": "2ad0365f3664dfcc36b9387868e446c41dda55e5485611073b2c2883afad9139",
+          "content_type": "application/json"
+        },
+        "result": {
+          "kind": "reanalysis",
+          "model_requested": "era5",
+          "period": [
+            "2024-07-16",
+            "2024-07-18"
+          ],
+          "returned_grid_latitude": 37.75,
+          "returned_grid_longitude": -1.0,
+          "timezone": "Europe/Madrid",
+          "arrays": {
+            "temperature_2m_mean": {
+              "units": "°C",
+              "nonmissing": 3,
+              "missing": 0
+            },
+            "precipitation_sum": {
+              "units": "mm",
+              "nonmissing": 3,
+              "missing": 0
+            }
+          },
+          "direct_station_measurements": false
+        },
+        "status": "passed"
+      }
+    },
+    {
+      "source_id": "gbif-seahorse",
+      "endpoint": "https://api.gbif.org/v1/dataset/cfe86372-1ca4-45f0-a828-b2c4b7758c02",
+      "probe_kind": "dataset_metadata",
+      "production_approved": false,
+      "transport": {
+        "http_status": 200,
+        "attempts": 1,
+        "bytes": 53601,
+        "sha256": "e8afccbf05bf2a4f97a9f4eb572899ccb7f0d2091b7ad8d29fbeac9ddf52512b",
+        "content_type": "application/json"
+      },
+      "result": {
+        "dataset_id": "cfe86372-1ca4-45f0-a828-b2c4b7758c02",
+        "version": "2.3",
+        "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+        "kind": "dataset_metadata"
+      },
+      "status": "passed"
+    },
+    {
+      "source_id": "gbif-occurrences",
+      "endpoint": "https://api.gbif.org/v1/occurrence/search?dataset_key=cfe86372-1ca4-45f0-a828-b2c4b7758c02&limit=1",
+      "probe_kind": "one_dataset_specific_occurrence",
+      "production_approved": false,
+      "transport": {
+        "http_status": 200,
+        "attempts": 1,
+        "bytes": 5024,
+        "sha256": "0225f9f841ebb3d5e51f4c35a4a29fcadbf302e49476f5f1bd32cb5276a55b52",
+        "content_type": "application/json"
+      },
+      "result": {
+        "returned_records": 1,
+        "reported_result_count": 1110,
+        "kind": "occurrence_records",
+        "dataset_id": "cfe86372-1ca4-45f0-a828-b2c4b7758c02",
+        "sensitive_location_fields_not_emitted": true,
+        "not_individual_population_count": true
+      },
+      "status": "passed"
+    },
+    {
+      "source_id": "crossref-works",
+      "endpoint": "https://api.crossref.org/works?query.bibliographic=Mar+Menor&rows=3&select=DOI%2Ctitle",
+      "probe_kind": "bounded_bibliography_query",
+      "production_approved": false,
+      "transport": {
+        "http_status": 200,
+        "attempts": 1,
+        "bytes": 511,
+        "sha256": "09c694f07bb3201e68e210a2dbfe24cf77f536d039c9982d4d88fb1b8ba4d122",
+        "content_type": "application/json"
+      },
+      "result": {
+        "returned_records": 3,
+        "titles_explicitly_containing_mar_menor": 3,
+        "kind": "bibliographic_metadata",
+        "relevance_fully_verified": false
+      },
+      "status": "passed"
+    },
+    {
+      "source_id": "datacite-metadata",
+      "endpoint": "https://api.datacite.org/dois/10.5281/zenodo.25014052",
+      "probe_kind": "exact_doi_metadata",
+      "production_approved": false,
+      "transport": {
+        "http_status": 200,
+        "attempts": 1,
+        "bytes": 26424,
+        "sha256": "8b599f580f7b699afc2864a5159f77166ec4aff42f463968216d813eb06314f2",
+        "content_type": "application/json"
+      },
+      "result": {
+        "doi": "10.5281/zenodo.25014052",
+        "kind": "bibliographic_metadata",
+        "version_doi_verified": true
+      },
+      "status": "passed"
+    },
+    {
+      "source_id": "boe-ley-3-2020",
+      "endpoint": "https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2020-9793/metadatos",
+      "probe_kind": "legal_metadata",
+      "production_approved": false,
+      "transport": {
+        "http_status": 200,
+        "attempts": 1,
+        "bytes": 1253,
+        "sha256": "0e1264af80cc049c00ca71605cc4800eac707a6192871965ba972ed2e85774df",
+        "content_type": "application/xml"
+      },
+      "result": {
+        "identifier": "BOE-A-2020-9793",
+        "number": "3/2020",
+        "publication_date": "20200817",
+        "metadata_updated": "20251220T114224Z",
+        "kind": "legal_metadata",
+        "legal_text_downloaded": false
+      },
+      "status": "passed"
+    },
+    {
+      "source_id": "boe-ley-19-2022",
+      "endpoint": "https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2022-16019/metadatos",
+      "probe_kind": "legal_metadata",
+      "production_approved": false,
+      "transport": {
+        "http_status": 200,
+        "attempts": 1,
+        "bytes": 1274,
+        "sha256": "eceb65c2dc68ad35512ebe6489414d632451baab11967f00b6dab0c794b10794",
+        "content_type": "application/xml"
+      },
+      "result": {
+        "identifier": "BOE-A-2022-16019",
+        "number": "19/2022",
+        "publication_date": "20221003",
+        "metadata_updated": "20251220T151404Z",
+        "kind": "legal_metadata",
+        "legal_text_downloaded": false
+      },
+      "status": "passed"
+    }
+  ],
+  "not_tested": [
+    {
+      "source_id": "aemet-opendata",
+      "reason": "API key and exact official stations required; no credential requested or bypass attempted."
+    }
+  ],
+  "production_approved": false,
+  "automation_enabled": false,
+  "github_runner_tested": false,
+  "review_date": "2026-12-29",
+  "execution_context": "Manual current project execution environment, not GitHub Actions runner",
+  "software_tests": {
+    "total": 56,
+    "new_priority_probe_tests": 13,
+    "normal": "passed",
+    "optimized_python_O": "passed",
+    "register_validation": "106 matching records passed; not ingestion approval"
+  },
+  "initial_diagnostics": {
+    "boe_generic_accept_http_status": 400,
+    "boe_explicit_xml_http_status": 200,
+    "first_batch_transparency_schema": "Initially rejected because the 3-dimensional time/lat/lon format differs from the 4-dimensional other L2 files; specialized schema support added and re-tested. Calendar conversion remains pending."
+  }
+}
