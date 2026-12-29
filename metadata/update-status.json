@@ -1,1 +1,14 @@
-{"status":"not_started","last_success":null}
+{
+  "status": "source_documentation_review_started",
+  "last_success": null,
+  "reviewed_on": "2026-12-29",
+  "source_count": 73,
+  "approved_sources": 0,
+  "conditional_sources": 23,
+  "link_only_sources": 28,
+  "pending_sources": 22,
+  "payloads_parsed": 0,
+  "source_endpoint_tests": "11 requests attempted via web retrieval; no readable payload returned; not evidence of provider outage",
+  "automation_enabled": false,
+  "website_published": false
+}
