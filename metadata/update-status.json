@@ -1,20 +1,23 @@
 {
-  "status": "pre_ingestion_review_blocked_pending_user_review",
+  "status": "pre_ingestion_review_blocked_archive_and_source_validation",
   "last_success": null,
   "reviewed_on": "2026-12-29",
   "source_count": 106,
   "original_106_list_recovered": false,
   "approved_sources": 0,
-  "conditional_sources": 31,
+  "conditional_sources": 34,
   "link_only_sources": 37,
-  "pending_sources": 38,
+  "pending_sources": 35,
   "payloads_parsed": 8,
   "api_metadata_responses_returned": 4,
   "documentation_files_checksum_validated": 2,
   "raw_measurement_rows_parsed_locally": 2606,
-  "source_endpoint_tests": "Browser method resolved previous web retrieval limitation for 4 API JSON responses and 8 CSV downloads. Open-Meteo returned HTTP 502; historical Biogeochemical ZIP timed out; source-wide outages not inferred.",
+  "source_endpoint_tests": "Browser method resolved previous web retrieval limitation for 4 API JSON responses and 8 CSV downloads. Open-Meteo returned HTTP 502; historical Biogeochemical ZIP timed out; source-wide outages not inferred. Point 7: Zenodo previous Biogeochemical request showed 504; Hydrology did not complete in 18 seconds; no archive payload. Regional report index lists 2026-12-23, not current observation data.",
   "automation_enabled": false,
   "website_published": false,
   "source_diagnostics": "metadata/source-diagnostics.json",
-  "review_report": "metadata/source-validation-report.md"
+  "review_report": "metadata/source-validation-report.md",
+  "measurement_zip_archives_validated": 0,
+  "latest_regional_report_listed": "2026-12-23",
+  "validation_gate": "Offline manifest gate; actual payload approval remains false"
 }
