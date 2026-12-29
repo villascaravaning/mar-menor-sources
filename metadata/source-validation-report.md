@@ -131,3 +131,13 @@ JSON-eksporten skal matche det registrerede, versionspinnede filinventar; audit 
 - Geometrisk screening anvender WGS84-tolkning af lat/lon til ETRS89/UTM30N; præcist datum/epoke for hver fil er ikke uafhængigt bekræftet. Historiske kystlinjer, kystnære usikkerheder og produktfootprints kræver særskilt vurdering. Punkter udenfor er ikke nødvendigvis fejl eller Middelhavet. Ingen måleværdier ændret eller slettet.
 
 Detaljer: `metadata/zenodo-25014052-geography.json`. Read-only reproduktion med GDAL Python, NumPy, system libnetcdf og pdftotext: `python -m scripts.validators.audit_historical_geography /sti/til/zenodo-filer /sti/til/masas-agua-supp2022-27.zip`. Kun diagnostik; officiel geometri og rå måleværdier/koordinatpar ikke publiceret. Fortsat 0 endeligt godkendte kilder, 34 betingede, 35 afventende, 37 link-only. Ingen produktionsindsamling, Actions eller website-publicering.
+
+## Punkt 7 – Zenodo REST API-forbindelsestest (2026-12-29)
+
+En tidligere generisk JSON-forespørgsel gav HTTP 200, men det ældre Zenodo-schema (fil-listen og conceptrecid) afveg fra det allerede kontrollerede InvenioRDM-schema. Med `Accept: application/vnd.inveniordm.v1+json` returnerede den faktiske API det forventede schema. Den særskilte [Zenodo-version 25014052](https://zenodo.org/api/records/25014052) og `/versions/latest` viste begge v4. Ingen ny version fundet på testtidspunktet.
+
+**Live test bestået:** Alle 9 originalfiler (29.308.073 bytes samlet, 5 ZIP med 154 NetCDF-kandidater og 4 dokumenter) hentet direkte via de publicerede individuelle indholdslinks uden adgangsnøgle, alle ved første filforsøg. Udgiverens størrelser og MD5 samt vores tidligere SHA-256 matchede. ZIP-integritet bestod, ingen råfiler blev gemt i repo eller publiceret. Separat offline genkontrol af alle ni brugerfiler bestod ligeledes. 43 softwaretests (19 nye) bestået normalt og med python -O; 106 kilderegistreringer valideret strukturelt.
+
+- Testscript: `python -m scripts.validators.probe_zenodo_api` (metadata og seneste version); tilføj `--download` for manuel, fuld filintegritetstest i midlertidigt lager. Ny version kræver særskilt review; ingen automatisk publicering, ændring af råfiler eller download af ukendt version.
+- [Officiel Zenodo API-dokumentation](https://developers.zenodo.org/). Konfiguration, begrænsninger og reproduktion: `metadata/zenodo-api-test.md`; resultater og oprindelse pr. fil: `metadata/zenodo-api-test-results.json`.
+- Testet i nuværende projekt-executor, **ikke** i den fremtidige GitHub Actions-runtime. Kildens automatiserede anvendelsesrettigheder, faglige kvalitet, produktgeografi og offentlig scope er fortsat ikke godkendt. Ingen produktionsautomatisering, Actions eller website-publicering. 0 endeligt godkendte kilder.
