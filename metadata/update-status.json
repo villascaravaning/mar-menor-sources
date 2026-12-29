@@ -10,9 +10,9 @@
   "pending_sources": 35,
   "payloads_parsed": 8,
   "api_metadata_responses_returned": 4,
-  "documentation_files_checksum_validated": 3,
+  "documentation_files_checksum_validated": 4,
   "raw_measurement_rows_parsed_locally": 2606,
-  "source_endpoint_tests": "Browser method resolved previous web retrieval limitation for 4 API JSON responses and 8 CSV downloads. Open-Meteo returned HTTP 502; historical Biogeochemical ZIP timed out; source-wide outages not inferred. Point 7: Zenodo previous Biogeochemical request showed 504; Hydrology did not complete in 18 seconds; no archive payload. Regional report index lists 2026-12-23, not current observation data. All five original archives manually supplied and publisher checksums matched; 154 NetCDF files parsed locally; automated runtime unresolved.",
+  "source_endpoint_tests": "Browser method resolved previous web retrieval limitation for 4 API JSON responses and 8 CSV downloads. Open-Meteo returned HTTP 502; historical Biogeochemical ZIP timed out; source-wide outages not inferred. Point 7: Zenodo previous Biogeochemical request showed 504; Hydrology did not complete in 18 seconds; no archive payload. Regional report index lists 2026-12-23, not current observation data. All five original archives manually supplied and publisher checksums matched; 154 NetCDF files parsed locally; automated runtime unresolved. All nine Zenodo files now supplied and checksum matched; MITECO geometry user-supplied, local SHA-256 and CRC checked, not independently publisher-checksummed.",
   "automation_enabled": false,
   "website_published": false,
   "source_diagnostics": "metadata/source-diagnostics.json",
@@ -25,5 +25,11 @@
   "historical_nonmissing_finite_numeric_cells": 7694403,
   "historical_missing_numeric_cells": 2824773,
   "historical_full_scientific_validation": false,
-  "historical_audit_manifest": "metadata/zenodo-25014052-validation.json"
+  "historical_audit_manifest": "metadata/zenodo-25014052-validation.json",
+  "historical_geography_manifest": "metadata/zenodo-25014052-geography.json",
+  "historical_geography_files_screened": 147,
+  "historical_geography_files_with_outside_pairs": 35,
+  "historical_geography_files_without_numeric_coordinates": 7,
+  "historical_catchment_geometry_independently_verified": false,
+  "historical_geography_full_approval": false
 }
