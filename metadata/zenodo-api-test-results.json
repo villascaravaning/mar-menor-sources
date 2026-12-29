@@ -1,0 +1,247 @@
+{
+  "review_date": "2026-12-29",
+  "reference_documentation": "https://developers.zenodo.org/",
+  "documentation_repository": "https://github.com/zenodo/developers.zenodo.org/tree/master",
+  "execution_context": "Manual test in current project execution environment; not GitHub Actions runner.",
+  "initial_live_schema_diagnostic": {
+    "accept": "application/json",
+    "http_status": 200,
+    "response_schema": "legacy Zenodo (conceptrecid and list of files)",
+    "pinned_record_id": "25014052",
+    "latest_record_id": "25014052",
+    "not_a_dataset_error": true
+  },
+  "corrected_accept": "application/vnd.inveniordm.v1+json",
+  "offline_originals_check": {
+    "scope": "Read-only test; no ingestion, publication or dataset approval",
+    "source_id": "historical-integrated-24086446",
+    "pinned_record_id": "25014052",
+    "concept_record_id": "24086446",
+    "mode": "offline_snapshot",
+    "files": [
+      {
+        "name": "Biogeochemical.zip",
+        "bytes": 4164122,
+        "publisher_md5_match": true,
+        "reviewed_sha256_match": true,
+        "integrity_status": "archive_integrity_passed_schema_pending",
+        "netcdf_candidates": 63,
+        "origin": "existing_local_file"
+      },
+      {
+        "name": "Oceanography.zip",
+        "bytes": 9710763,
+        "publisher_md5_match": true,
+        "reviewed_sha256_match": true,
+        "integrity_status": "archive_integrity_passed_schema_pending",
+        "netcdf_candidates": 57,
+        "origin": "existing_local_file"
+      },
+      {
+        "name": "Meteorology.zip",
+        "bytes": 4329907,
+        "publisher_md5_match": true,
+        "reviewed_sha256_match": true,
+        "integrity_status": "archive_integrity_passed_schema_pending",
+        "netcdf_candidates": 7,
+        "origin": "existing_local_file"
+      },
+      {
+        "name": "Hydrology.zip",
+        "bytes": 2165471,
+        "publisher_md5_match": true,
+        "reviewed_sha256_match": true,
+        "integrity_status": "archive_integrity_passed_schema_pending",
+        "netcdf_candidates": 11,
+        "origin": "existing_local_file"
+      },
+      {
+        "name": "Particles and Optics.zip",
+        "bytes": 6377279,
+        "publisher_md5_match": true,
+        "reviewed_sha256_match": true,
+        "integrity_status": "archive_integrity_passed_schema_pending",
+        "netcdf_candidates": 16,
+        "origin": "existing_local_file"
+      },
+      {
+        "name": "README.txt",
+        "bytes": 978,
+        "publisher_md5_match": true,
+        "reviewed_sha256_match": true,
+        "integrity_status": "documentation_integrity_passed",
+        "netcdf_candidates": 0,
+        "origin": "existing_local_file"
+      },
+      {
+        "name": "variables_description.csv",
+        "bytes": 2152,
+        "publisher_md5_match": true,
+        "reviewed_sha256_match": true,
+        "integrity_status": "documentation_integrity_passed",
+        "netcdf_candidates": 0,
+        "origin": "existing_local_file"
+      },
+      {
+        "name": "measurement_and_analytical_methods.xlsx",
+        "bytes": 21272,
+        "publisher_md5_match": true,
+        "reviewed_sha256_match": true,
+        "integrity_status": "documentation_integrity_passed",
+        "netcdf_candidates": 0,
+        "origin": "existing_local_file"
+      },
+      {
+        "name": "sampling_and_monitoring_locations.pdf",
+        "bytes": 2536129,
+        "publisher_md5_match": true,
+        "reviewed_sha256_match": true,
+        "integrity_status": "documentation_integrity_passed",
+        "netcdf_candidates": 0,
+        "origin": "existing_local_file"
+      }
+    ],
+    "production_approved": false,
+    "live_file_download_verified": false,
+    "metadata": {
+      "status": "matched_pinned_inventory",
+      "record_id": "25014052",
+      "version_index": 4,
+      "license": "CC BY 4.0",
+      "expected_file_count": 9,
+      "expected_bytes": 29308073
+    },
+    "latest": {
+      "status": "not_live_checked"
+    },
+    "status": "file_integrity_passed"
+  },
+  "live_download_check": {
+    "scope": "Read-only test; no ingestion, publication or dataset approval",
+    "source_id": "historical-integrated-24086446",
+    "pinned_record_id": "25014052",
+    "concept_record_id": "24086446",
+    "mode": "live_api",
+    "files": [
+      {
+        "name": "Biogeochemical.zip",
+        "bytes": 4164122,
+        "publisher_md5_match": true,
+        "reviewed_sha256_match": true,
+        "integrity_status": "archive_integrity_passed_schema_pending",
+        "netcdf_candidates": 63,
+        "origin": "live_api_download",
+        "http_attempts": 1
+      },
+      {
+        "name": "Oceanography.zip",
+        "bytes": 9710763,
+        "publisher_md5_match": true,
+        "reviewed_sha256_match": true,
+        "integrity_status": "archive_integrity_passed_schema_pending",
+        "netcdf_candidates": 57,
+        "origin": "live_api_download",
+        "http_attempts": 1
+      },
+      {
+        "name": "Meteorology.zip",
+        "bytes": 4329907,
+        "publisher_md5_match": true,
+        "reviewed_sha256_match": true,
+        "integrity_status": "archive_integrity_passed_schema_pending",
+        "netcdf_candidates": 7,
+        "origin": "live_api_download",
+        "http_attempts": 1
+      },
+      {
+        "name": "Hydrology.zip",
+        "bytes": 2165471,
+        "publisher_md5_match": true,
+        "reviewed_sha256_match": true,
+        "integrity_status": "archive_integrity_passed_schema_pending",
+        "netcdf_candidates": 11,
+        "origin": "live_api_download",
+        "http_attempts": 1
+      },
+      {
+        "name": "Particles and Optics.zip",
+        "bytes": 6377279,
+        "publisher_md5_match": true,
+        "reviewed_sha256_match": true,
+        "integrity_status": "archive_integrity_passed_schema_pending",
+        "netcdf_candidates": 16,
+        "origin": "live_api_download",
+        "http_attempts": 1
+      },
+      {
+        "name": "README.txt",
+        "bytes": 978,
+        "publisher_md5_match": true,
+        "reviewed_sha256_match": true,
+        "integrity_status": "documentation_integrity_passed",
+        "netcdf_candidates": 0,
+        "origin": "live_api_download",
+        "http_attempts": 1
+      },
+      {
+        "name": "variables_description.csv",
+        "bytes": 2152,
+        "publisher_md5_match": true,
+        "reviewed_sha256_match": true,
+        "integrity_status": "documentation_integrity_passed",
+        "netcdf_candidates": 0,
+        "origin": "live_api_download",
+        "http_attempts": 1
+      },
+      {
+        "name": "measurement_and_analytical_methods.xlsx",
+        "bytes": 21272,
+        "publisher_md5_match": true,
+        "reviewed_sha256_match": true,
+        "integrity_status": "documentation_integrity_passed",
+        "netcdf_candidates": 0,
+        "origin": "live_api_download",
+        "http_attempts": 1
+      },
+      {
+        "name": "sampling_and_monitoring_locations.pdf",
+        "bytes": 2536129,
+        "publisher_md5_match": true,
+        "reviewed_sha256_match": true,
+        "integrity_status": "documentation_integrity_passed",
+        "netcdf_candidates": 0,
+        "origin": "live_api_download",
+        "http_attempts": 1
+      }
+    ],
+    "production_approved": false,
+    "live_file_download_verified": true,
+    "record_http_attempts": 1,
+    "metadata": {
+      "status": "matched_pinned_inventory",
+      "record_id": "25014052",
+      "version_index": 4,
+      "license": "CC BY 4.0",
+      "expected_file_count": 9,
+      "expected_bytes": 29308073
+    },
+    "latest_http_attempts": 1,
+    "latest": {
+      "record_id": "25014052",
+      "version_index": 4,
+      "new_version_requires_review": false
+    },
+    "status": "file_integrity_passed"
+  },
+  "software_tests": {
+    "total": 43,
+    "new_zenodo_probe_tests": 19,
+    "normal": "passed",
+    "optimized_python_O": "passed",
+    "source_register_validation": "106 matching records passed; not ingestion approval",
+    "transport_tests": "synthetic tests; live download evidence is reported separately"
+  },
+  "production_approved": false,
+  "automation_enabled": false,
+  "github_runner_tested": false
+}
