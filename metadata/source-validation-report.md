@@ -89,3 +89,33 @@ Ingen kontoaftaler accepteret, ingen API-nøgler oprettet, ingen ekstern kontakt
 `python -m scripts.validators.validate_sources` sammenholder register, licensmanifest, diagnostik og status, også under `python -O`. Samtlige 106 ID'er kontrolleret. Approval kræver bl.a. konkret HTTPS-endpoint, payloadhash og størrelse, datoer, dataart, enheder, afgrænset rettigheds- og geografiomfang, positivt dokumenteret kontrol af payload, runtimeadgang, skema, kvalitet, privacy og public-repo scope. Diagnostikken skal matche og have nul blokerende forhold. For nutidsvisning kræves en dokumenteret aktualitetsgrænse. Gate validerer dokumentationens struktur og interne konsistens, ikke sandhed af en indtastet godkendelse eller nye måledata. En fremtidig collector skal genkontrollere reelt indhold og friskhed for hver kørsel. `python -m unittest discover -s tests -v`: 15 bestået, både normal Python og `python -O`. Syntetiske testfixtures er kun i testkode, aldrig måledata.
 ### 7.5 Stopkriterium
 Før production collector eller GitHub Actions: fuldfør actual payload/CF-kontrol, løs UPCT-problemer, indhent adgangsaftaler/nøgler hvor nødvendigt, verificér aktuelle lagune-/oplandspolygoner og kilde-specifikke tilladelser. Kræv mindst én selvstændigt og afgrænset godkendt kilde før planlagt indsamling. Ingen website-publicering, eksportfunktion eller rådata lagt i repo ved denne opfølgning.
+
+## Punkt 7 – efter brugerens upload af de fem originale arkiver (2026-12-29)
+
+Alle fem ZIP-arkiver blev tilgængelige via brugerens upload og matcher den selvstændigt verificerede Zenodo v4-filoversigt (version DOI 10.5281/zenodo.25014052). Tidligere browserfejl er derfor afhjulpet for **lokal inspektion**, ikke nødvendigvis automatisk adgang. ZIP-størrelser, publiceret MD5, CRC, sikre stier og NetCDF-signaturer bestod. SHA-256 registreret. Tre dokumentationsfiler verificeret: README, variabelbeskrivelse (tidligere manuelt hentet) og metode-regneark. Den fjerde, sampling_and_monitoring_locations.pdf, mangler stadig.
+
+### Faktisk datalæsning
+Read-only libnetcdf C API + NumPy åbnede alle 154 NetCDF-filer (133 klassisk NetCDF, 21 NetCDF4 classic model), alle deklarerer CF-1.8. Det er ikke en formel CF-conformance-test. Alle 188 målevariabel-arrays blev læst; koordinater, QC-arrays og CRS tælles ikke som målevariabler. Maskering af fill/missing og NaN/nonfinite (ingen ændring af originaler). Datoer nedenfor stammer fra tidskoordinater tilknyttet ikke-manglende endelige numeriske celler, ikke nødvendigvis uafhængige eller kvalitetsgodkendte observationer.
+
+| Arkiv | NetCDF | Måle-arrays | Ikke-manglende numeriske celler | Manglende celler | Tidligst–senest |
+|---|---:|---:|---:|---:|---|
+| Biogeochemical | 63 | 70 | 582945 | 445173 | 1981-04-14 – 2025-04-23 |
+| Hydrology | 11 | 13 | 3273401 | 1292895 | 1933-01-01 – 2025-12-31 |
+| Meteorology | 7 | 7 | 911525 | 144530 | 2022-10-14 – 2025-10-09 |
+| Oceanography | 57 | 80 | 1458415 | 253309 | 1981-04-14 – 2025-09-30 |
+| Particles and Optics | 16 | 18 | 1468117 | 688866 | 1986-02-15 – 2025-02-18 |
+| Total | 154 | 188 | 7694403 | 2824773 | 1933-01-01 – 2025-12-31 |
+
+Samlet 10.519.176 celler; 2.824.773 manglende (26,9 %). Mangler kan skyldes planlagt maskering, gitter/land, vertikale og tidsmæssige strukturer, manglende observationer m.v. Ikke nødvendigvis fejl. Ingen mangler udfyldt. Tidsserier kan overlappe; hver celle er ikke en særskilt observation. Faktisk datadækning går længere end den overordnede tekst “early 2025”: CHS hourly flow og SIAM-nedbør til 31.12.2025; det er ikke 2026-data.
+
+### Afvigelser før godkendelse
+- 75 mål-arrays har en anden *enhedsbetegnelse* end katalogets tematiske enhed; dette er ikke 75 fejl. Eksempler: nedbrydning af strøm til retning i grader og hastighed i m/s, volumen i m³ og vandføring i m³/s, uS/cm vs mS/cm, S/m vs mS/cm, kPa vs hPa, mm vs m, Celsius- og iltækvivalenter. Saltholdighed har dimensionsløs enhed 1 i filerne, kataloget PSU; turbiditet har 1, kataloget NTU, filbeskrivelse skal afgøre metode/enhed. Ingen automatisk konvertering gennemført.
+- 42 manglende celler er flagget 1 (good), fordelt på DECOMAR NO2 (5), NO3 (18), PO4 (1), SiO4 (18). Flag 1 og 9 deklareres som good/missing; flag 1 er ikke i sig selv faglig validering. Ét pH-array har ingen tilknyttet QC-variabel (DMMEM_LAGOON_SEP2017_pH). Ingen ukendte/manglende flags blandt tilknyttede arrays og ingen ikke-manglende celler flagget 9. Bevar original og gennemgå metode, ikke blind accept.
+- Screening fundet 5 negative klorofylceller, 1 negativ KD-celle og 6 negative turbiditetsceller i relevante filer. Kræver kontekst og faglig vurdering, ikke automatisk sletning/fortegnskorrektion. Negative strømkomponenter, redoxpotentiale og havniveauanomali er ikke i sig selv fejl.
+- 147 filer har numeriske lat/lon-koordinater, 7 mangler dem: 4 CARM Albujón-serier, historisk årlig P99-nedbør og 2 satellit-serier. Ingen koordinater udenfor globale lat/lon-intervaller, men dette beviser ikke lagoon-/oplands-medlemskab. Sted-PDF og verificerede geometrier nødvendig. Tre filer har manglende celler i multidimensionel tidskoordinat; ingen ikke-manglende numeriske måleceller manglede tilknyttet tid. Ingen gentagne eller faldende tidspunkter i endimensionelle tidsakser; gentagne tidspunkter mellem stationer/profiler er ikke dubletter i sig selv. Tværgående dubletter ikke vurderet.
+- Metode-regnearket har 110 rækker med kildeangivelse, og 79 af disse i den relevante kolonne angiver “Not reported” for mindst dele af målenøjagtighed/præcision/resolution; det dokumenterer begrænsning i kildens metodeinformation, ikke en ny kvalitetsgaranti. Den tidligste serie er årlige 99-percentiler af nedbør, ikke årlige nedbørstotaler.
+
+### Reproducerbarhed og beslutning
+Se `metadata/zenodo-25014052-validation.json` for hashes, pr-fil diagnose, datoer, enheder, antal/mangler, kvalitetsflag og udeståender. Ingen rå måleværdier i rapporten. Den read-only audit køres fra repo-roden med NumPy og systembibliotek libnetcdf:
+`python -m scripts.validators.audit_historical_netcdf /sti/til/arkiver /sti/til/variables_description.csv /sti/til/zenodo-25014052.json`
+JSON-eksporten skal matche det registrerede, versionspinnede filinventar; audit genererer kun diagnostik. 19 softwaretests bestået normalt og med python -O (4 nye fakultative NetCDF-audittests). **5/5 arkiver integritetskontrolleret/fuldt læst, 0 endeligt godkendte kilder**, fortsat 34 betingede, 35 afventende, 37 link-only. Ingen produktions-collector, GitHub Actions, rådata eller website-publicering. Individuelle historiske produkter må først godkendes efter specifik kildegeografi, metode/QC/CF, enhedsnormalisering, upstream-rettigheder og runtimeadgang. 
