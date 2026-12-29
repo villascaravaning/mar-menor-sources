@@ -12,7 +12,7 @@
   "api_metadata_responses_returned": 4,
   "documentation_files_checksum_validated": 4,
   "raw_measurement_rows_parsed_locally": 2606,
-  "source_endpoint_tests": "Browser method resolved previous web retrieval limitation for 4 API JSON responses and 8 CSV downloads. Open-Meteo returned HTTP 502; historical Biogeochemical ZIP timed out; source-wide outages not inferred. Point 7: Zenodo previous Biogeochemical request showed 504; Hydrology did not complete in 18 seconds; no archive payload. Regional report index lists 2026-12-23, not current observation data. All five original archives manually supplied and publisher checksums matched; 154 NetCDF files parsed locally; automated runtime unresolved. All nine Zenodo files now supplied and checksum matched; MITECO geometry user-supplied, local SHA-256 and CRC checked, not independently publisher-checksummed. Zenodo manual live API test passed with explicit InvenioRDM media type; latest v4 and all 9 downloads matched. Future GitHub runner not tested. Priority API wave: 23 successful bounded registration checks, 8 L4 CSV hashes matched, 8 L2 DDS/DAS/axes checked, 2 weather model samples with different completeness, legal/bibliographic and bounded biodiversity metadata checked.",
+  "source_endpoint_tests": "Browser method resolved previous web retrieval limitation for 4 API JSON responses and 8 CSV downloads. Open-Meteo returned HTTP 502; historical Biogeochemical ZIP timed out; source-wide outages not inferred. Point 7: Zenodo previous Biogeochemical request showed 504; Hydrology did not complete in 18 seconds; no archive payload. Regional report index lists 2026-12-23, not current observation data. All five original archives manually supplied and publisher checksums matched; 154 NetCDF files parsed locally; automated runtime unresolved. All nine Zenodo files now supplied and checksum matched; MITECO geometry user-supplied, local SHA-256 and CRC checked, not independently publisher-checksummed. Zenodo manual live API test passed with explicit InvenioRDM media type; latest v4 and all 9 downloads matched. Future GitHub runner not tested. Priority API wave: 23 successful bounded registration checks, 8 L4 CSV hashes matched, 8 L2 DDS/DAS/axes checked, 2 weather model samples with different completeness, legal/bibliographic and bounded biodiversity metadata checked. Secondary wave: 25 registrations reviewed, 22 live attempts, 13 bounded API checks, 4 related CHS layer checks, 3 portal-only, 2 access challenges; 3 access prerequisites not tested. No approvals.",
   "automation_enabled": false,
   "website_published": false,
   "source_diagnostics": "metadata/source-diagnostics.json",
@@ -41,5 +41,14 @@
   "priority_api_test_manifest": "metadata/priority-api-test-results.json",
   "priority_api_tested_registrations": 23,
   "priority_api_bounded_checks_passed": 23,
-  "priority_api_github_runner_verified": false
+  "priority_api_github_runner_verified": false,
+  "secondary_api_test_manifest": "metadata/secondary-api-test-results.json",
+  "secondary_api_reviewed_registrations": 25,
+  "secondary_api_live_attempted_registrations": 22,
+  "secondary_api_bounded_checks_passed": 13,
+  "secondary_api_related_layer_checks_passed": 4,
+  "secondary_api_portal_only": 3,
+  "secondary_api_blocked": 2,
+  "secondary_api_not_tested": 3,
+  "secondary_api_github_runner_verified": false
 }
