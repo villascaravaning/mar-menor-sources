@@ -1,5 +1,5 @@
 {
-  "status": "pre_ingestion_review_blocked_archive_and_source_validation",
+  "status": "pre_ingestion_review_blocked_historical_quality_geography_and_rights",
   "last_success": null,
   "reviewed_on": "2026-12-29",
   "source_count": 106,
@@ -10,14 +10,20 @@
   "pending_sources": 35,
   "payloads_parsed": 8,
   "api_metadata_responses_returned": 4,
-  "documentation_files_checksum_validated": 2,
+  "documentation_files_checksum_validated": 3,
   "raw_measurement_rows_parsed_locally": 2606,
-  "source_endpoint_tests": "Browser method resolved previous web retrieval limitation for 4 API JSON responses and 8 CSV downloads. Open-Meteo returned HTTP 502; historical Biogeochemical ZIP timed out; source-wide outages not inferred. Point 7: Zenodo previous Biogeochemical request showed 504; Hydrology did not complete in 18 seconds; no archive payload. Regional report index lists 2026-12-23, not current observation data.",
+  "source_endpoint_tests": "Browser method resolved previous web retrieval limitation for 4 API JSON responses and 8 CSV downloads. Open-Meteo returned HTTP 502; historical Biogeochemical ZIP timed out; source-wide outages not inferred. Point 7: Zenodo previous Biogeochemical request showed 504; Hydrology did not complete in 18 seconds; no archive payload. Regional report index lists 2026-12-23, not current observation data. All five original archives manually supplied and publisher checksums matched; 154 NetCDF files parsed locally; automated runtime unresolved.",
   "automation_enabled": false,
   "website_published": false,
   "source_diagnostics": "metadata/source-diagnostics.json",
   "review_report": "metadata/source-validation-report.md",
-  "measurement_zip_archives_validated": 0,
+  "measurement_zip_archives_validated": 5,
   "latest_regional_report_listed": "2026-12-23",
-  "validation_gate": "Offline manifest gate; actual payload approval remains false"
+  "validation_gate": "Offline manifest gate; actual payload approval remains false",
+  "netcdf_files_parsed": 154,
+  "historical_measurement_arrays_screened": 188,
+  "historical_nonmissing_finite_numeric_cells": 7694403,
+  "historical_missing_numeric_cells": 2824773,
+  "historical_full_scientific_validation": false,
+  "historical_audit_manifest": "metadata/zenodo-25014052-validation.json"
 }
