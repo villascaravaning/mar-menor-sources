@@ -26,7 +26,9 @@
       "api_url": "https://marmenor.upct.es/thredds/fileServer/L4/Temperatura.csv",
       "metadata_checked_on": null,
       "payload_checked_on": "2026-12-29",
-      "notes": "L4 values are derived from interpolated L2; may represent lagoon averages, not individual direct measurements. Official catalogue links the file; payload could not be read by web retrieval, not proof of server outage. Confirm headers, dates, units, missing values and automated access before approval. Browser download succeeded; file parsed locally; headers Fecha, Medias, Desviaciones. No unit metadata in CSV. 4 numerically identical repeat rows; deduplication rule requires validation. Last date 2024-07-18; do not call current. Point 7: UPCT describes L4 as derived from interpolated L2; the official monitoring report index lists reports through 2026-12-23. This is report publication, not confirmed observation date or continuation of L4. No newer structured L4 payload identified. Do not mix series."
+      "notes": "L4 values are derived from interpolated L2; may represent lagoon averages, not individual direct measurements. Official catalogue links the file; payload could not be read by web retrieval, not proof of server outage. Confirm headers, dates, units, missing values and automated access before approval. Browser download succeeded; file parsed locally; headers Fecha, Medias, Desviaciones. No unit metadata in CSV. 4 numerically identical repeat rows; deduplication rule requires validation. Last date 2024-07-18; do not call current. Point 7: UPCT describes L4 as derived from interpolated L2; the official monitoring report index lists reports through 2026-12-23. This is report publication, not confirmed observation date or continuation of L4. No newer structured L4 payload identified. Do not mix series. Manual runtime 2026-12-29: entire derived L4 CSV retrieved directly, SHA-256 matches prior browser copy; 384 rows, latest date 2024-07-18; previous quality/units/aggregation and stale-data blockers unchanged. Future GitHub runner not tested; production approval unchanged.",
+      "priority_api_probe_manifest": "metadata/priority-api-test-results.json",
+      "priority_api_probe_status": "manual_live_bounded_check_passed"
     },
     {
       "source_id": "upct-l4-salinity",
@@ -51,7 +53,9 @@
       "api_url": "https://marmenor.upct.es/thredds/fileServer/L4/Salinidad.csv",
       "metadata_checked_on": null,
       "payload_checked_on": "2026-12-29",
-      "notes": "L4 values are derived from interpolated L2; may represent lagoon averages, not individual direct measurements. Official catalogue links the file; payload could not be read by web retrieval, not proof of server outage. Confirm headers, dates, units, missing values and automated access before approval. Browser download succeeded; file parsed locally; headers Fecha, Medias, Desviaciones. No unit metadata in CSV. 4 numerically identical repeat rows; deduplication rule requires validation. Last date 2024-07-18; do not call current. Point 7: UPCT describes L4 as derived from interpolated L2; the official monitoring report index lists reports through 2026-12-23. This is report publication, not confirmed observation date or continuation of L4. No newer structured L4 payload identified. Do not mix series."
+      "notes": "L4 values are derived from interpolated L2; may represent lagoon averages, not individual direct measurements. Official catalogue links the file; payload could not be read by web retrieval, not proof of server outage. Confirm headers, dates, units, missing values and automated access before approval. Browser download succeeded; file parsed locally; headers Fecha, Medias, Desviaciones. No unit metadata in CSV. 4 numerically identical repeat rows; deduplication rule requires validation. Last date 2024-07-18; do not call current. Point 7: UPCT describes L4 as derived from interpolated L2; the official monitoring report index lists reports through 2026-12-23. This is report publication, not confirmed observation date or continuation of L4. No newer structured L4 payload identified. Do not mix series. Manual runtime 2026-12-29: entire derived L4 CSV retrieved directly, SHA-256 matches prior browser copy; 384 rows, latest date 2024-07-18; previous quality/units/aggregation and stale-data blockers unchanged. Future GitHub runner not tested; production approval unchanged.",
+      "priority_api_probe_manifest": "metadata/priority-api-test-results.json",
+      "priority_api_probe_status": "manual_live_bounded_check_passed"
     },
     {
       "source_id": "upct-l4-oxygen",
@@ -76,7 +80,9 @@
       "api_url": "https://marmenor.upct.es/thredds/fileServer/L4/Oxigeno.csv",
       "metadata_checked_on": null,
       "payload_checked_on": "2026-12-29",
-      "notes": "L4 values are derived from interpolated L2; may represent lagoon averages, not individual direct measurements. Official catalogue links the file; payload could not be read by web retrieval, not proof of server outage. Confirm headers, dates, units, missing values and automated access before approval. Browser download succeeded; file parsed locally; headers Fecha, Medias, Desviaciones. No unit metadata in CSV. 4 numerically identical repeat rows; deduplication rule requires validation. Last date 2024-07-18; do not call current. Point 7: UPCT describes L4 as derived from interpolated L2; the official monitoring report index lists reports through 2026-12-23. This is report publication, not confirmed observation date or continuation of L4. No newer structured L4 payload identified. Do not mix series."
+      "notes": "L4 values are derived from interpolated L2; may represent lagoon averages, not individual direct measurements. Official catalogue links the file; payload could not be read by web retrieval, not proof of server outage. Confirm headers, dates, units, missing values and automated access before approval. Browser download succeeded; file parsed locally; headers Fecha, Medias, Desviaciones. No unit metadata in CSV. 4 numerically identical repeat rows; deduplication rule requires validation. Last date 2024-07-18; do not call current. Point 7: UPCT describes L4 as derived from interpolated L2; the official monitoring report index lists reports through 2026-12-23. This is report publication, not confirmed observation date or continuation of L4. No newer structured L4 payload identified. Do not mix series. Manual runtime 2026-12-29: entire derived L4 CSV retrieved directly, SHA-256 matches prior browser copy; 384 rows, latest date 2024-07-18; previous quality/units/aggregation and stale-data blockers unchanged. Future GitHub runner not tested; production approval unchanged.",
+      "priority_api_probe_manifest": "metadata/priority-api-test-results.json",
+      "priority_api_probe_status": "manual_live_bounded_check_passed"
     },
     {
       "source_id": "upct-l4-turbidity",
@@ -101,7 +107,9 @@
       "api_url": "https://marmenor.upct.es/thredds/fileServer/L4/Turbidez.csv",
       "metadata_checked_on": null,
       "payload_checked_on": "2026-12-29",
-      "notes": "L4 values are derived from interpolated L2; may represent lagoon averages, not individual direct measurements. Official catalogue links the file; payload could not be read by web retrieval, not proof of server outage. Confirm headers, dates, units, missing values and automated access before approval. Browser download succeeded; file parsed locally; headers Fecha, Medias, Desviaciones. No unit metadata in CSV. 4 numerically identical repeat rows; deduplication rule requires validation. Last date 2024-07-18; do not call current. Point 7: UPCT describes L4 as derived from interpolated L2; the official monitoring report index lists reports through 2026-12-23. This is report publication, not confirmed observation date or continuation of L4. No newer structured L4 payload identified. Do not mix series."
+      "notes": "L4 values are derived from interpolated L2; may represent lagoon averages, not individual direct measurements. Official catalogue links the file; payload could not be read by web retrieval, not proof of server outage. Confirm headers, dates, units, missing values and automated access before approval. Browser download succeeded; file parsed locally; headers Fecha, Medias, Desviaciones. No unit metadata in CSV. 4 numerically identical repeat rows; deduplication rule requires validation. Last date 2024-07-18; do not call current. Point 7: UPCT describes L4 as derived from interpolated L2; the official monitoring report index lists reports through 2026-12-23. This is report publication, not confirmed observation date or continuation of L4. No newer structured L4 payload identified. Do not mix series. Manual runtime 2026-12-29: entire derived L4 CSV retrieved directly, SHA-256 matches prior browser copy; 384 rows, latest date 2024-07-18; previous quality/units/aggregation and stale-data blockers unchanged. Future GitHub runner not tested; production approval unchanged.",
+      "priority_api_probe_manifest": "metadata/priority-api-test-results.json",
+      "priority_api_probe_status": "manual_live_bounded_check_passed"
     },
     {
       "source_id": "upct-l4-transparency",
@@ -131,7 +139,9 @@
       "api_url": "https://marmenor.upct.es/thredds/fileServer/L4/Transparencia.csv",
       "metadata_checked_on": null,
       "payload_checked_on": "2026-12-29",
-      "notes": "L4 values are derived from interpolated L2; may represent lagoon averages, not individual direct measurements. Official catalogue links the file; payload could not be read by web retrieval, not proof of server outage. Confirm headers, dates, units, missing values and automated access before approval. Browser download succeeded; file parsed locally; headers Fecha, Medias, Desviaciones. No unit metadata in CSV. All mean values negative; 3 dates contain differing values and rows are not chronological; verify sign/depth convention and duplicate interpretation before display. Last date 2024-07-18; do not call current. Point 7: UPCT describes L4 as derived from interpolated L2; the official monitoring report index lists reports through 2026-12-23. This is report publication, not confirmed observation date or continuation of L4. No newer structured L4 payload identified. Do not mix series. UPCT explicitly describes Secchi disc depth and a single observation per water column with maps per date; the L4 sign convention, specific units and three conflicting duplicated dates are not explained. No sign flip or deduplication authorized."
+      "notes": "L4 values are derived from interpolated L2; may represent lagoon averages, not individual direct measurements. Official catalogue links the file; payload could not be read by web retrieval, not proof of server outage. Confirm headers, dates, units, missing values and automated access before approval. Browser download succeeded; file parsed locally; headers Fecha, Medias, Desviaciones. No unit metadata in CSV. All mean values negative; 3 dates contain differing values and rows are not chronological; verify sign/depth convention and duplicate interpretation before display. Last date 2024-07-18; do not call current. Point 7: UPCT describes L4 as derived from interpolated L2; the official monitoring report index lists reports through 2026-12-23. This is report publication, not confirmed observation date or continuation of L4. No newer structured L4 payload identified. Do not mix series. UPCT explicitly describes Secchi disc depth and a single observation per water column with maps per date; the L4 sign convention, specific units and three conflicting duplicated dates are not explained. No sign flip or deduplication authorized. Manual runtime 2026-12-29: entire derived L4 CSV retrieved directly, SHA-256 matches prior browser copy; 361 rows, latest date 2024-07-18; previous quality/units/aggregation and stale-data blockers unchanged. Future GitHub runner not tested; production approval unchanged.",
+      "priority_api_probe_manifest": "metadata/priority-api-test-results.json",
+      "priority_api_probe_status": "manual_live_bounded_check_passed"
     },
     {
       "source_id": "upct-l4-chlorophyll",
@@ -156,7 +166,9 @@
       "api_url": "https://marmenor.upct.es/thredds/fileServer/L4/Clorofila.csv",
       "metadata_checked_on": null,
       "payload_checked_on": "2026-12-29",
-      "notes": "L4 values are derived from interpolated L2; may represent lagoon averages, not individual direct measurements. Official catalogue links the file; payload could not be read by web retrieval, not proof of server outage. Confirm headers, dates, units, missing values and automated access before approval. Browser download succeeded; file parsed locally; headers Fecha, Medias, Desviaciones. No unit metadata in CSV. 4 numerically identical repeat rows; deduplication rule requires validation. Last date 2024-07-18; do not call current. Point 7: UPCT describes L4 as derived from interpolated L2; the official monitoring report index lists reports through 2026-12-23. This is report publication, not confirmed observation date or continuation of L4. No newer structured L4 payload identified. Do not mix series."
+      "notes": "L4 values are derived from interpolated L2; may represent lagoon averages, not individual direct measurements. Official catalogue links the file; payload could not be read by web retrieval, not proof of server outage. Confirm headers, dates, units, missing values and automated access before approval. Browser download succeeded; file parsed locally; headers Fecha, Medias, Desviaciones. No unit metadata in CSV. 4 numerically identical repeat rows; deduplication rule requires validation. Last date 2024-07-18; do not call current. Point 7: UPCT describes L4 as derived from interpolated L2; the official monitoring report index lists reports through 2026-12-23. This is report publication, not confirmed observation date or continuation of L4. No newer structured L4 payload identified. Do not mix series. Manual runtime 2026-12-29: entire derived L4 CSV retrieved directly, SHA-256 matches prior browser copy; 378 rows, latest date 2024-07-18; previous quality/units/aggregation and stale-data blockers unchanged. Future GitHub runner not tested; production approval unchanged.",
+      "priority_api_probe_manifest": "metadata/priority-api-test-results.json",
+      "priority_api_probe_status": "manual_live_bounded_check_passed"
     },
     {
       "source_id": "historical-integrated-24086446",
@@ -695,7 +707,9 @@
       "api_url": null,
       "metadata_checked_on": null,
       "payload_checked_on": null,
-      "notes": "Consolidated text for reference; consult official publication and version history."
+      "notes": "Consolidated text for reference; consult official publication and version history. Manual runtime 2026-12-29: BOE XML metadata returned for exact law BOE-A-2020-9793 (3/2020); title/identifier match verified, publication date 20200817. Not full legal text or legal interpretation. Future GitHub runner not tested; production approval unchanged.",
+      "priority_api_probe_manifest": "metadata/priority-api-test-results.json",
+      "priority_api_probe_status": "manual_live_bounded_check_passed"
     },
     {
       "source_id": "boe-ley-19-2022",
@@ -712,7 +726,9 @@
       "api_url": null,
       "metadata_checked_on": null,
       "payload_checked_on": null,
-      "notes": "Official legal source; use current version and official publication."
+      "notes": "Official legal source; use current version and official publication. Manual runtime 2026-12-29: BOE XML metadata returned for exact law BOE-A-2022-16019 (19/2022); title/identifier match verified, publication date 20221003. Not full legal text or legal interpretation. Future GitHub runner not tested; production approval unchanged.",
+      "priority_api_probe_manifest": "metadata/priority-api-test-results.json",
+      "priority_api_probe_status": "manual_live_bounded_check_passed"
     },
     {
       "source_id": "boe-rd-90-2025",
@@ -751,7 +767,8 @@
       "api_url": null,
       "metadata_checked_on": null,
       "payload_checked_on": null,
-      "notes": "API intended for reuse; consolidated versions merely informative. Confirm full reuse conditions before ingestion. Source links only until then."
+      "notes": "API intended for reuse; consolidated versions merely informative. Confirm full reuse conditions before ingestion. Source links only until then. Two exact law metadata sub-endpoints returned XML successfully with Accept: application/xml. See priority-api-test-results.json; wider API endpoints and full legal content not tested.",
+      "related_api_probe_manifest": "metadata/priority-api-test-results.json"
     },
     {
       "source_id": "borm-ley-3-2020",
@@ -982,7 +999,8 @@
         "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED",
         "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED",
         "HTTP_502_OBSERVED",
-        "RUNTIME_ACCESS_UNVERIFIED"
+        "RUNTIME_ACCESS_UNVERIFIED",
+        "ERA5_LAND_PRECIPITATION_SAMPLE_MISSING"
       ],
       "actions": [
         "Retrieve a minimal authorized sample; parse schema and validate data before ingestion.",
@@ -993,7 +1011,9 @@
       "api_url": "https://archive-api.open-meteo.com/v1/archive",
       "metadata_checked_on": null,
       "payload_checked_on": null,
-      "notes": "Gridded reanalysis, not local direct observations; noncommercial free tier with limits. Check provider attribution and no inference about lagoon conditions from grid cell alone. Browser query on 2026-12-29 returned HTTP 502 Bad Gateway (nginx); exact origin/cause unresolved. Official terms explicitly distinguish CC BY 4.0 data from non-commercial free API use and call limits; private hobby model appears compatible provided no commercial use, advertising or subscriptions. HTTP 502 remains unresolved; no measurement payload."
+      "notes": "Gridded reanalysis, not local direct observations; noncommercial free tier with limits. Check provider attribution and no inference about lagoon conditions from grid cell alone. Browser query on 2026-12-29 returned HTTP 502 Bad Gateway (nginx); exact origin/cause unresolved. Official terms explicitly distinguish CC BY 4.0 data from non-commercial free API use and call limits; private hobby model appears compatible provided no commercial use, advertising or subscriptions. HTTP 502 remains unresolved; no measurement payload. Manual runtime 2026-12-29: HTTP 200 for separate ERA5-Land and ERA5 bounded 3-day model tests. ERA5-Land precipitation null 3/3, temperature 3/3 finite; ERA5 precipitation and air temperature 3/3 finite each, different grid locations. No blending or replacement, not direct observations. Earlier 502 not reproduced; production runtime and intended model/weather scope pending. Future GitHub runner not tested; production approval unchanged.",
+      "priority_api_probe_manifest": "metadata/priority-api-test-results.json",
+      "priority_api_probe_status": "manual_live_bounded_check_passed"
     },
     {
       "source_id": "cds-era5",
@@ -1199,7 +1219,9 @@
       "api_url": "https://api.gbif.org/v1/dataset/cfe86372-1ca4-45f0-a828-b2c4b7758c02",
       "metadata_checked_on": "2026-12-29",
       "payload_checked_on": null,
-      "notes": "Actual GBIF metadata JSON version 2.3 returned; historical project started 2006 but metadata temporalCoverage is 2011-03-10 to 2025-10-30. Noncommercial licence; occurrence/event archive not yet validated. Exclude contact details and sensitive exact locations. Use effort-adjusted indices, not record counts; review methodological changes."
+      "notes": "Actual GBIF metadata JSON version 2.3 returned; historical project started 2006 but metadata temporalCoverage is 2011-03-10 to 2025-10-30. Noncommercial licence; occurrence/event archive not yet validated. Exclude contact details and sensitive exact locations. Use effort-adjusted indices, not record counts; review methodological changes. Manual runtime 2026-12-29: exact dataset metadata returned, version 2.3 and CC BY-NC 4.0 confirmed. No occurrence-population inference; scope and rights review remain. Future GitHub runner not tested; production approval unchanged.",
+      "priority_api_probe_manifest": "metadata/priority-api-test-results.json",
+      "priority_api_probe_status": "manual_live_bounded_check_passed"
     },
     {
       "source_id": "gbif-occurrences",
@@ -1221,7 +1243,9 @@
       "api_url": null,
       "metadata_checked_on": null,
       "payload_checked_on": null,
-      "notes": "Per-dataset CC0/CC BY/CC BY-NC licence and citation DOI; deduplicate records, avoid revealing sensitive coordinates, distinguish recording effort from abundance."
+      "notes": "Per-dataset CC0/CC BY/CC BY-NC licence and citation DOI; deduplicate records, avoid revealing sensitive coordinates, distinguish recording effort from abundance. Manual runtime 2026-12-29: bounded occurrence API returns one record from the exact seahorse dataset; API reports 1110 matching occurrence records, not individual animals or population size. No exact occurrence locations or personal fields exported. Future GitHub runner not tested; production approval unchanged.",
+      "priority_api_probe_manifest": "metadata/priority-api-test-results.json",
+      "priority_api_probe_status": "manual_live_bounded_check_passed"
     },
     {
       "source_id": "obis-occurrences",
@@ -1331,7 +1355,9 @@
       "api_url": "https://api.crossref.org/works",
       "metadata_checked_on": "2026-12-29",
       "payload_checked_on": null,
-      "notes": "Metadata facts reusable; exclude abstracts and publisher-owned content unless separately licensed. Filter actual relevance to lagoon. A one-record browser JSON query succeeded; broad query returned unrelated candidates as well; relevance filtering and rate-limit policy pending."
+      "notes": "Metadata facts reusable; exclude abstracts and publisher-owned content unless separately licensed. Filter actual relevance to lagoon. A one-record browser JSON query succeeded; broad query returned unrelated candidates as well; relevance filtering and rate-limit policy pending. Manual runtime 2026-12-29: Crossref three-record DOI/title query returned 3 titles explicitly containing Mar Menor. No complete publication list or full-text rights inferred. Future GitHub runner not tested; production approval unchanged.",
+      "priority_api_probe_manifest": "metadata/priority-api-test-results.json",
+      "priority_api_probe_status": "manual_live_bounded_check_passed"
     },
     {
       "source_id": "datacite-metadata",
@@ -1349,7 +1375,9 @@
       "api_url": "https://api.datacite.org/dois",
       "metadata_checked_on": "2026-12-29",
       "payload_checked_on": null,
-      "notes": "CC0 public data file; use relevant metadata only; linked research files have separate licences. Version DOI 10.5281/zenodo.25014052 returned a valid metadata record; scope metadata only."
+      "notes": "CC0 public data file; use relevant metadata only; linked research files have separate licences. Version DOI 10.5281/zenodo.25014052 returned a valid metadata record; scope metadata only. Manual runtime 2026-12-29: exact version DOI 10.5281/zenodo.25014052 returned matching bibliographic metadata. No other dataset or content approval inferred. Future GitHub runner not tested; production approval unchanged.",
+      "priority_api_probe_manifest": "metadata/priority-api-test-results.json",
+      "priority_api_probe_status": "manual_live_bounded_check_passed"
     },
     {
       "source_id": "openaire-graph",
@@ -1573,7 +1601,9 @@
         "REUSE_SCOPE_INCOMPLETE",
         "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED",
         "TIME_COVERAGE_UNKNOWN",
-        "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED"
+        "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED",
+        "L2_EPOCH_ZERO_UNRESOLVED",
+        "L2_NON_MONOTONIC_TIME"
       ],
       "actions": [
         "Check provider-specific access terms, rate limits and authorization; verify in execution environment.",
@@ -1584,7 +1614,9 @@
       "api_url": "https://marmenor.upct.es/thredds/dodsC/L2/CDOM.nc",
       "metadata_checked_on": "2026-12-29",
       "payload_checked_on": null,
-      "notes": "Catalog file and OPeNDAP HTML schema read. 168 time indices, 10 depth levels, 200×200 grid; no measurement data retrieved. Time coordinates and actual coverage unverified. Interpolated, not direct observations. Dataset-specific reuse terms pending."
+      "notes": "Catalog file and OPeNDAP HTML schema read. 168 time indices, 10 depth levels, 200×200 grid; no measurement data retrieved. Time coordinates and actual coverage unverified. Interpolated, not direct observations. Dataset-specific reuse terms pending. Manual runtime 2026-12-29: DDS/DAS and full time/lat/lon axes returned; CDOM declared unit ppb, 168 time indices, 0 duplicate indices, 1 zero indices, time_ordered=False. No measurement-array or water-mask validation. Epoch-zero 1970 mathematical date is not verified measurement coverage. Raw axis latest date 2024-07-18, not independent proof of measurement coverage. Future GitHub runner not tested; production approval unchanged.",
+      "priority_api_probe_manifest": "metadata/priority-api-test-results.json",
+      "priority_api_probe_status": "manual_live_bounded_check_passed"
     },
     {
       "source_id": "upct-l2-clorofila",
@@ -1597,7 +1629,10 @@
         "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED",
         "TIME_COVERAGE_UNKNOWN",
         "VARIABLE_UNITS_UNVERIFIED",
-        "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED"
+        "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED",
+        "L2_EPOCH_ZERO_UNRESOLVED",
+        "L2_NON_MONOTONIC_TIME",
+        "L2_DUPLICATE_TIME_INDICES"
       ],
       "actions": [
         "Check provider-specific access terms, rate limits and authorization; verify in execution environment.",
@@ -1608,7 +1643,9 @@
       "api_url": "https://marmenor.upct.es/thredds/dodsC/L2/Clorofila.nc",
       "metadata_checked_on": "2026-12-29",
       "payload_checked_on": null,
-      "notes": "File listed in L2 catalog. HTML schema unavailable through web retrieval. Interpolated; exact units, dates and reuse terms pending."
+      "notes": "File listed in L2 catalog. HTML schema unavailable through web retrieval. Interpolated; exact units, dates and reuse terms pending. Manual runtime 2026-12-29: DDS/DAS and full time/lat/lon axes returned; Clorofila declared unit mg/m3, 382 time indices, 7 duplicate indices, 1 zero indices, time_ordered=False. No measurement-array or water-mask validation. Epoch-zero 1970 mathematical date is not verified measurement coverage. Raw axis latest date 2024-07-18, not independent proof of measurement coverage. Future GitHub runner not tested; production approval unchanged.",
+      "priority_api_probe_manifest": "metadata/priority-api-test-results.json",
+      "priority_api_probe_status": "manual_live_bounded_check_passed"
     },
     {
       "source_id": "upct-l2-oxigeno",
@@ -1620,7 +1657,10 @@
         "REUSE_SCOPE_INCOMPLETE",
         "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED",
         "TIME_COVERAGE_UNKNOWN",
-        "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED"
+        "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED",
+        "L2_EPOCH_ZERO_UNRESOLVED",
+        "L2_NON_MONOTONIC_TIME",
+        "L2_DUPLICATE_TIME_INDICES"
       ],
       "actions": [
         "Check provider-specific access terms, rate limits and authorization; verify in execution environment.",
@@ -1631,7 +1671,9 @@
       "api_url": "https://marmenor.upct.es/thredds/dodsC/L2/Oxigeno.nc",
       "metadata_checked_on": "2026-12-29",
       "payload_checked_on": null,
-      "notes": "Catalog file and OPeNDAP HTML schema read. 388 time indices, 10 depth levels, 200×200 grid; no measurement data retrieved. Time coordinates and actual coverage unverified. Interpolated, not direct observations. Dataset-specific reuse terms pending."
+      "notes": "Catalog file and OPeNDAP HTML schema read. 388 time indices, 10 depth levels, 200×200 grid; no measurement data retrieved. Time coordinates and actual coverage unverified. Interpolated, not direct observations. Dataset-specific reuse terms pending. Manual runtime 2026-12-29: DDS/DAS and full time/lat/lon axes returned; Oxigeno declared unit mg/l, 388 time indices, 7 duplicate indices, 1 zero indices, time_ordered=False. No measurement-array or water-mask validation. Epoch-zero 1970 mathematical date is not verified measurement coverage. Raw axis latest date 2024-07-18, not independent proof of measurement coverage. Future GitHub runner not tested; production approval unchanged.",
+      "priority_api_probe_manifest": "metadata/priority-api-test-results.json",
+      "priority_api_probe_status": "manual_live_bounded_check_passed"
     },
     {
       "source_id": "upct-l2-pe",
@@ -1644,7 +1686,9 @@
         "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED",
         "TIME_COVERAGE_UNKNOWN",
         "VARIABLE_UNITS_UNVERIFIED",
-        "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED"
+        "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED",
+        "L2_EPOCH_ZERO_UNRESOLVED",
+        "L2_NON_MONOTONIC_TIME"
       ],
       "actions": [
         "Check provider-specific access terms, rate limits and authorization; verify in execution environment.",
@@ -1655,7 +1699,9 @@
       "api_url": "https://marmenor.upct.es/thredds/dodsC/L2/PE.nc",
       "metadata_checked_on": "2026-12-29",
       "payload_checked_on": null,
-      "notes": "File listed in L2 catalog. HTML schema unavailable through web retrieval. Interpolated; exact units, dates and reuse terms pending."
+      "notes": "File listed in L2 catalog. HTML schema unavailable through web retrieval. Interpolated; exact units, dates and reuse terms pending. Manual runtime 2026-12-29: DDS/DAS and full time/lat/lon axes returned; PE declared unit ppm, 165 time indices, 0 duplicate indices, 1 zero indices, time_ordered=False. No measurement-array or water-mask validation. Epoch-zero 1970 mathematical date is not verified measurement coverage. Raw axis latest date 2024-07-18, not independent proof of measurement coverage. Future GitHub runner not tested; production approval unchanged.",
+      "priority_api_probe_manifest": "metadata/priority-api-test-results.json",
+      "priority_api_probe_status": "manual_live_bounded_check_passed"
     },
     {
       "source_id": "upct-l2-salinidad",
@@ -1667,7 +1713,10 @@
         "REUSE_SCOPE_INCOMPLETE",
         "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED",
         "TIME_COVERAGE_UNKNOWN",
-        "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED"
+        "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED",
+        "L2_EPOCH_ZERO_UNRESOLVED",
+        "L2_NON_MONOTONIC_TIME",
+        "L2_DUPLICATE_TIME_INDICES"
       ],
       "actions": [
         "Check provider-specific access terms, rate limits and authorization; verify in execution environment.",
@@ -1678,7 +1727,9 @@
       "api_url": "https://marmenor.upct.es/thredds/dodsC/L2/Salinidad.nc",
       "metadata_checked_on": "2026-12-29",
       "payload_checked_on": null,
-      "notes": "Catalog file and OPeNDAP HTML schema read. 388 time indices, 10 depth levels, 200×200 grid; no measurement data retrieved. Time coordinates and actual coverage unverified. Interpolated, not direct observations. Dataset-specific reuse terms pending."
+      "notes": "Catalog file and OPeNDAP HTML schema read. 388 time indices, 10 depth levels, 200×200 grid; no measurement data retrieved. Time coordinates and actual coverage unverified. Interpolated, not direct observations. Dataset-specific reuse terms pending. Manual runtime 2026-12-29: DDS/DAS and full time/lat/lon axes returned; Salinidad declared unit PSU, 388 time indices, 7 duplicate indices, 1 zero indices, time_ordered=False. No measurement-array or water-mask validation. Epoch-zero 1970 mathematical date is not verified measurement coverage. Raw axis latest date 2024-07-18, not independent proof of measurement coverage. Future GitHub runner not tested; production approval unchanged.",
+      "priority_api_probe_manifest": "metadata/priority-api-test-results.json",
+      "priority_api_probe_status": "manual_live_bounded_check_passed"
     },
     {
       "source_id": "upct-l2-temperatura",
@@ -1690,7 +1741,10 @@
         "REUSE_SCOPE_INCOMPLETE",
         "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED",
         "TIME_COVERAGE_UNKNOWN",
-        "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED"
+        "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED",
+        "L2_EPOCH_ZERO_UNRESOLVED",
+        "L2_NON_MONOTONIC_TIME",
+        "L2_DUPLICATE_TIME_INDICES"
       ],
       "actions": [
         "Check provider-specific access terms, rate limits and authorization; verify in execution environment.",
@@ -1701,7 +1755,9 @@
       "api_url": "https://marmenor.upct.es/thredds/dodsC/L2/Temperatura.nc",
       "metadata_checked_on": "2026-12-29",
       "payload_checked_on": null,
-      "notes": "Catalog file and OPeNDAP HTML schema read. 388 time indices, 10 depth levels, 200×200 grid; no measurement data retrieved. Time coordinates and actual coverage unverified. Interpolated, not direct observations. Dataset-specific reuse terms pending."
+      "notes": "Catalog file and OPeNDAP HTML schema read. 388 time indices, 10 depth levels, 200×200 grid; no measurement data retrieved. Time coordinates and actual coverage unverified. Interpolated, not direct observations. Dataset-specific reuse terms pending. Manual runtime 2026-12-29: DDS/DAS and full time/lat/lon axes returned; Temperatura declared unit C, 388 time indices, 7 duplicate indices, 1 zero indices, time_ordered=False. No measurement-array or water-mask validation. Epoch-zero 1970 mathematical date is not verified measurement coverage. Raw axis latest date 2024-07-18, not independent proof of measurement coverage. Future GitHub runner not tested; production approval unchanged.",
+      "priority_api_probe_manifest": "metadata/priority-api-test-results.json",
+      "priority_api_probe_status": "manual_live_bounded_check_passed"
     },
     {
       "source_id": "upct-l2-transparency",
@@ -1714,7 +1770,10 @@
         "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED",
         "TIME_COVERAGE_UNKNOWN",
         "VARIABLE_UNITS_UNVERIFIED",
-        "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED"
+        "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED",
+        "L2_NON_MONOTONIC_TIME",
+        "L2_DUPLICATE_TIME_INDICES",
+        "L2_CF_CALENDAR_CONVERSION_REQUIRED"
       ],
       "actions": [
         "Check provider-specific access terms, rate limits and authorization; verify in execution environment.",
@@ -1725,7 +1784,9 @@
       "api_url": "https://marmenor.upct.es/thredds/dodsC/L2/Transparency.nc",
       "metadata_checked_on": "2026-12-29",
       "payload_checked_on": null,
-      "notes": "File listed in L2 catalog. HTML schema unavailable through web retrieval. Interpolated; exact units, dates and reuse terms pending."
+      "notes": "File listed in L2 catalog. HTML schema unavailable through web retrieval. Interpolated; exact units, dates and reuse terms pending. Manual runtime 2026-12-29: DDS/DAS and full time/lat/lon axes returned; temp declared unit m, 360 time indices, 8 duplicate indices, 0 zero indices, time_ordered=False. No measurement-array or water-mask validation. Secchi depth, 3D grid, early mixed calendar units require proper CF time conversion; no dates inferred. Future GitHub runner not tested; production approval unchanged.",
+      "priority_api_probe_manifest": "metadata/priority-api-test-results.json",
+      "priority_api_probe_status": "manual_live_bounded_check_passed"
     },
     {
       "source_id": "upct-l2-turbidez",
@@ -1737,7 +1798,10 @@
         "REUSE_SCOPE_INCOMPLETE",
         "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED",
         "TIME_COVERAGE_UNKNOWN",
-        "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED"
+        "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED",
+        "L2_EPOCH_ZERO_UNRESOLVED",
+        "L2_NON_MONOTONIC_TIME",
+        "L2_DUPLICATE_TIME_INDICES"
       ],
       "actions": [
         "Check provider-specific access terms, rate limits and authorization; verify in execution environment.",
@@ -1748,7 +1812,9 @@
       "api_url": "https://marmenor.upct.es/thredds/dodsC/L2/Turbidez.nc",
       "metadata_checked_on": "2026-12-29",
       "payload_checked_on": null,
-      "notes": "Catalog file and OPeNDAP HTML schema read. 388 time indices, 10 depth levels, 200×200 grid; no measurement data retrieved. Time coordinates and actual coverage unverified. Interpolated, not direct observations. Dataset-specific reuse terms pending."
+      "notes": "Catalog file and OPeNDAP HTML schema read. 388 time indices, 10 depth levels, 200×200 grid; no measurement data retrieved. Time coordinates and actual coverage unverified. Interpolated, not direct observations. Dataset-specific reuse terms pending. Manual runtime 2026-12-29: DDS/DAS and full time/lat/lon axes returned; Turbidez declared unit FTU, 388 time indices, 7 duplicate indices, 1 zero indices, time_ordered=False. No measurement-array or water-mask validation. Epoch-zero 1970 mathematical date is not verified measurement coverage. Raw axis latest date 2024-07-18, not independent proof of measurement coverage. Future GitHub runner not tested; production approval unchanged.",
+      "priority_api_probe_manifest": "metadata/priority-api-test-results.json",
+      "priority_api_probe_status": "manual_live_bounded_check_passed"
     },
     {
       "source_id": "upct-l4-pe",
@@ -1774,7 +1840,9 @@
       "api_url": "https://marmenor.upct.es/thredds/fileServer/L4/PE.csv",
       "metadata_checked_on": null,
       "payload_checked_on": "2026-12-29",
-      "notes": "Found in official THREDDS catalogue, not part of the six documented regional open-data catalogue entries; source-specific licence and units unverified. Browser download succeeded; file parsed locally; headers Fecha, Medias, Desviaciones. No unit metadata in CSV. No repeated dates detected. Last date 2024-07-18; do not call current. Point 7: UPCT describes L4 as derived from interpolated L2; the official monitoring report index lists reports through 2026-12-23. This is report publication, not confirmed observation date or continuation of L4. No newer structured L4 payload identified. Do not mix series."
+      "notes": "Found in official THREDDS catalogue, not part of the six documented regional open-data catalogue entries; source-specific licence and units unverified. Browser download succeeded; file parsed locally; headers Fecha, Medias, Desviaciones. No unit metadata in CSV. No repeated dates detected. Last date 2024-07-18; do not call current. Point 7: UPCT describes L4 as derived from interpolated L2; the official monitoring report index lists reports through 2026-12-23. This is report publication, not confirmed observation date or continuation of L4. No newer structured L4 payload identified. Do not mix series. Manual runtime 2026-12-29: entire derived L4 CSV retrieved directly, SHA-256 matches prior browser copy; 164 rows, latest date 2024-07-18; previous quality/units/aggregation and stale-data blockers unchanged. Future GitHub runner not tested; production approval unchanged.",
+      "priority_api_probe_manifest": "metadata/priority-api-test-results.json",
+      "priority_api_probe_status": "manual_live_bounded_check_passed"
     },
     {
       "source_id": "upct-l4-cdom",
@@ -1800,7 +1868,9 @@
       "api_url": "https://marmenor.upct.es/thredds/fileServer/L4/CDOM.csv",
       "metadata_checked_on": null,
       "payload_checked_on": "2026-12-29",
-      "notes": "Found in official THREDDS catalogue, not part of the six documented regional open-data catalogue entries; source-specific licence and units unverified. Browser download succeeded; file parsed locally; headers Fecha, Medias, Desviaciones. No unit metadata in CSV. No repeated dates detected. Last date 2024-07-18; do not call current. Point 7: UPCT describes L4 as derived from interpolated L2; the official monitoring report index lists reports through 2026-12-23. This is report publication, not confirmed observation date or continuation of L4. No newer structured L4 payload identified. Do not mix series."
+      "notes": "Found in official THREDDS catalogue, not part of the six documented regional open-data catalogue entries; source-specific licence and units unverified. Browser download succeeded; file parsed locally; headers Fecha, Medias, Desviaciones. No unit metadata in CSV. No repeated dates detected. Last date 2024-07-18; do not call current. Point 7: UPCT describes L4 as derived from interpolated L2; the official monitoring report index lists reports through 2026-12-23. This is report publication, not confirmed observation date or continuation of L4. No newer structured L4 payload identified. Do not mix series. Manual runtime 2026-12-29: entire derived L4 CSV retrieved directly, SHA-256 matches prior browser copy; 167 rows, latest date 2024-07-18; previous quality/units/aggregation and stale-data blockers unchanged. Future GitHub runner not tested; production approval unchanged.",
+      "priority_api_probe_manifest": "metadata/priority-api-test-results.json",
+      "priority_api_probe_status": "manual_live_bounded_check_passed"
     },
     {
       "source_id": "upct-l1-serviciodepesca",
