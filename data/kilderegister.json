@@ -396,8 +396,8 @@
       "access_type": "Zenodo REST metadata, ZIP / CF-1.8 NetCDF",
       "api_url": "https://zenodo.org/api/records/25014052",
       "geographic_scope": "Mar Menor lagoon and its watershed, separately classify stations and products.",
-      "coverage_start": "1933",
-      "coverage_end": "2025 (early; exact per variable pending)",
+      "coverage_start": "1933-01-01",
+      "coverage_end": "2025-12-31",
       "update_frequency": null,
       "units": null,
       "license": "CC BY 4.0",
@@ -409,9 +409,9 @@
       "personal_data": "not assessed",
       "reviewed_on": "2026-12-29",
       "last_verified": null,
-      "technical_status": "api_metadata_and_documentation_parsed_archives_pending",
+      "technical_status": "all_archives_integrity_passed_netcdf_arrays_screened_quality_review_required",
       "approval_status": "conditional",
-      "notes": "Concept ID resolves to version record 25014052, published 2026-12-09; CC BY confirmed independently via DataCite API. 5 thematic ZIP files; README and variable description downloaded and MD5 matched record. ZIP payload not yet read; attempted Biogeochemical.zip download timed out. No numeric data imported. Point 7: official v4 record reconfirmed; Biogeochemical prior navigation displayed 504; smallest archive Hydrology also did not complete; remaining three ZIPs not individually download-tested in this pass. README and variable description checksum verified previously. No NetCDF opened; metadata CF-1.8 claim not independently checked. Offline integrity preflight prepared; full CF/units/date/coordinate and quality validation remains mandatory.",
+      "notes": "Concept ID resolves to version record 25014052, published 2026-12-09; CC BY confirmed independently via DataCite API. 5 thematic ZIP files; README and variable description downloaded and MD5 matched record. ZIP payload not yet read; attempted Biogeochemical.zip download timed out. No numeric data imported. Point 7: official v4 record reconfirmed; Biogeochemical prior navigation displayed 504; smallest archive Hydrology also did not complete; remaining three ZIPs not individually download-tested in this pass. README and variable description checksum verified previously. No NetCDF opened; metadata CF-1.8 claim not independently checked. Offline integrity preflight prepared; full CF/units/date/coordinate and quality validation remains mandatory. Follow-up: five original publisher-matching archives received from user, all ZIP CRC and MD5 matched, 154 NetCDF files read, 188 measurement arrays screened; 7,694,403 nonmissing finite numeric cells (not independent observations or quality-approved). 42 missing cells flagged good; 75 unit-label differences including equivalents and separate variables. Seven files lack coordinate variables; location PDF not available. Actual date range through 2025-12-31 differs from broad publisher description. No raw measurement committed; formal CF/geo/unit/method/rights review still needed. Manual transfer resolved archive access for inspection only; automated runtime access unresolved.",
       "documentation_url": "https://www.nature.com/articles/s41597-026-09151-6",
       "concept_doi": "10.5281/zenodo.24086446",
       "version_doi": "10.5281/zenodo.25014052",
@@ -422,53 +422,78 @@
           "name": "Biogeochemical.zip",
           "size": 4164122,
           "md5": "972f1b4d7aba8e28dcf2020dea6fe29a",
-          "download_status": "timeout_504_observed"
+          "download_status": "manually_supplied_integrity_verified",
+          "validated": true,
+          "validation_scope": "ZIP integrity, all NetCDF files read and arrays screened; scientific approval pending",
+          "sha256": "9e97c5c832c804ee5ad467473910dba8682a9b833a9f28817ba59d3da507d13b",
+          "netcdf_files": 63
         },
         {
           "name": "Oceanography.zip",
           "size": 9710763,
           "md5": "a80d15ef4c49422919cef123c78004f6",
-          "download_status": "not_individually_tested"
+          "download_status": "manually_supplied_integrity_verified",
+          "validated": true,
+          "validation_scope": "ZIP integrity, all NetCDF files read and arrays screened; scientific approval pending",
+          "sha256": "3fafd70545e35e30bb0094f18c4cc7efbad6b5c636bde824098c9733b36599ef",
+          "netcdf_files": 57
         },
         {
           "name": "Meteorology.zip",
           "size": 4329907,
           "md5": "c8dee0f100add2c5d471e4d72df7d466",
-          "download_status": "not_individually_tested"
+          "download_status": "manually_supplied_integrity_verified",
+          "validated": true,
+          "validation_scope": "ZIP integrity, all NetCDF files read and arrays screened; scientific approval pending",
+          "sha256": "351d3604e17a7a9f86b025cbba0272864751087c2bf1dad2854df8e1c97aac27",
+          "netcdf_files": 7
         },
         {
           "name": "Hydrology.zip",
           "size": 2165471,
           "md5": "dee1fff8cce11f02276d89704a0f1948",
-          "download_status": "timeout"
+          "download_status": "manually_supplied_integrity_verified",
+          "validated": true,
+          "validation_scope": "ZIP integrity, all NetCDF files read and arrays screened; scientific approval pending",
+          "sha256": "05cb84ad282bf8d3ce7396b02308a3cddfe2982cac3de2cacc3b144d605e33f1",
+          "netcdf_files": 11
         },
         {
           "name": "Particles and Optics.zip",
           "size": 6377279,
           "md5": "4876f6f1144186a9f1a1fde808bde8b0",
-          "download_status": "not_individually_tested"
+          "download_status": "manually_supplied_integrity_verified",
+          "validated": true,
+          "validation_scope": "ZIP integrity, all NetCDF files read and arrays screened; scientific approval pending",
+          "sha256": "157483306657f34d328c95337d5056827359bf155cea002cd1eae89324f0f6a6",
+          "netcdf_files": 16
         },
         {
           "name": "README.txt",
           "size": 978,
           "md5": "6060e0f103264f09c95be2d09a608e67",
-          "validated": true
+          "validated": true,
+          "sha256": "7ea6f32f315ac211f449eae80b088c017863a5642012b895149589a27b0402ad"
         },
         {
           "name": "variables_description.csv",
           "size": 2152,
           "md5": "33bf9092b43b6836556623c0accdee4d",
-          "validated": true
+          "validated": true,
+          "sha256": "0bb6f8b6aceb89cdac27525189e45989f600d037bb52aa60f52ad4a456983f79"
         },
         {
           "name": "measurement_and_analytical_methods.xlsx",
           "size": 21272,
-          "md5": "425dff3ecba7d62a174623d8afbf1dcf"
+          "md5": "425dff3ecba7d62a174623d8afbf1dcf",
+          "validated": true,
+          "sha256": "bdb2bc893baf08b442dca67b0e8e21ecdfc32ebb7bcb52fe2b4ce13acaaf552f"
         },
         {
           "name": "sampling_and_monitoring_locations.pdf",
           "size": 2536129,
-          "md5": "1ee85a76509bdaa3e78d0eb7e1ab623c"
+          "md5": "1ee85a76509bdaa3e78d0eb7e1ab623c",
+          "validation_status": "missing_locally"
         }
       ],
       "archive_validation_attempts": [
@@ -482,7 +507,33 @@
           "outcome": "download event did not complete within 18 seconds; final HTTP status not observed",
           "date": "2026-12-29"
         }
-      ]
+      ],
+      "declared_coverage": "1933 to early 2025 (publisher record; actual decoded nonmissing numeric cells extend to Dec 31 2025)",
+      "payload_checked_on": "2026-12-29",
+      "data_kind": "mixed_observation_remote_sensing_derived",
+      "audit_manifest": "metadata/zenodo-25014052-validation.json",
+      "audit_summary": {
+        "netcdf_files": 154,
+        "measurement_arrays": 188,
+        "total_numeric_cells": 10519176,
+        "nonmissing_finite_cells": 7694403,
+        "missing_cells": 2824773,
+        "format_counts": {
+          "NetCDF classic": 133,
+          "NetCDF4 classic model": 21
+        },
+        "cf_1_8_declared": 154,
+        "unit_labels_different_from_catalogue": 75,
+        "arrays_without_qc_reference": 1,
+        "missing_cells_flagged_good": 42,
+        "finite_cells_flagged_missing": 0,
+        "unknown_or_missing_qc_flag_count": 0,
+        "files_without_numeric_coordinates": 7,
+        "files_with_missing_time_coordinates": 3,
+        "nonmissing_numeric_cells_without_aligned_time": 0,
+        "valid_cell_date_min": "1933-01-01",
+        "valid_cell_date_max": "2025-12-31"
+      }
     },
     {
       "source_id": "zenodo-nautilus-11359174",
