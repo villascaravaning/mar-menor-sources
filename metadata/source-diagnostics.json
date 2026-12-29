@@ -14,17 +14,19 @@
         "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED",
         "STALE_FOR_CURRENT_DASHBOARD",
         "L4_DERIVED_AGGREGATION_UNVERIFIED",
-        "IDENTICAL_REPEAT_ROWS"
+        "IDENTICAL_REPEAT_ROWS",
+        "NEWER_STRUCTURED_SERIES_NOT_VERIFIED"
       ],
       "actions": [
         "Check provider-specific access terms, rate limits and authorization; verify in execution environment.",
-        "Keep original data; verify units and aggregation, document duplicate policy, preserve gaps, mark historical only."
+        "Keep original data; verify units and aggregation, document duplicate policy, preserve gaps, mark historical only.",
+        "Ask source operator about post-2024 L4 series and period/measurement method; use the current official report only as a link."
       ],
       "source_url": "https://datos.gob.es/es/catalogo/a14002961-parametros-fisico-quimicos-biologicos-del-mar-menor-temperatura",
       "api_url": "https://marmenor.upct.es/thredds/fileServer/L4/Temperatura.csv",
       "metadata_checked_on": null,
       "payload_checked_on": "2026-12-29",
-      "notes": "L4 values are derived from interpolated L2; may represent lagoon averages, not individual direct measurements. Official catalogue links the file; payload could not be read by web retrieval, not proof of server outage. Confirm headers, dates, units, missing values and automated access before approval. Browser download succeeded; file parsed locally; headers Fecha, Medias, Desviaciones. No unit metadata in CSV. 4 numerically identical repeat rows; deduplication rule requires validation. Last date 2024-07-18; do not call current."
+      "notes": "L4 values are derived from interpolated L2; may represent lagoon averages, not individual direct measurements. Official catalogue links the file; payload could not be read by web retrieval, not proof of server outage. Confirm headers, dates, units, missing values and automated access before approval. Browser download succeeded; file parsed locally; headers Fecha, Medias, Desviaciones. No unit metadata in CSV. 4 numerically identical repeat rows; deduplication rule requires validation. Last date 2024-07-18; do not call current. Point 7: UPCT describes L4 as derived from interpolated L2; the official monitoring report index lists reports through 2026-12-23. This is report publication, not confirmed observation date or continuation of L4. No newer structured L4 payload identified. Do not mix series."
     },
     {
       "source_id": "upct-l4-salinity",
@@ -37,17 +39,19 @@
         "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED",
         "STALE_FOR_CURRENT_DASHBOARD",
         "L4_DERIVED_AGGREGATION_UNVERIFIED",
-        "IDENTICAL_REPEAT_ROWS"
+        "IDENTICAL_REPEAT_ROWS",
+        "NEWER_STRUCTURED_SERIES_NOT_VERIFIED"
       ],
       "actions": [
         "Check provider-specific access terms, rate limits and authorization; verify in execution environment.",
-        "Keep original data; verify units and aggregation, document duplicate policy, preserve gaps, mark historical only."
+        "Keep original data; verify units and aggregation, document duplicate policy, preserve gaps, mark historical only.",
+        "Ask source operator about post-2024 L4 series and period/measurement method; use the current official report only as a link."
       ],
       "source_url": "https://datos.gob.es/es/catalogo/a14002961-parametros-fisico-quimicos-biologicos-del-mar-menor-salinidad",
       "api_url": "https://marmenor.upct.es/thredds/fileServer/L4/Salinidad.csv",
       "metadata_checked_on": null,
       "payload_checked_on": "2026-12-29",
-      "notes": "L4 values are derived from interpolated L2; may represent lagoon averages, not individual direct measurements. Official catalogue links the file; payload could not be read by web retrieval, not proof of server outage. Confirm headers, dates, units, missing values and automated access before approval. Browser download succeeded; file parsed locally; headers Fecha, Medias, Desviaciones. No unit metadata in CSV. 4 numerically identical repeat rows; deduplication rule requires validation. Last date 2024-07-18; do not call current."
+      "notes": "L4 values are derived from interpolated L2; may represent lagoon averages, not individual direct measurements. Official catalogue links the file; payload could not be read by web retrieval, not proof of server outage. Confirm headers, dates, units, missing values and automated access before approval. Browser download succeeded; file parsed locally; headers Fecha, Medias, Desviaciones. No unit metadata in CSV. 4 numerically identical repeat rows; deduplication rule requires validation. Last date 2024-07-18; do not call current. Point 7: UPCT describes L4 as derived from interpolated L2; the official monitoring report index lists reports through 2026-12-23. This is report publication, not confirmed observation date or continuation of L4. No newer structured L4 payload identified. Do not mix series."
     },
     {
       "source_id": "upct-l4-oxygen",
@@ -60,17 +64,19 @@
         "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED",
         "STALE_FOR_CURRENT_DASHBOARD",
         "L4_DERIVED_AGGREGATION_UNVERIFIED",
-        "IDENTICAL_REPEAT_ROWS"
+        "IDENTICAL_REPEAT_ROWS",
+        "NEWER_STRUCTURED_SERIES_NOT_VERIFIED"
       ],
       "actions": [
         "Check provider-specific access terms, rate limits and authorization; verify in execution environment.",
-        "Keep original data; verify units and aggregation, document duplicate policy, preserve gaps, mark historical only."
+        "Keep original data; verify units and aggregation, document duplicate policy, preserve gaps, mark historical only.",
+        "Ask source operator about post-2024 L4 series and period/measurement method; use the current official report only as a link."
       ],
       "source_url": "https://datos.gob.es/es/catalogo/a14002961-parametros-fisico-quimicos-biologicos-del-mar-menor-oxigeno",
       "api_url": "https://marmenor.upct.es/thredds/fileServer/L4/Oxigeno.csv",
       "metadata_checked_on": null,
       "payload_checked_on": "2026-12-29",
-      "notes": "L4 values are derived from interpolated L2; may represent lagoon averages, not individual direct measurements. Official catalogue links the file; payload could not be read by web retrieval, not proof of server outage. Confirm headers, dates, units, missing values and automated access before approval. Browser download succeeded; file parsed locally; headers Fecha, Medias, Desviaciones. No unit metadata in CSV. 4 numerically identical repeat rows; deduplication rule requires validation. Last date 2024-07-18; do not call current."
+      "notes": "L4 values are derived from interpolated L2; may represent lagoon averages, not individual direct measurements. Official catalogue links the file; payload could not be read by web retrieval, not proof of server outage. Confirm headers, dates, units, missing values and automated access before approval. Browser download succeeded; file parsed locally; headers Fecha, Medias, Desviaciones. No unit metadata in CSV. 4 numerically identical repeat rows; deduplication rule requires validation. Last date 2024-07-18; do not call current. Point 7: UPCT describes L4 as derived from interpolated L2; the official monitoring report index lists reports through 2026-12-23. This is report publication, not confirmed observation date or continuation of L4. No newer structured L4 payload identified. Do not mix series."
     },
     {
       "source_id": "upct-l4-turbidity",
@@ -83,17 +89,19 @@
         "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED",
         "STALE_FOR_CURRENT_DASHBOARD",
         "L4_DERIVED_AGGREGATION_UNVERIFIED",
-        "IDENTICAL_REPEAT_ROWS"
+        "IDENTICAL_REPEAT_ROWS",
+        "NEWER_STRUCTURED_SERIES_NOT_VERIFIED"
       ],
       "actions": [
         "Check provider-specific access terms, rate limits and authorization; verify in execution environment.",
-        "Keep original data; verify units and aggregation, document duplicate policy, preserve gaps, mark historical only."
+        "Keep original data; verify units and aggregation, document duplicate policy, preserve gaps, mark historical only.",
+        "Ask source operator about post-2024 L4 series and period/measurement method; use the current official report only as a link."
       ],
       "source_url": "https://datos.gob.es/es/catalogo/a14002961-parametros-fisico-quimicos-biologicos-del-mar-menor-turbidez",
       "api_url": "https://marmenor.upct.es/thredds/fileServer/L4/Turbidez.csv",
       "metadata_checked_on": null,
       "payload_checked_on": "2026-12-29",
-      "notes": "L4 values are derived from interpolated L2; may represent lagoon averages, not individual direct measurements. Official catalogue links the file; payload could not be read by web retrieval, not proof of server outage. Confirm headers, dates, units, missing values and automated access before approval. Browser download succeeded; file parsed locally; headers Fecha, Medias, Desviaciones. No unit metadata in CSV. 4 numerically identical repeat rows; deduplication rule requires validation. Last date 2024-07-18; do not call current."
+      "notes": "L4 values are derived from interpolated L2; may represent lagoon averages, not individual direct measurements. Official catalogue links the file; payload could not be read by web retrieval, not proof of server outage. Confirm headers, dates, units, missing values and automated access before approval. Browser download succeeded; file parsed locally; headers Fecha, Medias, Desviaciones. No unit metadata in CSV. 4 numerically identical repeat rows; deduplication rule requires validation. Last date 2024-07-18; do not call current. Point 7: UPCT describes L4 as derived from interpolated L2; the official monitoring report index lists reports through 2026-12-23. This is report publication, not confirmed observation date or continuation of L4. No newer structured L4 payload identified. Do not mix series."
     },
     {
       "source_id": "upct-l4-transparency",
@@ -109,17 +117,21 @@
         "IDENTICAL_REPEAT_ROWS",
         "SAME_DATE_CONFLICTS",
         "NEGATIVE_DEPTH_CONVENTION_UNVERIFIED",
-        "UNSORTED_DATES"
+        "UNSORTED_DATES",
+        "NEWER_STRUCTURED_SERIES_NOT_VERIFIED",
+        "SIGN_CONVENTION_UNRESOLVED"
       ],
       "actions": [
         "Check provider-specific access terms, rate limits and authorization; verify in execution environment.",
-        "Keep original data; verify units and aggregation, document duplicate policy, preserve gaps, mark historical only."
+        "Keep original data; verify units and aggregation, document duplicate policy, preserve gaps, mark historical only.",
+        "Ask source operator about post-2024 L4 series and period/measurement method; use the current official report only as a link.",
+        "Request definition of Medias/Desviaciones, signed depth, L4 aggregation and explanation of conflicting dates."
       ],
       "source_url": "https://datos.gob.es/es/catalogo/a14002961-parametros-fisico-quimicos-biologicos-del-mar-menor-transparencia",
       "api_url": "https://marmenor.upct.es/thredds/fileServer/L4/Transparencia.csv",
       "metadata_checked_on": null,
       "payload_checked_on": "2026-12-29",
-      "notes": "L4 values are derived from interpolated L2; may represent lagoon averages, not individual direct measurements. Official catalogue links the file; payload could not be read by web retrieval, not proof of server outage. Confirm headers, dates, units, missing values and automated access before approval. Browser download succeeded; file parsed locally; headers Fecha, Medias, Desviaciones. No unit metadata in CSV. All mean values negative; 3 dates contain differing values and rows are not chronological; verify sign/depth convention and duplicate interpretation before display. Last date 2024-07-18; do not call current."
+      "notes": "L4 values are derived from interpolated L2; may represent lagoon averages, not individual direct measurements. Official catalogue links the file; payload could not be read by web retrieval, not proof of server outage. Confirm headers, dates, units, missing values and automated access before approval. Browser download succeeded; file parsed locally; headers Fecha, Medias, Desviaciones. No unit metadata in CSV. All mean values negative; 3 dates contain differing values and rows are not chronological; verify sign/depth convention and duplicate interpretation before display. Last date 2024-07-18; do not call current. Point 7: UPCT describes L4 as derived from interpolated L2; the official monitoring report index lists reports through 2026-12-23. This is report publication, not confirmed observation date or continuation of L4. No newer structured L4 payload identified. Do not mix series. UPCT explicitly describes Secchi disc depth and a single observation per water column with maps per date; the L4 sign convention, specific units and three conflicting duplicated dates are not explained. No sign flip or deduplication authorized."
     },
     {
       "source_id": "upct-l4-chlorophyll",
@@ -132,17 +144,19 @@
         "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED",
         "STALE_FOR_CURRENT_DASHBOARD",
         "L4_DERIVED_AGGREGATION_UNVERIFIED",
-        "IDENTICAL_REPEAT_ROWS"
+        "IDENTICAL_REPEAT_ROWS",
+        "NEWER_STRUCTURED_SERIES_NOT_VERIFIED"
       ],
       "actions": [
         "Check provider-specific access terms, rate limits and authorization; verify in execution environment.",
-        "Keep original data; verify units and aggregation, document duplicate policy, preserve gaps, mark historical only."
+        "Keep original data; verify units and aggregation, document duplicate policy, preserve gaps, mark historical only.",
+        "Ask source operator about post-2024 L4 series and period/measurement method; use the current official report only as a link."
       ],
       "source_url": "https://datos.gob.es/es/catalogo/a14002961-parametros-fisico-quimicos-biologicos-del-mar-menor-clorofila",
       "api_url": "https://marmenor.upct.es/thredds/fileServer/L4/Clorofila.csv",
       "metadata_checked_on": null,
       "payload_checked_on": "2026-12-29",
-      "notes": "L4 values are derived from interpolated L2; may represent lagoon averages, not individual direct measurements. Official catalogue links the file; payload could not be read by web retrieval, not proof of server outage. Confirm headers, dates, units, missing values and automated access before approval. Browser download succeeded; file parsed locally; headers Fecha, Medias, Desviaciones. No unit metadata in CSV. 4 numerically identical repeat rows; deduplication rule requires validation. Last date 2024-07-18; do not call current."
+      "notes": "L4 values are derived from interpolated L2; may represent lagoon averages, not individual direct measurements. Official catalogue links the file; payload could not be read by web retrieval, not proof of server outage. Confirm headers, dates, units, missing values and automated access before approval. Browser download succeeded; file parsed locally; headers Fecha, Medias, Desviaciones. No unit metadata in CSV. 4 numerically identical repeat rows; deduplication rule requires validation. Last date 2024-07-18; do not call current. Point 7: UPCT describes L4 as derived from interpolated L2; the official monitoring report index lists reports through 2026-12-23. This is report publication, not confirmed observation date or continuation of L4. No newer structured L4 payload identified. Do not mix series."
     },
     {
       "source_id": "historical-integrated-24086446",
@@ -154,18 +168,20 @@
         "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED",
         "VARIABLE_UNITS_UNVERIFIED",
         "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED",
-        "ZIP_ARCHIVES_NOT_VALIDATED"
+        "ZIP_ARCHIVES_NOT_VALIDATED",
+        "ARCHIVE_DOWNLOAD_BLOCKED"
       ],
       "actions": [
         "Check provider-specific access terms, rate limits and authorization; verify in execution environment.",
         "Retrieve a minimal authorized sample; parse schema and validate data before ingestion.",
-        "Download each version-pinned ZIP, verify MD5, inspect NetCDF, time/coordinates/masks/flags; no estimates or invented records."
+        "Download each version-pinned ZIP, verify MD5, inspect NetCDF, time/coordinates/masks/flags; no estimates or invented records.",
+        "Retrieve original five archives if available in authorized runtime or from maintainer; run offline manifest preflight then inspect all NetCDF variables and source methods."
       ],
       "source_url": "https://zenodo.org/records/25014052",
       "api_url": "https://zenodo.org/api/records/25014052",
       "metadata_checked_on": "2026-12-29",
       "payload_checked_on": null,
-      "notes": "Concept ID resolves to version record 25014052, published 2026-12-09; CC BY confirmed independently via DataCite API. 5 thematic ZIP files; README and variable description downloaded and MD5 matched record. ZIP payload not yet read; attempted Biogeochemical.zip download timed out. No numeric data imported."
+      "notes": "Concept ID resolves to version record 25014052, published 2026-12-09; CC BY confirmed independently via DataCite API. 5 thematic ZIP files; README and variable description downloaded and MD5 matched record. ZIP payload not yet read; attempted Biogeochemical.zip download timed out. No numeric data imported. Point 7: official v4 record reconfirmed; Biogeochemical prior navigation displayed 504; smallest archive Hydrology also did not complete; remaining three ZIPs not individually download-tested in this pass. README and variable description checksum verified previously. No NetCDF opened; metadata CF-1.8 claim not independently checked. Offline integrity preflight prepared; full CF/units/date/coordinate and quality validation remains mandatory."
     },
     {
       "source_id": "zenodo-nautilus-11359174",
@@ -318,35 +334,37 @@
       "source_id": "nereidas",
       "category": "historical_science",
       "approval_status": "link_only",
-      "technical_status": "documentation_identified_payload_not_tested",
+      "technical_status": "service_documentation_verified",
       "blockers": [
         "LINK_ONLY_NO_INGESTION"
       ],
       "actions": [
-        "Keep as link; if publication of copied data desired, review rights and obtain a distinct dataset record."
+        "Keep as link; if publication of copied data desired, review rights and obtain a distinct dataset record.",
+        "Check underlying data-provider licences and original observation vs model lineage; link only."
       ],
       "source_url": "https://nereidas.um.es/",
       "api_url": null,
       "metadata_checked_on": null,
       "payload_checked_on": null,
-      "notes": "Project and digital twin documented; specific downloadable dataset and reuse terms unconfirmed. Link only."
+      "notes": "Project and digital twin documented; specific downloadable dataset and reuse terms unconfirmed. Link only. Official services describe the integrated physical-chemical viewer (UPCT/IMIDA, mid-2017 to end-2024), and separately AI-based chlorophyll predictions. This does not establish a newer measured data series or permission to republish outputs."
     },
     {
       "source_id": "canal-dashboard",
       "category": "regional_monitoring",
       "approval_status": "link_only",
-      "technical_status": "documentation_identified_payload_not_tested",
+      "technical_status": "report_index_verified",
       "blockers": [
         "LINK_ONLY_NO_INGESTION"
       ],
       "actions": [
-        "Keep as link; if publication of copied data desired, review rights and obtain a distinct dataset record."
+        "Keep as link; if publication of copied data desired, review rights and obtain a distinct dataset record.",
+        "Only link to the original report index; do not digitize charts."
       ],
       "source_url": "https://canalmarmenor.carm.es/",
       "api_url": null,
       "metadata_checked_on": null,
       "payload_checked_on": null,
-      "notes": "Official reference, display may not match the latest L4 CSV. Do not scrape or treat displayed date as entire file coverage."
+      "notes": "Official reference, display may not match the latest L4 CSV. Do not scrape or treat displayed date as entire file coverage. Official weekly reports list 23 Dec 2026; include salinity, temperature, dissolved oxygen, chlorophyll, transparency, turbidity and flows. The report date is NOT an exact measurement timestamp. No machine-readable numeric series or reuse permission verified."
     },
     {
       "source_id": "canal-ctd",
@@ -629,13 +647,14 @@
         "Identify exact documented file/API endpoint, or leave as link-only.",
         "Check provider-specific access terms, rate limits and authorization; verify in execution environment.",
         "Verify scoped licence, attribution, redistribution and permitted modifications.",
-        "Retrieve a minimal authorized sample; parse schema and validate data before ingestion."
+        "Retrieve a minimal authorized sample; parse schema and validate data before ingestion.",
+        "Verify exact downloaded edition UUID, licence, local data and station coordinates."
       ],
       "source_url": "https://www.eea.europa.eu/en/datahub/datahubitem-view/fbf3717c-cd7b-4785-933a-d0cf510542e1",
       "api_url": null,
       "metadata_checked_on": null,
       "payload_checked_on": null,
-      "notes": "European collection; Mar Menor-specific station and water-body coverage not yet confirmed. Check product licence, filter and station coordinates."
+      "notes": "European collection; Mar Menor-specific station and water-body coverage not yet confirmed. Check product licence, filter and station coordinates. Official metadata for separate Waterbase ICM 2023 record lists CC BY 4.0, but not verified for exact registered record UUID fbf3717c-cd7b-4785-933a-d0cf510542e1; preserve pending rather than transferring licence from another record."
     },
     {
       "source_id": "wise-freshwater",
@@ -930,21 +949,22 @@
       "approval_status": "conditional",
       "technical_status": "documentation_identified_payload_not_tested",
       "blockers": [
-        "MACHINE_ENDPOINT_UNKNOWN",
         "REUSE_SCOPE_INCOMPLETE",
         "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED",
-        "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED"
+        "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED",
+        "API_KEY_AND_STATION_SELECTION_REQUIRED"
       ],
       "actions": [
         "Identify exact documented file/API endpoint, or leave as link-only.",
         "Verify scoped licence, attribution, redistribution and permitted modifications.",
-        "Retrieve a minimal authorized sample; parse schema and validate data before ingestion."
+        "Retrieve a minimal authorized sample; parse schema and validate data before ingestion.",
+        "Obtain own API key via AEMET and keep it outside public repo; handle temporary URL and ISO-8859-15."
       ],
       "source_url": "https://opendata.aemet.es/",
-      "api_url": null,
+      "api_url": "https://opendata.aemet.es/opendata",
       "metadata_checked_on": null,
       "payload_checked_on": null,
-      "notes": "API key required for relevant endpoints; official permitted reproduction with attribution. Confirm exact station IDs, data terms, limits and coverage."
+      "notes": "API key required for relevant endpoints; official permitted reproduction with attribution. Confirm exact station IDs, data terms, limits and coverage. Official documentation explicitly supports scheduled API use for OpenData catalogue; OpenAPI lists ISO-8859-15 encoding for temporary data/metadata links. Specific endpoint, station IDs, API key and exact scoped terms still required."
     },
     {
       "source_id": "open-meteo-historical",
@@ -954,22 +974,24 @@
       "blockers": [
         "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED",
         "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED",
-        "HTTP_502_OBSERVED"
+        "HTTP_502_OBSERVED",
+        "RUNTIME_ACCESS_UNVERIFIED"
       ],
       "actions": [
         "Retrieve a minimal authorized sample; parse schema and validate data before ingestion.",
-        "Retry in authorized runtime with bounded retry/backoff; do not infer server-wide outage from one request."
+        "Retry in authorized runtime with bounded retry/backoff; do not infer server-wide outage from one request.",
+        "Use bounded rate limit and backoff only after runtime/payload validation; reassess free tier before any financing or monetization change."
       ],
       "source_url": "https://open-meteo.com/en/docs/historical-weather-api",
       "api_url": "https://archive-api.open-meteo.com/v1/archive",
       "metadata_checked_on": null,
       "payload_checked_on": null,
-      "notes": "Gridded reanalysis, not local direct observations; noncommercial free tier with limits. Check provider attribution and no inference about lagoon conditions from grid cell alone. Browser query on 2026-12-29 returned HTTP 502 Bad Gateway (nginx); exact origin/cause unresolved."
+      "notes": "Gridded reanalysis, not local direct observations; noncommercial free tier with limits. Check provider attribution and no inference about lagoon conditions from grid cell alone. Browser query on 2026-12-29 returned HTTP 502 Bad Gateway (nginx); exact origin/cause unresolved. Official terms explicitly distinguish CC BY 4.0 data from non-commercial free API use and call limits; private hobby model appears compatible provided no commercial use, advertising or subscriptions. HTTP 502 remains unresolved; no measurement payload."
     },
     {
       "source_id": "cds-era5",
       "category": "meteorology",
-      "approval_status": "pending",
+      "approval_status": "conditional",
       "technical_status": "documentation_identified_payload_not_tested",
       "blockers": [
         "MACHINE_ENDPOINT_UNKNOWN",
@@ -978,24 +1000,26 @@
         "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED",
         "TIME_COVERAGE_UNKNOWN",
         "VARIABLE_UNITS_UNVERIFIED",
-        "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED"
+        "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED",
+        "CDS_ACCOUNT_AND_LICENCE_ACCEPTANCE_REQUIRED"
       ],
       "actions": [
         "Identify exact documented file/API endpoint, or leave as link-only.",
         "Check provider-specific access terms, rate limits and authorization; verify in execution environment.",
         "Verify scoped licence, attribution, redistribution and permitted modifications.",
-        "Retrieve a minimal authorized sample; parse schema and validate data before ingestion."
+        "Retrieve a minimal authorized sample; parse schema and validate data before ingestion.",
+        "User-controlled CDS account, explicit licence acceptance and restricted geographic grid/time request needed. Verify terms and provenance on returned file."
       ],
       "source_url": "https://cds.climate.copernicus.eu/datasets/reanalysis-era5-single-levels-timeseries?tab=download",
       "api_url": null,
       "metadata_checked_on": null,
       "payload_checked_on": null,
-      "notes": "Reanalysis, not direct observations. Dataset from 1940 onward; account and specific licence acceptance may be required. Filter to Mar Menor-relevant grid cells."
+      "notes": "Reanalysis, not direct observations. Dataset from 1940 onward; account and specific licence acceptance may be required. Filter to Mar Menor-relevant grid cells. Exact time-series product catalogue lists CC-BY licence and DOI; login and licence acceptance are required before submitting request. No account terms accepted and no payload retrieved. Confirm full licence version and access rules rather than assuming a generic Copernicus licence."
     },
     {
       "source_id": "cds-agromet",
       "category": "meteorology",
-      "approval_status": "pending",
+      "approval_status": "conditional",
       "technical_status": "documentation_identified_payload_not_tested",
       "blockers": [
         "MACHINE_ENDPOINT_UNKNOWN",
@@ -1004,43 +1028,47 @@
         "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED",
         "TIME_COVERAGE_UNKNOWN",
         "VARIABLE_UNITS_UNVERIFIED",
-        "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED"
+        "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED",
+        "CDS_ACCOUNT_AND_LICENCE_ACCEPTANCE_REQUIRED"
       ],
       "actions": [
         "Identify exact documented file/API endpoint, or leave as link-only.",
         "Check provider-specific access terms, rate limits and authorization; verify in execution environment.",
         "Verify scoped licence, attribution, redistribution and permitted modifications.",
-        "Retrieve a minimal authorized sample; parse schema and validate data before ingestion."
+        "Retrieve a minimal authorized sample; parse schema and validate data before ingestion.",
+        "User-controlled CDS account, explicit licence acceptance and restricted geographic grid/time request needed. Verify terms and provenance on returned file."
       ],
       "source_url": "https://cds.climate.copernicus.eu/datasets/sis-agrometeorological-indicators-timeseries?tab=overview",
       "api_url": null,
       "metadata_checked_on": null,
       "payload_checked_on": null,
-      "notes": "1979 onward derived indicators; check licence and relevance to lagoon before use."
+      "notes": "1979 onward derived indicators; check licence and relevance to lagoon before use. Exact time-series product catalogue lists CC-BY licence and DOI; login and licence acceptance are required before submitting request. No account terms accepted and no payload retrieved. Confirm full licence version and access rules rather than assuming a generic Copernicus licence."
     },
     {
       "source_id": "copernicus-dataspace",
       "category": "satellite_marine",
-      "approval_status": "pending",
+      "approval_status": "conditional",
       "technical_status": "documentation_identified_payload_not_tested",
       "blockers": [
         "MACHINE_ENDPOINT_UNKNOWN",
         "AUTOMATION_PERMISSION_UNVERIFIED",
         "REUSE_SCOPE_INCOMPLETE",
         "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED",
-        "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED"
+        "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED",
+        "PRODUCT_SPECIFIC_TERMS_AND_MASK_REQUIRED"
       ],
       "actions": [
         "Identify exact documented file/API endpoint, or leave as link-only.",
         "Check provider-specific access terms, rate limits and authorization; verify in execution environment.",
         "Verify scoped licence, attribution, redistribution and permitted modifications.",
-        "Retrieve a minimal authorized sample; parse schema and validate data before ingestion."
+        "Retrieve a minimal authorized sample; parse schema and validate data before ingestion.",
+        "Select specific Sentinel-2 product, verify cloud masking, resolution, source notice, authentication and service quotas."
       ],
-      "source_url": "https://dataspace.copernicus.eu/sites/default/files/media/files/2025-07/1615_cdseteam_joining_the_ecosystem_forpublicationv2.pdf#page=10",
+      "source_url": "https://dataspace.copernicus.eu/terms-and-conditions",
       "api_url": null,
       "metadata_checked_on": null,
       "payload_checked_on": null,
-      "notes": "Select suitable daytime Sentinel-2 scenes, cloud mask, product and licence; no generic marine pixels or arbitrary visual search images."
+      "notes": "Select suitable daytime Sentinel-2 scenes, cloud mask, product and licence; no generic marine pixels or arbitrary visual search images. Official legal notice permits reproduction, distribution and adaptation of Sentinel data, subject to exceptions; CDSE portal content and third-party data have separate rules. No individual product retrieved; no catalogue endpoint or geographic mask verified."
     },
     {
       "source_id": "copernicus-marine",
@@ -1052,19 +1080,21 @@
         "AUTOMATION_PERMISSION_UNVERIFIED",
         "REUSE_SCOPE_INCOMPLETE",
         "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED",
-        "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED"
+        "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED",
+        "PRODUCT_LICENSE_AND_RESOLUTION_UNVERIFIED"
       ],
       "actions": [
         "Identify exact documented file/API endpoint, or leave as link-only.",
         "Check provider-specific access terms, rate limits and authorization; verify in execution environment.",
         "Verify scoped licence, attribution, redistribution and permitted modifications.",
-        "Retrieve a minimal authorized sample; parse schema and validate data before ingestion."
+        "Retrieve a minimal authorized sample; parse schema and validate data before ingestion.",
+        "Select a product resolving lagoon geography, verify DOI and legally applicable licence; no open sea grid presented as lagoon measurement."
       ],
       "source_url": "https://data.marine.copernicus.eu/products",
       "api_url": null,
       "metadata_checked_on": null,
       "payload_checked_on": null,
-      "notes": "Catalogue and documented access; verify individual product extent and resolution. A Mediterranean grid may not resolve the lagoon."
+      "notes": "Catalogue and documented access; verify individual product extent and resolution. A Mediterranean grid may not resolve the lagoon. Current citation guidance distinguishes publication, derivative product, and redistribution. Exact licence agreement and product DOI still required; no rights blanket-confirmed."
     },
     {
       "source_id": "emodnet-bathymetry",
@@ -1724,18 +1754,20 @@
         "VARIABLE_UNITS_UNVERIFIED",
         "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED",
         "STALE_FOR_CURRENT_DASHBOARD",
-        "L4_DERIVED_AGGREGATION_UNVERIFIED"
+        "L4_DERIVED_AGGREGATION_UNVERIFIED",
+        "NEWER_STRUCTURED_SERIES_NOT_VERIFIED"
       ],
       "actions": [
         "Check provider-specific access terms, rate limits and authorization; verify in execution environment.",
         "Verify scoped licence, attribution, redistribution and permitted modifications.",
-        "Keep original data; verify units and aggregation, document duplicate policy, preserve gaps, mark historical only."
+        "Keep original data; verify units and aggregation, document duplicate policy, preserve gaps, mark historical only.",
+        "Ask source operator about post-2024 L4 series and period/measurement method; use the current official report only as a link."
       ],
       "source_url": "https://marmenor.upct.es/thredds/catalog/L4/catalog.html?dataset=datal4/PE.csv",
       "api_url": "https://marmenor.upct.es/thredds/fileServer/L4/PE.csv",
       "metadata_checked_on": null,
       "payload_checked_on": "2026-12-29",
-      "notes": "Found in official THREDDS catalogue, not part of the six documented regional open-data catalogue entries; source-specific licence and units unverified. Browser download succeeded; file parsed locally; headers Fecha, Medias, Desviaciones. No unit metadata in CSV. No repeated dates detected. Last date 2024-07-18; do not call current."
+      "notes": "Found in official THREDDS catalogue, not part of the six documented regional open-data catalogue entries; source-specific licence and units unverified. Browser download succeeded; file parsed locally; headers Fecha, Medias, Desviaciones. No unit metadata in CSV. No repeated dates detected. Last date 2024-07-18; do not call current. Point 7: UPCT describes L4 as derived from interpolated L2; the official monitoring report index lists reports through 2026-12-23. This is report publication, not confirmed observation date or continuation of L4. No newer structured L4 payload identified. Do not mix series."
     },
     {
       "source_id": "upct-l4-cdom",
@@ -1748,18 +1780,20 @@
         "VARIABLE_UNITS_UNVERIFIED",
         "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED",
         "STALE_FOR_CURRENT_DASHBOARD",
-        "L4_DERIVED_AGGREGATION_UNVERIFIED"
+        "L4_DERIVED_AGGREGATION_UNVERIFIED",
+        "NEWER_STRUCTURED_SERIES_NOT_VERIFIED"
       ],
       "actions": [
         "Check provider-specific access terms, rate limits and authorization; verify in execution environment.",
         "Verify scoped licence, attribution, redistribution and permitted modifications.",
-        "Keep original data; verify units and aggregation, document duplicate policy, preserve gaps, mark historical only."
+        "Keep original data; verify units and aggregation, document duplicate policy, preserve gaps, mark historical only.",
+        "Ask source operator about post-2024 L4 series and period/measurement method; use the current official report only as a link."
       ],
       "source_url": "https://marmenor.upct.es/thredds/catalog/L4/catalog.html?dataset=datal4/CDOM.csv",
       "api_url": "https://marmenor.upct.es/thredds/fileServer/L4/CDOM.csv",
       "metadata_checked_on": null,
       "payload_checked_on": "2026-12-29",
-      "notes": "Found in official THREDDS catalogue, not part of the six documented regional open-data catalogue entries; source-specific licence and units unverified. Browser download succeeded; file parsed locally; headers Fecha, Medias, Desviaciones. No unit metadata in CSV. No repeated dates detected. Last date 2024-07-18; do not call current."
+      "notes": "Found in official THREDDS catalogue, not part of the six documented regional open-data catalogue entries; source-specific licence and units unverified. Browser download succeeded; file parsed locally; headers Fecha, Medias, Desviaciones. No unit metadata in CSV. No repeated dates detected. Last date 2024-07-18; do not call current. Point 7: UPCT describes L4 as derived from interpolated L2; the official monitoring report index lists reports through 2026-12-23. This is report publication, not confirmed observation date or continuation of L4. No newer structured L4 payload identified. Do not mix series."
     },
     {
       "source_id": "upct-l1-serviciodepesca",
@@ -2254,6 +2288,8 @@
     "zenodo_documentation_files_checksum_validated": 2,
     "measurement_zip_archives_validated": 0,
     "open_meteo_observed_http_status": 502,
-    "automated_ingestion_enabled": false
+    "automated_ingestion_enabled": false,
+    "archive_download_attempts_documented": 2,
+    "latest_regional_report_listed": "2026-12-23"
   }
 }
