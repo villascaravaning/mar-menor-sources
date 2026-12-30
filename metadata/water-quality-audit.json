@@ -1,0 +1,1701 @@
+{
+  "version_doi": "10.5281/zenodo.25014052",
+  "archive_sha256": {
+    "Biogeochemical.zip": "9e97c5c832c804ee5ad467473910dba8682a9b833a9f28817ba59d3da507d13b",
+    "Particles and Optics.zip": "157483306657f34d328c95337d5056827359bf155cea002cd1eae89324f0f6a6"
+  },
+  "geometry_sha256": "1acb66a18a4e25c383942badee403da565ed4e39eac4239f7696dbe48aa1e06e",
+  "water_body_id": "ES070MSPF010300050",
+  "scope": "Numeric cells, not independent samples; source flags only; WGS84 interpretation provisional when not explicitly stated. No raw or derived measurement values exported to the repository.",
+  "summary": {
+    "oxygen": {
+      "files": 11,
+      "arrays": 12,
+      "numeric_cells": 60871,
+      "flag_1_inside_cells": 60361,
+      "flag_1_outside_cells": 510,
+      "flag_1_boundary_cells": 0,
+      "flag_1_unknown_spatial_cells": 0,
+      "flag_cell_inconsistencies": 0
+    },
+    "oxygen_saturation": {
+      "files": 3,
+      "arrays": 4,
+      "numeric_cells": 46655,
+      "flag_1_inside_cells": 46480,
+      "flag_1_outside_cells": 175,
+      "flag_1_boundary_cells": 0,
+      "flag_1_unknown_spatial_cells": 0,
+      "flag_cell_inconsistencies": 0
+    },
+    "chlorophyll": {
+      "files": 14,
+      "arrays": 14,
+      "numeric_cells": 450472,
+      "flag_1_inside_cells": 449926,
+      "flag_1_outside_cells": 297,
+      "flag_1_boundary_cells": 0,
+      "flag_1_unknown_spatial_cells": 249,
+      "flag_cell_inconsistencies": 0
+    },
+    "turbidity": {
+      "files": 8,
+      "arrays": 9,
+      "numeric_cells": 1454002,
+      "flag_1_inside_cells": 1453474,
+      "flag_1_outside_cells": 528,
+      "flag_1_boundary_cells": 0,
+      "flag_1_unknown_spatial_cells": 0,
+      "flag_cell_inconsistencies": 0
+    },
+    "light_attenuation": {
+      "files": 2,
+      "arrays": 2,
+      "numeric_cells": 536,
+      "flag_1_inside_cells": 536,
+      "flag_1_outside_cells": 0,
+      "flag_1_boundary_cells": 0,
+      "flag_1_unknown_spatial_cells": 0,
+      "flag_cell_inconsistencies": 0
+    },
+    "seabed_light": {
+      "files": 1,
+      "arrays": 1,
+      "numeric_cells": 358,
+      "flag_1_inside_cells": 358,
+      "flag_1_outside_cells": 0,
+      "flag_1_boundary_cells": 0,
+      "flag_1_unknown_spatial_cells": 0,
+      "flag_cell_inconsistencies": 0
+    }
+  },
+  "files": [
+    {
+      "file": "Biogeochemical/CHL/BELICH_SAT_BELA_MAPS_CHL.nc",
+      "sha256": "729d35247ac40dd07489e0a20f370c24d9ff0e811cc6ee7b779faee56a84e8c4",
+      "category": "chlorophyll",
+      "method_class": "satellite_product_separate",
+      "fields": [
+        {
+          "variable": "chlorophyll",
+          "units": "mg m-3",
+          "numeric": 381255,
+          "missing": 224029,
+          "source_flag_1_numeric": 381255,
+          "numeric_with_other_flag": 0,
+          "missing_with_flag_1": 0,
+          "flag_unknown": 0,
+          "source_flag_1_spatial_cell_counts": {
+            "unknown": 0,
+            "inside": 381255,
+            "outside": 0,
+            "boundary": 0
+          },
+          "inside_with_time": 381255,
+          "inside_with_time_and_numeric_nonnegative_depth": 0,
+          "inside_source_date_range": [
+            "2023-01-05",
+            "2025-04-23"
+          ],
+          "inside_negative_numeric": 0,
+          "inside_zero_numeric": 0,
+          "coordinate_alignment": "named_dimensions",
+          "scientific_quality_verified": false
+        }
+      ]
+    },
+    {
+      "file": "Biogeochemical/CHL/BELICH_SAT_BELA_TS_CHL.nc",
+      "sha256": "75e7bb0eca3701ef90555cf9921dca56956bd6e416e37d3a7d4d731da5a11500",
+      "category": "chlorophyll",
+      "method_class": "satellite_product_separate",
+      "fields": [
+        {
+          "variable": "chlorophyll",
+          "units": "mg m-3",
+          "numeric": 50820,
+          "missing": 172338,
+          "source_flag_1_numeric": 50820,
+          "numeric_with_other_flag": 0,
+          "missing_with_flag_1": 0,
+          "flag_unknown": 0,
+          "source_flag_1_spatial_cell_counts": {
+            "unknown": 0,
+            "inside": 50820,
+            "outside": 0,
+            "boundary": 0
+          },
+          "inside_with_time": 50820,
+          "inside_with_time_and_numeric_nonnegative_depth": 0,
+          "inside_source_date_range": [
+            "2000-03-02",
+            "2023-08-31"
+          ],
+          "inside_negative_numeric": 0,
+          "inside_zero_numeric": 0,
+          "coordinate_alignment": "named_dimensions",
+          "scientific_quality_verified": false
+        }
+      ]
+    },
+    {
+      "file": "Biogeochemical/CHL/DMMEM_BELICH_CHL.nc",
+      "sha256": "60770280b8b0daace75b8badb0c2b25f40ce7aa38e26c17ecbf8feba4c9a96d2",
+      "category": "chlorophyll",
+      "method_class": "discrete_lab_spectrophotometry",
+      "fields": [
+        {
+          "variable": "chlorophyll",
+          "units": "mg m-3",
+          "numeric": 419,
+          "missing": 85,
+          "source_flag_1_numeric": 419,
+          "numeric_with_other_flag": 0,
+          "missing_with_flag_1": 0,
+          "flag_unknown": 0,
+          "source_flag_1_spatial_cell_counts": {
+            "unknown": 0,
+            "inside": 419,
+            "outside": 0,
+            "boundary": 0
+          },
+          "inside_with_time": 419,
+          "inside_with_time_and_numeric_nonnegative_depth": 419,
+          "inside_source_date_range": [
+            "2016-05-15",
+            "2025-02-04"
+          ],
+          "inside_negative_numeric": 5,
+          "inside_zero_numeric": 0,
+          "coordinate_alignment": "named_dimensions",
+          "scientific_quality_verified": false,
+          "private_candidate_screen": {
+            "numeric_cells": 198,
+            "distinct_keys": 198,
+            "duplicate_key_cells": 0,
+            "source_date_range": [
+              "2022-10-26",
+              "2025-02-04"
+            ],
+            "negative_cells": 0,
+            "file_depth_levels_m": [
+              4.0
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "file": "Biogeochemical/CHL/DMMEM_LAGOON_FEB2017_CHL.nc",
+      "sha256": "56c33711df5bbfd7436549b27c952008bcdae674a7e806a92715f03589b86710",
+      "category": "chlorophyll",
+      "method_class": "in_situ_profile_method_specific",
+      "fields": [
+        {
+          "variable": "chlorophyll",
+          "units": "mg m-3",
+          "numeric": 1853,
+          "missing": 1087,
+          "source_flag_1_numeric": 1853,
+          "numeric_with_other_flag": 0,
+          "missing_with_flag_1": 0,
+          "flag_unknown": 0,
+          "source_flag_1_spatial_cell_counts": {
+            "unknown": 0,
+            "inside": 1853,
+            "outside": 0,
+            "boundary": 0
+          },
+          "inside_with_time": 1853,
+          "inside_with_time_and_numeric_nonnegative_depth": 1853,
+          "inside_source_date_range": [
+            "2017-02-25",
+            "2017-02-27"
+          ],
+          "inside_negative_numeric": 0,
+          "inside_zero_numeric": 0,
+          "coordinate_alignment": "named_dimensions",
+          "scientific_quality_verified": false
+        }
+      ]
+    },
+    {
+      "file": "Biogeochemical/CHL/DMMEM_LAGOON_JUN2017_CHL.nc",
+      "sha256": "bae0887d40ab90c80077ea316d369339841e6fcbd49f8fc688d631203dc2b4ed",
+      "category": "chlorophyll",
+      "method_class": "in_situ_profile_method_specific",
+      "fields": [
+        {
+          "variable": "chlorophyll",
+          "units": "mg m-3",
+          "numeric": 1918,
+          "missing": 1022,
+          "source_flag_1_numeric": 1918,
+          "numeric_with_other_flag": 0,
+          "missing_with_flag_1": 0,
+          "flag_unknown": 0,
+          "source_flag_1_spatial_cell_counts": {
+            "unknown": 0,
+            "inside": 1918,
+            "outside": 0,
+            "boundary": 0
+          },
+          "inside_with_time": 1918,
+          "inside_with_time_and_numeric_nonnegative_depth": 0,
+          "inside_source_date_range": [
+            "2017-06-14",
+            "2017-06-16"
+          ],
+          "inside_negative_numeric": 0,
+          "inside_zero_numeric": 0,
+          "coordinate_alignment": "named_dimensions",
+          "scientific_quality_verified": false
+        }
+      ]
+    },
+    {
+      "file": "Biogeochemical/CHL/DMMEM_LAGOON_NOV2016_CHL.nc",
+      "sha256": "fe59448321e07d56fcc84282b62cb441690097fc206ac17a212243f9c350ec6f",
+      "category": "chlorophyll",
+      "method_class": "in_situ_profile_method_specific",
+      "fields": [
+        {
+          "variable": "chlorophyll",
+          "units": "mg m-3",
+          "numeric": 1773,
+          "missing": 1027,
+          "source_flag_1_numeric": 1773,
+          "numeric_with_other_flag": 0,
+          "missing_with_flag_1": 0,
+          "flag_unknown": 0,
+          "source_flag_1_spatial_cell_counts": {
+            "unknown": 0,
+            "inside": 1773,
+            "outside": 0,
+            "boundary": 0
+          },
+          "inside_with_time": 1773,
+          "inside_with_time_and_numeric_nonnegative_depth": 0,
+          "inside_source_date_range": [
+            "2016-11-24",
+            "2016-11-26"
+          ],
+          "inside_negative_numeric": 0,
+          "inside_zero_numeric": 0,
+          "coordinate_alignment": "named_dimensions",
+          "scientific_quality_verified": false
+        }
+      ]
+    },
+    {
+      "file": "Biogeochemical/CHL/DMMEM_LAGOON_SEP2017_CHL.nc",
+      "sha256": "7a395c5249c05688cd0b1021d9ba4a1209e38c453b3f996ffcb32f3a168cdba4",
+      "category": "chlorophyll",
+      "method_class": "in_situ_profile_method_specific",
+      "fields": [
+        {
+          "variable": "chlorophyll",
+          "units": "mg m-3",
+          "numeric": 1908,
+          "missing": 1032,
+          "source_flag_1_numeric": 1908,
+          "numeric_with_other_flag": 0,
+          "missing_with_flag_1": 0,
+          "flag_unknown": 0,
+          "source_flag_1_spatial_cell_counts": {
+            "unknown": 0,
+            "inside": 1908,
+            "outside": 0,
+            "boundary": 0
+          },
+          "inside_with_time": 1908,
+          "inside_with_time_and_numeric_nonnegative_depth": 0,
+          "inside_source_date_range": [
+            "2017-09-26",
+            "2017-09-28"
+          ],
+          "inside_negative_numeric": 0,
+          "inside_zero_numeric": 0,
+          "coordinate_alignment": "named_dimensions",
+          "scientific_quality_verified": false
+        }
+      ]
+    },
+    {
+      "file": "Biogeochemical/CHL/EUROGEL_CHL.nc",
+      "sha256": "f7d032c108ba3225844a9fa5f91800f05267f612a61ceaae0e5dd70bd6b5257b",
+      "category": "chlorophyll",
+      "method_class": "discrete_lab_spectrophotometry",
+      "fields": [
+        {
+          "variable": "chlorophyll",
+          "units": "mg m-3",
+          "numeric": 501,
+          "missing": 27,
+          "source_flag_1_numeric": 501,
+          "numeric_with_other_flag": 0,
+          "missing_with_flag_1": 0,
+          "flag_unknown": 0,
+          "source_flag_1_spatial_cell_counts": {
+            "unknown": 0,
+            "inside": 501,
+            "outside": 0,
+            "boundary": 0
+          },
+          "inside_with_time": 501,
+          "inside_with_time_and_numeric_nonnegative_depth": 0,
+          "inside_source_date_range": [
+            "2003-01-09",
+            "2004-12-16"
+          ],
+          "inside_negative_numeric": 0,
+          "inside_zero_numeric": 29,
+          "coordinate_alignment": "named_dimensions",
+          "scientific_quality_verified": false
+        }
+      ]
+    },
+    {
+      "file": "Biogeochemical/CHL/IEO_COMUHIST_1_CHL.nc",
+      "sha256": "8414c158a9af5be36eb0c75cb518259858076333cb530f0e9fa0a9c4c5662912",
+      "category": "chlorophyll",
+      "method_class": "discrete_lab_spectrophotometry",
+      "fields": [
+        {
+          "variable": "chlorophyll",
+          "units": "mg m-3",
+          "numeric": 58,
+          "missing": 2,
+          "source_flag_1_numeric": 58,
+          "numeric_with_other_flag": 0,
+          "missing_with_flag_1": 0,
+          "flag_unknown": 0,
+          "source_flag_1_spatial_cell_counts": {
+            "unknown": 0,
+            "inside": 58,
+            "outside": 0,
+            "boundary": 0
+          },
+          "inside_with_time": 58,
+          "inside_with_time_and_numeric_nonnegative_depth": 58,
+          "inside_source_date_range": [
+            "1981-05-13",
+            "1982-03-15"
+          ],
+          "inside_negative_numeric": 0,
+          "inside_zero_numeric": 0,
+          "coordinate_alignment": "named_dimensions",
+          "scientific_quality_verified": false
+        }
+      ]
+    },
+    {
+      "file": "Biogeochemical/CHL/IEO_COMUHIST_2_CHL.nc",
+      "sha256": "9e0c8ddacf328dcf9d76973c496c692cb9e3db5c0e9c160cad25fbf242979510",
+      "category": "chlorophyll",
+      "method_class": "discrete_lab_spectrophotometry",
+      "fields": [
+        {
+          "variable": "chlorophyll",
+          "units": "mg m-3",
+          "numeric": 117,
+          "missing": 0,
+          "source_flag_1_numeric": 117,
+          "numeric_with_other_flag": 0,
+          "missing_with_flag_1": 0,
+          "flag_unknown": 0,
+          "source_flag_1_spatial_cell_counts": {
+            "unknown": 0,
+            "inside": 117,
+            "outside": 0,
+            "boundary": 0
+          },
+          "inside_with_time": 117,
+          "inside_with_time_and_numeric_nonnegative_depth": 117,
+          "inside_source_date_range": [
+            "1986-02-15",
+            "1987-02-15"
+          ],
+          "inside_negative_numeric": 0,
+          "inside_zero_numeric": 0,
+          "coordinate_alignment": "named_dimensions",
+          "scientific_quality_verified": false
+        }
+      ]
+    },
+    {
+      "file": "Biogeochemical/CHL/IEO_COMUHIST_3_CHL.nc",
+      "sha256": "34cde8594e8322b9147edd935e4e240da31f2225c765e7ebc44c0963fefa579e",
+      "category": "chlorophyll",
+      "method_class": "discrete_lab_spectrophotometry",
+      "fields": [
+        {
+          "variable": "chlorophyll",
+          "units": "mg m-3",
+          "numeric": 857,
+          "missing": 183,
+          "source_flag_1_numeric": 857,
+          "numeric_with_other_flag": 0,
+          "missing_with_flag_1": 0,
+          "flag_unknown": 0,
+          "source_flag_1_spatial_cell_counts": {
+            "unknown": 0,
+            "inside": 857,
+            "outside": 0,
+            "boundary": 0
+          },
+          "inside_with_time": 857,
+          "inside_with_time_and_numeric_nonnegative_depth": 857,
+          "inside_source_date_range": [
+            "1988-02-03",
+            "1992-12-23"
+          ],
+          "inside_negative_numeric": 0,
+          "inside_zero_numeric": 7,
+          "coordinate_alignment": "named_dimensions",
+          "scientific_quality_verified": false
+        }
+      ]
+    },
+    {
+      "file": "Biogeochemical/CHL/IEO_SAT_CORR_CHL.nc",
+      "sha256": "3e907c131e820c038f1e192d8662c297ae3fbed4249ead79a5c57713d6e656ea",
+      "category": "chlorophyll",
+      "method_class": "satellite_product_separate",
+      "fields": [
+        {
+          "variable": "chlorophyll",
+          "units": "mg m-3",
+          "numeric": 249,
+          "missing": 3,
+          "source_flag_1_numeric": 249,
+          "numeric_with_other_flag": 0,
+          "missing_with_flag_1": 0,
+          "flag_unknown": 0,
+          "source_flag_1_spatial_cell_counts": {
+            "unknown": 249,
+            "inside": 0,
+            "outside": 0,
+            "boundary": 0
+          },
+          "inside_with_time": 0,
+          "inside_with_time_and_numeric_nonnegative_depth": 0,
+          "inside_source_date_range": null,
+          "inside_negative_numeric": 0,
+          "inside_zero_numeric": 0,
+          "coordinate_alignment": "unresolved",
+          "scientific_quality_verified": false
+        }
+      ]
+    },
+    {
+      "file": "Biogeochemical/CHL/IMIDA_CTD_CHL.nc",
+      "sha256": "7a3739a191cf28c8398f62c7d93bea0ed81ae2bdd4d9af0708053bdd62009dfa",
+      "category": "chlorophyll",
+      "method_class": "in_situ_profile_method_specific",
+      "fields": [
+        {
+          "variable": "chlorophyll",
+          "units": "mg m-3",
+          "numeric": 2757,
+          "missing": 3249,
+          "source_flag_1_numeric": 2757,
+          "numeric_with_other_flag": 0,
+          "missing_with_flag_1": 0,
+          "flag_unknown": 0,
+          "source_flag_1_spatial_cell_counts": {
+            "unknown": 0,
+            "inside": 2460,
+            "outside": 297,
+            "boundary": 0
+          },
+          "inside_with_time": 2460,
+          "inside_with_time_and_numeric_nonnegative_depth": 2460,
+          "inside_source_date_range": [
+            "2022-03-08",
+            "2023-02-01"
+          ],
+          "inside_negative_numeric": 0,
+          "inside_zero_numeric": 154,
+          "coordinate_alignment": "named_dimensions",
+          "scientific_quality_verified": false
+        }
+      ]
+    },
+    {
+      "file": "Biogeochemical/CHL/SMLG_CHL.nc",
+      "sha256": "a0b2692ad4e854965082ea996b2aa1fb3c5a84cec3d9bad94b8917be44566603",
+      "category": "chlorophyll",
+      "method_class": "in_situ_fluorescence_calibration_review",
+      "fields": [
+        {
+          "variable": "chlorophyll",
+          "units": "mg m-3",
+          "numeric": 5987,
+          "missing": 7978,
+          "source_flag_1_numeric": 5987,
+          "numeric_with_other_flag": 0,
+          "missing_with_flag_1": 0,
+          "flag_unknown": 0,
+          "source_flag_1_spatial_cell_counts": {
+            "unknown": 0,
+            "inside": 5987,
+            "outside": 0,
+            "boundary": 0
+          },
+          "inside_with_time": 5987,
+          "inside_with_time_and_numeric_nonnegative_depth": 5987,
+          "inside_source_date_range": [
+            "2022-10-14",
+            "2023-07-07"
+          ],
+          "inside_negative_numeric": 0,
+          "inside_zero_numeric": 0,
+          "coordinate_alignment": "documented_fixed_single_station",
+          "scientific_quality_verified": false
+        }
+      ]
+    },
+    {
+      "file": "Biogeochemical/OXY/DECOMAR_OXY.nc",
+      "sha256": "d350ee19cfab869197de5c4daf18d7af6052ee58cd45b8fc321d71f50dd5309c",
+      "category": "oxygen",
+      "method_class": "in_situ_source_method_specific",
+      "fields": [
+        {
+          "variable": "oxygen",
+          "units": "mg L-1",
+          "numeric": 134,
+          "missing": 83,
+          "source_flag_1_numeric": 134,
+          "numeric_with_other_flag": 0,
+          "missing_with_flag_1": 0,
+          "flag_unknown": 0,
+          "source_flag_1_spatial_cell_counts": {
+            "unknown": 0,
+            "inside": 134,
+            "outside": 0,
+            "boundary": 0
+          },
+          "inside_with_time": 134,
+          "inside_with_time_and_numeric_nonnegative_depth": 0,
+          "inside_source_date_range": [
+            "2009-04-23",
+            "2015-10-01"
+          ],
+          "inside_negative_numeric": 0,
+          "inside_zero_numeric": 0,
+          "coordinate_alignment": "named_dimensions",
+          "scientific_quality_verified": false
+        }
+      ]
+    },
+    {
+      "file": "Biogeochemical/OXY/DMMEM_BELICH_OXY.nc",
+      "sha256": "be8cf6302777db5b23aafa3563dbc43fcaaf0545a34f13d9197d87cab1f1b585",
+      "category": "oxygen",
+      "method_class": "in_situ_source_method_specific",
+      "fields": [
+        {
+          "variable": "oxygen",
+          "units": "mg L-1",
+          "numeric": 1062,
+          "missing": 498,
+          "source_flag_1_numeric": 1062,
+          "numeric_with_other_flag": 0,
+          "missing_with_flag_1": 0,
+          "flag_unknown": 0,
+          "source_flag_1_spatial_cell_counts": {
+            "unknown": 0,
+            "inside": 1062,
+            "outside": 0,
+            "boundary": 0
+          },
+          "inside_with_time": 1062,
+          "inside_with_time_and_numeric_nonnegative_depth": 1062,
+          "inside_source_date_range": [
+            "2016-06-15",
+            "2024-11-19"
+          ],
+          "inside_negative_numeric": 0,
+          "inside_zero_numeric": 0,
+          "coordinate_alignment": "named_dimensions",
+          "scientific_quality_verified": false,
+          "file_depth_levels_m": [
+            0.0,
+            2.75,
+            5.5
+          ],
+          "nominal_4m_cells": 0,
+          "representative_depth_levels_not_actual_cast_depth": true
+        }
+      ]
+    },
+    {
+      "file": "Biogeochemical/OXY/DMMEM_LAGOON_FEB2017_OXY.nc",
+      "sha256": "6e10ae76dfccfd534d86eef0201b0f341f554c65fab5a2eacd54c71807d27864",
+      "category": "oxygen",
+      "method_class": "in_situ_source_method_specific",
+      "fields": [
+        {
+          "variable": "oxygen",
+          "units": "mg L-1",
+          "numeric": 1858,
+          "missing": 1082,
+          "source_flag_1_numeric": 1858,
+          "numeric_with_other_flag": 0,
+          "missing_with_flag_1": 0,
+          "flag_unknown": 0,
+          "source_flag_1_spatial_cell_counts": {
+            "unknown": 0,
+            "inside": 1858,
+            "outside": 0,
+            "boundary": 0
+          },
+          "inside_with_time": 1858,
+          "inside_with_time_and_numeric_nonnegative_depth": 0,
+          "inside_source_date_range": [
+            "2017-02-25",
+            "2017-02-27"
+          ],
+          "inside_negative_numeric": 0,
+          "inside_zero_numeric": 0,
+          "coordinate_alignment": "named_dimensions",
+          "scientific_quality_verified": false
+        }
+      ]
+    },
+    {
+      "file": "Biogeochemical/OXY/DMMEM_LAGOON_JUN2017_OXY.nc",
+      "sha256": "ae7ad43d4f07df38b404397f9a33b7784155f2558ff10d089a20aed63cbe799d",
+      "category": "oxygen",
+      "method_class": "in_situ_source_method_specific",
+      "fields": [
+        {
+          "variable": "oxygen",
+          "units": "mg L-1",
+          "numeric": 1918,
+          "missing": 1022,
+          "source_flag_1_numeric": 1918,
+          "numeric_with_other_flag": 0,
+          "missing_with_flag_1": 0,
+          "flag_unknown": 0,
+          "source_flag_1_spatial_cell_counts": {
+            "unknown": 0,
+            "inside": 1918,
+            "outside": 0,
+            "boundary": 0
+          },
+          "inside_with_time": 1918,
+          "inside_with_time_and_numeric_nonnegative_depth": 0,
+          "inside_source_date_range": [
+            "2017-06-14",
+            "2017-06-16"
+          ],
+          "inside_negative_numeric": 0,
+          "inside_zero_numeric": 0,
+          "coordinate_alignment": "named_dimensions",
+          "scientific_quality_verified": false
+        }
+      ]
+    },
+    {
+      "file": "Biogeochemical/OXY/DMMEM_LAGOON_NOV2016_OXY.nc",
+      "sha256": "e22aac09195ed211dfc551adb7f8d5076b6a56d8a540a09c43695421b3702c3a",
+      "category": "oxygen",
+      "method_class": "in_situ_source_method_specific",
+      "fields": [
+        {
+          "variable": "oxygen",
+          "units": "mg L-1",
+          "numeric": 1773,
+          "missing": 1027,
+          "source_flag_1_numeric": 1773,
+          "numeric_with_other_flag": 0,
+          "missing_with_flag_1": 0,
+          "flag_unknown": 0,
+          "source_flag_1_spatial_cell_counts": {
+            "unknown": 0,
+            "inside": 1773,
+            "outside": 0,
+            "boundary": 0
+          },
+          "inside_with_time": 1773,
+          "inside_with_time_and_numeric_nonnegative_depth": 0,
+          "inside_source_date_range": [
+            "2016-11-24",
+            "2016-11-26"
+          ],
+          "inside_negative_numeric": 0,
+          "inside_zero_numeric": 0,
+          "coordinate_alignment": "named_dimensions",
+          "scientific_quality_verified": false
+        }
+      ]
+    },
+    {
+      "file": "Biogeochemical/OXY/DMMEM_LAGOON_SEP2017_OXY.nc",
+      "sha256": "c70878ff487baf727e166ae9d6b0e9d18f3f05bb9cfec32a8dcf54280bb2def1",
+      "category": "oxygen",
+      "method_class": "in_situ_source_method_specific",
+      "fields": [
+        {
+          "variable": "oxygen",
+          "units": "mg L-1",
+          "numeric": 1908,
+          "missing": 1032,
+          "source_flag_1_numeric": 1908,
+          "numeric_with_other_flag": 0,
+          "missing_with_flag_1": 0,
+          "flag_unknown": 0,
+          "source_flag_1_spatial_cell_counts": {
+            "unknown": 0,
+            "inside": 1908,
+            "outside": 0,
+            "boundary": 0
+          },
+          "inside_with_time": 1908,
+          "inside_with_time_and_numeric_nonnegative_depth": 0,
+          "inside_source_date_range": [
+            "2017-09-26",
+            "2017-09-28"
+          ],
+          "inside_negative_numeric": 0,
+          "inside_zero_numeric": 0,
+          "coordinate_alignment": "named_dimensions",
+          "scientific_quality_verified": false
+        }
+      ]
+    },
+    {
+      "file": "Biogeochemical/OXY/EUROGEL_OXY.nc",
+      "sha256": "8394000768dc29613ed090239e0da96cdcba20270e3a7c5e9a657728355f8163",
+      "category": "oxygen",
+      "method_class": "in_situ_source_method_specific",
+      "fields": [
+        {
+          "variable": "oxygen",
+          "units": "mg L-1",
+          "numeric": 7333,
+          "missing": 3587,
+          "source_flag_1_numeric": 7333,
+          "numeric_with_other_flag": 0,
+          "missing_with_flag_1": 0,
+          "flag_unknown": 0,
+          "source_flag_1_spatial_cell_counts": {
+            "unknown": 0,
+            "inside": 7167,
+            "outside": 166,
+            "boundary": 0
+          },
+          "inside_with_time": 7167,
+          "inside_with_time_and_numeric_nonnegative_depth": 7167,
+          "inside_source_date_range": [
+            "2003-01-09",
+            "2004-10-26"
+          ],
+          "inside_negative_numeric": 0,
+          "inside_zero_numeric": 0,
+          "coordinate_alignment": "named_dimensions",
+          "scientific_quality_verified": false
+        },
+        {
+          "variable": "oxygen_at_bottom",
+          "units": "mg/l",
+          "numeric": 1328,
+          "missing": 232,
+          "source_flag_1_numeric": 1328,
+          "numeric_with_other_flag": 0,
+          "missing_with_flag_1": 0,
+          "flag_unknown": 0,
+          "source_flag_1_spatial_cell_counts": {
+            "unknown": 0,
+            "inside": 1281,
+            "outside": 47,
+            "boundary": 0
+          },
+          "inside_with_time": 1281,
+          "inside_with_time_and_numeric_nonnegative_depth": 0,
+          "inside_source_date_range": [
+            "2003-01-09",
+            "2004-10-26"
+          ],
+          "inside_negative_numeric": 0,
+          "inside_zero_numeric": 0,
+          "coordinate_alignment": "named_dimensions",
+          "scientific_quality_verified": false
+        }
+      ]
+    },
+    {
+      "file": "Biogeochemical/OXY/IEO_COMUHIST_2_OXY.nc",
+      "sha256": "3d8da2e4a25efe238471a7137faa4f07551659965fe8091fd0a924eea1c645e3",
+      "category": "oxygen",
+      "method_class": "in_situ_source_method_specific",
+      "fields": [
+        {
+          "variable": "oxygen",
+          "units": "mg L-1",
+          "numeric": 117,
+          "missing": 0,
+          "source_flag_1_numeric": 117,
+          "numeric_with_other_flag": 0,
+          "missing_with_flag_1": 0,
+          "flag_unknown": 0,
+          "source_flag_1_spatial_cell_counts": {
+            "unknown": 0,
+            "inside": 117,
+            "outside": 0,
+            "boundary": 0
+          },
+          "inside_with_time": 117,
+          "inside_with_time_and_numeric_nonnegative_depth": 117,
+          "inside_source_date_range": [
+            "1986-02-15",
+            "1987-02-15"
+          ],
+          "inside_negative_numeric": 0,
+          "inside_zero_numeric": 0,
+          "coordinate_alignment": "named_dimensions",
+          "scientific_quality_verified": false
+        }
+      ]
+    },
+    {
+      "file": "Biogeochemical/OXY/IEO_COMUHIST_3_OXY.nc",
+      "sha256": "4be7f62fcfbf2ea86ab66b53251a1332763f053d8e9699e8b94e5b4c2dedf1f5",
+      "category": "oxygen",
+      "method_class": "in_situ_source_method_specific",
+      "fields": [
+        {
+          "variable": "oxygen",
+          "units": "mg L-1",
+          "numeric": 971,
+          "missing": 125,
+          "source_flag_1_numeric": 971,
+          "numeric_with_other_flag": 0,
+          "missing_with_flag_1": 0,
+          "flag_unknown": 0,
+          "source_flag_1_spatial_cell_counts": {
+            "unknown": 0,
+            "inside": 971,
+            "outside": 0,
+            "boundary": 0
+          },
+          "inside_with_time": 971,
+          "inside_with_time_and_numeric_nonnegative_depth": 971,
+          "inside_source_date_range": [
+            "1988-02-03",
+            "1992-12-23"
+          ],
+          "inside_negative_numeric": 0,
+          "inside_zero_numeric": 0,
+          "coordinate_alignment": "named_dimensions",
+          "scientific_quality_verified": false
+        }
+      ]
+    },
+    {
+      "file": "Biogeochemical/OXY/IMIDA_CTD_OXY.nc",
+      "sha256": "fbeda92e12f0239622c02659e9d05350caeb8e51f919f5275c114fd63df3faed",
+      "category": "oxygen",
+      "method_class": "in_situ_source_method_specific",
+      "fields": [
+        {
+          "variable": "oxygen",
+          "units": "mg/l",
+          "numeric": 2757,
+          "missing": 3249,
+          "source_flag_1_numeric": 2757,
+          "numeric_with_other_flag": 0,
+          "missing_with_flag_1": 0,
+          "flag_unknown": 0,
+          "source_flag_1_spatial_cell_counts": {
+            "unknown": 0,
+            "inside": 2460,
+            "outside": 297,
+            "boundary": 0
+          },
+          "inside_with_time": 2460,
+          "inside_with_time_and_numeric_nonnegative_depth": 2460,
+          "inside_source_date_range": [
+            "2022-03-08",
+            "2023-02-01"
+          ],
+          "inside_negative_numeric": 0,
+          "inside_zero_numeric": 0,
+          "coordinate_alignment": "named_dimensions",
+          "scientific_quality_verified": false
+        }
+      ]
+    },
+    {
+      "file": "Biogeochemical/OXY/SMLG_OXY.nc",
+      "sha256": "757887409c012e39a5414ab4a5d1ae5071fd7804fce9d5b2aa2be729c4d40328",
+      "category": "oxygen",
+      "method_class": "in_situ_source_method_specific",
+      "fields": [
+        {
+          "variable": "oxygen",
+          "units": "mg/l",
+          "numeric": 39712,
+          "missing": 2183,
+          "source_flag_1_numeric": 39712,
+          "numeric_with_other_flag": 0,
+          "missing_with_flag_1": 0,
+          "flag_unknown": 0,
+          "source_flag_1_spatial_cell_counts": {
+            "unknown": 0,
+            "inside": 39712,
+            "outside": 0,
+            "boundary": 0
+          },
+          "inside_with_time": 39712,
+          "inside_with_time_and_numeric_nonnegative_depth": 39712,
+          "inside_source_date_range": [
+            "2022-10-14",
+            "2024-06-15"
+          ],
+          "inside_negative_numeric": 0,
+          "inside_zero_numeric": 0,
+          "coordinate_alignment": "documented_fixed_single_station",
+          "scientific_quality_verified": false,
+          "private_candidate_screen": {
+            "numeric_cells": 39712,
+            "distinct_keys": 39712,
+            "duplicate_key_cells": 0,
+            "source_date_range": [
+              "2022-10-14",
+              "2024-06-15"
+            ],
+            "negative_cells": 0,
+            "file_depth_levels_m": [
+              1.0,
+              3.0,
+              6.5
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "file": "Biogeochemical/OXY_SAT/EUROGEL_OXY_SAT.nc",
+      "sha256": "199ec30fd098e1bcc233b9d794662fd91d260ee6a078b1d02c290a169c8f9aec",
+      "category": "oxygen_saturation",
+      "method_class": "in_situ_source_method_specific",
+      "fields": [
+        {
+          "variable": "oxygen_saturation",
+          "units": "%",
+          "numeric": 5781,
+          "missing": 2955,
+          "source_flag_1_numeric": 5781,
+          "numeric_with_other_flag": 0,
+          "missing_with_flag_1": 0,
+          "flag_unknown": 0,
+          "source_flag_1_spatial_cell_counts": {
+            "unknown": 0,
+            "inside": 5643,
+            "outside": 138,
+            "boundary": 0
+          },
+          "inside_with_time": 5643,
+          "inside_with_time_and_numeric_nonnegative_depth": 5643,
+          "inside_source_date_range": [
+            "2003-01-09",
+            "2004-08-03"
+          ],
+          "inside_negative_numeric": 0,
+          "inside_zero_numeric": 0,
+          "coordinate_alignment": "named_dimensions",
+          "scientific_quality_verified": false,
+          "inside_above_100_percent": 2333
+        },
+        {
+          "variable": "oxygen_saturation_at_bottom",
+          "units": "%",
+          "numeric": 1045,
+          "missing": 203,
+          "source_flag_1_numeric": 1045,
+          "numeric_with_other_flag": 0,
+          "missing_with_flag_1": 0,
+          "flag_unknown": 0,
+          "source_flag_1_spatial_cell_counts": {
+            "unknown": 0,
+            "inside": 1008,
+            "outside": 37,
+            "boundary": 0
+          },
+          "inside_with_time": 1008,
+          "inside_with_time_and_numeric_nonnegative_depth": 0,
+          "inside_source_date_range": [
+            "2003-01-09",
+            "2004-08-03"
+          ],
+          "inside_negative_numeric": 0,
+          "inside_zero_numeric": 0,
+          "coordinate_alignment": "named_dimensions",
+          "scientific_quality_verified": false,
+          "inside_above_100_percent": 415
+        }
+      ]
+    },
+    {
+      "file": "Biogeochemical/OXY_SAT/IEO_COMUHIST_2_OXY_SAT.nc",
+      "sha256": "a490989416193f41d5be3bda36ebf506a49af000f5c59ad323dcaa5c572759b9",
+      "category": "oxygen_saturation",
+      "method_class": "in_situ_source_method_specific",
+      "fields": [
+        {
+          "variable": "oxygen_saturation",
+          "units": "%",
+          "numeric": 117,
+          "missing": 0,
+          "source_flag_1_numeric": 117,
+          "numeric_with_other_flag": 0,
+          "missing_with_flag_1": 0,
+          "flag_unknown": 0,
+          "source_flag_1_spatial_cell_counts": {
+            "unknown": 0,
+            "inside": 117,
+            "outside": 0,
+            "boundary": 0
+          },
+          "inside_with_time": 117,
+          "inside_with_time_and_numeric_nonnegative_depth": 117,
+          "inside_source_date_range": [
+            "1986-02-15",
+            "1987-02-15"
+          ],
+          "inside_negative_numeric": 0,
+          "inside_zero_numeric": 0,
+          "coordinate_alignment": "named_dimensions",
+          "scientific_quality_verified": false,
+          "inside_above_100_percent": 76
+        }
+      ]
+    },
+    {
+      "file": "Biogeochemical/OXY_SAT/SMLG_OXY_SAT.nc",
+      "sha256": "bb66e0ccc6729052a1424d161bed7f5d9121148565f4266687cb003e8c8f9ab2",
+      "category": "oxygen_saturation",
+      "method_class": "in_situ_source_method_specific",
+      "fields": [
+        {
+          "variable": "oxygen_saturation",
+          "units": "%",
+          "numeric": 39712,
+          "missing": 2183,
+          "source_flag_1_numeric": 39712,
+          "numeric_with_other_flag": 0,
+          "missing_with_flag_1": 0,
+          "flag_unknown": 0,
+          "source_flag_1_spatial_cell_counts": {
+            "unknown": 0,
+            "inside": 39712,
+            "outside": 0,
+            "boundary": 0
+          },
+          "inside_with_time": 39712,
+          "inside_with_time_and_numeric_nonnegative_depth": 39712,
+          "inside_source_date_range": [
+            "2022-10-14",
+            "2024-06-15"
+          ],
+          "inside_negative_numeric": 0,
+          "inside_zero_numeric": 0,
+          "coordinate_alignment": "documented_fixed_single_station",
+          "scientific_quality_verified": false,
+          "inside_above_100_percent": 18934,
+          "private_candidate_screen": {
+            "numeric_cells": 39712,
+            "distinct_keys": 39712,
+            "duplicate_key_cells": 0,
+            "source_date_range": [
+              "2022-10-14",
+              "2024-06-15"
+            ],
+            "negative_cells": 0,
+            "file_depth_levels_m": [
+              1.0,
+              3.0,
+              6.5
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "file": "Particles and Optics/IO_PERCENTAGE/DMMEM_BELICH_IO_PERCENTAGE.nc",
+      "sha256": "24bac0f6b63424d8365fc07e8fe893a554ee24746284359f3d17d75a3c659b9e",
+      "category": "seabed_light",
+      "method_class": "derived_optical_indicator_not_secchi",
+      "fields": [
+        {
+          "variable": "I0_percentage",
+          "units": "%",
+          "numeric": 358,
+          "missing": 78,
+          "source_flag_1_numeric": 358,
+          "numeric_with_other_flag": 0,
+          "missing_with_flag_1": 0,
+          "flag_unknown": 0,
+          "source_flag_1_spatial_cell_counts": {
+            "unknown": 0,
+            "inside": 358,
+            "outside": 0,
+            "boundary": 0
+          },
+          "inside_with_time": 358,
+          "inside_with_time_and_numeric_nonnegative_depth": 0,
+          "inside_source_date_range": [
+            "2016-06-15",
+            "2024-06-11"
+          ],
+          "inside_negative_numeric": 0,
+          "inside_zero_numeric": 0,
+          "coordinate_alignment": "named_dimensions",
+          "scientific_quality_verified": false,
+          "inside_above_100_percent": 1
+        }
+      ]
+    },
+    {
+      "file": "Particles and Optics/KD/DMMEM_BELICH_KD.nc",
+      "sha256": "7c09513803c03e33d8be2259b46cb7cb7517619b3aa66c822123222ef6d5a2b5",
+      "category": "light_attenuation",
+      "method_class": "derived_optical_indicator_not_secchi",
+      "fields": [
+        {
+          "variable": "diffuse_attenuation_coefficient",
+          "units": "m-1",
+          "numeric": 419,
+          "missing": 101,
+          "source_flag_1_numeric": 419,
+          "numeric_with_other_flag": 0,
+          "missing_with_flag_1": 0,
+          "flag_unknown": 0,
+          "source_flag_1_spatial_cell_counts": {
+            "unknown": 0,
+            "inside": 419,
+            "outside": 0,
+            "boundary": 0
+          },
+          "inside_with_time": 419,
+          "inside_with_time_and_numeric_nonnegative_depth": 0,
+          "inside_source_date_range": [
+            "2016-06-15",
+            "2024-11-19"
+          ],
+          "inside_negative_numeric": 1,
+          "inside_zero_numeric": 0,
+          "coordinate_alignment": "named_dimensions",
+          "scientific_quality_verified": false
+        }
+      ]
+    },
+    {
+      "file": "Particles and Optics/KD/IEO_COMUHIST_2_KD.nc",
+      "sha256": "44371afb55ab30e6b9f886df2c5c5a9e477153fcb3d4f52d5103202d2573283b",
+      "category": "light_attenuation",
+      "method_class": "derived_optical_indicator_not_secchi",
+      "fields": [
+        {
+          "variable": "diffuse_attenuation_coefficient",
+          "units": "m-1",
+          "numeric": 117,
+          "missing": 0,
+          "source_flag_1_numeric": 117,
+          "numeric_with_other_flag": 0,
+          "missing_with_flag_1": 0,
+          "flag_unknown": 0,
+          "source_flag_1_spatial_cell_counts": {
+            "unknown": 0,
+            "inside": 117,
+            "outside": 0,
+            "boundary": 0
+          },
+          "inside_with_time": 117,
+          "inside_with_time_and_numeric_nonnegative_depth": 117,
+          "inside_source_date_range": [
+            "1986-02-15",
+            "1987-02-15"
+          ],
+          "inside_negative_numeric": 0,
+          "inside_zero_numeric": 0,
+          "coordinate_alignment": "named_dimensions",
+          "scientific_quality_verified": false
+        }
+      ]
+    },
+    {
+      "file": "Particles and Optics/TURB/BELICH_SAT_TURB.nc",
+      "sha256": "79c8ae1a3c159d3126f532fe5c0b0d165f09d5ad6ff1bf559e071af189676730",
+      "category": "turbidity",
+      "method_class": "satellite_product_separate",
+      "fields": [
+        {
+          "variable": "turbidity",
+          "units": "1",
+          "numeric": 1430373,
+          "missing": 670227,
+          "source_flag_1_numeric": 1430373,
+          "numeric_with_other_flag": 0,
+          "missing_with_flag_1": 0,
+          "flag_unknown": 0,
+          "source_flag_1_spatial_cell_counts": {
+            "unknown": 0,
+            "inside": 1430373,
+            "outside": 0,
+            "boundary": 0
+          },
+          "inside_with_time": 1430373,
+          "inside_with_time_and_numeric_nonnegative_depth": 0,
+          "inside_source_date_range": [
+            "2016-05-03",
+            "2025-01-19"
+          ],
+          "inside_negative_numeric": 0,
+          "inside_zero_numeric": 1,
+          "coordinate_alignment": "named_dimensions",
+          "scientific_quality_verified": false,
+          "unit_conflict": "Generic stored unit 1; provider field comment or instrument method may identify NTU or FTU, not automatically interchangeable."
+        }
+      ]
+    },
+    {
+      "file": "Particles and Optics/TURB/BELICH_TURB.nc",
+      "sha256": "58addff95bbaf494c11a04f1d6e6605aecd5130a1b6e73ef7633f30017a8985a",
+      "category": "turbidity",
+      "method_class": "in_situ_unit_label_unresolved",
+      "fields": [
+        {
+          "variable": "turbidity",
+          "units": "1",
+          "numeric": 470,
+          "missing": 26,
+          "source_flag_1_numeric": 470,
+          "numeric_with_other_flag": 0,
+          "missing_with_flag_1": 0,
+          "flag_unknown": 0,
+          "source_flag_1_spatial_cell_counts": {
+            "unknown": 0,
+            "inside": 470,
+            "outside": 0,
+            "boundary": 0
+          },
+          "inside_with_time": 470,
+          "inside_with_time_and_numeric_nonnegative_depth": 470,
+          "inside_source_date_range": [
+            "2022-10-26",
+            "2025-02-18"
+          ],
+          "inside_negative_numeric": 0,
+          "inside_zero_numeric": 0,
+          "coordinate_alignment": "named_dimensions",
+          "scientific_quality_verified": false,
+          "unit_conflict": "Generic stored unit 1; provider field comment or instrument method may identify NTU or FTU, not automatically interchangeable."
+        }
+      ]
+    },
+    {
+      "file": "Particles and Optics/TURB/DMMEM_LAGOON_FEB2017_TURB.nc",
+      "sha256": "a3d5a682c9166cc873b6241810fe927d0839bdb9234b7a0c472bd730ccfd7bb3",
+      "category": "turbidity",
+      "method_class": "in_situ_unit_label_unresolved",
+      "fields": [
+        {
+          "variable": "turbidity",
+          "units": "1",
+          "numeric": 1858,
+          "missing": 1082,
+          "source_flag_1_numeric": 1858,
+          "numeric_with_other_flag": 0,
+          "missing_with_flag_1": 0,
+          "flag_unknown": 0,
+          "source_flag_1_spatial_cell_counts": {
+            "unknown": 0,
+            "inside": 1858,
+            "outside": 0,
+            "boundary": 0
+          },
+          "inside_with_time": 1858,
+          "inside_with_time_and_numeric_nonnegative_depth": 1858,
+          "inside_source_date_range": [
+            "2017-02-25",
+            "2017-02-27"
+          ],
+          "inside_negative_numeric": 0,
+          "inside_zero_numeric": 0,
+          "coordinate_alignment": "named_dimensions",
+          "scientific_quality_verified": false,
+          "unit_conflict": "Generic stored unit 1; provider field comment or instrument method may identify NTU or FTU, not automatically interchangeable.",
+          "field_comment_unit": "NTU"
+        }
+      ]
+    },
+    {
+      "file": "Particles and Optics/TURB/DMMEM_LAGOON_NOV2016_TURB.nc",
+      "sha256": "1a5d9b7436d47227d870c36af697b9abd470052bdb1653309cf81cf9f39ba456",
+      "category": "turbidity",
+      "method_class": "in_situ_unit_label_unresolved",
+      "fields": [
+        {
+          "variable": "turbidity",
+          "units": "1",
+          "numeric": 1771,
+          "missing": 1029,
+          "source_flag_1_numeric": 1771,
+          "numeric_with_other_flag": 0,
+          "missing_with_flag_1": 0,
+          "flag_unknown": 0,
+          "source_flag_1_spatial_cell_counts": {
+            "unknown": 0,
+            "inside": 1771,
+            "outside": 0,
+            "boundary": 0
+          },
+          "inside_with_time": 1771,
+          "inside_with_time_and_numeric_nonnegative_depth": 1771,
+          "inside_source_date_range": [
+            "2016-11-24",
+            "2016-11-26"
+          ],
+          "inside_negative_numeric": 0,
+          "inside_zero_numeric": 8,
+          "coordinate_alignment": "named_dimensions",
+          "scientific_quality_verified": false,
+          "unit_conflict": "Generic stored unit 1; provider field comment or instrument method may identify NTU or FTU, not automatically interchangeable.",
+          "field_comment_unit": "NTU"
+        }
+      ]
+    },
+    {
+      "file": "Particles and Optics/TURB/DMMEM_LAGOON_SEP2017_TURB.nc",
+      "sha256": "8e0ffc8c991aa5c0da07f673da3ebcb3f44e1f5ab4be5ff8fa04133ac80222c7",
+      "category": "turbidity",
+      "method_class": "in_situ_unit_label_unresolved",
+      "fields": [
+        {
+          "variable": "turbidity",
+          "units": "1",
+          "numeric": 1905,
+          "missing": 1035,
+          "source_flag_1_numeric": 1905,
+          "numeric_with_other_flag": 0,
+          "missing_with_flag_1": 0,
+          "flag_unknown": 0,
+          "source_flag_1_spatial_cell_counts": {
+            "unknown": 0,
+            "inside": 1905,
+            "outside": 0,
+            "boundary": 0
+          },
+          "inside_with_time": 1905,
+          "inside_with_time_and_numeric_nonnegative_depth": 1905,
+          "inside_source_date_range": [
+            "2017-09-26",
+            "2017-09-28"
+          ],
+          "inside_negative_numeric": 0,
+          "inside_zero_numeric": 41,
+          "coordinate_alignment": "named_dimensions",
+          "scientific_quality_verified": false,
+          "unit_conflict": "Generic stored unit 1; provider field comment or instrument method may identify NTU or FTU, not automatically interchangeable.",
+          "field_comment_unit": "NTU"
+        }
+      ]
+    },
+    {
+      "file": "Particles and Optics/TURB/EUROGEL_TURB.nc",
+      "sha256": "99735c7c13f1ad4451ebddc2bbd5555f606c273bb367a02e287ae2b958ad1b08",
+      "category": "turbidity",
+      "method_class": "in_situ_unit_label_unresolved",
+      "fields": [
+        {
+          "variable": "turbidity",
+          "units": "1",
+          "numeric": 7783,
+          "missing": 3977,
+          "source_flag_1_numeric": 7783,
+          "numeric_with_other_flag": 0,
+          "missing_with_flag_1": 0,
+          "flag_unknown": 0,
+          "source_flag_1_spatial_cell_counts": {
+            "unknown": 0,
+            "inside": 7603,
+            "outside": 180,
+            "boundary": 0
+          },
+          "inside_with_time": 7603,
+          "inside_with_time_and_numeric_nonnegative_depth": 7603,
+          "inside_source_date_range": [
+            "2003-01-09",
+            "2004-12-16"
+          ],
+          "inside_negative_numeric": 3,
+          "inside_zero_numeric": 310,
+          "coordinate_alignment": "named_dimensions",
+          "scientific_quality_verified": false,
+          "unit_conflict": "Generic stored unit 1; provider field comment or instrument method may identify NTU or FTU, not automatically interchangeable.",
+          "field_comment_unit": "NTU"
+        },
+        {
+          "variable": "turbidity_at_bottom",
+          "units": "1",
+          "numeric": 1409,
+          "missing": 271,
+          "source_flag_1_numeric": 1409,
+          "numeric_with_other_flag": 0,
+          "missing_with_flag_1": 0,
+          "flag_unknown": 0,
+          "source_flag_1_spatial_cell_counts": {
+            "unknown": 0,
+            "inside": 1358,
+            "outside": 51,
+            "boundary": 0
+          },
+          "inside_with_time": 1358,
+          "inside_with_time_and_numeric_nonnegative_depth": 0,
+          "inside_source_date_range": [
+            "2003-01-09",
+            "2004-12-16"
+          ],
+          "inside_negative_numeric": 1,
+          "inside_zero_numeric": 53,
+          "coordinate_alignment": "named_dimensions",
+          "scientific_quality_verified": false,
+          "unit_conflict": "Generic stored unit 1; provider field comment or instrument method may identify NTU or FTU, not automatically interchangeable."
+        }
+      ]
+    },
+    {
+      "file": "Particles and Optics/TURB/IMIDA_CTD_TURB.nc",
+      "sha256": "9e718e064bdae7f8529ea1b92789d1df21c45f9866f644723d0c928bd69f0789",
+      "category": "turbidity",
+      "method_class": "in_situ_unit_label_unresolved",
+      "fields": [
+        {
+          "variable": "sea_water_turbidity",
+          "units": "1",
+          "numeric": 2757,
+          "missing": 3249,
+          "source_flag_1_numeric": 2757,
+          "numeric_with_other_flag": 0,
+          "missing_with_flag_1": 0,
+          "flag_unknown": 0,
+          "source_flag_1_spatial_cell_counts": {
+            "unknown": 0,
+            "inside": 2460,
+            "outside": 297,
+            "boundary": 0
+          },
+          "inside_with_time": 2460,
+          "inside_with_time_and_numeric_nonnegative_depth": 2460,
+          "inside_source_date_range": [
+            "2022-03-08",
+            "2023-02-01"
+          ],
+          "inside_negative_numeric": 0,
+          "inside_zero_numeric": 0,
+          "coordinate_alignment": "named_dimensions",
+          "scientific_quality_verified": false,
+          "unit_conflict": "Generic stored unit 1; provider field comment or instrument method may identify NTU or FTU, not automatically interchangeable."
+        }
+      ]
+    },
+    {
+      "file": "Particles and Optics/TURB/SMLG_TURB.nc",
+      "sha256": "b9bf542a7adbea1a07ccf5692661cc94b5ab2559e2224984eaaddf3d8d708e6a",
+      "category": "turbidity",
+      "method_class": "in_situ_unit_label_unresolved",
+      "fields": [
+        {
+          "variable": "sea_water_turbidity",
+          "units": "1",
+          "numeric": 5676,
+          "missing": 11,
+          "source_flag_1_numeric": 5676,
+          "numeric_with_other_flag": 0,
+          "missing_with_flag_1": 0,
+          "flag_unknown": 0,
+          "source_flag_1_spatial_cell_counts": {
+            "unknown": 0,
+            "inside": 5676,
+            "outside": 0,
+            "boundary": 0
+          },
+          "inside_with_time": 5676,
+          "inside_with_time_and_numeric_nonnegative_depth": 5676,
+          "inside_source_date_range": [
+            "2022-10-14",
+            "2023-06-25"
+          ],
+          "inside_negative_numeric": 0,
+          "inside_zero_numeric": 0,
+          "coordinate_alignment": "named_dimensions",
+          "scientific_quality_verified": false,
+          "unit_conflict": "Generic stored unit 1; provider field comment or instrument method may identify NTU or FTU, not automatically interchangeable.",
+          "field_comment_unit": "NTU"
+        }
+      ]
+    }
+  ],
+  "smlg_pairing": {
+    "exact_common_keys": 37605,
+    "oxygen_only": 2107,
+    "saturation_only": 2107,
+    "basis": "Exact source time, depth label and numeric coordinate pair; no conversion between concentration and saturation."
+  },
+  "private_candidate_summaries": [
+    {
+      "parameter": "oxygen",
+      "source_member": "Biogeochemical/OXY/SMLG_OXY.nc",
+      "monthly_station_depth_records": 61,
+      "input_samples": 39712
+    },
+    {
+      "parameter": "oxygen_saturation",
+      "source_member": "Biogeochemical/OXY_SAT/SMLG_OXY_SAT.nc",
+      "monthly_station_depth_records": 63,
+      "input_samples": 39712
+    },
+    {
+      "parameter": "chlorophyll",
+      "source_member": "Biogeochemical/CHL/DMMEM_BELICH_CHL.nc",
+      "monthly_station_depth_records": 106,
+      "input_samples": 198
+    }
+  ],
+  "private_preview_written_locally": true,
+  "secchi_members_in_scope": 0,
+  "production_approved": false,
+  "upct_existing_snapshot_review": {
+    "live_csv_retrieval_this_round": false,
+    "previous_manifest": "metadata/priority-api-test-results.json",
+    "official_catalogue_checked": "https://marmenor.upct.es/thredds/catalog/L4/catalog.html",
+    "documentation": "https://marmenor.upct.es/docs/",
+    "results": [
+      {
+        "source_id": "upct-l4-oxygen",
+        "endpoint": "https://marmenor.upct.es/thredds/fileServer/L4/Oxigeno.csv",
+        "transport": {
+          "http_status": 200,
+          "attempts": 1,
+          "bytes": 18206,
+          "sha256": "41afe0c37bda5c41e1a44f9bcf08ed174a1803939d4875bb3b0a75db026fdfc2",
+          "content_type": "application/octet-stream"
+        },
+        "result": {
+          "rows": 384,
+          "start": "2017-03-22",
+          "end": "2024-07-18",
+          "distinct_dates": 380,
+          "duplicate_date_rows": 4,
+          "identical_duplicate_rows": 4,
+          "conflicting_dates": [],
+          "invalid_rows": 0,
+          "missing_value_rows": 0,
+          "negative_means": 0,
+          "negative_sd": 0,
+          "ordered": true,
+          "units_declared": false
+        }
+      },
+      {
+        "source_id": "upct-l4-turbidity",
+        "endpoint": "https://marmenor.upct.es/thredds/fileServer/L4/Turbidez.csv",
+        "transport": {
+          "http_status": 200,
+          "attempts": 1,
+          "bytes": 18315,
+          "sha256": "1ccf552bbd7ed19387a4c8c738eb542e5a7360ea04af49c51c5bc581a2f15d0e",
+          "content_type": "application/octet-stream"
+        },
+        "result": {
+          "rows": 384,
+          "start": "2017-03-22",
+          "end": "2024-07-18",
+          "distinct_dates": 380,
+          "duplicate_date_rows": 4,
+          "identical_duplicate_rows": 4,
+          "conflicting_dates": [],
+          "invalid_rows": 0,
+          "missing_value_rows": 0,
+          "negative_means": 0,
+          "negative_sd": 0,
+          "ordered": true,
+          "units_declared": false
+        }
+      },
+      {
+        "source_id": "upct-l4-transparency",
+        "endpoint": "https://marmenor.upct.es/thredds/fileServer/L4/Transparencia.csv",
+        "transport": {
+          "http_status": 200,
+          "attempts": 1,
+          "bytes": 17193,
+          "sha256": "e283e1bb1ca7d4d4070fcc9dee5f85286412fafac64cf49c43e3b56e11601004",
+          "content_type": "application/octet-stream"
+        },
+        "result": {
+          "rows": 361,
+          "start": "2016-08-08",
+          "end": "2024-07-18",
+          "distinct_dates": 352,
+          "duplicate_date_rows": 9,
+          "identical_duplicate_rows": 6,
+          "conflicting_dates": [
+            "2023-01-25",
+            "2023-02-23",
+            "2023-04-20"
+          ],
+          "invalid_rows": 0,
+          "missing_value_rows": 0,
+          "negative_means": 361,
+          "negative_sd": 0,
+          "ordered": false,
+          "units_declared": false
+        }
+      },
+      {
+        "source_id": "upct-l4-chlorophyll",
+        "endpoint": "https://marmenor.upct.es/thredds/fileServer/L4/Clorofila.csv",
+        "transport": {
+          "http_status": 200,
+          "attempts": 1,
+          "bytes": 18189,
+          "sha256": "200647005f83579da6677488768002720bcbe883c71fb722f9393ced37a671b1",
+          "content_type": "application/octet-stream"
+        },
+        "result": {
+          "rows": 378,
+          "start": "2017-05-19",
+          "end": "2024-07-18",
+          "distinct_dates": 374,
+          "duplicate_date_rows": 4,
+          "identical_duplicate_rows": 4,
+          "conflicting_dates": [],
+          "invalid_rows": 0,
+          "missing_value_rows": 0,
+          "negative_means": 0,
+          "negative_sd": 0,
+          "ordered": true,
+          "units_declared": false
+        }
+      }
+    ],
+    "secchi_sign_policy": "Preserve original negative means; confirm depth sign convention and conflicting date records with UPCT. Do not relabel or convert light attenuation or turbidity to Secchi."
+  },
+  "belich_weekly_report_scope": {
+    "example_report": "https://belich.ieo.csic.es/wp-content/uploads/2025/08/Informe-semanal-del-sistema-de-monitorizacion-oceanografica-del-Mar-Menor-18-25-JULIO-2025.pdf",
+    "period": [
+      "2025-07-18",
+      "2025-07-25"
+    ],
+    "data_reuse_requires_express_authorization_per_report_notice": true,
+    "latest_report_confirmed": false,
+    "newer_structured_endpoint_verified": false,
+    "link_only": true
+  }
+}
