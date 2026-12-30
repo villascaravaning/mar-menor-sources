@@ -206,6 +206,14 @@ def candidate_audit(root, private):
         h["private_candidate_summary"]["complete_station_months"],h["private_candidate_summary"]["hourly_inputs"],
         "Full nominal source-labelled hours, not timezone-confirmed; independent complete catchment geometry unresolved.",full_hour=True)
     require(len(output)==13 and len({p["product_id"] for p in output})==13,"candidate inventory incomplete or duplicate")
+    # Earlier aggregate remains as diagnostic evidence only. Do not treat it as usable.
+    crosscheck=root/"metadata/priority-four-audit.json"
+    if crosscheck.exists():
+        a=json.loads(crosscheck.read_text())
+        if a["results"]["oxygen_saturation"]["decision"].startswith("quarantine"):
+            item=next(p for p in output if p["product_id"]=="oxygen_saturation")
+            item["display_mode"]="quarantined_original_required"
+            item["gate"]="Earlier Zenodo-derived private candidate is superseded; exact time/depth mismatch with upstream QC workbook confirmed. Never display. See metadata/priority-four-audit.json."
     return {"scope":"Private artifact structure, member SHA linkage, totals and label coverage only; no recalculation or scientific approval. No values/coordinates/station IDs exported.",
             "products":output,"product_count":len(output),"records":sum(p["records"] for p in output),
             "input_cells":sum(p["input_cells"] for p in output),
