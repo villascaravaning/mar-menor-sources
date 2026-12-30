@@ -124,5 +124,22 @@
   "belich_live_numeric_api_verified": false,
   "imida_public_current_numeric_api_verified": false,
   "current_monitoring_software_tests_passed": 110,
-  "current_monitoring_software_tests_optimized_passed": 110
+  "current_monitoring_software_tests_optimized_passed": 110,
+  "nutrient_audit": "metadata/nutrient-audit.json",
+  "nutrient_review": "metadata/nutrient-review.md",
+  "nutrient_historical_members_screened": 31,
+  "nutrient_arrays_screened": 38,
+  "nutrient_numeric_cells_screened": 102851,
+  "nutrient_missing_cells_flagged_good": 42,
+  "nutrient_private_candidate_products": 5,
+  "nutrient_private_candidate_input_cells": 1341,
+  "nutrient_private_monthly_station_records": 1151,
+  "nutrient_DIN_exact_key_screen_matches": 261,
+  "nutrient_NPR_strict_screen_matches": 16,
+  "nutrient_NPR_strict_screen_pairs": 261,
+  "nutrient_albujon_mass_load_computed": false,
+  "nutrient_latest_imida_indexed_report_date": "2026-12-14",
+  "nutrient_imida_report_payload_verified": false,
+  "nutrient_software_tests_passed": 119,
+  "nutrient_software_tests_optimized_passed": 119
 }
