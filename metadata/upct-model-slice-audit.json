@@ -1,0 +1,101 @@
+{
+  "catalog_url": "https://marmenor.upct.es/thredds/catalog/modelo/catalog.xml",
+  "response_sha256": {
+    "catalog.xml": "a9da8fbc51da19a70462cb051f59c0aef153cf5585752bf95050505e5b03e19b",
+    "marmenor_202201200800.nc.dds": "b462ac83d7eea277ae6177413d65102c14116d3b6afe4d2915d182848dd6c36a",
+    "marmenor_202201200800.nc.das": "b7ac00e3179c9203e4efcd587c143258a96dc30055b0a843d354ecd795af5d52",
+    "temp_marmenor_202111031000.nc.dds": "b8fbcdbf6b99dabde81451ff5a580b7364565838f61bfb3d88c49fff801cb39f",
+    "temp_marmenor_202111031000.nc.das": "be5d21ebed66229a5fd856a2dda47821971e3a00a88aff76b54d8b8afbbc3505",
+    "model-time.ascii": "dfe44d66b4c46632c21f5b42d5456bd4010a97383e80b849fb33b1370acce3e0",
+    "temp-time.ascii": "0d26c51258d828f8584bca7981bd39d2b79b65b54c3e17e7f56bda438682c9db",
+    "model-grid.ascii": "c5b9e9e916d31bac528f4c6eb9bf3e1f210ef08e23a1730e4c91b47855a6c9cc",
+    "model-zeta.ascii": "0758524bfbe4b5a8d016d4cdf99fccf828d287ec27f6bbb27a605dfec225c4d3"
+  },
+  "catalogue_entries": 2659,
+  "child_catalogues": 5,
+  "exact_timestamp_name_counts": {
+    "marmenor": 2269,
+    "temp_marmenor": 383,
+    "other": 7
+  },
+  "filename_label_ranges": {
+    "marmenor": [
+      "modelo/marmenor_202108181300.nc",
+      "modelo/marmenor_202201200800.nc"
+    ],
+    "temp_marmenor": [
+      "modelo/temp_marmenor_202110181200.nc",
+      "modelo/temp_marmenor_202111031000.nc"
+    ]
+  },
+  "samples": {
+    "marmenor_202201200800.nc": {
+      "filename_label": "2022-01-20T08:00:00",
+      "decoded_model_time_labels": [
+        "2021-12-31T05:00:00",
+        "2021-12-31T05:50:00"
+      ],
+      "time_differences_seconds": [
+        3000
+      ],
+      "rho_grid_shape": [
+        334,
+        334
+      ],
+      "vertical_s_levels": 10,
+      "u_grid_shape": [
+        334,
+        333
+      ],
+      "v_grid_shape": [
+        333,
+        334
+      ],
+      "has_static_rho_mask": true,
+      "has_dynamic_rho_mask": true,
+      "angle_grid_advertised": true,
+      "model_not_observations": true
+    },
+    "temp_marmenor_202111031000.nc": {
+      "filename_label": "2021-11-03T10:00:00",
+      "decoded_model_time_labels": [
+        "2021-10-30T20:30:00"
+      ],
+      "time_differences_seconds": [],
+      "rho_grid_shape": [
+        334,
+        334
+      ],
+      "vertical_s_levels": 10,
+      "u_grid_shape": [
+        334,
+        333
+      ],
+      "v_grid_shape": [
+        333,
+        334
+      ],
+      "has_static_rho_mask": false,
+      "has_dynamic_rho_mask": false,
+      "angle_grid_advertised": false,
+      "model_not_observations": true
+    }
+  },
+  "geometry_sha256": "1acb66a18a4e25c383942badee403da565ed4e39eac4239f7696dbe48aa1e06e",
+  "water_body_id": "ES070MSPF010300050",
+  "grid_sample": {
+    "sampled_rho_points": 121,
+    "static_mask_water": 71,
+    "dynamic_mask_water": 71,
+    "mask_disagreement": 0,
+    "both_masks_water_inside_polygon": 35,
+    "both_masks_water_outside_polygon": 36,
+    "both_masks_water_boundary": 0,
+    "both_masks_water_unknown": 0,
+    "inside_polygon_not_both_water": 0,
+    "inside_wet_finite_zeta": 35,
+    "scope": "11x11 stride-32 RHO sample at model time index 0 only, not full grid resolution or coverage; no numeric model values retained."
+  },
+  "source_kind": "ROMS/TOMS model history, model time not filename label. s levels not metres. Staggered grid components require co-location, angle and rotation/vertical transformation before directional maps. No full model or observation validation.",
+  "production_approved": false
+}
