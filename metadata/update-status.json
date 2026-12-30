@@ -77,5 +77,14 @@
   "conditional_live_audit": "metadata/conditional-source-live-audit.json",
   "csic_workbook_audit": "metadata/csic-sgd-workbook-audit.json",
   "conditional_software_tests_passed": 84,
-  "conditional_software_tests_optimized_passed": 84
+  "conditional_software_tests_optimized_passed": 84,
+  "environmental_candidate_audit": "metadata/environmental-candidate-audit.json",
+  "environmental_candidates_reviewed": 2,
+  "csic_publisher_mirror_members_verified": 2,
+  "csic_workbook_rows_screened": 272,
+  "csic_strict_lagoon_candidate_rows": 136,
+  "csic_strict_lagoon_candidate_known_depth_rows": 112,
+  "sediment_payload_http_status": 406,
+  "environmental_candidate_software_tests_passed": 90,
+  "environmental_candidate_software_tests_optimized_passed": 90
 }
