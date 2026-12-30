@@ -1,4 +1,5 @@
 # Samlet godkendelsesgennemgang – 30. december 2026
+> **Efterfølgende konkret upstream-kontrol:** Den oprindelige 63-posters SMARTLAGOON-iltningsprocentkandidat i denne historiske optælling er karantænesat; en ny separat privat 61-posters kandidat stammer direkte fra originalfilen. Se [priority-four-review.md](priority-four-review.md). De historiske antal og prioriteringen er bevaret til sporbarhed; ikke en liste over godkendte produkter.
 
 **Konklusion:** Alle 106 registerposter er nu individuelt samlet i én prioriteret godkendelses-/afklaringskø, inklusive deres konkrete tekniske status, licensstatus, rettighedsfelter, blokeringer og næste handling. Der er fortsat ingen godkendt miljømåleserie. Denne runde sammenholder tidligere undersøgelser og efterprøver private kandidaters struktur og periodedækning; den gentager ikke alle 106 live-forespørgsler. Det er en intern release-gate, ikke myndighedsgodkendelse eller juridisk rådgivning. Den oprindelige kildeliste er ikke genfundet; 106 er antal rekonstruerede registerposter, ikke 106 forskellige uafhængige udgivere.
 
