@@ -1,0 +1,610 @@
+{
+  "scope": "Manually executed bounded public CKAN API + registered UPCT CSV comparisons. No raw measurements returned in output. No automatic collection or production approval.",
+  "results": [
+    {
+      "source_id": "upct-l4-temperature",
+      "production_approved": false,
+      "package_transport": {
+        "url": "https://datosabiertos.regiondemurcia.es/admin/api/3/action/package_show?id=parametros-fisico-quimicos-biologicos-del-mar-menor-temperatura",
+        "http_status": 200,
+        "bytes": 5010,
+        "sha256": "741092c1462b6ea6f7289a2e2fa4d7558324b04857c83c685f9dd120d1fdffcc"
+      },
+      "package": {
+        "package_id": "56fdda53-e772-412c-bab0-8dda2f3fb8b3",
+        "package_name": "parametros-fisico-quimicos-biologicos-del-mar-menor-temperatura",
+        "package_metadata_modified": "2024-07-31T03:07:26.859341",
+        "package_license_id": null,
+        "package_license_title": null,
+        "license_uri_extra": "https://datosabiertos.regiondemurcia.es/avisolegal",
+        "declared_update_frequency": "Semanal (cada semana)",
+        "resource_id": "dbafcaf1-820c-4fee-9209-e7dd10560a8b",
+        "resource_url": "https://marmenor.upct.es/thredds/fileServer/L4/Temperatura.csv",
+        "resource_last_modified": "2024-07-31T03:07:26.779987",
+        "resource_count": 1,
+        "other_resource_count": 0,
+        "datastore_active": true
+      },
+      "datastore_transport": {
+        "url": "https://datosabiertos.regiondemurcia.es/admin/api/3/action/datastore_search?resource_id=dbafcaf1-820c-4fee-9209-e7dd10560a8b&limit=1000",
+        "http_status": 200,
+        "bytes": 38356,
+        "sha256": "e947ff925362126cc9d1aaa7b9830b892bd2199bc75c6854010b97566b6c1395"
+      },
+      "datastore_summary": {
+        "rows": 384,
+        "start": "2017-03-22",
+        "end": "2024-07-18",
+        "distinct_dates": 380,
+        "duplicate_date_rows": 4,
+        "identical_duplicate_rows": 4,
+        "conflicting_dates": [],
+        "invalid_rows": 0,
+        "missing_value_rows": 0,
+        "negative_means": 0,
+        "negative_sd": 0,
+        "ordered": true,
+        "units_declared": false
+      },
+      "status": "compared",
+      "upct_transport": {
+        "http_status": 200,
+        "attempts": 1,
+        "bytes": 18563,
+        "sha256": "cf8a4d40237fe0882fbe89a9cff588cde3f6f2e3de7c1dc8827edaac92067474",
+        "content_type": "application/octet-stream"
+      },
+      "upct_summary": {
+        "rows": 384,
+        "start": "2017-03-22",
+        "end": "2024-07-18",
+        "distinct_dates": 380,
+        "duplicate_date_rows": 4,
+        "identical_duplicate_rows": 4,
+        "conflicting_dates": [],
+        "invalid_rows": 0,
+        "missing_value_rows": 0,
+        "negative_means": 0,
+        "negative_sd": 0,
+        "ordered": true,
+        "units_declared": false
+      },
+      "upct_sha_matches_prior": true,
+      "comparison": {
+        "numeric_row_multisets_equal": true,
+        "ckan_only_rows": 0,
+        "upct_only_rows": 0,
+        "method": "Exact date text and Decimal means/deviations; multiplicity preserved; order not required."
+      }
+    },
+    {
+      "source_id": "upct-l4-salinity",
+      "production_approved": false,
+      "package_transport": {
+        "url": "https://datosabiertos.regiondemurcia.es/admin/api/3/action/package_show?id=parametros-fisico-quimicos-biologicos-del-mar-menor-salinidad",
+        "http_status": 200,
+        "bytes": 5130,
+        "sha256": "06aaefdfa6d427fdbda5de3180e40f1f1956457f546bb29597ee9871f806da3a"
+      },
+      "package": {
+        "package_id": "bf0bdb85-b0a5-42c6-9912-dc27732e4288",
+        "package_name": "parametros-fisico-quimicos-biologicos-del-mar-menor-salinidad",
+        "package_metadata_modified": "2024-07-31T03:07:08.458461",
+        "package_license_id": null,
+        "package_license_title": null,
+        "license_uri_extra": "https://datosabiertos.regiondemurcia.es/avisolegal",
+        "declared_update_frequency": "Semanal (cada semana)",
+        "resource_id": "194638ff-adcd-4980-99a1-1be3b8b7030d",
+        "resource_url": "https://marmenor.upct.es/thredds/fileServer/L4/Salinidad.csv",
+        "resource_last_modified": "2024-07-31T03:07:08.376564",
+        "resource_count": 1,
+        "other_resource_count": 0,
+        "datastore_active": true
+      },
+      "datastore_transport": {
+        "url": "https://datosabiertos.regiondemurcia.es/admin/api/3/action/datastore_search?resource_id=194638ff-adcd-4980-99a1-1be3b8b7030d&limit=1000",
+        "http_status": 200,
+        "bytes": 38077,
+        "sha256": "058107e7feae77d49f5c2903107562417604c9e5acf1bc878615d2085afcccd4"
+      },
+      "datastore_summary": {
+        "rows": 384,
+        "start": "2017-03-22",
+        "end": "2024-07-18",
+        "distinct_dates": 380,
+        "duplicate_date_rows": 4,
+        "identical_duplicate_rows": 4,
+        "conflicting_dates": [],
+        "invalid_rows": 0,
+        "missing_value_rows": 0,
+        "negative_means": 0,
+        "negative_sd": 0,
+        "ordered": true,
+        "units_declared": false
+      },
+      "status": "compared",
+      "upct_transport": {
+        "http_status": 200,
+        "attempts": 1,
+        "bytes": 18284,
+        "sha256": "fa2d5486bec3becc526ce6728659b09cee6f3cbdbe1b63c9bd53d1f4723b6bc2",
+        "content_type": "application/octet-stream"
+      },
+      "upct_summary": {
+        "rows": 384,
+        "start": "2017-03-22",
+        "end": "2024-07-18",
+        "distinct_dates": 380,
+        "duplicate_date_rows": 4,
+        "identical_duplicate_rows": 4,
+        "conflicting_dates": [],
+        "invalid_rows": 0,
+        "missing_value_rows": 0,
+        "negative_means": 0,
+        "negative_sd": 0,
+        "ordered": true,
+        "units_declared": false
+      },
+      "upct_sha_matches_prior": true,
+      "comparison": {
+        "numeric_row_multisets_equal": true,
+        "ckan_only_rows": 0,
+        "upct_only_rows": 0,
+        "method": "Exact date text and Decimal means/deviations; multiplicity preserved; order not required."
+      }
+    },
+    {
+      "source_id": "upct-l4-oxygen",
+      "production_approved": false,
+      "package_transport": {
+        "url": "https://datosabiertos.regiondemurcia.es/admin/api/3/action/package_show?id=parametros-fisico-quimicos-biologicos-del-mar-menor-oxigeno",
+        "http_status": 200,
+        "bytes": 5169,
+        "sha256": "92aefa8b88e518a4f32068e18c0ce3060b41bcc5fb144588b5b5e9c5f4e8b852"
+      },
+      "package": {
+        "package_id": "d56c2961-97db-4774-8357-03fe77bc1232",
+        "package_name": "parametros-fisico-quimicos-biologicos-del-mar-menor-oxigeno",
+        "package_metadata_modified": "2024-07-31T03:07:17.541789",
+        "package_license_id": null,
+        "package_license_title": null,
+        "license_uri_extra": "https://datosabiertos.regiondemurcia.es/avisolegal",
+        "declared_update_frequency": "Semanal (cada semana)",
+        "resource_id": "bd3c2fd1-c1dc-41ec-906b-34bc5ff33f98",
+        "resource_url": "https://marmenor.upct.es/thredds/fileServer/L4/Oxigeno.csv",
+        "resource_last_modified": "2024-07-31T03:07:17.467434",
+        "resource_count": 1,
+        "other_resource_count": 0,
+        "datastore_active": true
+      },
+      "datastore_transport": {
+        "url": "https://datosabiertos.regiondemurcia.es/admin/api/3/action/datastore_search?resource_id=bd3c2fd1-c1dc-41ec-906b-34bc5ff33f98&limit=1000",
+        "http_status": 200,
+        "bytes": 37999,
+        "sha256": "47ba694a6672c94f7ec3e9fd56f79d7003efc6e8a4382e82550be0e102fda610"
+      },
+      "datastore_summary": {
+        "rows": 384,
+        "start": "2017-03-22",
+        "end": "2024-07-18",
+        "distinct_dates": 380,
+        "duplicate_date_rows": 4,
+        "identical_duplicate_rows": 4,
+        "conflicting_dates": [],
+        "invalid_rows": 0,
+        "missing_value_rows": 0,
+        "negative_means": 0,
+        "negative_sd": 0,
+        "ordered": true,
+        "units_declared": false
+      },
+      "status": "compared",
+      "upct_transport": {
+        "http_status": 200,
+        "attempts": 1,
+        "bytes": 18206,
+        "sha256": "41afe0c37bda5c41e1a44f9bcf08ed174a1803939d4875bb3b0a75db026fdfc2",
+        "content_type": "application/octet-stream"
+      },
+      "upct_summary": {
+        "rows": 384,
+        "start": "2017-03-22",
+        "end": "2024-07-18",
+        "distinct_dates": 380,
+        "duplicate_date_rows": 4,
+        "identical_duplicate_rows": 4,
+        "conflicting_dates": [],
+        "invalid_rows": 0,
+        "missing_value_rows": 0,
+        "negative_means": 0,
+        "negative_sd": 0,
+        "ordered": true,
+        "units_declared": false
+      },
+      "upct_sha_matches_prior": true,
+      "comparison": {
+        "numeric_row_multisets_equal": true,
+        "ckan_only_rows": 0,
+        "upct_only_rows": 0,
+        "method": "Exact date text and Decimal means/deviations; multiplicity preserved; order not required."
+      }
+    },
+    {
+      "source_id": "upct-l4-turbidity",
+      "production_approved": false,
+      "package_transport": {
+        "url": "https://datosabiertos.regiondemurcia.es/admin/api/3/action/package_show?id=parametros-fisico-quimicos-biologicos-del-mar-menor-turbidez",
+        "http_status": 200,
+        "bytes": 4944,
+        "sha256": "78175fa1b5b5eee2b05886496bcf94ac89d59d07ca3bad573bcab6df9833620d"
+      },
+      "package": {
+        "package_id": "7e9b84fa-cb05-4f94-8612-5ad7a4293a99",
+        "package_name": "parametros-fisico-quimicos-biologicos-del-mar-menor-turbidez",
+        "package_metadata_modified": "2024-07-31T03:06:40.716963",
+        "package_license_id": null,
+        "package_license_title": null,
+        "license_uri_extra": "https://datosabiertos.regiondemurcia.es/avisolegal",
+        "declared_update_frequency": "Semanal (cada semana)",
+        "resource_id": "c6824049-7bad-4128-9cc0-ab099af17009",
+        "resource_url": "https://marmenor.upct.es/thredds/fileServer/L4/Turbidez.csv",
+        "resource_last_modified": "2024-07-31T03:06:40.649372",
+        "resource_count": 1,
+        "other_resource_count": 0,
+        "datastore_active": true
+      },
+      "datastore_transport": {
+        "url": "https://datosabiertos.regiondemurcia.es/admin/api/3/action/datastore_search?resource_id=c6824049-7bad-4128-9cc0-ab099af17009&limit=1000",
+        "http_status": 200,
+        "bytes": 38108,
+        "sha256": "d66ca2537b2f77ed8b8bcf5fbf10dc4d7d861b169ddd994e77d89b6f9ac51ec7"
+      },
+      "datastore_summary": {
+        "rows": 384,
+        "start": "2017-03-22",
+        "end": "2024-07-18",
+        "distinct_dates": 380,
+        "duplicate_date_rows": 4,
+        "identical_duplicate_rows": 4,
+        "conflicting_dates": [],
+        "invalid_rows": 0,
+        "missing_value_rows": 0,
+        "negative_means": 0,
+        "negative_sd": 0,
+        "ordered": true,
+        "units_declared": false
+      },
+      "status": "compared",
+      "upct_transport": {
+        "http_status": 200,
+        "attempts": 1,
+        "bytes": 18315,
+        "sha256": "1ccf552bbd7ed19387a4c8c738eb542e5a7360ea04af49c51c5bc581a2f15d0e",
+        "content_type": "application/octet-stream"
+      },
+      "upct_summary": {
+        "rows": 384,
+        "start": "2017-03-22",
+        "end": "2024-07-18",
+        "distinct_dates": 380,
+        "duplicate_date_rows": 4,
+        "identical_duplicate_rows": 4,
+        "conflicting_dates": [],
+        "invalid_rows": 0,
+        "missing_value_rows": 0,
+        "negative_means": 0,
+        "negative_sd": 0,
+        "ordered": true,
+        "units_declared": false
+      },
+      "upct_sha_matches_prior": true,
+      "comparison": {
+        "numeric_row_multisets_equal": true,
+        "ckan_only_rows": 0,
+        "upct_only_rows": 0,
+        "method": "Exact date text and Decimal means/deviations; multiplicity preserved; order not required."
+      }
+    },
+    {
+      "source_id": "upct-l4-transparency",
+      "production_approved": false,
+      "package_transport": {
+        "url": "https://datosabiertos.regiondemurcia.es/admin/api/3/action/package_show?id=parametros-fisico-quimicos-biologicos-del-mar-menor-transparencia",
+        "http_status": 200,
+        "bytes": 4850,
+        "sha256": "7427bb3cae9fbe1e223af049b21057e17b2a5a359d50f86d66c85aa978cb48af"
+      },
+      "package": {
+        "package_id": "5a559da7-ff0a-4376-993d-3e7401c19265",
+        "package_name": "parametros-fisico-quimicos-biologicos-del-mar-menor-transparencia",
+        "package_metadata_modified": "2024-07-31T03:06:59.300280",
+        "package_license_id": null,
+        "package_license_title": null,
+        "license_uri_extra": "https://datosabiertos.regiondemurcia.es/avisolegal",
+        "declared_update_frequency": "Semanal (cada semana)",
+        "resource_id": "93de5a09-aea4-4897-91f7-f79a4d39394a",
+        "resource_url": "https://marmenor.upct.es/thredds/fileServer/L4/Transparencia.csv",
+        "resource_last_modified": "2024-07-31T03:06:59.219097",
+        "resource_count": 1,
+        "other_resource_count": 0,
+        "datastore_active": true
+      },
+      "datastore_transport": {
+        "url": "https://datosabiertos.regiondemurcia.es/admin/api/3/action/datastore_search?resource_id=93de5a09-aea4-4897-91f7-f79a4d39394a&limit=1000",
+        "http_status": 200,
+        "bytes": 35836,
+        "sha256": "e5099ee93c33b11ba9e75fcdb85ac3232af072d4caeac2d5d1ac5e1ffecb9aa6"
+      },
+      "datastore_summary": {
+        "rows": 361,
+        "start": "2016-08-08",
+        "end": "2024-07-18",
+        "distinct_dates": 352,
+        "duplicate_date_rows": 9,
+        "identical_duplicate_rows": 6,
+        "conflicting_dates": [
+          "2023-01-25",
+          "2023-02-23",
+          "2023-04-20"
+        ],
+        "invalid_rows": 0,
+        "missing_value_rows": 0,
+        "negative_means": 361,
+        "negative_sd": 0,
+        "ordered": false,
+        "units_declared": false
+      },
+      "status": "compared",
+      "upct_transport": {
+        "http_status": 200,
+        "attempts": 1,
+        "bytes": 17193,
+        "sha256": "e283e1bb1ca7d4d4070fcc9dee5f85286412fafac64cf49c43e3b56e11601004",
+        "content_type": "application/octet-stream"
+      },
+      "upct_summary": {
+        "rows": 361,
+        "start": "2016-08-08",
+        "end": "2024-07-18",
+        "distinct_dates": 352,
+        "duplicate_date_rows": 9,
+        "identical_duplicate_rows": 6,
+        "conflicting_dates": [
+          "2023-01-25",
+          "2023-02-23",
+          "2023-04-20"
+        ],
+        "invalid_rows": 0,
+        "missing_value_rows": 0,
+        "negative_means": 361,
+        "negative_sd": 0,
+        "ordered": false,
+        "units_declared": false
+      },
+      "upct_sha_matches_prior": true,
+      "comparison": {
+        "numeric_row_multisets_equal": true,
+        "ckan_only_rows": 0,
+        "upct_only_rows": 0,
+        "method": "Exact date text and Decimal means/deviations; multiplicity preserved; order not required."
+      }
+    },
+    {
+      "source_id": "upct-l4-chlorophyll",
+      "production_approved": false,
+      "package_transport": {
+        "url": "https://datosabiertos.regiondemurcia.es/admin/api/3/action/package_show?id=parametros-fisico-quimicos-biologicos-del-mar-menor-clorofila",
+        "http_status": 200,
+        "bytes": 6042,
+        "sha256": "c9448957e78307ba626e2dfd0f26a5e361dd9697adfe22b350b960183ec762b7"
+      },
+      "package": {
+        "package_id": "f6a14b56-0d29-47cb-a3d8-d5de4c4b9a80",
+        "package_name": "parametros-fisico-quimicos-biologicos-del-mar-menor-clorofila",
+        "package_metadata_modified": "2024-07-31T03:06:50.125475",
+        "package_license_id": null,
+        "package_license_title": null,
+        "license_uri_extra": "https://datosabiertos.regiondemurcia.es/avisolegal",
+        "declared_update_frequency": "Semanal (cada semana)",
+        "resource_id": "2125cefc-7e9a-44a3-8086-1815e33750f9",
+        "resource_url": "https://marmenor.upct.es/thredds/fileServer/L4/Clorofila.csv",
+        "resource_last_modified": "2024-07-31T03:06:50.039083",
+        "resource_count": 1,
+        "other_resource_count": 0,
+        "datastore_active": true
+      },
+      "datastore_transport": {
+        "url": "https://datosabiertos.regiondemurcia.es/admin/api/3/action/datastore_search?resource_id=2125cefc-7e9a-44a3-8086-1815e33750f9&limit=1000",
+        "http_status": 200,
+        "bytes": 37682,
+        "sha256": "580325c791a41bcc71c99ad5dda526c6584a917304f9f632e54b2229c4857d2f"
+      },
+      "datastore_summary": {
+        "rows": 378,
+        "start": "2017-05-19",
+        "end": "2024-07-18",
+        "distinct_dates": 374,
+        "duplicate_date_rows": 4,
+        "identical_duplicate_rows": 4,
+        "conflicting_dates": [],
+        "invalid_rows": 0,
+        "missing_value_rows": 0,
+        "negative_means": 0,
+        "negative_sd": 0,
+        "ordered": true,
+        "units_declared": false
+      },
+      "status": "compared",
+      "upct_transport": {
+        "http_status": 200,
+        "attempts": 1,
+        "bytes": 18189,
+        "sha256": "200647005f83579da6677488768002720bcbe883c71fb722f9393ced37a671b1",
+        "content_type": "application/octet-stream"
+      },
+      "upct_summary": {
+        "rows": 378,
+        "start": "2017-05-19",
+        "end": "2024-07-18",
+        "distinct_dates": 374,
+        "duplicate_date_rows": 4,
+        "identical_duplicate_rows": 4,
+        "conflicting_dates": [],
+        "invalid_rows": 0,
+        "missing_value_rows": 0,
+        "negative_means": 0,
+        "negative_sd": 0,
+        "ordered": true,
+        "units_declared": false
+      },
+      "upct_sha_matches_prior": true,
+      "comparison": {
+        "numeric_row_multisets_equal": true,
+        "ckan_only_rows": 0,
+        "upct_only_rows": 0,
+        "method": "Exact date text and Decimal means/deviations; multiplicity preserved; order not required."
+      }
+    }
+  ],
+  "catalogue_search": {
+    "transport": {
+      "url": "https://datosabiertos.regiondemurcia.es/admin/api/3/action/package_search?q=title%3A%22Mar+Menor%22&rows=100",
+      "http_status": 200,
+      "bytes": 30630,
+      "sha256": "23e1954d7b6aa8becf4d9728101192891c0e09379517c20e3de5f436562b6b72"
+    },
+    "query": "title:\"Mar Menor\"",
+    "total_catalogue_matches": 6,
+    "returned": 6,
+    "complete_result": true,
+    "packages": [
+      {
+        "name": "parametros-fisico-quimicos-biologicos-del-mar-menor-temperatura",
+        "title": "Parámetros físico-químicos-biológicos del Mar Menor (temperatura)",
+        "metadata_modified": "2024-07-31T03:07:26.859341",
+        "resource_count": 1
+      },
+      {
+        "name": "parametros-fisico-quimicos-biologicos-del-mar-menor-oxigeno",
+        "title": "Parámetros físico-químicos-biológicos del Mar Menor (oxígeno)",
+        "metadata_modified": "2024-07-31T03:07:17.541789",
+        "resource_count": 1
+      },
+      {
+        "name": "parametros-fisico-quimicos-biologicos-del-mar-menor-salinidad",
+        "title": "Parámetros físico-químicos-biológicos del Mar Menor (salinidad)",
+        "metadata_modified": "2024-07-31T03:07:08.458461",
+        "resource_count": 1
+      },
+      {
+        "name": "parametros-fisico-quimicos-biologicos-del-mar-menor-transparencia",
+        "title": "Parámetros físico-químicos-biológicos del Mar Menor (transparencia)",
+        "metadata_modified": "2024-07-31T03:06:59.300280",
+        "resource_count": 1
+      },
+      {
+        "name": "parametros-fisico-quimicos-biologicos-del-mar-menor-clorofila",
+        "title": "Parámetros físico-químicos-biológicos del Mar Menor (clorofila)",
+        "metadata_modified": "2024-07-31T03:06:50.125475",
+        "resource_count": 1
+      },
+      {
+        "name": "parametros-fisico-quimicos-biologicos-del-mar-menor-turbidez",
+        "title": "Parámetros físico-químicos-biológicos del Mar Menor (turbidez)",
+        "metadata_modified": "2024-07-31T03:06:40.716963",
+        "resource_count": 1
+      }
+    ]
+  },
+  "production_approved": false,
+  "catalogue_search_initial_broad": {
+    "transport": {
+      "url": "https://datosabiertos.regiondemurcia.es/admin/api/3/action/package_search?q=Mar+Menor&rows=100",
+      "http_status": 200,
+      "bytes": 500898,
+      "sha256": "ff87bd90055f64397e1b5cbc5e17f07299209db2931ce4137b6da260a803fa90"
+    },
+    "total_catalogue_matches": 129,
+    "returned": 100,
+    "complete_result": false
+  },
+  "review_date": "2026-12-30",
+  "documentary_review": {
+    "carm_index": {
+      "url": "https://canalmarmenor.carm.es/informe-semanal-consejo-de-gobierno-2/",
+      "newest_indexed_report_date": "2026-12-23",
+      "direct_access": "bot_challenge",
+      "latest_report_payload_verified": false,
+      "date_is_observation_date": false
+    },
+    "carm_specific_report": {
+      "url": "https://canalmarmenor.carm.es/wp-content/uploads/informe_cdg_10_12_2026_revisado_director-copia.pdf",
+      "report_label_date": "2026-12-10",
+      "ctd_campaign_date": "2026-12-02",
+      "reported_station_count": 20,
+      "method": "IMIDA CTD, provider processing platform",
+      "reported_units": {
+        "chlorophyll": "mg/m³",
+        "salinity": "PSU",
+        "oxygen": "mg/l",
+        "temperature": "°C",
+        "turbidity": "FTU",
+        "transparency": "m"
+      },
+      "access_mode": "indexed PDF content; no binary checksum/signature independently verified",
+      "reuse_permission_verified": false,
+      "report_values_retained": false
+    },
+    "carm_annual_report": {
+      "url": "https://transparencia.carm.es/wres/transparencia/doc/Consejo_Gobierno/2026-09-17/punto_19_Informe_anual_Mar_Menor_2025.pdf",
+      "report_year": 2025,
+      "sections": [
+        "environmental monitoring",
+        "Article 11 implementation"
+      ],
+      "scope": "Describes weekly IMIDA monitoring since 2024 including nutrient analyses; no station observations copied."
+    },
+    "belich_index": {
+      "url": "https://www.miteco.gob.es/es/ministerio/planes-estrategias/mar-menor/mejora-conocimiento.html",
+      "latest_listed_report_month": "2026-10",
+      "label_date_error": "Index gives 27/10/2026–14/10/2026 (reversed); linked report cover says 27/09/2026–13/10/2026."
+    },
+    "belich_june": {
+      "url": "https://www.miteco.gob.es/content/dam/miteco/es/ministerio/planes-estrategias/mar-menor/Informe-IEO-JUNIO-2026.pdf",
+      "reported_period_start": "2026-04-01",
+      "reported_period_end": "2026-06-15",
+      "express_permission_notice": true,
+      "link_only": true
+    },
+    "belich_october": {
+      "url": "https://www.miteco.gob.es/content/dam/miteco/es/ministerio/planes-estrategias/mar-menor/Reporte_BELICH_14102026_.pdf",
+      "reported_period_start": "2026-09-27",
+      "reported_period_end": "2026-10-13",
+      "event_specific_not_continuous_series": true,
+      "reuse_permission_verified": false,
+      "link_only": true
+    },
+    "belich_catalogue": {
+      "url": "https://iepnb.gob.es/catalogo/es/dataset/05209396-3c93-582b-9937-74d4f3ea4656",
+      "metadata_updated": "2026-06-25",
+      "public_access_classification": true,
+      "distribution_format": "HTML",
+      "resource_type": "Report",
+      "live_measurement_api_verified": false
+    },
+    "imida_api_documentation": {
+      "url": "https://doi.org/10.3390/s22176507",
+      "published_year": 2022,
+      "illustrated_path": "/api/eda_marmenor/ctd/interpolation_lastweek/{param}",
+      "documented_product": "interpolated image",
+      "public_base_url_verified": false,
+      "current_api_verified": false,
+      "contact": "https://www.imida.es/es/web/imida/contacto"
+    },
+    "legal": {
+      "ley_3_2020_article_11": "https://www.boe.es/eli/es-mc/l/2020/07/27/3/con",
+      "carm_terms": "https://datosabiertos.regiondemurcia.es/avisolegal",
+      "scope": "Public electronic reusable environmental information duty for regional authority; general reuse terms apply to documents subject to them, not blanket license for every report or external product. No bypass or legal conclusion that the BELICH notice is ineffective."
+    }
+  }
+}
