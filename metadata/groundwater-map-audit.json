@@ -1,0 +1,207 @@
+{
+  "chs_polygon_responses": [
+    {
+      "layer": 111,
+      "label": "Cuenca vertiente Mar Menor",
+      "source": "https://www.chsegura.es/server/rest/services/VISOR_CHSIC3/VISOR_PUBLICO_ETRS89_v5_vectorial_dinamico/MapServer/111",
+      "sha256": "64911046be5ddbd08cc91778f76985f54e19cc4170309ea84f1c1c3362fcc78b",
+      "attribute_hectares": 18103.31044624759,
+      "projected_area_km2": 181.033104
+    },
+    {
+      "layer": 300,
+      "label": "Cuenca vertiente Mar Menor",
+      "source": "https://www.chsegura.es/server/rest/services/VISOR_CHSIC3/VISOR_PUBLICO_ETRS89_v5_vectorial_dinamico/MapServer/300",
+      "sha256": "5fc5a7db1400eabc5a5d21f6261d7ada56dd759b294ac728fc20d3ae3a8e22e6",
+      "attribute_hectares": 18103.3104462,
+      "projected_area_km2": 181.033104
+    },
+    {
+      "layer": 111,
+      "label": "Cuenca vertienteRambla del Albujón",
+      "source": "https://www.chsegura.es/server/rest/services/VISOR_CHSIC3/VISOR_PUBLICO_ETRS89_v5_vectorial_dinamico/MapServer/111",
+      "sha256": "321f8f00b35a791e068724d1b6a827d95e30288197ebae9a072f58ecef72deca",
+      "attribute_hectares": 1907.63507858005,
+      "projected_area_km2": 19.076351
+    }
+  ],
+  "CHS_111_300_geometry_equal": true,
+  "CHS_two_named_polygon_intersection_km2": 0.0,
+  "station_classification": [
+    {
+      "station_code": "AL41",
+      "source_catchment_flag": 0,
+      "CHS_Mar_Menor": "outside",
+      "CHS_Albujon": "outside"
+    },
+    {
+      "station_code": "AL52",
+      "source_catchment_flag": 0,
+      "CHS_Mar_Menor": "outside",
+      "CHS_Albujon": "outside"
+    },
+    {
+      "station_code": "CA12",
+      "source_catchment_flag": 1,
+      "CHS_Mar_Menor": "outside",
+      "CHS_Albujon": "outside"
+    },
+    {
+      "station_code": "CA21",
+      "source_catchment_flag": 1,
+      "CHS_Mar_Menor": "outside",
+      "CHS_Albujon": "outside"
+    },
+    {
+      "station_code": "CA42",
+      "source_catchment_flag": 1,
+      "CHS_Mar_Menor": "outside",
+      "CHS_Albujon": "outside"
+    },
+    {
+      "station_code": "CA52",
+      "source_catchment_flag": 1,
+      "CHS_Mar_Menor": "outside",
+      "CHS_Albujon": "outside"
+    },
+    {
+      "station_code": "CA73",
+      "source_catchment_flag": 1,
+      "CHS_Mar_Menor": "outside",
+      "CHS_Albujon": "outside"
+    },
+    {
+      "station_code": "CA91",
+      "source_catchment_flag": 1,
+      "CHS_Mar_Menor": "outside",
+      "CHS_Albujon": "outside"
+    },
+    {
+      "station_code": "MU31",
+      "source_catchment_flag": 0,
+      "CHS_Mar_Menor": "outside",
+      "CHS_Albujon": "outside"
+    },
+    {
+      "station_code": "MU52",
+      "source_catchment_flag": 0,
+      "CHS_Mar_Menor": "outside",
+      "CHS_Albujon": "outside"
+    },
+    {
+      "station_code": "MU62",
+      "source_catchment_flag": 0,
+      "CHS_Mar_Menor": "outside",
+      "CHS_Albujon": "outside"
+    },
+    {
+      "station_code": "TP22",
+      "source_catchment_flag": 1,
+      "CHS_Mar_Menor": "inside",
+      "CHS_Albujon": "outside"
+    },
+    {
+      "station_code": "TP42",
+      "source_catchment_flag": 1,
+      "CHS_Mar_Menor": "outside",
+      "CHS_Albujon": "outside"
+    },
+    {
+      "station_code": "TP52",
+      "source_catchment_flag": 1,
+      "CHS_Mar_Menor": "outside",
+      "CHS_Albujon": "outside"
+    },
+    {
+      "station_code": "TP73",
+      "source_catchment_flag": 1,
+      "CHS_Mar_Menor": "outside",
+      "CHS_Albujon": "outside"
+    },
+    {
+      "station_code": "TP82",
+      "source_catchment_flag": 1,
+      "CHS_Mar_Menor": "outside",
+      "CHS_Albujon": "outside"
+    },
+    {
+      "station_code": "TP91",
+      "source_catchment_flag": 1,
+      "CHS_Mar_Menor": "outside",
+      "CHS_Albujon": "outside"
+    }
+  ],
+  "source_flagged_inside_count": 12,
+  "source_flagged_inside_matching_CHS_Mar_Menor_count": 1,
+  "full_catchment_geometry_independently_verified": false,
+  "water_polygon_sha256": "1acb66a18a4e25c383942badee403da565ed4e39eac4239f7696dbe48aa1e06e",
+  "zenodo_record": 14865102,
+  "doi": "10.5281/zenodo.14865102",
+  "record_license": "CC BY 4.0; upstream scope review pending",
+  "publisher_files": [
+    {
+      "name": "README_Arauzo et al 2024, Nitrate in Segura Hydrological District, Est Geol.pdf",
+      "bytes": 17870173,
+      "publisher_md5": "9839917790a2acaec340b2747ffdea95",
+      "sha256": "32804c51c79776089e2ed8d0a7ac5b76106fd7f408b192e34302310fb018d72b"
+    },
+    {
+      "name": "Map of nitrate in groundwater 2021_Segura.zip",
+      "bytes": 5058143,
+      "publisher_md5": "53ba32f0ff28b2e443b950172652f407",
+      "sha256": "bb5e20321e5453b2ee6a90b8e76747086c69e1adb3dd5e0149ad4c2a64f1ac4a"
+    }
+  ],
+  "raster": {
+    "raster_member": "MAP OF NITRATE IN GROUNDWATER_SEGURA.tif",
+    "raster_member_sha256": "58200f55803a82ef1ad6557ffcb703f606e9181a36e03db6e9ff327eed5839ad",
+    "raster_size": [
+      7364,
+      8332
+    ],
+    "spatial_reference_equivalent": "EPSG:25830",
+    "pixel_size_m": [
+      25,
+      25
+    ],
+    "encoding": "Int16",
+    "nodata": -32768,
+    "band_units": null,
+    "scale": null,
+    "offset": null,
+    "all_pixels": {
+      "pixels": 61356848,
+      "numeric": 22438578,
+      "nodata_or_nonfinite": 38918270,
+      "negative_numeric": 0,
+      "zero_numeric": 267985
+    },
+    "center_pixel_overlays": {
+      "CHS_Mar_Menor": {
+        "pixels": 289656,
+        "numeric": 284476,
+        "nodata_or_nonfinite": 5180,
+        "negative_numeric": 0,
+        "zero_numeric": 0
+      },
+      "CHS_Albujon": {
+        "pixels": 30651,
+        "numeric": 30651,
+        "nodata_or_nonfinite": 0,
+        "negative_numeric": 0,
+        "zero_numeric": 0
+      },
+      "official_lagoon_water_polygon": {
+        "pixels": 216234,
+        "numeric": 0,
+        "nodata_or_nonfinite": 216234,
+        "negative_numeric": 0,
+        "zero_numeric": 0
+      }
+    },
+    "source_kind": "2021 aquifer-by-aquifer IDW interpolation from annual means; not observation points or time series",
+    "record_and_zip_metadata_Ebro_reference_conflicts_with_Segura_readme_and_title": true
+  },
+  "production_approved": false,
+  "scope": "Geometry comparison and raster cell counts only. Limited named administrative polygons not the entire terrestrial or groundwater catchment. No nitrate pixel values, coordinates or raster file retained in repository."
+}
