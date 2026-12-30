@@ -1,0 +1,938 @@
+{
+  "source_doi": "10.5281/zenodo.25014052",
+  "archive_sha256": {
+    "Hydrology.zip": "05cb84ad282bf8d3ce7396b02308a3cddfe2982cac3de2cacc3b144d605e33f1",
+    "Meteorology.zip": "351d3604e17a7a9f86b025cbba0272864751087c2bf1dad2854df8e1c97aac27"
+  },
+  "location_pdf_sha256": "17c01465388faafe7624c728fde66b7ee757f18c8abe92ce7cf674e0dea70e33",
+  "methods_sha256": "bdb2bc893baf08b442dca67b0e8e21ecdfc32ebb7bcb52fe2b4ce13acaaf552f",
+  "files": [
+    {
+      "file": "Hydrology/COND/CARM_Albujon_COND.nc",
+      "sha256": "50bc76c0ddf4f9927a28f572d3019cf59566a11da4a3c666a27c84a5c578be29",
+      "scope": "external_input_unknown_temperature_compensation",
+      "axis": {
+        "time_labels": 718,
+        "range": [
+          "2019-08-30",
+          "2025-12-31"
+        ],
+        "one_hour_steps": 0,
+        "one_minute_steps": 0,
+        "exact_hour_lattice_labels": 718
+      },
+      "fields": [
+        {
+          "variable": "conductivity",
+          "units": "uS cm-1",
+          "numeric": 709,
+          "missing": 9,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "negative": 0,
+          "zero": 0,
+          "humidity_outside_0_100": null,
+          "scientific_quality_verified": false
+        }
+      ]
+    },
+    {
+      "file": "Hydrology/COND/CHS_Albujon_COND.nc",
+      "sha256": "ab1641d25d318aed070a8e6fdb92a26ffc6938848d3492c6286d13cf237e4e59",
+      "scope": "external_input_20degC_daily_sample_mean",
+      "axis": {
+        "time_labels": 446,
+        "range": [
+          "2006-01-31",
+          "2025-11-24"
+        ],
+        "one_hour_steps": 0,
+        "one_minute_steps": 0,
+        "exact_hour_lattice_labels": 446
+      },
+      "fields": [
+        {
+          "variable": "conductivity",
+          "units": "uS cm-1",
+          "numeric": 446,
+          "missing": 0,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "negative": 0,
+          "zero": 0,
+          "humidity_outside_0_100": null,
+          "scientific_quality_verified": false
+        }
+      ]
+    },
+    {
+      "file": "Hydrology/FLOW/CHS_Albujon_FLOW_DAILY.nc",
+      "sha256": "c8b5f07a07c42dc0f34174c183a89fd238dbfede4560e81e414646e24250effc",
+      "scope": "external_albujon_gauge_rechecked_not_lagoon_input",
+      "axis": {
+        "time_labels": 1869,
+        "range": [
+          "2020-11-19",
+          "2025-12-31"
+        ],
+        "one_hour_steps": 0,
+        "one_minute_steps": 0,
+        "exact_hour_lattice_labels": 1869,
+        "bounds": {
+          "intervals": 1869,
+          "one_hour": 0,
+          "one_day": 1869,
+          "end_labels": 1869,
+          "labels_inside_closed_bounds": 1869,
+          "adjacent_gaps": 0,
+          "adjacent_overlaps": 0
+        }
+      },
+      "fields": [
+        {
+          "variable": "water_volume_transport_in_river_channel",
+          "units": "m3 s-1",
+          "numeric": 1847,
+          "missing": 22,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "negative": 0,
+          "zero": 64,
+          "humidity_outside_0_100": null,
+          "scientific_quality_verified": false
+        },
+        {
+          "variable": "accumulated_water_volume_transport",
+          "units": "m3",
+          "numeric": 1847,
+          "missing": 22,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "negative": 0,
+          "zero": 64,
+          "humidity_outside_0_100": null,
+          "scientific_quality_verified": false
+        }
+      ],
+      "within_resolution_arithmetic": {
+        "pairs": 1847,
+        "matches_by_relative_tolerance": {
+          "1e-06": 1847,
+          "0.001": 1847,
+          "0.01": 1847,
+          "0.05": 1847,
+          "0.1": 1847
+        },
+        "absolute_tolerance": 1e-06,
+        "not_scientific_validation": true
+      },
+      "only_flow": 0,
+      "only_volume": 0
+    },
+    {
+      "file": "Hydrology/FLOW/CHS_Albujon_FLOW_HOURLY.nc",
+      "sha256": "73803edea1b2e3561ae412c8bffce14de65068ef8a205acb87781b5b4ac28cdb",
+      "scope": "external_albujon_gauge_rechecked_not_lagoon_input",
+      "axis": {
+        "time_labels": 43548,
+        "range": [
+          "2021-01-12",
+          "2025-12-31"
+        ],
+        "one_hour_steps": 43547,
+        "one_minute_steps": 0,
+        "exact_hour_lattice_labels": 43548,
+        "bounds": {
+          "intervals": 43548,
+          "one_hour": 43548,
+          "one_day": 0,
+          "end_labels": 43548,
+          "labels_inside_closed_bounds": 43548,
+          "adjacent_gaps": 0,
+          "adjacent_overlaps": 0
+        }
+      },
+      "fields": [
+        {
+          "variable": "water_volume_transport_in_river_channel",
+          "units": "m3 s-1",
+          "numeric": 43350,
+          "missing": 198,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "negative": 0,
+          "zero": 1030,
+          "humidity_outside_0_100": null,
+          "scientific_quality_verified": false
+        },
+        {
+          "variable": "accumulated_water_volume_transport",
+          "units": "m3",
+          "numeric": 43371,
+          "missing": 177,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "negative": 0,
+          "zero": 1051,
+          "humidity_outside_0_100": null,
+          "scientific_quality_verified": false
+        }
+      ],
+      "within_resolution_arithmetic": {
+        "pairs": 43350,
+        "matches_by_relative_tolerance": {
+          "1e-06": 43350,
+          "0.001": 43350,
+          "0.01": 43350,
+          "0.05": 43350,
+          "0.1": 43350
+        },
+        "absolute_tolerance": 1e-06,
+        "not_scientific_validation": true
+      },
+      "only_flow": 0,
+      "only_volume": 21
+    },
+    {
+      "file": "Hydrology/PR/IEO_PR_ANNUAL.nc",
+      "sha256": "c971daf1e231f62f4f59b09cd44020438dc8480862c721f34b88db7aa79722c5",
+      "scope": "annual_p99_not_precipitation_sum",
+      "axis": {
+        "time_labels": 90,
+        "range": [
+          "1933-01-01",
+          "2022-01-01"
+        ],
+        "one_hour_steps": 0,
+        "one_minute_steps": 0,
+        "exact_hour_lattice_labels": 90,
+        "bounds": {
+          "intervals": 90,
+          "one_hour": 0,
+          "one_day": 0,
+          "end_labels": 0,
+          "labels_inside_closed_bounds": 90,
+          "adjacent_gaps": 0,
+          "adjacent_overlaps": 0
+        }
+      },
+      "fields": [
+        {
+          "variable": "precipitation",
+          "units": "mm",
+          "numeric": 298,
+          "missing": 62,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "negative": 0,
+          "zero": 0,
+          "humidity_outside_0_100": null,
+          "scientific_quality_verified": false
+        }
+      ]
+    },
+    {
+      "file": "Hydrology/PR/SIAM_PR.nc",
+      "sha256": "cf287b89e9f7429a5ed4228b0ea369260a83e5dda67734ca83092130b6b2e295",
+      "scope": "hourly_accumulation_station_only",
+      "axis": {
+        "time_labels": 262991,
+        "range": [
+          "1996-01-01",
+          "2025-12-31"
+        ],
+        "one_hour_steps": 262990,
+        "one_minute_steps": 0,
+        "exact_hour_lattice_labels": 262991,
+        "bounds": {
+          "intervals": 262991,
+          "one_hour": 262991,
+          "one_day": 0,
+          "end_labels": 262991,
+          "labels_inside_closed_bounds": 262991,
+          "adjacent_gaps": 0,
+          "adjacent_overlaps": 0
+        }
+      },
+      "fields": [
+        {
+          "variable": "precipitation",
+          "units": "mm",
+          "numeric": 3178572,
+          "missing": 1292275,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "negative": 0,
+          "zero": 3169378,
+          "humidity_outside_0_100": null,
+          "scientific_quality_verified": false
+        }
+      ]
+    },
+    {
+      "file": "Meteorology/ATM_TEMP/SMLG_ATM_TEMP.nc",
+      "sha256": "4cb4c068108234da7171f279f845d83dffcb27a18853dcd0e622fe16263d0c06",
+      "scope": "buoy_air_temperature_not_water",
+      "axis": {
+        "time_labels": 13965,
+        "range": [
+          "2022-10-14",
+          "2024-06-15"
+        ],
+        "one_hour_steps": 13956,
+        "one_minute_steps": 0,
+        "exact_hour_lattice_labels": 10829,
+        "bounds": {
+          "intervals": 13965,
+          "one_hour": 13965,
+          "one_day": 0,
+          "end_labels": 13965,
+          "labels_inside_closed_bounds": 13965,
+          "adjacent_gaps": 8,
+          "adjacent_overlaps": 0
+        }
+      },
+      "fields": [
+        {
+          "variable": "air_temperature",
+          "units": "degree_Celsius",
+          "numeric": 13965,
+          "missing": 0,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "negative": 0,
+          "zero": 0,
+          "humidity_outside_0_100": null,
+          "scientific_quality_verified": false
+        }
+      ]
+    },
+    {
+      "file": "Meteorology/ATM_TEMP/VENOM_ATM_TEMP.nc",
+      "sha256": "4fd19ad9694cd41c00fdf81029d4102f3f7206a9a92491dc7178d0c0e8e42987",
+      "scope": "harbour_air_temperature_not_water",
+      "axis": {
+        "time_labels": 493115,
+        "range": [
+          "2024-11-01",
+          "2025-10-09"
+        ],
+        "one_hour_steps": 0,
+        "one_minute_steps": 493114,
+        "exact_hour_lattice_labels": 8219
+      },
+      "fields": [
+        {
+          "variable": "air_temperature",
+          "units": "degree_Celsius",
+          "numeric": 420850,
+          "missing": 72265,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "negative": 0,
+          "zero": 0,
+          "humidity_outside_0_100": null,
+          "scientific_quality_verified": false
+        }
+      ]
+    },
+    {
+      "file": "Meteorology/RH/SMLG_RH.nc",
+      "sha256": "e2d7c0d782b0f249962834e8f4f1fe1bd9f0353523efd633a05d040b00346420",
+      "scope": "buoy_air_relative_humidity",
+      "axis": {
+        "time_labels": 13965,
+        "range": [
+          "2022-10-14",
+          "2024-06-15"
+        ],
+        "one_hour_steps": 13956,
+        "one_minute_steps": 0,
+        "exact_hour_lattice_labels": 10829,
+        "bounds": {
+          "intervals": 13965,
+          "one_hour": 13965,
+          "one_day": 0,
+          "end_labels": 13965,
+          "labels_inside_closed_bounds": 13965,
+          "adjacent_gaps": 8,
+          "adjacent_overlaps": 0
+        }
+      },
+      "fields": [
+        {
+          "variable": "relative_humidity",
+          "units": "%",
+          "numeric": 13965,
+          "missing": 0,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "negative": 0,
+          "zero": 0,
+          "humidity_outside_0_100": 0,
+          "scientific_quality_verified": false
+        }
+      ]
+    },
+    {
+      "file": "Meteorology/SLP/VENOM_SLP.nc",
+      "sha256": "6c48f87cc6fafe30722364417eb91d6e049db9e8ffe1c5547a4661bdb7dd18a6",
+      "scope": "harbour_air_pressure",
+      "axis": {
+        "time_labels": 493115,
+        "range": [
+          "2024-11-01",
+          "2025-10-09"
+        ],
+        "one_hour_steps": 0,
+        "one_minute_steps": 493114,
+        "exact_hour_lattice_labels": 8219
+      },
+      "fields": [
+        {
+          "variable": "air_pressure_at_sea_level",
+          "units": "hPa",
+          "numeric": 420850,
+          "missing": 72265,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "negative": 0,
+          "zero": 0,
+          "humidity_outside_0_100": null,
+          "scientific_quality_verified": false
+        }
+      ]
+    },
+    {
+      "file": "Meteorology/VP/SMLG_VP.nc",
+      "sha256": "fe58a165e7b09befa79973688b04c27718184b769dfed2854c27a29430812124",
+      "scope": "buoy_air_vapor_partial_pressure",
+      "axis": {
+        "time_labels": 13965,
+        "range": [
+          "2022-10-14",
+          "2024-06-15"
+        ],
+        "one_hour_steps": 13956,
+        "one_minute_steps": 0,
+        "exact_hour_lattice_labels": 10829,
+        "bounds": {
+          "intervals": 13965,
+          "one_hour": 13965,
+          "one_day": 0,
+          "end_labels": 13965,
+          "labels_inside_closed_bounds": 13965,
+          "adjacent_gaps": 8,
+          "adjacent_overlaps": 0
+        }
+      },
+      "fields": [
+        {
+          "variable": "water_vapor_partial_pressure",
+          "units": "kPa",
+          "numeric": 13965,
+          "missing": 0,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "negative": 0,
+          "zero": 0,
+          "humidity_outside_0_100": null,
+          "scientific_quality_verified": false
+        }
+      ]
+    },
+    {
+      "file": "Meteorology/WS/SMLG_WS.nc",
+      "sha256": "25994a11a9302cb1f9cff8e5f3aa6b95898a0b33cc6854d84b93fcd0b8ccd0f4",
+      "scope": "buoy_mean_wind_speed",
+      "axis": {
+        "time_labels": 13965,
+        "range": [
+          "2022-10-14",
+          "2024-06-15"
+        ],
+        "one_hour_steps": 13956,
+        "one_minute_steps": 0,
+        "exact_hour_lattice_labels": 10829,
+        "bounds": {
+          "intervals": 13965,
+          "one_hour": 13965,
+          "one_day": 0,
+          "end_labels": 13965,
+          "labels_inside_closed_bounds": 13965,
+          "adjacent_gaps": 8,
+          "adjacent_overlaps": 0
+        }
+      },
+      "fields": [
+        {
+          "variable": "wind_speed",
+          "units": "m s-1",
+          "numeric": 13965,
+          "missing": 0,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "negative": 0,
+          "zero": 63,
+          "humidity_outside_0_100": null,
+          "scientific_quality_verified": false
+        }
+      ]
+    },
+    {
+      "file": "Meteorology/WS_MAX/SMLG_WS_MAX.nc",
+      "sha256": "8a1d6d214b81bfecadb7d69a1818f4f7b0bcf684648c8d6755fb1286f7742574",
+      "scope": "time_of_maximum_not_mean_interval_end",
+      "axis": {
+        "time_labels": 13965,
+        "range": [
+          "2022-10-14",
+          "2024-06-15"
+        ],
+        "one_hour_steps": 274,
+        "one_minute_steps": 55,
+        "exact_hour_lattice_labels": 527,
+        "bounds": {
+          "intervals": 13965,
+          "one_hour": 13965,
+          "one_day": 0,
+          "end_labels": 13965,
+          "labels_inside_closed_bounds": 13965,
+          "adjacent_gaps": 6847,
+          "adjacent_overlaps": 6843
+        }
+      },
+      "fields": [
+        {
+          "variable": "max_wind_speed",
+          "units": "m s-1",
+          "numeric": 13965,
+          "missing": 0,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "negative": 0,
+          "zero": 63,
+          "humidity_outside_0_100": null,
+          "scientific_quality_verified": false
+        }
+      ]
+    }
+  ],
+  "rain_station_documentation": {
+    "classification_source": "Zenodo location PDF Table 1 and NetCDF catchment flags; independent catchment polygon not verified",
+    "station_count": 17,
+    "pdf_match": true,
+    "coordinate_tolerance_degrees": 1e-06,
+    "inside_catchment": {
+      "stations": 12,
+      "station_codes": [
+        "CA12",
+        "CA21",
+        "CA42",
+        "CA52",
+        "CA73",
+        "CA91",
+        "TP22",
+        "TP42",
+        "TP52",
+        "TP73",
+        "TP82",
+        "TP91"
+      ],
+      "nonmissing_finite_cells": 2170522,
+      "missing_cells": 985370
+    },
+    "outside_catchment": {
+      "stations": 5,
+      "station_codes": [
+        "AL41",
+        "AL52",
+        "MU31",
+        "MU52",
+        "MU62"
+      ],
+      "nonmissing_finite_cells": 1008050,
+      "missing_cells": 306905
+    }
+  },
+  "rain_stations": [
+    {
+      "station_code": "AL41",
+      "source_catchment_flag": 0,
+      "installation": "1996-01-01",
+      "numeric_hours": 253671,
+      "missing_hours": 9320,
+      "zero_hours": 253089,
+      "numeric_before_installation": 0,
+      "month_coverage": {
+        "complete": 42,
+        "incomplete": 317,
+        "partial_boundary": 1
+      },
+      "candidate_months": 0,
+      "candidate_first_month": null,
+      "candidate_last_month": null
+    },
+    {
+      "station_code": "AL52",
+      "source_catchment_flag": 0,
+      "installation": "2018-03-28",
+      "numeric_hours": 59936,
+      "missing_hours": 203055,
+      "zero_hours": 59546,
+      "numeric_before_installation": 0,
+      "month_coverage": {
+        "complete": 12,
+        "incomplete": 80,
+        "partial_boundary": 2
+      },
+      "candidate_months": 0,
+      "candidate_first_month": null,
+      "candidate_last_month": null
+    },
+    {
+      "station_code": "CA12",
+      "source_catchment_flag": 1,
+      "installation": "2005-06-25",
+      "numeric_hours": 166014,
+      "missing_hours": 96977,
+      "zero_hours": 165370,
+      "numeric_before_installation": 0,
+      "month_coverage": {
+        "complete": 23,
+        "incomplete": 222,
+        "partial_boundary": 2
+      },
+      "candidate_months": 23,
+      "candidate_first_month": "2008-08",
+      "candidate_last_month": "2025-11"
+    },
+    {
+      "station_code": "CA21",
+      "source_catchment_flag": 1,
+      "installation": "1999-09-01",
+      "numeric_hours": 219802,
+      "missing_hours": 43189,
+      "zero_hours": 219276,
+      "numeric_before_installation": 0,
+      "month_coverage": {
+        "complete": 31,
+        "incomplete": 284,
+        "partial_boundary": 1
+      },
+      "candidate_months": 31,
+      "candidate_first_month": "2000-06",
+      "candidate_last_month": "2025-11"
+    },
+    {
+      "station_code": "CA42",
+      "source_catchment_flag": 1,
+      "installation": "1999-09-01",
+      "numeric_hours": 219003,
+      "missing_hours": 43988,
+      "zero_hours": 218449,
+      "numeric_before_installation": 0,
+      "month_coverage": {
+        "complete": 26,
+        "incomplete": 289,
+        "partial_boundary": 1
+      },
+      "candidate_months": 26,
+      "candidate_first_month": "2000-08",
+      "candidate_last_month": "2025-11"
+    },
+    {
+      "station_code": "CA52",
+      "source_catchment_flag": 1,
+      "installation": "1999-09-01",
+      "numeric_hours": 219658,
+      "missing_hours": 43333,
+      "zero_hours": 219103,
+      "numeric_before_installation": 0,
+      "month_coverage": {
+        "complete": 33,
+        "incomplete": 282,
+        "partial_boundary": 1
+      },
+      "candidate_months": 33,
+      "candidate_first_month": "2001-06",
+      "candidate_last_month": "2025-11"
+    },
+    {
+      "station_code": "CA73",
+      "source_catchment_flag": 1,
+      "installation": "2016-11-29",
+      "numeric_hours": 75657,
+      "missing_hours": 187334,
+      "zero_hours": 75287,
+      "numeric_before_installation": 0,
+      "month_coverage": {
+        "complete": 15,
+        "incomplete": 93,
+        "partial_boundary": 2
+      },
+      "candidate_months": 15,
+      "candidate_first_month": "2017-05",
+      "candidate_last_month": "2025-11"
+    },
+    {
+      "station_code": "CA91",
+      "source_catchment_flag": 1,
+      "installation": "1996-01-01",
+      "numeric_hours": 251622,
+      "missing_hours": 11369,
+      "zero_hours": 251130,
+      "numeric_before_installation": 0,
+      "month_coverage": {
+        "complete": 36,
+        "incomplete": 323,
+        "partial_boundary": 1
+      },
+      "candidate_months": 36,
+      "candidate_first_month": "1996-07",
+      "candidate_last_month": "2025-11"
+    },
+    {
+      "station_code": "MU31",
+      "source_catchment_flag": 0,
+      "installation": "1998-07-18",
+      "numeric_hours": 226871,
+      "missing_hours": 36120,
+      "zero_hours": 226212,
+      "numeric_before_installation": 0,
+      "month_coverage": {
+        "complete": 30,
+        "incomplete": 298,
+        "partial_boundary": 2
+      },
+      "candidate_months": 0,
+      "candidate_first_month": null,
+      "candidate_last_month": null
+    },
+    {
+      "station_code": "MU52",
+      "source_catchment_flag": 0,
+      "installation": "1996-02-18",
+      "numeric_hours": 243305,
+      "missing_hours": 19686,
+      "zero_hours": 242722,
+      "numeric_before_installation": 0,
+      "month_coverage": {
+        "complete": 30,
+        "incomplete": 327,
+        "partial_boundary": 2
+      },
+      "candidate_months": 0,
+      "candidate_first_month": null,
+      "candidate_last_month": null
+    },
+    {
+      "station_code": "MU62",
+      "source_catchment_flag": 0,
+      "installation": "1998-03-01",
+      "numeric_hours": 224267,
+      "missing_hours": 38724,
+      "zero_hours": 223628,
+      "numeric_before_installation": 0,
+      "month_coverage": {
+        "complete": 32,
+        "incomplete": 301,
+        "partial_boundary": 1
+      },
+      "candidate_months": 0,
+      "candidate_first_month": null,
+      "candidate_last_month": null
+    },
+    {
+      "station_code": "TP22",
+      "source_catchment_flag": 1,
+      "installation": "1997-10-01",
+      "numeric_hours": 236364,
+      "missing_hours": 26627,
+      "zero_hours": 235895,
+      "numeric_before_installation": 0,
+      "month_coverage": {
+        "complete": 37,
+        "incomplete": 301,
+        "partial_boundary": 1
+      },
+      "candidate_months": 37,
+      "candidate_first_month": "1998-07",
+      "candidate_last_month": "2025-11"
+    },
+    {
+      "station_code": "TP42",
+      "source_catchment_flag": 1,
+      "installation": "1997-03-01",
+      "numeric_hours": 233596,
+      "missing_hours": 29395,
+      "zero_hours": 232665,
+      "numeric_before_installation": 0,
+      "month_coverage": {
+        "complete": 23,
+        "incomplete": 322,
+        "partial_boundary": 1
+      },
+      "candidate_months": 23,
+      "candidate_first_month": "1998-04",
+      "candidate_last_month": "2025-11"
+    },
+    {
+      "station_code": "TP52",
+      "source_catchment_flag": 1,
+      "installation": "2009-03-19",
+      "numeric_hours": 136310,
+      "missing_hours": 126681,
+      "zero_hours": 135879,
+      "numeric_before_installation": 0,
+      "month_coverage": {
+        "complete": 20,
+        "incomplete": 180,
+        "partial_boundary": 2
+      },
+      "candidate_months": 20,
+      "candidate_first_month": "2010-07",
+      "candidate_last_month": "2025-11"
+    },
+    {
+      "station_code": "TP73",
+      "source_catchment_flag": 1,
+      "installation": "1997-07-10",
+      "numeric_hours": 235230,
+      "missing_hours": 27761,
+      "zero_hours": 234766,
+      "numeric_before_installation": 0,
+      "month_coverage": {
+        "complete": 39,
+        "incomplete": 301,
+        "partial_boundary": 2
+      },
+      "candidate_months": 39,
+      "candidate_first_month": "1998-07",
+      "candidate_last_month": "2025-11"
+    },
+    {
+      "station_code": "TP82",
+      "source_catchment_flag": 1,
+      "installation": "2022-09-21",
+      "numeric_hours": 8759,
+      "missing_hours": 254232,
+      "zero_hours": 8485,
+      "numeric_before_installation": 0,
+      "month_coverage": {
+        "complete": 10,
+        "incomplete": 28,
+        "partial_boundary": 2
+      },
+      "candidate_months": 10,
+      "candidate_first_month": "2025-01",
+      "candidate_last_month": "2025-11"
+    },
+    {
+      "station_code": "TP91",
+      "source_catchment_flag": 1,
+      "installation": "2005-07-08",
+      "numeric_hours": 168507,
+      "missing_hours": 94484,
+      "zero_hours": 167876,
+      "numeric_before_installation": 0,
+      "month_coverage": {
+        "complete": 25,
+        "incomplete": 219,
+        "partial_boundary": 2
+      },
+      "candidate_months": 25,
+      "candidate_first_month": "2011-08",
+      "candidate_last_month": "2025-11"
+    }
+  ],
+  "private_candidate_summary": {
+    "stations": 12,
+    "complete_station_months": 318,
+    "hourly_inputs": 233208,
+    "private_preview_written": true
+  },
+  "daily_hourly_flow_comparison": {
+    "mean_flow": {
+      "pairs": 1800,
+      "matches_by_relative_tolerance": {
+        "1e-06": 30,
+        "0.001": 39,
+        "0.01": 125,
+        "0.05": 387,
+        "0.1": 706
+      },
+      "absolute_tolerance": 1e-06,
+      "not_scientific_validation": true
+    },
+    "sum_volume": {
+      "pairs": 1801,
+      "matches_by_relative_tolerance": {
+        "1e-06": 30,
+        "0.001": 39,
+        "0.01": 125,
+        "0.05": 387,
+        "0.1": 706
+      },
+      "absolute_tolerance": 1e-06,
+      "not_scientific_validation": true
+    }
+  },
+  "meteorological_time_comparison": {
+    "SMLG_exact_labels_with_air_temperature": {
+      "SMLG_RH.nc": 13965,
+      "SMLG_VP.nc": 13965,
+      "SMLG_WS.nc": 13965,
+      "SMLG_WS_MAX.nc": 827
+    },
+    "VENOM_exact_common_time_axis": true,
+    "VENOM_exact_common_numeric_mask": true
+  },
+  "scope_notes": "Source time grid, not verified UTC or physical duration on DST boundaries. Complete encoded calendar months only; no catchment spatial average. No automatic flow substitution, no discharge load. No measurement values retained in public diagnostics.",
+  "production_approved": false
+}
