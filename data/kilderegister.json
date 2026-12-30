@@ -31,13 +31,13 @@
       "redistribution": true,
       "modification": true,
       "personal_data": "environmental measurements; file content not checked",
-      "reviewed_on": "2026-12-29",
+      "reviewed_on": "2026-12-30",
       "last_verified": null,
-      "technical_status": "payload_parsed_quality_review_required",
+      "technical_status": "pinned_l4_csv_recrosschecked_derived_aggregation_pending",
       "approval_status": "conditional",
-      "notes": "L4 values are derived from interpolated L2; may represent lagoon averages, not individual direct measurements. Official catalogue links the file; payload could not be read by web retrieval, not proof of server outage. Confirm headers, dates, units, missing values and automated access before approval. Browser download succeeded; file parsed locally; headers Fecha, Medias, Desviaciones. No unit metadata in CSV. 4 numerically identical repeat rows; deduplication rule requires validation. Last date 2024-07-18; do not call current. Point 7: UPCT describes L4 as derived from interpolated L2; the official monitoring report index lists reports through 2026-12-23. This is report publication, not confirmed observation date or continuation of L4. No newer structured L4 payload identified. Do not mix series. Manual runtime 2026-12-29: entire derived L4 CSV retrieved directly, SHA-256 matches prior browser copy; 384 rows, latest date 2024-07-18; previous quality/units/aggregation and stale-data blockers unchanged. Future GitHub runner not tested; production approval unchanged. Conditional-source review 2026-12-30: Official CARM reuse conditions and UPCT derived L4 label documented; six CSVs were read 2026-12-29, not confirmed current or directly measured. Exact weighting, units, sign, missingness and rights for automated use of this product remain unresolved. Next: Ask UPCT/CARM for unit, aggregation and time coverage definitions, duplicate/conflict handling, newest structured series and authorized automated access. Keep original values and do not infer missing data.",
+      "notes": "L4 values are derived from interpolated L2; may represent lagoon averages, not individual direct measurements. Official catalogue links the file; payload could not be read by web retrieval, not proof of server outage. Confirm headers, dates, units, missing values and automated access before approval. Browser download succeeded; file parsed locally; headers Fecha, Medias, Desviaciones. No unit metadata in CSV. 4 numerically identical repeat rows; deduplication rule requires validation. Last date 2024-07-18; do not call current. Point 7: UPCT describes L4 as derived from interpolated L2; the official monitoring report index lists reports through 2026-12-23. This is report publication, not confirmed observation date or continuation of L4. No newer structured L4 payload identified. Do not mix series. Manual runtime 2026-12-29: entire derived L4 CSV retrieved directly, SHA-256 matches prior browser copy; 384 rows, latest date 2024-07-18; previous quality/units/aggregation and stale-data blockers unchanged. Future GitHub runner not tested; production approval unchanged. Conditional-source review 2026-12-30: Official CARM reuse conditions and UPCT derived L4 label documented; six CSVs were read 2026-12-29, not confirmed current or directly measured. Exact weighting, units, sign, missingness and rights for automated use of this product remain unresolved. Next: Ask UPCT/CARM for unit, aggregation and time coverage definitions, duplicate/conflict handling, newest structured series and authorized automated access. Keep original values and do not infer missing data. 2026-12-30 live CSV SHA matched prior; 384 rows/380 dates/4 exact duplicates, 2017-03-22–2024-07-18, maximum gap 35 days. All 380 distinct dates match nonzero L2 time-axis dates, not validation of aggregation. UPCT docs identify parameter unit and derived L4; exact weighting/depth/mask/SD meaning and machine-readable L4 units not verified. CARM terms/catalogue present; resource-specific rights and runtime remain pending. Historical only.",
       "documentation_url": "https://marmenor.upct.es/docs/",
-      "payload_checked_on": "2026-12-29",
+      "payload_checked_on": "2026-12-30",
       "data_kind": "derived_l4",
       "data_quality": {
         "bytes": 18563,
@@ -74,7 +74,9 @@
       "priority_api_probe_status": "manual_live_bounded_check_passed",
       "conditional_review_manifest": "metadata/conditional-approval-review.json",
       "conditional_review_status": "continue_conditional",
-      "conditional_review_checked_on": "2026-12-30"
+      "conditional_review_checked_on": "2026-12-30",
+      "temperature_salinity_audit": "metadata/temperature-salinity-audit.json",
+      "provider_documented_parameter_unit": "°C"
     },
     {
       "source_id": "upct-l4-salinity",
@@ -97,13 +99,13 @@
       "redistribution": true,
       "modification": true,
       "personal_data": "environmental measurements; file content not checked",
-      "reviewed_on": "2026-12-29",
+      "reviewed_on": "2026-12-30",
       "last_verified": null,
-      "technical_status": "payload_parsed_quality_review_required",
+      "technical_status": "pinned_l4_csv_recrosschecked_derived_aggregation_pending",
       "approval_status": "conditional",
-      "notes": "L4 values are derived from interpolated L2; may represent lagoon averages, not individual direct measurements. Official catalogue links the file; payload could not be read by web retrieval, not proof of server outage. Confirm headers, dates, units, missing values and automated access before approval. Browser download succeeded; file parsed locally; headers Fecha, Medias, Desviaciones. No unit metadata in CSV. 4 numerically identical repeat rows; deduplication rule requires validation. Last date 2024-07-18; do not call current. Point 7: UPCT describes L4 as derived from interpolated L2; the official monitoring report index lists reports through 2026-12-23. This is report publication, not confirmed observation date or continuation of L4. No newer structured L4 payload identified. Do not mix series. Manual runtime 2026-12-29: entire derived L4 CSV retrieved directly, SHA-256 matches prior browser copy; 384 rows, latest date 2024-07-18; previous quality/units/aggregation and stale-data blockers unchanged. Future GitHub runner not tested; production approval unchanged. Conditional-source review 2026-12-30: Official CARM reuse conditions and UPCT derived L4 label documented; six CSVs were read 2026-12-29, not confirmed current or directly measured. Exact weighting, units, sign, missingness and rights for automated use of this product remain unresolved. Next: Ask UPCT/CARM for unit, aggregation and time coverage definitions, duplicate/conflict handling, newest structured series and authorized automated access. Keep original values and do not infer missing data.",
+      "notes": "L4 values are derived from interpolated L2; may represent lagoon averages, not individual direct measurements. Official catalogue links the file; payload could not be read by web retrieval, not proof of server outage. Confirm headers, dates, units, missing values and automated access before approval. Browser download succeeded; file parsed locally; headers Fecha, Medias, Desviaciones. No unit metadata in CSV. 4 numerically identical repeat rows; deduplication rule requires validation. Last date 2024-07-18; do not call current. Point 7: UPCT describes L4 as derived from interpolated L2; the official monitoring report index lists reports through 2026-12-23. This is report publication, not confirmed observation date or continuation of L4. No newer structured L4 payload identified. Do not mix series. Manual runtime 2026-12-29: entire derived L4 CSV retrieved directly, SHA-256 matches prior browser copy; 384 rows, latest date 2024-07-18; previous quality/units/aggregation and stale-data blockers unchanged. Future GitHub runner not tested; production approval unchanged. Conditional-source review 2026-12-30: Official CARM reuse conditions and UPCT derived L4 label documented; six CSVs were read 2026-12-29, not confirmed current or directly measured. Exact weighting, units, sign, missingness and rights for automated use of this product remain unresolved. Next: Ask UPCT/CARM for unit, aggregation and time coverage definitions, duplicate/conflict handling, newest structured series and authorized automated access. Keep original values and do not infer missing data. 2026-12-30 live CSV SHA matched prior; 384 rows/380 dates/4 exact duplicates, 2017-03-22–2024-07-18, maximum gap 35 days. All 380 distinct dates match nonzero L2 time-axis dates, not validation of aggregation. UPCT docs identify parameter unit and derived L4; exact weighting/depth/mask/SD meaning and machine-readable L4 units not verified. CARM terms/catalogue present; resource-specific rights and runtime remain pending. Historical only.",
       "documentation_url": "https://marmenor.upct.es/docs/",
-      "payload_checked_on": "2026-12-29",
+      "payload_checked_on": "2026-12-30",
       "data_kind": "derived_l4",
       "data_quality": {
         "bytes": 18284,
@@ -140,7 +142,9 @@
       "priority_api_probe_status": "manual_live_bounded_check_passed",
       "conditional_review_manifest": "metadata/conditional-approval-review.json",
       "conditional_review_status": "continue_conditional",
-      "conditional_review_checked_on": "2026-12-30"
+      "conditional_review_checked_on": "2026-12-30",
+      "temperature_salinity_audit": "metadata/temperature-salinity-audit.json",
+      "provider_documented_parameter_unit": "PSU"
     },
     {
       "source_id": "upct-l4-oxygen",
@@ -437,11 +441,11 @@
       "redistribution": true,
       "modification": true,
       "personal_data": "not assessed",
-      "reviewed_on": "2026-12-29",
+      "reviewed_on": "2026-12-30",
       "last_verified": null,
-      "technical_status": "all_9_files_integrity_passed_geographic_screening_review_required",
+      "technical_status": "temperature_salinity_slice_screened_private_candidate_not_approved",
       "approval_status": "conditional",
-      "notes": "Zenodo v4 version DOI 10.5281/zenodo.25014052. CC BY 4.0 confirmed by DataCite. All 9 publisher-listed files supplied locally: 5 ZIP archives and 4 documentation files match publisher MD5 and sizes. 154 NetCDF files and 188 arrays read; 7,694,403 nonmissing finite numeric cells, not independent/quality-approved observations; 42 missing cells flagged good, 75 differing unit labels. Numeric coordinates in 147 files screened against valid MITECO 2022–27 water-body polygon ES070MSPF010300050. 35 files include outside pairs; 20 mixed, 15 outside-only; 7 lack exact numeric pairs. SIAM PDF confirms 12 catchment and 5 external stations, not independently checked against catchment polygon. Source-specific outside/coastal/interface/aggregate and QC, formal CF, methodology, rights, automated runtime unresolved. No raw measurements committed; previous 504/timeouts resolved only for manual inspection. Follow-up API probe 2026-12-29: live HTTP JSON with explicit InvenioRDM media type confirmed pinned and latest v4 record 25014052. All 9 files (29,308,073 bytes, 154 NetCDF candidates) downloaded directly without access token, matched publisher size/MD5 and previously verified SHA-256, ZIP checks passed; each first attempt. Test occurred in project execution environment, not GitHub Actions production runner; automated usage/rights, scientific quality and public-data approval remain unresolved. No raw files committed. Remaining-source diagnostic 2026-12-30: Prior pinned Zenodo v4 and 9 files verified 2026-12-29; not re-downloaded. See metadata/zenodo-api-test-results.json. No ingestion approval; GitHub Actions runtime not verified. Conditional-source review 2026-12-30: Pinned version 25014052 and all nine files match publisher checksums; scientific/CF and geographic review and upstream rights remain unresolved. 35 files have outside pairs, seven lack exact pairs. Next: Review individual data products and methods, flag conflicts, independent catchment boundary, instrument shifts, units, upstream source conditions; approve only defined variable/station/period slices.",
+      "notes": "Zenodo v4 version DOI 10.5281/zenodo.25014052. CC BY 4.0 confirmed by DataCite. All 9 publisher-listed files supplied locally: 5 ZIP archives and 4 documentation files match publisher MD5 and sizes. 154 NetCDF files and 188 arrays read; 7,694,403 nonmissing finite numeric cells, not independent/quality-approved observations; 42 missing cells flagged good, 75 differing unit labels. Numeric coordinates in 147 files screened against valid MITECO 2022–27 water-body polygon ES070MSPF010300050. 35 files include outside pairs; 20 mixed, 15 outside-only; 7 lack exact numeric pairs. SIAM PDF confirms 12 catchment and 5 external stations, not independently checked against catchment polygon. Source-specific outside/coastal/interface/aggregate and QC, formal CF, methodology, rights, automated runtime unresolved. No raw measurements committed; previous 504/timeouts resolved only for manual inspection. Follow-up API probe 2026-12-29: live HTTP JSON with explicit InvenioRDM media type confirmed pinned and latest v4 record 25014052. All 9 files (29,308,073 bytes, 154 NetCDF candidates) downloaded directly without access token, matched publisher size/MD5 and previously verified SHA-256, ZIP checks passed; each first attempt. Test occurred in project execution environment, not GitHub Actions production runner; automated usage/rights, scientific quality and public-data approval remain unresolved. No raw files committed. Remaining-source diagnostic 2026-12-30: Prior pinned Zenodo v4 and 9 files verified 2026-12-29; not re-downloaded. See metadata/zenodo-api-test-results.json. No ingestion approval; GitHub Actions runtime not verified. Conditional-source review 2026-12-30: Pinned version 25014052 and all nine files match publisher checksums; scientific/CF and geographic review and upstream rights remain unresolved. 35 files have outside pairs, seven lack exact pairs. Next: Review individual data products and methods, flag conflicts, independent catchment boundary, instrument shifts, units, upstream source conditions; approve only defined variable/station/period slices. 38 pinned NetCDF members, 40 arrays screened at cell level. 200 BELICH temperature flag-1 cells at four coordinate pairs nominal 4 m since 2022-10-26, 199 precisely paired salinity cells; 176 salinity cells above documented instrument accuracy range, not necessarily invalid. Private nonproduction 99 station-slot/month summaries, no values committed. Scientific Data 2026-12-22 paper documents provider QC and CF Checker but not common retrospective QC; article CC BY-NC-ND distinct from Zenodo dataset CC BY. Remaining product approval, upstream scope, datum/quality and source coverage questions remain.",
       "documentation_url": "https://www.nature.com/articles/s41597-026-09151-6",
       "concept_doi": "10.5281/zenodo.24086446",
       "version_doi": "10.5281/zenodo.25014052",
@@ -540,7 +544,7 @@
         }
       ],
       "declared_coverage": "1933 to early 2025 (publisher record; actual decoded nonmissing numeric cells extend to Dec 31 2025)",
-      "payload_checked_on": "2026-12-29",
+      "payload_checked_on": "2026-12-30",
       "data_kind": "mixed_observation_remote_sensing_derived",
       "audit_manifest": "metadata/zenodo-25014052-validation.json",
       "audit_summary": {
@@ -587,7 +591,8 @@
       "remaining_api_probe_checked_on": "2026-12-30",
       "conditional_review_manifest": "metadata/conditional-approval-review.json",
       "conditional_review_status": "continue_conditional",
-      "conditional_review_checked_on": "2026-12-30"
+      "conditional_review_checked_on": "2026-12-30",
+      "temperature_salinity_audit": "metadata/temperature-salinity-audit.json"
     },
     {
       "source_id": "zenodo-nautilus-11359174",
@@ -3033,17 +3038,18 @@
       "redistribution": null,
       "modification": null,
       "personal_data": "Not screened; do not ingest or republish personal data.",
-      "reviewed_on": "2026-12-29",
+      "reviewed_on": "2026-12-30",
       "last_verified": null,
-      "technical_status": "metadata_schema_verified_payload_not_tested",
+      "technical_status": "pinned_l2_axes_recrosschecked_measurement_request_http_error",
       "approval_status": "pending",
-      "notes": "Catalog file and OPeNDAP HTML schema read. 388 time indices, 10 depth levels, 200×200 grid; no measurement data retrieved. Time coordinates and actual coverage unverified. Interpolated, not direct observations. Dataset-specific reuse terms pending. Manual runtime 2026-12-29: DDS/DAS and full time/lat/lon axes returned; Salinidad declared unit PSU, 388 time indices, 7 duplicate indices, 1 zero indices, time_ordered=False. No measurement-array or water-mask validation. Epoch-zero 1970 mathematical date is not verified measurement coverage. Raw axis latest date 2024-07-18, not independent proof of measurement coverage. Future GitHub runner not tested; production approval unchanged.",
+      "notes": "Catalog file and OPeNDAP HTML schema read. 388 time indices, 10 depth levels, 200×200 grid; no measurement data retrieved. Time coordinates and actual coverage unverified. Interpolated, not direct observations. Dataset-specific reuse terms pending. Manual runtime 2026-12-29: DDS/DAS and full time/lat/lon axes returned; Salinidad declared unit PSU, 388 time indices, 7 duplicate indices, 1 zero indices, time_ordered=False. No measurement-array or water-mask validation. Epoch-zero 1970 mathematical date is not verified measurement coverage. Raw axis latest date 2024-07-18, not independent proof of measurement coverage. Future GitHub runner not tested; production approval unchanged. 2026-12-30 DAS and coordinate response SHA matched prior; 388 time indices, 1 zero epoch marker, 7 duplicated indices, unordered. 380 distinct nonzero dates match L4 dates. Small array request failed with HTTP error (status not retained); no field values or water mask validated. L2 is interpolated, not source observation.",
       "documentation_url": "https://marmenor.upct.es/thredds/catalog/L2/catalog.html",
       "parent_source_id": "upct-l2",
       "data_kind": "interpolated",
       "metadata_verified_on": "2026-12-29",
       "priority_api_probe_manifest": "metadata/priority-api-test-results.json",
-      "priority_api_probe_status": "manual_live_bounded_check_passed"
+      "priority_api_probe_status": "manual_live_bounded_check_passed",
+      "temperature_salinity_audit": "metadata/temperature-salinity-audit.json"
     },
     {
       "source_id": "upct-l2-temperatura",
@@ -3066,17 +3072,18 @@
       "redistribution": null,
       "modification": null,
       "personal_data": "Not screened; do not ingest or republish personal data.",
-      "reviewed_on": "2026-12-29",
+      "reviewed_on": "2026-12-30",
       "last_verified": null,
-      "technical_status": "metadata_schema_verified_payload_not_tested",
+      "technical_status": "pinned_l2_axes_recrosschecked_measurement_request_http_error",
       "approval_status": "pending",
-      "notes": "Catalog file and OPeNDAP HTML schema read. 388 time indices, 10 depth levels, 200×200 grid; no measurement data retrieved. Time coordinates and actual coverage unverified. Interpolated, not direct observations. Dataset-specific reuse terms pending. Manual runtime 2026-12-29: DDS/DAS and full time/lat/lon axes returned; Temperatura declared unit C, 388 time indices, 7 duplicate indices, 1 zero indices, time_ordered=False. No measurement-array or water-mask validation. Epoch-zero 1970 mathematical date is not verified measurement coverage. Raw axis latest date 2024-07-18, not independent proof of measurement coverage. Future GitHub runner not tested; production approval unchanged.",
+      "notes": "Catalog file and OPeNDAP HTML schema read. 388 time indices, 10 depth levels, 200×200 grid; no measurement data retrieved. Time coordinates and actual coverage unverified. Interpolated, not direct observations. Dataset-specific reuse terms pending. Manual runtime 2026-12-29: DDS/DAS and full time/lat/lon axes returned; Temperatura declared unit C, 388 time indices, 7 duplicate indices, 1 zero indices, time_ordered=False. No measurement-array or water-mask validation. Epoch-zero 1970 mathematical date is not verified measurement coverage. Raw axis latest date 2024-07-18, not independent proof of measurement coverage. Future GitHub runner not tested; production approval unchanged. 2026-12-30 DAS and coordinate response SHA matched prior; 388 time indices, 1 zero epoch marker, 7 duplicated indices, unordered. 380 distinct nonzero dates match L4 dates. Small array request failed with HTTP error (status not retained); no field values or water mask validated. L2 is interpolated, not source observation.",
       "documentation_url": "https://marmenor.upct.es/thredds/catalog/L2/catalog.html",
       "parent_source_id": "upct-l2",
       "data_kind": "interpolated",
       "metadata_verified_on": "2026-12-29",
       "priority_api_probe_manifest": "metadata/priority-api-test-results.json",
-      "priority_api_probe_status": "manual_live_bounded_check_passed"
+      "priority_api_probe_status": "manual_live_bounded_check_passed",
+      "temperature_salinity_audit": "metadata/temperature-salinity-audit.json"
     },
     {
       "source_id": "upct-l2-transparency",
