@@ -155,3 +155,7 @@ Detaljer og genkørsel: `metadata/priority-api-test.md`, `metadata/priority-api-
 ## Supplerende API-tests (2026-12-29)
 
 25 registerposter gennemgået: 13 afgrænsede API-kontroller, 4 relaterede CHS-kortlagskontroller, 3 portal-only, 2 adgangskontroller blokerede, 3 adgangsafklaringer ikke testet. CHS-kode 070.052: 36 piezometriposter og 66 grundvandskvalitetsposter; Albujón-navnesøgning 6 kandidater. Ingen egentlige tidsserier valideret. Syv Zenodo-records verificeret som offentlig metadata med CC BY 4.0-rettighedsidentifier; to timeouts løst ved én manuel genprøvning. OBIS rektangel 3.710 kandidater og én lokal polygonstikprøve, ikke bestandstal. Ingen rådata, artskoordinater, nye godkendelser, Actions eller website-publicering. 64 softwaretests bestået normalt og med python -O; 106 registerposter strukturelt valideret. Se `metadata/secondary-api-test.md` og `metadata/secondary-api-test-results.json`.
+
+## Afsluttende diagnostisk kilderunde (2026-12-30)
+
+58 resterende registreringer, 52 live forsøgt, 10 ekstra afgrænsede probes; 13 afgrænsede API/katalogtests bestået, 2 relaterede metadata, 1 ZIP-struktur, 17 portaler, 10 PDF-signaturer, 9 blokeret, 4 afventende, 2 tidligere prøver genbrugt. Alle 106 registerposter har nu en diagnostisk status – ikke fuld juridisk/faglig validering. 78 softwaretests; ingen nye approvals, produktions-Actions, rådata eller website-publicering. Særskilt CC BY-NC-ND-problem i CSIC-supplement; SIGPAC-alternativ og FEGA katalog verificeret. Se `metadata/remaining-api-test.md` og `metadata/phase2-blocker-review.md`.
