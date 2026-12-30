@@ -1,0 +1,336 @@
+{
+  "checked_at": "2026-12-30T08:34:40.253493+00:00",
+  "scope": "Manual scoped reference metadata validation, file inventory and workbook structure; no scheduled ingest, raw data or website publication.",
+  "results": [
+    {
+      "source_id": "crossref-works",
+      "url": "https://api.crossref.org/works/10.1016/j.marpolbul.2025.118347",
+      "status": "passed",
+      "transport": {
+        "http_status": 200,
+        "bytes": 48791,
+        "sha256": "2b52584073b8819f18ccba453ea9589e1913b6de69d43a0c4870d21ebabec3ab",
+        "content_type": "application/json"
+      },
+      "result": {
+        "record_count": 1,
+        "doi": "10.1016/j.marpolbul.2025.118347",
+        "publication_month": "2025-11",
+        "coverage_start": "2025-11-01",
+        "coverage_end": "2025-11-30",
+        "date_precision": "month",
+        "date_basis": "Crossref published-print",
+        "type": "journal-article",
+        "explicit_lagoon_title_match": true,
+        "allowed_fields": [
+          "doi",
+          "publication_month",
+          "type",
+          "source_link"
+        ],
+        "excluded": "authors, abstracts, full text, subjects, references, funding, coordinates and all other payload fields"
+      },
+      "initial_attempt": {
+        "source_id": "crossref-works",
+        "url": "https://api.crossref.org/works/10.1016/j.marpolbul.2025.118347",
+        "status": "blocked",
+        "reason": "response_validation_failed",
+        "error_type": "KeyError"
+      },
+      "manual_diagnostic": "Initial parser required a day/online publication date; second exact request showed print-month only. Corrected parser verified the exact same response SHA-256 in a subsequent bounded request. Month boundaries are not a publication day."
+    },
+    {
+      "source_id": "datacite-metadata",
+      "url": "https://api.datacite.org/dois/10.5281/zenodo.25014052",
+      "status": "passed",
+      "transport": {
+        "http_status": 200,
+        "bytes": 26424,
+        "sha256": "8b599f580f7b699afc2864a5159f77166ec4aff42f463968216d813eb06314f2",
+        "content_type": "application/json"
+      },
+      "result": {
+        "record_count": 1,
+        "doi": "10.5281/zenodo.25014052",
+        "publication_date": "2026-12-09",
+        "date_basis": "DataCite Issued",
+        "type": "Dataset",
+        "explicit_lagoon_title_match": true,
+        "pinned_record_id": "25014052",
+        "allowed_fields": [
+          "doi",
+          "publication_date",
+          "type",
+          "source_link"
+        ],
+        "excluded": "authors, abstracts, file content, personal data and all other payload fields"
+      }
+    },
+    {
+      "source_id": "boe-api",
+      "url": "https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2022-16019/metadatos",
+      "status": "passed",
+      "transport": {
+        "http_status": 200,
+        "bytes": 1274,
+        "sha256": "eceb65c2dc68ad35512ebe6489414d632451baab11967f00b6dab0c794b10794",
+        "content_type": "application/xml"
+      },
+      "result": {
+        "record_count": 1,
+        "identifier": "BOE-A-2022-16019",
+        "number": "19/2022",
+        "publication_date": "2022-10-03",
+        "provider_metadata_updated": "2025-12-20T15:14:04Z",
+        "explicit_lagoon_title_match": true,
+        "legal_text_downloaded": false,
+        "allowed_fields": [
+          "identifier",
+          "number",
+          "publication_date",
+          "provider_metadata_updated",
+          "source_link"
+        ],
+        "excluded": "consolidated text, legal interpretation, validity conclusion, names and all other fields"
+      }
+    },
+    {
+      "source_id": "csic-sgd-general",
+      "url": "https://digital.csic.es/bitstream/10261/402365/3/Rodriguez_et_al_2025_dataset.zip",
+      "status": "passed",
+      "transport": {
+        "http_status": 200,
+        "bytes": 242707,
+        "sha256": "a22316e2ffc87c03499c96875b330a0c41e9d9f1290ba0cf11f1b75efbbc67ae",
+        "content_type": "application/octet-stream"
+      },
+      "result": {
+        "archive": {
+          "members": 2,
+          "uncompressed_bytes": 242337,
+          "extensions": {
+            ".xlsx": 1,
+            "": 1
+          },
+          "scope": "ZIP structure and CRC only; publisher checksum, actual data content and QC not verified"
+        },
+        "sheets": [
+          {
+            "sheet_index": 1,
+            "reported_rows": 7,
+            "reported_columns": 2,
+            "nonempty_rows": 4,
+            "cell_kind_counts": {
+              "text_or_other": 4
+            }
+          },
+          {
+            "sheet_index": 2,
+            "reported_rows": 273,
+            "reported_columns": 57,
+            "nonempty_rows": 273,
+            "cell_kind_counts": {
+              "text_or_other": 3346,
+              "formula": 700,
+              "date": 327,
+              "numeric": 7158
+            }
+          },
+          {
+            "sheet_index": 3,
+            "reported_rows": 16399,
+            "reported_columns": 3,
+            "nonempty_rows": 58,
+            "cell_kind_counts": {
+              "text_or_other": 161
+            }
+          }
+        ],
+        "workbook_sha256": "7d1daf219fbaeb3aaf2fd7e4130ed7da1453463e5ce8575237882d391cccc048",
+        "scope": "read-only workbook structure and cell types; not measurement semantics, data quality, geography or licence approval"
+      }
+    },
+    {
+      "source_id": "zenodo-nautilus-11359174",
+      "url": "https://zenodo.org/api/records/11359174",
+      "status": "blocked",
+      "reason": "network_timeout_or_error"
+    },
+    {
+      "source_id": "smartlagoon-swatplus-14929893",
+      "url": "https://zenodo.org/api/records/14929893",
+      "status": "passed",
+      "transport": {
+        "http_status": 200,
+        "bytes": 7820,
+        "sha256": "3d49e23bef35d7c0974265a4d2a1f808147ef480f99d8988a7f5c53f9ef4096e",
+        "content_type": "application/vnd.inveniordm.v1+json"
+      },
+      "result": {
+        "record_id": 14929893,
+        "rights_identifiers": [
+          "cc-by-4.0"
+        ],
+        "advertised_file_count": 1,
+        "advertised_bytes": 260145345,
+        "file_types": {
+          ".zip": 1
+        },
+        "file_sizes": [
+          {
+            "extension": ".zip",
+            "bytes": 260145345,
+            "publisher_md5_advertised": true
+          }
+        ],
+        "scope": "publisher metadata only; no payload file download or upstream rights verification"
+      }
+    },
+    {
+      "source_id": "zenodo-ect-track-6798292",
+      "url": "https://zenodo.org/api/records/6798292",
+      "status": "passed",
+      "transport": {
+        "http_status": 200,
+        "bytes": 14182,
+        "sha256": "ca009937324105e820038239edec81ae64e65323167feef13e96c3313018b99c",
+        "content_type": "application/vnd.inveniordm.v1+json"
+      },
+      "result": {
+        "record_id": 6798292,
+        "rights_identifiers": [
+          "cc-by-4.0"
+        ],
+        "advertised_file_count": 7,
+        "advertised_bytes": 51789624,
+        "file_types": {
+          ".stl": 1,
+          ".rar": 4,
+          ".csv": 1,
+          ".jpg": 1
+        },
+        "file_sizes": [
+          {
+            "extension": ".csv",
+            "bytes": 102713,
+            "publisher_md5_advertised": true
+          },
+          {
+            "extension": ".jpg",
+            "bytes": 780226,
+            "publisher_md5_advertised": true
+          },
+          {
+            "extension": ".rar",
+            "bytes": 1420,
+            "publisher_md5_advertised": true
+          },
+          {
+            "extension": ".rar",
+            "bytes": 248972,
+            "publisher_md5_advertised": true
+          },
+          {
+            "extension": ".rar",
+            "bytes": 3705098,
+            "publisher_md5_advertised": true
+          },
+          {
+            "extension": ".rar",
+            "bytes": 46784411,
+            "publisher_md5_advertised": true
+          },
+          {
+            "extension": ".stl",
+            "bytes": 166784,
+            "publisher_md5_advertised": true
+          }
+        ],
+        "scope": "publisher metadata only; no payload file download or upstream rights verification"
+      }
+    },
+    {
+      "source_id": "zenodo-sediment-carbon-23170105",
+      "url": "https://zenodo.org/api/records/23170105",
+      "status": "passed",
+      "transport": {
+        "http_status": 200,
+        "bytes": 13077,
+        "sha256": "03b4f57d5e4b856d70408bb1f7cf4ee41ed1f0b90be1cab36921503517b8c752",
+        "content_type": "application/vnd.inveniordm.v1+json"
+      },
+      "result": {
+        "record_id": 23170105,
+        "rights_identifiers": [
+          "cc-by-4.0"
+        ],
+        "advertised_file_count": 1,
+        "advertised_bytes": 63634,
+        "file_types": {
+          ".xlsx": 1
+        },
+        "file_sizes": [
+          {
+            "extension": ".xlsx",
+            "bytes": 63634,
+            "publisher_md5_advertised": true
+          }
+        ],
+        "scope": "publisher metadata only; no payload file download or upstream rights verification"
+      }
+    },
+    {
+      "source_id": "zenodo-sentinel-chl-18769187",
+      "url": "https://zenodo.org/api/records/18769187",
+      "status": "passed",
+      "transport": {
+        "http_status": 200,
+        "bytes": 18172,
+        "sha256": "ee71242de31c0d8048129407a7c763321758e7b95ebec3c530058372521ee5c2",
+        "content_type": "application/vnd.inveniordm.v1+json"
+      },
+      "result": {
+        "record_id": 18769187,
+        "rights_identifiers": [
+          "cc-by-4.0"
+        ],
+        "advertised_file_count": 4,
+        "advertised_bytes": 820327461,
+        "file_types": {
+          ".pdf": 2,
+          ".png": 1,
+          ".zip": 1
+        },
+        "file_sizes": [
+          {
+            "extension": ".pdf",
+            "bytes": 13952021,
+            "publisher_md5_advertised": true
+          },
+          {
+            "extension": ".pdf",
+            "bytes": 29892498,
+            "publisher_md5_advertised": true
+          },
+          {
+            "extension": ".png",
+            "bytes": 1018348,
+            "publisher_md5_advertised": true
+          },
+          {
+            "extension": ".zip",
+            "bytes": 775464594,
+            "publisher_md5_advertised": true
+          }
+        ],
+        "scope": "publisher metadata only; no payload file download or upstream rights verification"
+      }
+    }
+  ],
+  "counts": {
+    "passed": 8,
+    "blocked": 1
+  },
+  "github_runner_verified": false,
+  "review_date": "2026-12-30"
+}
