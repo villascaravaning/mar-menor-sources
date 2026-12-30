@@ -1,0 +1,3360 @@
+{
+  "reviewed_on": "2026-12-30",
+  "source_review": {
+    "scope": "Offline consolidation of existing evidence; priority is project sequence, not approval. No new endpoint tests or external permissions.",
+    "source_count": 106,
+    "priority_counts": {
+      "P1_core": 21,
+      "P2_extended": 52,
+      "P3_link_only": 30,
+      "P0_reference": 3
+    },
+    "blocker_counts": {
+      "AUTOMATION_PERMISSION_UNVERIFIED": 56,
+      "VARIABLE_UNITS_UNVERIFIED": 26,
+      "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED": 56,
+      "STALE_FOR_CURRENT_DASHBOARD": 8,
+      "L4_DERIVED_AGGREGATION_UNVERIFIED": 8,
+      "IDENTICAL_REPEAT_ROWS": 6,
+      "NEWER_STRUCTURED_SERIES_NOT_VERIFIED": 8,
+      "SAME_DATE_CONFLICTS": 1,
+      "NEGATIVE_DEPTH_CONVENTION_UNVERIFIED": 1,
+      "UNSORTED_DATES": 1,
+      "SIGN_CONVENTION_UNRESOLVED": 1,
+      "VARIABLE_UNITS_AND_SEMANTICS_REVIEW_REQUIRED": 1,
+      "QUALITY_FLAG_CONFLICTS": 1,
+      "SCIENTIFIC_AND_CF_VALIDATION_PENDING": 1,
+      "UPSTREAM_RIGHTS_AND_PUBLIC_SCOPE_UNVERIFIED": 1,
+      "CATCHMENT_BOUNDARY_NOT_INDEPENDENTLY_VERIFIED": 1,
+      "PRODUCT_SPATIAL_SCOPE_REVIEW_REQUIRED": 1,
+      "MACHINE_ENDPOINT_UNKNOWN": 42,
+      "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED": 54,
+      "REUSE_SCOPE_INCOMPLETE": 46,
+      "ACCESS_CONTROL": 4,
+      "LINK_ONLY_NO_INGESTION": 37,
+      "MANUAL_PROBE_BLOCKED_2026_12_30": 9,
+      "TIME_COVERAGE_UNKNOWN": 20,
+      "RASTER_ENCODING_AND_SCIENTIFIC_VALIDATION_PENDING": 1,
+      "API_KEY_AND_STATION_SELECTION_REQUIRED": 1,
+      "HTTP_502_OBSERVED": 1,
+      "RUNTIME_ACCESS_UNVERIFIED": 1,
+      "ERA5_LAND_PRECIPITATION_SAMPLE_MISSING": 1,
+      "CDS_ACCOUNT_AND_LICENCE_ACCEPTANCE_REQUIRED": 2,
+      "PRODUCT_SPECIFIC_TERMS_AND_MASK_REQUIRED": 1,
+      "PRODUCT_LICENSE_AND_RESOLUTION_UNVERIFIED": 1,
+      "NONCOMMERCIAL_AND_PERSONAL_DATA_REVIEW": 1,
+      "SAMPLING_METHOD_CHANGE": 1,
+      "L2_EPOCH_ZERO_UNRESOLVED": 7,
+      "L2_NON_MONOTONIC_TIME": 8,
+      "L2_DUPLICATE_TIME_INDICES": 6,
+      "L2_BOUNDED_MEASUREMENT_REQUEST_HTTP_ERROR": 2,
+      "L2_CF_CALENDAR_CONVERSION_REQUIRED": 1,
+      "FULL_MODEL_PRODUCT_SCOPE_AND_VALIDATION_PENDING": 1,
+      "MODEL_TIME_AND_GRID_SEMANTICS_REVIEW_REQUIRED": 1,
+      "SCIENTIFIC_QUALITY_AND_VARIABLE_METHODS_UNVERIFIED": 1,
+      "COORDINATE_DATUM_UNVERIFIED": 1,
+      "SAMPLING_AND_DEPTH_REPRESENTATIVENESS_REVIEW_REQUIRED": 1,
+      "PUBLIC_DATAPRODUCT_SCOPE_NOT_APPROVED": 1,
+      "PAYLOAD_DOWNLOAD_HTTP_406": 1,
+      "ADVERTISED_CC_BY_NC_ND_SCOPE_REVIEW_REQUIRED": 1
+    },
+    "approval_counts": {
+      "conditional": 31,
+      "pending": 35,
+      "link_only": 37,
+      "approved": 3
+    },
+    "sources": [
+      {
+        "source_id": "upct-l4-temperature",
+        "category": "regional_monitoring",
+        "priority": "P1_core",
+        "approval_status": "conditional",
+        "technical_status": "ckan_datastore_and_upct_exact_historical_match_not_approved",
+        "source_url": "https://datos.gob.es/es/catalogo/a14002961-parametros-fisico-quimicos-biologicos-del-mar-menor-temperatura",
+        "license": "Región de Murcia open-data reuse conditions",
+        "license_url": "https://datosabiertos.regiondemurcia.es/avisolegal",
+        "rights": {
+          "automated_access": null,
+          "redistribution": true,
+          "modification": true
+        },
+        "blockers": [
+          "AUTOMATION_PERMISSION_UNVERIFIED",
+          "VARIABLE_UNITS_UNVERIFIED",
+          "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED",
+          "STALE_FOR_CURRENT_DASHBOARD",
+          "L4_DERIVED_AGGREGATION_UNVERIFIED",
+          "IDENTICAL_REPEAT_ROWS",
+          "NEWER_STRUCTURED_SERIES_NOT_VERIFIED"
+        ],
+        "diagnostic_actions": [
+          "Confirm exact L4 units, weighting and deviation definition, duplicate handling, publication scope and automated access with UPCT/CARM.",
+          "No dashboard current use or deployment.",
+          "Confirm newer IMIDA/CARM numeric product, unit/aggregation, source rights and authorized collection; CKAN is an alternate route to the same historical data."
+        ],
+        "next_action": "Request exact aggregation, depth/units, sign, duplicate/conflict policy and metadata; this CKAN mirror matched earlier CSV rows; historic only, no current inference.",
+        "allowed_mode": "review_only_no_values"
+      },
+      {
+        "source_id": "upct-l4-salinity",
+        "category": "regional_monitoring",
+        "priority": "P1_core",
+        "approval_status": "conditional",
+        "technical_status": "ckan_datastore_and_upct_exact_historical_match_not_approved",
+        "source_url": "https://datos.gob.es/es/catalogo/a14002961-parametros-fisico-quimicos-biologicos-del-mar-menor-salinidad",
+        "license": "Región de Murcia open-data reuse conditions",
+        "license_url": "https://datosabiertos.regiondemurcia.es/avisolegal",
+        "rights": {
+          "automated_access": null,
+          "redistribution": true,
+          "modification": true
+        },
+        "blockers": [
+          "AUTOMATION_PERMISSION_UNVERIFIED",
+          "VARIABLE_UNITS_UNVERIFIED",
+          "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED",
+          "STALE_FOR_CURRENT_DASHBOARD",
+          "L4_DERIVED_AGGREGATION_UNVERIFIED",
+          "IDENTICAL_REPEAT_ROWS",
+          "NEWER_STRUCTURED_SERIES_NOT_VERIFIED"
+        ],
+        "diagnostic_actions": [
+          "Confirm exact L4 units, weighting and deviation definition, duplicate handling, publication scope and automated access with UPCT/CARM.",
+          "No dashboard current use or deployment.",
+          "Confirm newer IMIDA/CARM numeric product, unit/aggregation, source rights and authorized collection; CKAN is an alternate route to the same historical data."
+        ],
+        "next_action": "Request exact aggregation, depth/units, sign, duplicate/conflict policy and metadata; this CKAN mirror matched earlier CSV rows; historic only, no current inference.",
+        "allowed_mode": "review_only_no_values"
+      },
+      {
+        "source_id": "upct-l4-oxygen",
+        "category": "regional_monitoring",
+        "priority": "P1_core",
+        "approval_status": "conditional",
+        "technical_status": "ckan_datastore_and_upct_exact_historical_match_not_approved",
+        "source_url": "https://datos.gob.es/es/catalogo/a14002961-parametros-fisico-quimicos-biologicos-del-mar-menor-oxigeno",
+        "license": "Región de Murcia open-data reuse conditions",
+        "license_url": "https://datosabiertos.regiondemurcia.es/avisolegal",
+        "rights": {
+          "automated_access": null,
+          "redistribution": true,
+          "modification": true
+        },
+        "blockers": [
+          "AUTOMATION_PERMISSION_UNVERIFIED",
+          "VARIABLE_UNITS_UNVERIFIED",
+          "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED",
+          "STALE_FOR_CURRENT_DASHBOARD",
+          "L4_DERIVED_AGGREGATION_UNVERIFIED",
+          "IDENTICAL_REPEAT_ROWS",
+          "NEWER_STRUCTURED_SERIES_NOT_VERIFIED"
+        ],
+        "diagnostic_actions": [
+          "Check provider-specific access terms, rate limits and authorization; verify in execution environment.",
+          "Keep original data; verify units and aggregation, document duplicate policy, preserve gaps, mark historical only.",
+          "Ask source operator about post-2024 L4 series and period/measurement method; use the current official report only as a link.",
+          "Confirm newer IMIDA/CARM numeric product, unit/aggregation, source rights and authorized collection; CKAN is an alternate route to the same historical data."
+        ],
+        "next_action": "Request exact aggregation, depth/units, sign, duplicate/conflict policy and metadata; this CKAN mirror matched earlier CSV rows; historic only, no current inference.",
+        "allowed_mode": "review_only_no_values"
+      },
+      {
+        "source_id": "upct-l4-turbidity",
+        "category": "regional_monitoring",
+        "priority": "P1_core",
+        "approval_status": "conditional",
+        "technical_status": "ckan_datastore_and_upct_exact_historical_match_not_approved",
+        "source_url": "https://datos.gob.es/es/catalogo/a14002961-parametros-fisico-quimicos-biologicos-del-mar-menor-turbidez",
+        "license": "Región de Murcia open-data reuse conditions",
+        "license_url": "https://datosabiertos.regiondemurcia.es/avisolegal",
+        "rights": {
+          "automated_access": null,
+          "redistribution": true,
+          "modification": true
+        },
+        "blockers": [
+          "AUTOMATION_PERMISSION_UNVERIFIED",
+          "VARIABLE_UNITS_UNVERIFIED",
+          "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED",
+          "STALE_FOR_CURRENT_DASHBOARD",
+          "L4_DERIVED_AGGREGATION_UNVERIFIED",
+          "IDENTICAL_REPEAT_ROWS",
+          "NEWER_STRUCTURED_SERIES_NOT_VERIFIED"
+        ],
+        "diagnostic_actions": [
+          "Check provider-specific access terms, rate limits and authorization; verify in execution environment.",
+          "Keep original data; verify units and aggregation, document duplicate policy, preserve gaps, mark historical only.",
+          "Ask source operator about post-2024 L4 series and period/measurement method; use the current official report only as a link.",
+          "Confirm newer IMIDA/CARM numeric product, unit/aggregation, source rights and authorized collection; CKAN is an alternate route to the same historical data."
+        ],
+        "next_action": "Request exact aggregation, depth/units, sign, duplicate/conflict policy and metadata; this CKAN mirror matched earlier CSV rows; historic only, no current inference.",
+        "allowed_mode": "review_only_no_values"
+      },
+      {
+        "source_id": "upct-l4-transparency",
+        "category": "regional_monitoring",
+        "priority": "P1_core",
+        "approval_status": "conditional",
+        "technical_status": "ckan_datastore_and_upct_exact_historical_match_not_approved",
+        "source_url": "https://datos.gob.es/es/catalogo/a14002961-parametros-fisico-quimicos-biologicos-del-mar-menor-transparencia",
+        "license": "Región de Murcia open-data reuse conditions",
+        "license_url": "https://datosabiertos.regiondemurcia.es/avisolegal",
+        "rights": {
+          "automated_access": null,
+          "redistribution": true,
+          "modification": true
+        },
+        "blockers": [
+          "AUTOMATION_PERMISSION_UNVERIFIED",
+          "VARIABLE_UNITS_UNVERIFIED",
+          "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED",
+          "STALE_FOR_CURRENT_DASHBOARD",
+          "L4_DERIVED_AGGREGATION_UNVERIFIED",
+          "IDENTICAL_REPEAT_ROWS",
+          "SAME_DATE_CONFLICTS",
+          "NEGATIVE_DEPTH_CONVENTION_UNVERIFIED",
+          "UNSORTED_DATES",
+          "NEWER_STRUCTURED_SERIES_NOT_VERIFIED",
+          "SIGN_CONVENTION_UNRESOLVED"
+        ],
+        "diagnostic_actions": [
+          "Check provider-specific access terms, rate limits and authorization; verify in execution environment.",
+          "Keep original data; verify units and aggregation, document duplicate policy, preserve gaps, mark historical only.",
+          "Ask source operator about post-2024 L4 series and period/measurement method; use the current official report only as a link.",
+          "Request definition of Medias/Desviaciones, signed depth, L4 aggregation and explanation of conflicting dates.",
+          "Confirm newer IMIDA/CARM numeric product, unit/aggregation, source rights and authorized collection; CKAN is an alternate route to the same historical data."
+        ],
+        "next_action": "Request exact aggregation, depth/units, sign, duplicate/conflict policy and metadata; this CKAN mirror matched earlier CSV rows; historic only, no current inference.",
+        "allowed_mode": "review_only_no_values"
+      },
+      {
+        "source_id": "upct-l4-chlorophyll",
+        "category": "regional_monitoring",
+        "priority": "P1_core",
+        "approval_status": "conditional",
+        "technical_status": "ckan_datastore_and_upct_exact_historical_match_not_approved",
+        "source_url": "https://datos.gob.es/es/catalogo/a14002961-parametros-fisico-quimicos-biologicos-del-mar-menor-clorofila",
+        "license": "Región de Murcia open-data reuse conditions",
+        "license_url": "https://datosabiertos.regiondemurcia.es/avisolegal",
+        "rights": {
+          "automated_access": null,
+          "redistribution": true,
+          "modification": true
+        },
+        "blockers": [
+          "AUTOMATION_PERMISSION_UNVERIFIED",
+          "VARIABLE_UNITS_UNVERIFIED",
+          "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED",
+          "STALE_FOR_CURRENT_DASHBOARD",
+          "L4_DERIVED_AGGREGATION_UNVERIFIED",
+          "IDENTICAL_REPEAT_ROWS",
+          "NEWER_STRUCTURED_SERIES_NOT_VERIFIED"
+        ],
+        "diagnostic_actions": [
+          "Check provider-specific access terms, rate limits and authorization; verify in execution environment.",
+          "Keep original data; verify units and aggregation, document duplicate policy, preserve gaps, mark historical only.",
+          "Ask source operator about post-2024 L4 series and period/measurement method; use the current official report only as a link.",
+          "Confirm newer IMIDA/CARM numeric product, unit/aggregation, source rights and authorized collection; CKAN is an alternate route to the same historical data."
+        ],
+        "next_action": "Request exact aggregation, depth/units, sign, duplicate/conflict policy and metadata; this CKAN mirror matched earlier CSV rows; historic only, no current inference.",
+        "allowed_mode": "review_only_no_values"
+      },
+      {
+        "source_id": "historical-integrated-24086446",
+        "category": "historical_science",
+        "priority": "P1_core",
+        "approval_status": "conditional",
+        "technical_status": "all_historical_members_individually_screened_private_candidates_not_approved",
+        "source_url": "https://zenodo.org/records/25014052",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "rights": {
+          "automated_access": null,
+          "redistribution": true,
+          "modification": true
+        },
+        "blockers": [
+          "AUTOMATION_PERMISSION_UNVERIFIED",
+          "VARIABLE_UNITS_AND_SEMANTICS_REVIEW_REQUIRED",
+          "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED",
+          "QUALITY_FLAG_CONFLICTS",
+          "SCIENTIFIC_AND_CF_VALIDATION_PENDING",
+          "UPSTREAM_RIGHTS_AND_PUBLIC_SCOPE_UNVERIFIED",
+          "CATCHMENT_BOUNDARY_NOT_INDEPENDENTLY_VERIFIED",
+          "PRODUCT_SPATIAL_SCOPE_REVIEW_REQUIRED"
+        ],
+        "diagnostic_actions": [
+          "Verify exact BELICH upstream/product reuse scope, source station mapping, sampling representativeness and metadata; confirm salinity accuracy at hypersaline levels.",
+          "Review private temperature product without publishing. Keep all other NetCDF products separated; confirm time zones and versions.",
+          "Confirm actual source-depth definitions, unit comments vs method specifications, anomalous optical and chlorophyll cells and SMARTLAGOON timestamp/sample representativeness; maintain separate private products.",
+          "Confirm actual nutrient depth, source rounding and NPR formula, LOD/censoring semantics and upstream rights; keep external Albujon concentration/flow separate, no load estimate without validated alignment and coverage.",
+          "Resolve complete terrestrial and groundwater catchment geometry (CHS named partial polygons not equivalent); SIAM missing hours/timezone/zero semantics, CHS daily-hourly discrepancy; keep atmospheric, P99 and river gauge products separate.",
+          "Confirm pH QC and scale, redox reference, conductivity normalization, CTD derived profiles, current height/axis and directional semantics, VENOM datum and processing; assess explicitly scoped private candidates before approval."
+        ],
+        "next_action": "First resolve exact member-level use/attribution, station/depth methods and QC; private candidates below remain isolated. Confirm catchment and local time separately.",
+        "allowed_mode": "review_only_no_values"
+      },
+      {
+        "source_id": "zenodo-nautilus-11359174",
+        "category": "historical_science",
+        "priority": "P2_extended",
+        "approval_status": "conditional",
+        "technical_status": "documentation_identified_payload_not_tested",
+        "source_url": "https://zenodo.org/records/11359174",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "rights": {
+          "automated_access": null,
+          "redistribution": true,
+          "modification": true
+        },
+        "blockers": [
+          "MACHINE_ENDPOINT_UNKNOWN",
+          "AUTOMATION_PERMISSION_UNVERIFIED",
+          "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED",
+          "VARIABLE_UNITS_UNVERIFIED",
+          "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED"
+        ],
+        "diagnostic_actions": [
+          "Identify exact documented file/API endpoint, or leave as link-only.",
+          "Check provider-specific access terms, rate limits and authorization; verify in execution environment.",
+          "Retrieve a minimal authorized sample; parse schema and validate data before ingestion."
+        ],
+        "next_action": "Pin the exact member/version, verify variable methods, source licence, coordinates, flags, time, depth and independently scoped quality.",
+        "allowed_mode": "review_only_no_values"
+      },
+      {
+        "source_id": "upct-l1",
+        "category": "historical_science",
+        "priority": "P2_extended",
+        "approval_status": "pending",
+        "technical_status": "catalog_visible_data_access_restricted",
+        "source_url": "https://marmenor.upct.es/thredds/catalog/L1/catalog.html",
+        "license": null,
+        "license_url": null,
+        "rights": {
+          "automated_access": false,
+          "redistribution": null,
+          "modification": null
+        },
+        "blockers": [
+          "MACHINE_ENDPOINT_UNKNOWN",
+          "AUTOMATION_PERMISSION_UNVERIFIED",
+          "REUSE_SCOPE_INCOMPLETE",
+          "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED",
+          "ACCESS_CONTROL"
+        ],
+        "diagnostic_actions": [
+          "Identify exact documented file/API endpoint, or leave as link-only.",
+          "Check provider-specific access terms, rate limits and authorization; verify in execution environment.",
+          "Verify scoped licence, attribution, redistribution and permitted modifications.",
+          "Retrieve a minimal authorized sample; parse schema and validate data before ingestion.",
+          "Do not attempt protected file access without explicit authorization."
+        ],
+        "next_action": "Request documented authorized raw access; catalog visibility alone does not grant use.",
+        "allowed_mode": "review_only_no_values"
+      },
+      {
+        "source_id": "upct-l2",
+        "category": "historical_science",
+        "priority": "P2_extended",
+        "approval_status": "pending",
+        "technical_status": "catalog_verified",
+        "source_url": "https://marmenor.upct.es/thredds/catalog/L2/catalog.html",
+        "license": null,
+        "license_url": null,
+        "rights": {
+          "automated_access": null,
+          "redistribution": null,
+          "modification": null
+        },
+        "blockers": [
+          "MACHINE_ENDPOINT_UNKNOWN",
+          "AUTOMATION_PERMISSION_UNVERIFIED",
+          "REUSE_SCOPE_INCOMPLETE",
+          "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED",
+          "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED"
+        ],
+        "diagnostic_actions": [
+          "Identify exact documented file/API endpoint, or leave as link-only.",
+          "Check provider-specific access terms, rate limits and authorization; verify in execution environment.",
+          "Verify scoped licence, attribution, redistribution and permitted modifications.",
+          "Retrieve a minimal authorized sample; parse schema and validate data before ingestion."
+        ],
+        "next_action": "Resolve epoch-zero, nonmonotone/duplicate times, calendar, measurement endpoint and licenced use.",
+        "allowed_mode": "review_only_no_values"
+      },
+      {
+        "source_id": "upct-l3",
+        "category": "historical_science",
+        "priority": "P3_link_only",
+        "approval_status": "link_only",
+        "technical_status": "documentation_identified_payload_not_tested",
+        "source_url": "https://marmenor.upct.es/docs/",
+        "license": null,
+        "license_url": null,
+        "rights": {
+          "automated_access": null,
+          "redistribution": null,
+          "modification": null
+        },
+        "blockers": [
+          "LINK_ONLY_NO_INGESTION"
+        ],
+        "diagnostic_actions": [
+          "Keep as link; if publication of copied data desired, review rights and obtain a distinct dataset record."
+        ],
+        "next_action": "Pin the exact member/version, verify variable methods, source licence, coordinates, flags, time, depth and independently scoped quality.",
+        "allowed_mode": "link_only"
+      },
+      {
+        "source_id": "belich-2024-08",
+        "category": "historical_science",
+        "priority": "P3_link_only",
+        "approval_status": "link_only",
+        "technical_status": "newer_belich_documentation_verified_link_only",
+        "source_url": "https://www.ieo.es/documents/10640/7712843/informe%2BAGOSTO%2B2024.pdf/7f68d4a5-cc0d-414f-bc38-240c7ea3a0b0#page=10",
+        "license": null,
+        "license_url": null,
+        "rights": {
+          "automated_access": null,
+          "redistribution": null,
+          "modification": null
+        },
+        "blockers": [
+          "LINK_ONLY_NO_INGESTION",
+          "MANUAL_PROBE_BLOCKED_2026_12_30"
+        ],
+        "diagnostic_actions": [
+          "Keep as link; if publication of copied data desired, review rights and obtain a distinct dataset record."
+        ],
+        "next_action": "Pin the exact member/version, verify variable methods, source licence, coordinates, flags, time, depth and independently scoped quality.",
+        "allowed_mode": "link_only"
+      },
+      {
+        "source_id": "belich-2023-12",
+        "category": "historical_science",
+        "priority": "P3_link_only",
+        "approval_status": "link_only",
+        "technical_status": "newer_belich_documentation_verified_link_only",
+        "source_url": "https://www.ieo.es/documents/10640/7712843/Informe_BELICH_DICIEMBRE_2023.pdf/c0e3a04e-d96c-4203-bcda-46cf3befee82#page=8",
+        "license": null,
+        "license_url": null,
+        "rights": {
+          "automated_access": null,
+          "redistribution": null,
+          "modification": null
+        },
+        "blockers": [
+          "LINK_ONLY_NO_INGESTION",
+          "MANUAL_PROBE_BLOCKED_2026_12_30"
+        ],
+        "diagnostic_actions": [
+          "Keep as link; if publication of copied data desired, review rights and obtain a distinct dataset record."
+        ],
+        "next_action": "Pin the exact member/version, verify variable methods, source licence, coordinates, flags, time, depth and independently scoped quality.",
+        "allowed_mode": "link_only"
+      },
+      {
+        "source_id": "smartlagoon-swatplus-14929893",
+        "category": "historical_science",
+        "priority": "P2_extended",
+        "approval_status": "conditional",
+        "technical_status": "documentation_identified_payload_not_tested",
+        "source_url": "https://zenodo.org/records/14929893",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "rights": {
+          "automated_access": null,
+          "redistribution": true,
+          "modification": true
+        },
+        "blockers": [
+          "MACHINE_ENDPOINT_UNKNOWN",
+          "AUTOMATION_PERMISSION_UNVERIFIED",
+          "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED",
+          "TIME_COVERAGE_UNKNOWN",
+          "VARIABLE_UNITS_UNVERIFIED",
+          "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED"
+        ],
+        "diagnostic_actions": [
+          "Identify exact documented file/API endpoint, or leave as link-only.",
+          "Check provider-specific access terms, rate limits and authorization; verify in execution environment.",
+          "Retrieve a minimal authorized sample; parse schema and validate data before ingestion."
+        ],
+        "next_action": "Pin the exact member/version, verify variable methods, source licence, coordinates, flags, time, depth and independently scoped quality.",
+        "allowed_mode": "review_only_no_values"
+      },
+      {
+        "source_id": "nereidas",
+        "category": "historical_science",
+        "priority": "P3_link_only",
+        "approval_status": "link_only",
+        "technical_status": "service_documentation_verified",
+        "source_url": "https://nereidas.um.es/",
+        "license": null,
+        "license_url": null,
+        "rights": {
+          "automated_access": null,
+          "redistribution": null,
+          "modification": null
+        },
+        "blockers": [
+          "LINK_ONLY_NO_INGESTION"
+        ],
+        "diagnostic_actions": [
+          "Keep as link; if publication of copied data desired, review rights and obtain a distinct dataset record.",
+          "Check underlying data-provider licences and original observation vs model lineage; link only."
+        ],
+        "next_action": "Pin the exact member/version, verify variable methods, source licence, coordinates, flags, time, depth and independently scoped quality.",
+        "allowed_mode": "link_only"
+      },
+      {
+        "source_id": "canal-dashboard",
+        "category": "regional_monitoring",
+        "priority": "P1_core",
+        "approval_status": "link_only",
+        "technical_status": "newer_report_index_and_documentary_ctd_date_verified_link_only",
+        "source_url": "https://canalmarmenor.carm.es/",
+        "license": null,
+        "license_url": null,
+        "rights": {
+          "automated_access": null,
+          "redistribution": null,
+          "modification": null
+        },
+        "blockers": [
+          "LINK_ONLY_NO_INGESTION"
+        ],
+        "diagnostic_actions": [
+          "Keep as link; if publication of copied data desired, review rights and obtain a distinct dataset record.",
+          "Only link to the original report index; do not digitize charts."
+        ],
+        "next_action": "Request authorized machine-readable current observations with observation timestamps and station/depth/units/flags; report index is not payload.",
+        "allowed_mode": "link_only"
+      },
+      {
+        "source_id": "canal-ctd",
+        "category": "regional_monitoring",
+        "priority": "P1_core",
+        "approval_status": "link_only",
+        "technical_status": "newer_ctd_report_documentation_verified_link_only",
+        "source_url": "https://canalmarmenor.carm.es/informacion-actualizada-sobre-los-parametros-ctd/",
+        "license": null,
+        "license_url": null,
+        "rights": {
+          "automated_access": null,
+          "redistribution": null,
+          "modification": null
+        },
+        "blockers": [
+          "LINK_ONLY_NO_INGESTION"
+        ],
+        "diagnostic_actions": [
+          "Keep as link; if publication of copied data desired, review rights and obtain a distinct dataset record."
+        ],
+        "next_action": "Request dated CTD series beyond CKAN's verified 2024-07-18 endpoint, official aggregation and QC.",
+        "allowed_mode": "link_only"
+      },
+      {
+        "source_id": "murcia-annual-2025",
+        "category": "regional_monitoring",
+        "priority": "P3_link_only",
+        "approval_status": "link_only",
+        "technical_status": "documentation_identified_payload_not_tested",
+        "source_url": "https://transparencia.carm.es/wres/transparencia/doc/Consejo_Gobierno/2026-09-17/punto_19_Informe_anual_Mar_Menor_2025.pdf#page=35",
+        "license": null,
+        "license_url": null,
+        "rights": {
+          "automated_access": null,
+          "redistribution": null,
+          "modification": null
+        },
+        "blockers": [
+          "LINK_ONLY_NO_INGESTION"
+        ],
+        "diagnostic_actions": [
+          "Keep as link; if publication of copied data desired, review rights and obtain a distinct dataset record."
+        ],
+        "next_action": "Obtain authoritative dated observation product and update cadence; distinguish measured values, derived summaries and report dates.",
+        "allowed_mode": "link_only"
+      },
+      {
+        "source_id": "econet-environment",
+        "category": "regional_monitoring",
+        "priority": "P3_link_only",
+        "approval_status": "link_only",
+        "technical_status": "documentation_identified_payload_not_tested",
+        "source_url": "https://econet.carm.es/inicio/-/crem/anuario/actual/TomoI/pdf/R1.pdf#page=43",
+        "license": null,
+        "license_url": null,
+        "rights": {
+          "automated_access": null,
+          "redistribution": null,
+          "modification": null
+        },
+        "blockers": [
+          "LINK_ONLY_NO_INGESTION"
+        ],
+        "diagnostic_actions": [
+          "Keep as link; if publication of copied data desired, review rights and obtain a distinct dataset record."
+        ],
+        "next_action": "Obtain authoritative dated observation product and update cadence; distinguish measured values, derived summaries and report dates.",
+        "allowed_mode": "link_only"
+      },
+      {
+        "source_id": "mapmm",
+        "category": "restoration",
+        "priority": "P3_link_only",
+        "approval_status": "link_only",
+        "technical_status": "documentation_identified_payload_not_tested",
+        "source_url": "https://www.miteco.gob.es/es/ministerio/planes-estrategias/mar-menor/marco-actuaciones-prioritarias.html",
+        "license": null,
+        "license_url": null,
+        "rights": {
+          "automated_access": null,
+          "redistribution": null,
+          "modification": null
+        },
+        "blockers": [
+          "LINK_ONLY_NO_INGESTION"
+        ],
+        "diagnostic_actions": [
+          "Keep as link; if publication of copied data desired, review rights and obtain a distinct dataset record."
+        ],
+        "next_action": "Verify exact project ID, dated stage and official source; separate plans from physical completion and expenditure.",
+        "allowed_mode": "link_only"
+      },
+      {
+        "source_id": "miteco-buoys",
+        "category": "restoration",
+        "priority": "P1_core",
+        "approval_status": "link_only",
+        "technical_status": "latest_belich_report_and_platform_documentation_link_only",
+        "source_url": "https://www.miteco.gob.es/es/prensa/ultimas-noticias/2025/enero/el-gobierno-de-espana-instala-y-pone-en-marcha-la-red-de-boyas--.html",
+        "license": null,
+        "license_url": null,
+        "rights": {
+          "automated_access": null,
+          "redistribution": null,
+          "modification": null
+        },
+        "blockers": [
+          "LINK_ONLY_NO_INGESTION"
+        ],
+        "diagnostic_actions": [
+          "Keep as link; if publication of copied data desired, review rights and obtain a distinct dataset record."
+        ],
+        "next_action": "Ask for BELICH machine-readable station data, deployment IDs, cadence, source licence and dates; report cover is not data payload.",
+        "allowed_mode": "link_only"
+      },
+      {
+        "source_id": "miteco-evaluation",
+        "category": "restoration",
+        "priority": "P3_link_only",
+        "approval_status": "link_only",
+        "technical_status": "documentation_identified_payload_not_tested",
+        "source_url": "https://www.miteco.gob.es/es/prensa/ultimas-noticias/2026/abril/el-miteco-suscribe-un-convenio-con-las-universidades-de-murcia-y.html",
+        "license": null,
+        "license_url": null,
+        "rights": {
+          "automated_access": null,
+          "redistribution": null,
+          "modification": null
+        },
+        "blockers": [
+          "LINK_ONLY_NO_INGESTION"
+        ],
+        "diagnostic_actions": [
+          "Keep as link; if publication of copied data desired, review rights and obtain a distinct dataset record."
+        ],
+        "next_action": "Verify exact project ID, dated stage and official source; separate plans from physical completion and expenditure.",
+        "allowed_mode": "link_only"
+      },
+      {
+        "source_id": "chs-nitrates-2021",
+        "category": "hydrology",
+        "priority": "P3_link_only",
+        "approval_status": "link_only",
+        "technical_status": "documentation_identified_payload_not_tested",
+        "source_url": "https://www.chsegura.es/export/sites/chs/descargas/cuenca/marmenor/docsdescarga/InformeUPVSeguraCampoCartagena_20210914.pdf#page=37",
+        "license": "CHS CC BY-SA 4.0 unless otherwise stated",
+        "license_url": "https://www.chsegura.es/es/aviso-legal/",
+        "rights": {
+          "automated_access": null,
+          "redistribution": true,
+          "modification": true
+        },
+        "blockers": [
+          "LINK_ONLY_NO_INGESTION"
+        ],
+        "diagnostic_actions": [
+          "Keep as link; if publication of copied data desired, review rights and obtain a distinct dataset record."
+        ],
+        "next_action": "Obtain station IDs, exact coordinates, catchment definitions, units and authorized series; keep inflows and groundwater distinct from lagoon observations.",
+        "allowed_mode": "link_only"
+      },
+      {
+        "source_id": "chs-groundwater-2021",
+        "category": "hydrology",
+        "priority": "P3_link_only",
+        "approval_status": "link_only",
+        "technical_status": "documentation_identified_payload_not_tested",
+        "source_url": "https://www.chsegura.es/export/sites/chs/descargas/cuenca/redesdecontrol/calidadenaguassubterraneas/docsdescarga/Informe_Anual_MASub_Segura_2021.pdf#page=100",
+        "license": "CHS CC BY-SA 4.0 unless otherwise stated",
+        "license_url": "https://www.chsegura.es/es/aviso-legal/",
+        "rights": {
+          "automated_access": null,
+          "redistribution": true,
+          "modification": true
+        },
+        "blockers": [
+          "LINK_ONLY_NO_INGESTION"
+        ],
+        "diagnostic_actions": [
+          "Keep as link; if publication of copied data desired, review rights and obtain a distinct dataset record."
+        ],
+        "next_action": "Obtain station IDs, exact coordinates, catchment definitions, units and authorized series; keep inflows and groundwater distinct from lagoon observations.",
+        "allowed_mode": "link_only"
+      },
+      {
+        "source_id": "chs-groundwater-2022",
+        "category": "hydrology",
+        "priority": "P3_link_only",
+        "approval_status": "link_only",
+        "technical_status": "documentation_identified_payload_not_tested",
+        "source_url": "https://chsegura.es/export/sites/chs/descargas/cuenca/redesdecontrol/calidadenaguassubterraneas/docsdescarga/Informe_Anual_MASub_Segura_2022.pdf#page=104",
+        "license": "CHS CC BY-SA 4.0 unless otherwise stated",
+        "license_url": "https://www.chsegura.es/es/aviso-legal/",
+        "rights": {
+          "automated_access": null,
+          "redistribution": true,
+          "modification": true
+        },
+        "blockers": [
+          "LINK_ONLY_NO_INGESTION"
+        ],
+        "diagnostic_actions": [
+          "Keep as link; if publication of copied data desired, review rights and obtain a distinct dataset record."
+        ],
+        "next_action": "Obtain station IDs, exact coordinates, catchment definitions, units and authorized series; keep inflows and groundwater distinct from lagoon observations.",
+        "allowed_mode": "link_only"
+      },
+      {
+        "source_id": "chs-piezometry",
+        "category": "hydrology",
+        "priority": "P1_core",
+        "approval_status": "link_only",
+        "technical_status": "documentation_identified_payload_not_tested",
+        "source_url": "https://www.chsegura.es/export/sites/chs/descargas/planificacionydma/planificacion21-27/docsdescarga/docplan2227BOE/A12_caracterizacion_masas_de_agua/Anexos/Anexo_I_Masub_IGME/070.052_Campo_de_Cartagena_2227.pdf#page=54",
+        "license": "CHS CC BY-SA 4.0 unless otherwise stated",
+        "license_url": "https://www.chsegura.es/es/aviso-legal/",
+        "rights": {
+          "automated_access": null,
+          "redistribution": true,
+          "modification": true
+        },
+        "blockers": [
+          "LINK_ONLY_NO_INGESTION"
+        ],
+        "diagnostic_actions": [
+          "Keep as link; if publication of copied data desired, review rights and obtain a distinct dataset record."
+        ],
+        "next_action": "Request series for verified stations, datum, level definition and use terms; map links alone insufficient.",
+        "allowed_mode": "link_only"
+      },
+      {
+        "source_id": "chs-saih",
+        "category": "hydrology",
+        "priority": "P1_core",
+        "approval_status": "link_only",
+        "technical_status": "documentation_identified_payload_not_tested",
+        "source_url": "https://www.chsegura.es/va/confederacion/prensa-publicaciones-y-difusion/noticias/La-CHS-amplia-la-vigilancia-del-SAIH-en-las-ramblas-costeras-de-la-Region-de-Murcia/",
+        "license": "CHS CC BY-SA 4.0 unless otherwise stated",
+        "license_url": "https://www.chsegura.es/es/aviso-legal/",
+        "rights": {
+          "automated_access": null,
+          "redistribution": true,
+          "modification": true
+        },
+        "blockers": [
+          "LINK_ONLY_NO_INGESTION"
+        ],
+        "diagnostic_actions": [
+          "Keep as link; if publication of copied data desired, review rights and obtain a distinct dataset record."
+        ],
+        "next_action": "Confirm exact official time-series route, gauge units and day/hour boundaries; no derived mass loads.",
+        "allowed_mode": "link_only"
+      },
+      {
+        "source_id": "chs-albujon-2025",
+        "category": "hydrology",
+        "priority": "P1_core",
+        "approval_status": "link_only",
+        "technical_status": "documentation_identified_payload_not_tested",
+        "source_url": "https://www.chsegura.es/export/sites/chs/descargas/cuenca/redesdecontrol/manantialesyhumedales/docsdescarga/ManantialesHumedales_202510.pdf#page=96",
+        "license": "CHS CC BY-SA 4.0 unless otherwise stated",
+        "license_url": "https://www.chsegura.es/es/aviso-legal/",
+        "rights": {
+          "automated_access": null,
+          "redistribution": true,
+          "modification": true
+        },
+        "blockers": [
+          "LINK_ONLY_NO_INGESTION"
+        ],
+        "diagnostic_actions": [
+          "Keep as link; if publication of copied data desired, review rights and obtain a distinct dataset record."
+        ],
+        "next_action": "Request ALB1 concentration/flow with compatible timing and QC; no mass load until paired coverage validated.",
+        "allowed_mode": "link_only"
+      },
+      {
+        "source_id": "igme-gr009",
+        "category": "hydrology",
+        "priority": "P3_link_only",
+        "approval_status": "link_only",
+        "technical_status": "documentation_identified_payload_not_tested",
+        "source_url": "https://info.igme.es/ielig/LIGInfo.aspx?Codigo=GR009",
+        "license": null,
+        "license_url": null,
+        "rights": {
+          "automated_access": null,
+          "redistribution": null,
+          "modification": null
+        },
+        "blockers": [
+          "LINK_ONLY_NO_INGESTION"
+        ],
+        "diagnostic_actions": [
+          "Keep as link; if publication of copied data desired, review rights and obtain a distinct dataset record."
+        ],
+        "next_action": "Obtain station IDs, exact coordinates, catchment definitions, units and authorized series; keep inflows and groundwater distinct from lagoon observations.",
+        "allowed_mode": "link_only"
+      },
+      {
+        "source_id": "igme-isopiezas",
+        "category": "hydrology",
+        "priority": "P3_link_only",
+        "approval_status": "link_only",
+        "technical_status": "documentation_identified_payload_not_tested",
+        "source_url": "https://info.igme.es/SidPDF%5C067000%5C228%5CTomo%201%20Memoria%5C67228_0001.pdf#page=23",
+        "license": null,
+        "license_url": null,
+        "rights": {
+          "automated_access": null,
+          "redistribution": null,
+          "modification": null
+        },
+        "blockers": [
+          "LINK_ONLY_NO_INGESTION",
+          "MANUAL_PROBE_BLOCKED_2026_12_30"
+        ],
+        "diagnostic_actions": [
+          "Keep as link; if publication of copied data desired, review rights and obtain a distinct dataset record."
+        ],
+        "next_action": "Obtain station IDs, exact coordinates, catchment definitions, units and authorized series; keep inflows and groundwater distinct from lagoon observations.",
+        "allowed_mode": "link_only"
+      },
+      {
+        "source_id": "zenodo-nitrate-14865102",
+        "category": "hydrology",
+        "priority": "P2_extended",
+        "approval_status": "pending",
+        "technical_status": "pinned_raster_payload_verified_coverage_encoding_and_scope_pending",
+        "source_url": "https://zenodo.org/records/14865102",
+        "license": "CC BY 4.0 (Zenodo record; upstream scope pending)",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "rights": {
+          "automated_access": null,
+          "redistribution": null,
+          "modification": null
+        },
+        "blockers": [
+          "MACHINE_ENDPOINT_UNKNOWN",
+          "AUTOMATION_PERMISSION_UNVERIFIED",
+          "REUSE_SCOPE_INCOMPLETE",
+          "VARIABLE_UNITS_UNVERIFIED",
+          "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED",
+          "RASTER_ENCODING_AND_SCIENTIFIC_VALIDATION_PENDING"
+        ],
+        "diagnostic_actions": [
+          "Identify exact documented file/API endpoint, or leave as link-only.",
+          "Check provider-specific access terms, rate limits and authorization; verify in execution environment.",
+          "Verify scoped licence, attribution, redistribution and permitted modifications.",
+          "Retrieve a minimal authorized sample; parse schema and validate data before ingestion.",
+          "Resolve Segura/Ebro discrepancy using README and actual raster extent and CRS; confirm units and interpolation method before any use.",
+          "Confirm correction of Ebro metadata, actual raster units/rounding/zero encoding and scope-specific upstream rights before use; no inferred map values."
+        ],
+        "next_action": "Resolve raster units, Ebro/Segura wording and groundwater scope; 0 numeric pixels in water polygon.",
+        "allowed_mode": "review_only_no_values"
+      },
+      {
+        "source_id": "eea-waterbase",
+        "category": "hydrology",
+        "priority": "P2_extended",
+        "approval_status": "pending",
+        "technical_status": "documentation_identified_payload_not_tested",
+        "source_url": "https://www.eea.europa.eu/en/datahub/datahubitem-view/fbf3717c-cd7b-4785-933a-d0cf510542e1",
+        "license": null,
+        "license_url": null,
+        "rights": {
+          "automated_access": null,
+          "redistribution": null,
+          "modification": null
+        },
+        "blockers": [
+          "MACHINE_ENDPOINT_UNKNOWN",
+          "AUTOMATION_PERMISSION_UNVERIFIED",
+          "REUSE_SCOPE_INCOMPLETE",
+          "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED",
+          "TIME_COVERAGE_UNKNOWN",
+          "VARIABLE_UNITS_UNVERIFIED",
+          "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED"
+        ],
+        "diagnostic_actions": [
+          "Identify exact documented file/API endpoint, or leave as link-only.",
+          "Check provider-specific access terms, rate limits and authorization; verify in execution environment.",
+          "Verify scoped licence, attribution, redistribution and permitted modifications.",
+          "Retrieve a minimal authorized sample; parse schema and validate data before ingestion.",
+          "Verify exact downloaded edition UUID, licence, local data and station coordinates."
+        ],
+        "next_action": "Obtain station IDs, exact coordinates, catchment definitions, units and authorized series; keep inflows and groundwater distinct from lagoon observations.",
+        "allowed_mode": "review_only_no_values"
+      },
+      {
+        "source_id": "wise-freshwater",
+        "category": "hydrology",
+        "priority": "P3_link_only",
+        "approval_status": "link_only",
+        "technical_status": "documentation_identified_payload_not_tested",
+        "source_url": "https://water.europa.eu/freshwater/policy-and-reporting/environmental-legislations/",
+        "license": null,
+        "license_url": null,
+        "rights": {
+          "automated_access": null,
+          "redistribution": null,
+          "modification": null
+        },
+        "blockers": [
+          "LINK_ONLY_NO_INGESTION",
+          "MANUAL_PROBE_BLOCKED_2026_12_30"
+        ],
+        "diagnostic_actions": [
+          "Keep as link; if publication of copied data desired, review rights and obtain a distinct dataset record."
+        ],
+        "next_action": "Obtain station IDs, exact coordinates, catchment definitions, units and authorized series; keep inflows and groundwater distinct from lagoon observations.",
+        "allowed_mode": "link_only"
+      },
+      {
+        "source_id": "boe-ley-3-2020",
+        "category": "legislation",
+        "priority": "P3_link_only",
+        "approval_status": "link_only",
+        "technical_status": "documentation_identified_payload_not_tested",
+        "source_url": "https://www.boe.es/eli/es-mc/l/2020/07/27/3/con",
+        "license": null,
+        "license_url": null,
+        "rights": {
+          "automated_access": null,
+          "redistribution": null,
+          "modification": null
+        },
+        "blockers": [
+          "LINK_ONLY_NO_INGESTION"
+        ],
+        "diagnostic_actions": [
+          "Keep as link; if publication of copied data desired, review rights and obtain a distinct dataset record."
+        ],
+        "next_action": "Verify official document identifier, original/consolidated distinction and relevant status/date; link rather than infer legal applicability.",
+        "allowed_mode": "link_only"
+      },
+      {
+        "source_id": "boe-ley-19-2022",
+        "category": "legislation",
+        "priority": "P3_link_only",
+        "approval_status": "link_only",
+        "technical_status": "documentation_identified_payload_not_tested",
+        "source_url": "https://boe.es/buscar/act.php?id=BOE-A-2022-16019",
+        "license": null,
+        "license_url": null,
+        "rights": {
+          "automated_access": null,
+          "redistribution": null,
+          "modification": null
+        },
+        "blockers": [
+          "LINK_ONLY_NO_INGESTION"
+        ],
+        "diagnostic_actions": [
+          "Keep as link; if publication of copied data desired, review rights and obtain a distinct dataset record."
+        ],
+        "next_action": "Verify official document identifier, original/consolidated distinction and relevant status/date; link rather than infer legal applicability.",
+        "allowed_mode": "link_only"
+      },
+      {
+        "source_id": "boe-rd-90-2025",
+        "category": "legislation",
+        "priority": "P3_link_only",
+        "approval_status": "link_only",
+        "technical_status": "documentation_identified_payload_not_tested",
+        "source_url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2025-2577",
+        "license": null,
+        "license_url": null,
+        "rights": {
+          "automated_access": null,
+          "redistribution": null,
+          "modification": null
+        },
+        "blockers": [
+          "LINK_ONLY_NO_INGESTION"
+        ],
+        "diagnostic_actions": [
+          "Keep as link; if publication of copied data desired, review rights and obtain a distinct dataset record."
+        ],
+        "next_action": "Verify official document identifier, original/consolidated distinction and relevant status/date; link rather than infer legal applicability.",
+        "allowed_mode": "link_only"
+      },
+      {
+        "source_id": "boe-api",
+        "category": "legislation",
+        "priority": "P0_reference",
+        "approval_status": "approved",
+        "technical_status": "payload_validated",
+        "source_url": "https://www.boe.es/datosabiertos/api/api.php?lang=es",
+        "license": "AEBOE general reuse conditions, 27 June 2024 standard licence, metadata only, source link and update date required",
+        "license_url": "https://www.boe.es/informacion/aviso_legal/index.php",
+        "rights": {
+          "automated_access": true,
+          "redistribution": true,
+          "modification": true
+        },
+        "blockers": [],
+        "diagnostic_actions": [
+          "Use exact allowlisted manual reference only; any later changed payload or expanded scope requires a new review. Separate runner gate before scheduled collection."
+        ],
+        "next_action": "Preserve exact approved one-record field allowlist; review changed payload or scope separately.",
+        "allowed_mode": "manual_reference_only"
+      },
+      {
+        "source_id": "borm-ley-3-2020",
+        "category": "legislation",
+        "priority": "P3_link_only",
+        "approval_status": "link_only",
+        "technical_status": "documentation_identified_payload_not_tested",
+        "source_url": "https://www.borm.es/services/anuncio/ano/2020/numero/4172/pdf?id=786682#page=1",
+        "license": null,
+        "license_url": null,
+        "rights": {
+          "automated_access": null,
+          "redistribution": null,
+          "modification": null
+        },
+        "blockers": [
+          "LINK_ONLY_NO_INGESTION"
+        ],
+        "diagnostic_actions": [
+          "Keep as link; if publication of copied data desired, review rights and obtain a distinct dataset record."
+        ],
+        "next_action": "Verify official document identifier, original/consolidated distinction and relevant status/date; link rather than infer legal applicability.",
+        "allowed_mode": "link_only"
+      },
+      {
+        "source_id": "assembly-sidi-0962",
+        "category": "legislation",
+        "priority": "P3_link_only",
+        "approval_status": "link_only",
+        "technical_status": "documentation_identified_payload_not_tested",
+        "source_url": "https://www.asambleamurcia.es/iniciativas/11lsidi-0962?language=es",
+        "license": null,
+        "license_url": null,
+        "rights": {
+          "automated_access": null,
+          "redistribution": null,
+          "modification": null
+        },
+        "blockers": [
+          "LINK_ONLY_NO_INGESTION",
+          "MANUAL_PROBE_BLOCKED_2026_12_30"
+        ],
+        "diagnostic_actions": [
+          "Keep as link; if publication of copied data desired, review rights and obtain a distinct dataset record."
+        ],
+        "next_action": "Verify official document identifier, original/consolidated distinction and relevant status/date; link rather than infer legal applicability.",
+        "allowed_mode": "link_only"
+      },
+      {
+        "source_id": "tc-2024-115",
+        "category": "legislation",
+        "priority": "P3_link_only",
+        "approval_status": "link_only",
+        "technical_status": "documentation_identified_payload_not_tested",
+        "source_url": "https://www.tribunalconstitucional.es/NotasDePrensaDocumentos/NP_2024_115/NOTA%20INFORMATIVA%20N%C2%BA%20115-2024.pdf#page=1",
+        "license": null,
+        "license_url": null,
+        "rights": {
+          "automated_access": null,
+          "redistribution": null,
+          "modification": null
+        },
+        "blockers": [
+          "LINK_ONLY_NO_INGESTION",
+          "MANUAL_PROBE_BLOCKED_2026_12_30"
+        ],
+        "diagnostic_actions": [
+          "Keep as link; if publication of copied data desired, review rights and obtain a distinct dataset record."
+        ],
+        "next_action": "Verify official document identifier, original/consolidated distinction and relevant status/date; link rather than infer legal applicability.",
+        "allowed_mode": "link_only"
+      },
+      {
+        "source_id": "cendoj",
+        "category": "legislation",
+        "priority": "P2_extended",
+        "approval_status": "pending",
+        "technical_status": "documentation_identified_payload_not_tested",
+        "source_url": "https://www.poderjudicial.es/stfls/EXTRANET/AN%C3%81LISIS%20DE%20JURISPRUDENCIA/Manual%20de%20Usuario%20-%20Analisis%20CENDOJ%2020191118%20v%208%200.pdf#page=45",
+        "license": null,
+        "license_url": null,
+        "rights": {
+          "automated_access": null,
+          "redistribution": null,
+          "modification": null
+        },
+        "blockers": [
+          "MACHINE_ENDPOINT_UNKNOWN",
+          "AUTOMATION_PERMISSION_UNVERIFIED",
+          "REUSE_SCOPE_INCOMPLETE",
+          "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED",
+          "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED"
+        ],
+        "diagnostic_actions": [
+          "Identify exact documented file/API endpoint, or leave as link-only.",
+          "Check provider-specific access terms, rate limits and authorization; verify in execution environment.",
+          "Verify scoped licence, attribution, redistribution and permitted modifications.",
+          "Retrieve a minimal authorized sample; parse schema and validate data before ingestion."
+        ],
+        "next_action": "Verify official document identifier, original/consolidated distinction and relevant status/date; link rather than infer legal applicability.",
+        "allowed_mode": "review_only_no_values"
+      },
+      {
+        "source_id": "sigpac-mapa-fega",
+        "category": "agriculture",
+        "priority": "P2_extended",
+        "approval_status": "pending",
+        "technical_status": "documentation_identified_payload_not_tested",
+        "source_url": "https://datos.gob.es/es/catalogo/e05024401-sistema-de-informacion-geografica-de-parcelas-agricolas-sigpac",
+        "license": null,
+        "license_url": null,
+        "rights": {
+          "automated_access": null,
+          "redistribution": null,
+          "modification": null
+        },
+        "blockers": [
+          "MACHINE_ENDPOINT_UNKNOWN",
+          "AUTOMATION_PERMISSION_UNVERIFIED",
+          "REUSE_SCOPE_INCOMPLETE",
+          "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED",
+          "TIME_COVERAGE_UNKNOWN",
+          "VARIABLE_UNITS_UNVERIFIED",
+          "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED"
+        ],
+        "diagnostic_actions": [
+          "Identify exact documented file/API endpoint, or leave as link-only.",
+          "Check provider-specific access terms, rate limits and authorization; verify in execution environment.",
+          "Verify scoped licence, attribution, redistribution and permitted modifications.",
+          "Retrieve a minimal authorized sample; parse schema and validate data before ingestion."
+        ],
+        "next_action": "Confirm appropriate polygon, year, official land-use categories and reusable non-personal aggregate.",
+        "allowed_mode": "review_only_no_values"
+      },
+      {
+        "source_id": "mapa-wms",
+        "category": "agriculture",
+        "priority": "P2_extended",
+        "approval_status": "pending",
+        "technical_status": "documentation_identified_payload_not_tested",
+        "source_url": "https://www.mapa.gob.es/en/cartografia-y-sig/ide/directorio_datos_servicios/agricultura/wms-inspire-agricultura",
+        "license": null,
+        "license_url": null,
+        "rights": {
+          "automated_access": null,
+          "redistribution": null,
+          "modification": null
+        },
+        "blockers": [
+          "MACHINE_ENDPOINT_UNKNOWN",
+          "AUTOMATION_PERMISSION_UNVERIFIED",
+          "REUSE_SCOPE_INCOMPLETE",
+          "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED",
+          "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED"
+        ],
+        "diagnostic_actions": [
+          "Identify exact documented file/API endpoint, or leave as link-only.",
+          "Check provider-specific access terms, rate limits and authorization; verify in execution environment.",
+          "Verify scoped licence, attribution, redistribution and permitted modifications.",
+          "Retrieve a minimal authorized sample; parse schema and validate data before ingestion."
+        ],
+        "next_action": "Verify product vintage, spatial boundary, crop/area definitions and rights; exclude ownership or identifying personal data.",
+        "allowed_mode": "review_only_no_values"
+      },
+      {
+        "source_id": "imida-siam",
+        "category": "agriculture",
+        "priority": "P1_core",
+        "approval_status": "pending",
+        "technical_status": "documentation_identified_payload_not_tested",
+        "source_url": "https://www.imida.es/siam/",
+        "license": null,
+        "license_url": null,
+        "rights": {
+          "automated_access": null,
+          "redistribution": null,
+          "modification": null
+        },
+        "blockers": [
+          "MACHINE_ENDPOINT_UNKNOWN",
+          "AUTOMATION_PERMISSION_UNVERIFIED",
+          "REUSE_SCOPE_INCOMPLETE",
+          "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED",
+          "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED",
+          "MANUAL_PROBE_BLOCKED_2026_12_30"
+        ],
+        "diagnostic_actions": [
+          "Identify exact documented file/API endpoint, or leave as link-only.",
+          "Check provider-specific access terms, rate limits and authorization; verify in execution environment.",
+          "Verify scoped licence, attribution, redistribution and permitted modifications.",
+          "Retrieve a minimal authorized sample; parse schema and validate data before ingestion."
+        ],
+        "next_action": "Confirm full catchment polygon, station class/time zone, missing-hour/zero convention and current authorized endpoint.",
+        "allowed_mode": "review_only_no_values"
+      },
+      {
+        "source_id": "catastro-inspire",
+        "category": "agriculture",
+        "priority": "P2_extended",
+        "approval_status": "pending",
+        "technical_status": "documentation_identified_payload_not_tested",
+        "source_url": "https://www.catastro.hacienda.gob.es/webinspire/",
+        "license": null,
+        "license_url": "https://www.catastro.hacienda.gob.es/webinspire/documentos/Licencia.pdf#page=2",
+        "rights": {
+          "automated_access": null,
+          "redistribution": null,
+          "modification": null
+        },
+        "blockers": [
+          "MACHINE_ENDPOINT_UNKNOWN",
+          "AUTOMATION_PERMISSION_UNVERIFIED",
+          "REUSE_SCOPE_INCOMPLETE",
+          "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED",
+          "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED"
+        ],
+        "diagnostic_actions": [
+          "Identify exact documented file/API endpoint, or leave as link-only.",
+          "Check provider-specific access terms, rate limits and authorization; verify in execution environment.",
+          "Verify scoped licence, attribution, redistribution and permitted modifications.",
+          "Retrieve a minimal authorized sample; parse schema and validate data before ingestion."
+        ],
+        "next_action": "Verify product vintage, spatial boundary, crop/area definitions and rights; exclude ownership or identifying personal data.",
+        "allowed_mode": "review_only_no_values"
+      },
+      {
+        "source_id": "ign-siose",
+        "category": "agriculture",
+        "priority": "P2_extended",
+        "approval_status": "conditional",
+        "technical_status": "documentation_identified_payload_not_tested",
+        "source_url": "https://centrodedescargas.cnig.es/CentroDescargas/siose",
+        "license": "CNIG use licence compatible with CC BY 4.0",
+        "license_url": "https://centrodedescargas.cnig.es/CentroDescargas/siose",
+        "rights": {
+          "automated_access": null,
+          "redistribution": true,
+          "modification": true
+        },
+        "blockers": [
+          "MACHINE_ENDPOINT_UNKNOWN",
+          "AUTOMATION_PERMISSION_UNVERIFIED",
+          "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED",
+          "TIME_COVERAGE_UNKNOWN",
+          "VARIABLE_UNITS_UNVERIFIED",
+          "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED"
+        ],
+        "diagnostic_actions": [
+          "Identify exact documented file/API endpoint, or leave as link-only.",
+          "Check provider-specific access terms, rate limits and authorization; verify in execution environment.",
+          "Retrieve a minimal authorized sample; parse schema and validate data before ingestion."
+        ],
+        "next_action": "Verify product vintage, spatial boundary, crop/area definitions and rights; exclude ownership or identifying personal data.",
+        "allowed_mode": "review_only_no_values"
+      },
+      {
+        "source_id": "aemet-opendata",
+        "category": "meteorology",
+        "priority": "P1_core",
+        "approval_status": "conditional",
+        "technical_status": "documentation_identified_payload_not_tested",
+        "source_url": "https://opendata.aemet.es/",
+        "license": "AEMET reuse with attribution",
+        "license_url": "https://opendata.aemet.es/",
+        "rights": {
+          "automated_access": true,
+          "redistribution": true,
+          "modification": null
+        },
+        "blockers": [
+          "REUSE_SCOPE_INCOMPLETE",
+          "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED",
+          "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED",
+          "API_KEY_AND_STATION_SELECTION_REQUIRED"
+        ],
+        "diagnostic_actions": [
+          "Identify exact documented file/API endpoint, or leave as link-only.",
+          "Verify scoped licence, attribution, redistribution and permitted modifications.",
+          "Retrieve a minimal authorized sample; parse schema and validate data before ingestion.",
+          "Obtain own API key via AEMET and keep it outside public repo; handle temporary URL and ISO-8859-15."
+        ],
+        "next_action": "Obtain authorized API key via owner-controlled secret and official station selection; do not request credentials in chat.",
+        "allowed_mode": "review_only_no_values"
+      },
+      {
+        "source_id": "open-meteo-historical",
+        "category": "meteorology",
+        "priority": "P2_extended",
+        "approval_status": "conditional",
+        "technical_status": "browser_http_502",
+        "source_url": "https://open-meteo.com/en/docs/historical-weather-api",
+        "license": "CC BY 4.0 data; separate API terms",
+        "license_url": "https://open-meteo.com/en/terms",
+        "rights": {
+          "automated_access": true,
+          "redistribution": true,
+          "modification": true
+        },
+        "blockers": [
+          "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED",
+          "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED",
+          "HTTP_502_OBSERVED",
+          "RUNTIME_ACCESS_UNVERIFIED",
+          "ERA5_LAND_PRECIPITATION_SAMPLE_MISSING"
+        ],
+        "diagnostic_actions": [
+          "Retrieve a minimal authorized sample; parse schema and validate data before ingestion.",
+          "Retry in authorized runtime with bounded retry/backoff; do not infer server-wide outage from one request.",
+          "Use bounded rate limit and backoff only after runtime/payload validation; reassess free tier before any financing or monetization change."
+        ],
+        "next_action": "Retry documented API on approved runner later; validate product terms and label model vs station observations.",
+        "allowed_mode": "review_only_no_values"
+      },
+      {
+        "source_id": "cds-era5",
+        "category": "meteorology",
+        "priority": "P2_extended",
+        "approval_status": "conditional",
+        "technical_status": "documentation_identified_payload_not_tested",
+        "source_url": "https://cds.climate.copernicus.eu/datasets/reanalysis-era5-single-levels-timeseries?tab=download",
+        "license": "CC-BY licence (CDS product catalogue; full terms to verify at acceptance)",
+        "license_url": "https://cds.climate.copernicus.eu/datasets/reanalysis-era5-single-levels-timeseries?tab=download",
+        "rights": {
+          "automated_access": null,
+          "redistribution": null,
+          "modification": null
+        },
+        "blockers": [
+          "MACHINE_ENDPOINT_UNKNOWN",
+          "AUTOMATION_PERMISSION_UNVERIFIED",
+          "REUSE_SCOPE_INCOMPLETE",
+          "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED",
+          "TIME_COVERAGE_UNKNOWN",
+          "VARIABLE_UNITS_UNVERIFIED",
+          "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED",
+          "CDS_ACCOUNT_AND_LICENCE_ACCEPTANCE_REQUIRED"
+        ],
+        "diagnostic_actions": [
+          "Identify exact documented file/API endpoint, or leave as link-only.",
+          "Check provider-specific access terms, rate limits and authorization; verify in execution environment.",
+          "Verify scoped licence, attribution, redistribution and permitted modifications.",
+          "Retrieve a minimal authorized sample; parse schema and validate data before ingestion.",
+          "User-controlled CDS account, explicit licence acceptance and restricted geographic grid/time request needed. Verify terms and provenance on returned file."
+        ],
+        "next_action": "Confirm authorized station/product access, time zone and complete intervals; separate models/reanalysis from observations.",
+        "allowed_mode": "review_only_no_values"
+      },
+      {
+        "source_id": "cds-agromet",
+        "category": "meteorology",
+        "priority": "P2_extended",
+        "approval_status": "conditional",
+        "technical_status": "documentation_identified_payload_not_tested",
+        "source_url": "https://cds.climate.copernicus.eu/datasets/sis-agrometeorological-indicators-timeseries?tab=overview",
+        "license": "CC-BY licence (CDS product catalogue; full terms to verify at acceptance)",
+        "license_url": "https://cds.climate.copernicus.eu/datasets/sis-agrometeorological-indicators-timeseries?tab=download",
+        "rights": {
+          "automated_access": null,
+          "redistribution": null,
+          "modification": null
+        },
+        "blockers": [
+          "MACHINE_ENDPOINT_UNKNOWN",
+          "AUTOMATION_PERMISSION_UNVERIFIED",
+          "REUSE_SCOPE_INCOMPLETE",
+          "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED",
+          "TIME_COVERAGE_UNKNOWN",
+          "VARIABLE_UNITS_UNVERIFIED",
+          "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED",
+          "CDS_ACCOUNT_AND_LICENCE_ACCEPTANCE_REQUIRED"
+        ],
+        "diagnostic_actions": [
+          "Identify exact documented file/API endpoint, or leave as link-only.",
+          "Check provider-specific access terms, rate limits and authorization; verify in execution environment.",
+          "Verify scoped licence, attribution, redistribution and permitted modifications.",
+          "Retrieve a minimal authorized sample; parse schema and validate data before ingestion.",
+          "User-controlled CDS account, explicit licence acceptance and restricted geographic grid/time request needed. Verify terms and provenance on returned file."
+        ],
+        "next_action": "Confirm authorized station/product access, time zone and complete intervals; separate models/reanalysis from observations.",
+        "allowed_mode": "review_only_no_values"
+      },
+      {
+        "source_id": "copernicus-dataspace",
+        "category": "satellite_marine",
+        "priority": "P2_extended",
+        "approval_status": "conditional",
+        "technical_status": "documentation_identified_payload_not_tested",
+        "source_url": "https://dataspace.copernicus.eu/terms-and-conditions",
+        "license": "Copernicus Sentinel Data and Service Information legal notice (only Sentinel data scope)",
+        "license_url": "https://cds.climate.copernicus.eu/licences/ec-sentinel",
+        "rights": {
+          "automated_access": null,
+          "redistribution": true,
+          "modification": true
+        },
+        "blockers": [
+          "MACHINE_ENDPOINT_UNKNOWN",
+          "AUTOMATION_PERMISSION_UNVERIFIED",
+          "REUSE_SCOPE_INCOMPLETE",
+          "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED",
+          "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED",
+          "PRODUCT_SPECIFIC_TERMS_AND_MASK_REQUIRED"
+        ],
+        "diagnostic_actions": [
+          "Identify exact documented file/API endpoint, or leave as link-only.",
+          "Check provider-specific access terms, rate limits and authorization; verify in execution environment.",
+          "Verify scoped licence, attribution, redistribution and permitted modifications.",
+          "Retrieve a minimal authorized sample; parse schema and validate data before ingestion.",
+          "Select specific Sentinel-2 product, verify cloud masking, resolution, source notice, authentication and service quotas."
+        ],
+        "next_action": "Verify product mask, model/observation kind, timing, resolution, licence and local scientific fitness; do not infer lagoon coverage.",
+        "allowed_mode": "review_only_no_values"
+      },
+      {
+        "source_id": "copernicus-marine",
+        "category": "satellite_marine",
+        "priority": "P2_extended",
+        "approval_status": "pending",
+        "technical_status": "documentation_identified_payload_not_tested",
+        "source_url": "https://data.marine.copernicus.eu/products",
+        "license": null,
+        "license_url": "https://help.marine.copernicus.eu/en/articles/4444611-citing-copernicus-marine-products-and-services",
+        "rights": {
+          "automated_access": null,
+          "redistribution": null,
+          "modification": null
+        },
+        "blockers": [
+          "MACHINE_ENDPOINT_UNKNOWN",
+          "AUTOMATION_PERMISSION_UNVERIFIED",
+          "REUSE_SCOPE_INCOMPLETE",
+          "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED",
+          "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED",
+          "PRODUCT_LICENSE_AND_RESOLUTION_UNVERIFIED"
+        ],
+        "diagnostic_actions": [
+          "Identify exact documented file/API endpoint, or leave as link-only.",
+          "Check provider-specific access terms, rate limits and authorization; verify in execution environment.",
+          "Verify scoped licence, attribution, redistribution and permitted modifications.",
+          "Retrieve a minimal authorized sample; parse schema and validate data before ingestion.",
+          "Select a product resolving lagoon geography, verify DOI and legally applicable licence; no open sea grid presented as lagoon measurement."
+        ],
+        "next_action": "Verify product mask, model/observation kind, timing, resolution, licence and local scientific fitness; do not infer lagoon coverage.",
+        "allowed_mode": "review_only_no_values"
+      },
+      {
+        "source_id": "emodnet-bathymetry",
+        "category": "satellite_marine",
+        "priority": "P2_extended",
+        "approval_status": "pending",
+        "technical_status": "wms_feature_info_zero_depth_scope_unverified",
+        "source_url": "https://emodnet.ec.europa.eu/en/bathymetry",
+        "license": null,
+        "license_url": null,
+        "rights": {
+          "automated_access": null,
+          "redistribution": null,
+          "modification": null
+        },
+        "blockers": [
+          "AUTOMATION_PERMISSION_UNVERIFIED",
+          "REUSE_SCOPE_INCOMPLETE",
+          "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED",
+          "TIME_COVERAGE_UNKNOWN",
+          "VARIABLE_UNITS_UNVERIFIED",
+          "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED"
+        ],
+        "diagnostic_actions": [
+          "Identify exact documented file/API endpoint, or leave as link-only.",
+          "Check provider-specific access terms, rate limits and authorization; verify in execution environment.",
+          "Verify scoped licence, attribution, redistribution and permitted modifications.",
+          "Retrieve a minimal authorized sample; parse schema and validate data before ingestion.",
+          "Verify valid coverage, NoData/land masks and vertical datum before interpreting zero-coded responses."
+        ],
+        "next_action": "Resolve rendered zero codes, NoData/land mask, datum and local survey coverage; no valid depth established.",
+        "allowed_mode": "review_only_no_values"
+      },
+      {
+        "source_id": "portuscopia",
+        "category": "satellite_marine",
+        "priority": "P2_extended",
+        "approval_status": "pending",
+        "technical_status": "documentation_identified_payload_not_tested",
+        "source_url": "https://portuscopia.puertos.es/",
+        "license": null,
+        "license_url": null,
+        "rights": {
+          "automated_access": null,
+          "redistribution": null,
+          "modification": null
+        },
+        "blockers": [
+          "MACHINE_ENDPOINT_UNKNOWN",
+          "AUTOMATION_PERMISSION_UNVERIFIED",
+          "REUSE_SCOPE_INCOMPLETE",
+          "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED",
+          "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED"
+        ],
+        "diagnostic_actions": [
+          "Identify exact documented file/API endpoint, or leave as link-only.",
+          "Check provider-specific access terms, rate limits and authorization; verify in execution environment.",
+          "Verify scoped licence, attribution, redistribution and permitted modifications.",
+          "Retrieve a minimal authorized sample; parse schema and validate data before ingestion."
+        ],
+        "next_action": "Identify observed lagoon-relevant station vs coastal wave/model products; no numeric payload verified.",
+        "allowed_mode": "review_only_no_values"
+      },
+      {
+        "source_id": "socib-data",
+        "category": "satellite_marine",
+        "priority": "P2_extended",
+        "approval_status": "pending",
+        "technical_status": "documentation_identified_payload_not_tested",
+        "source_url": "https://apps.socib.es/data-catalog/",
+        "license": null,
+        "license_url": null,
+        "rights": {
+          "automated_access": null,
+          "redistribution": null,
+          "modification": null
+        },
+        "blockers": [
+          "MACHINE_ENDPOINT_UNKNOWN",
+          "AUTOMATION_PERMISSION_UNVERIFIED",
+          "REUSE_SCOPE_INCOMPLETE",
+          "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED",
+          "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED"
+        ],
+        "diagnostic_actions": [
+          "Identify exact documented file/API endpoint, or leave as link-only.",
+          "Check provider-specific access terms, rate limits and authorization; verify in execution environment.",
+          "Verify scoped licence, attribution, redistribution and permitted modifications.",
+          "Retrieve a minimal authorized sample; parse schema and validate data before ingestion."
+        ],
+        "next_action": "Confirm authorized product access, station/location and data rights; no credential storage in repo.",
+        "allowed_mode": "review_only_no_values"
+      },
+      {
+        "source_id": "gbif-seahorse",
+        "category": "biodiversity",
+        "priority": "P2_extended",
+        "approval_status": "conditional",
+        "technical_status": "api_metadata_parsed_data_archive_pending",
+        "source_url": "https://www.gbif.org/dataset/cfe86372-1ca4-45f0-a828-b2c4b7758c02",
+        "license": "CC BY-NC 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+        "rights": {
+          "automated_access": null,
+          "redistribution": true,
+          "modification": true
+        },
+        "blockers": [
+          "AUTOMATION_PERMISSION_UNVERIFIED",
+          "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED",
+          "VARIABLE_UNITS_UNVERIFIED",
+          "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED",
+          "NONCOMMERCIAL_AND_PERSONAL_DATA_REVIEW",
+          "SAMPLING_METHOD_CHANGE"
+        ],
+        "diagnostic_actions": [
+          "Check provider-specific access terms, rate limits and authorization; verify in execution environment.",
+          "Retrieve a minimal authorized sample; parse schema and validate data before ingestion.",
+          "Review CC BY-NC scope, remove contact data and mask sensitive locations; retain sampling effort and compare only compatible periods."
+        ],
+        "next_action": "Resolve sampling-method break, NC scope, privacy and precise sensitive localities; no inferred population trend.",
+        "allowed_mode": "review_only_no_values"
+      },
+      {
+        "source_id": "gbif-occurrences",
+        "category": "biodiversity",
+        "priority": "P2_extended",
+        "approval_status": "conditional",
+        "technical_status": "documentation_identified_payload_not_tested",
+        "source_url": "https://techdocs.gbif.org/en/data-use/api-downloads",
+        "license": "Dataset-specific CC licences",
+        "license_url": "https://training.gbif.org/en/data-use/gbif-mediated-data-principles",
+        "rights": {
+          "automated_access": true,
+          "redistribution": null,
+          "modification": null
+        },
+        "blockers": [
+          "MACHINE_ENDPOINT_UNKNOWN",
+          "REUSE_SCOPE_INCOMPLETE",
+          "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED",
+          "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED"
+        ],
+        "diagnostic_actions": [
+          "Identify exact documented file/API endpoint, or leave as link-only.",
+          "Verify scoped licence, attribution, redistribution and permitted modifications.",
+          "Retrieve a minimal authorized sample; parse schema and validate data before ingestion."
+        ],
+        "next_action": "Verify taxonomy, sampling effort, dataset licence and sensitive records; no precise sensitive sites or inferred abundance.",
+        "allowed_mode": "review_only_no_values"
+      },
+      {
+        "source_id": "obis-occurrences",
+        "category": "biodiversity",
+        "priority": "P2_extended",
+        "approval_status": "conditional",
+        "technical_status": "documentation_identified_payload_not_tested",
+        "source_url": "https://manual.obis.org/policy.html",
+        "license": "Dataset-specific licence",
+        "license_url": "https://manual.obis.org/citing",
+        "rights": {
+          "automated_access": null,
+          "redistribution": null,
+          "modification": null
+        },
+        "blockers": [
+          "MACHINE_ENDPOINT_UNKNOWN",
+          "AUTOMATION_PERMISSION_UNVERIFIED",
+          "REUSE_SCOPE_INCOMPLETE",
+          "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED",
+          "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED"
+        ],
+        "diagnostic_actions": [
+          "Identify exact documented file/API endpoint, or leave as link-only.",
+          "Check provider-specific access terms, rate limits and authorization; verify in execution environment.",
+          "Verify scoped licence, attribution, redistribution and permitted modifications.",
+          "Retrieve a minimal authorized sample; parse schema and validate data before ingestion."
+        ],
+        "next_action": "Verify taxonomy, sampling effort, dataset licence and sensitive records; no precise sensitive sites or inferred abundance.",
+        "allowed_mode": "review_only_no_values"
+      },
+      {
+        "source_id": "worms-taxonomy",
+        "category": "biodiversity",
+        "priority": "P2_extended",
+        "approval_status": "pending",
+        "technical_status": "documentation_identified_payload_not_tested",
+        "source_url": "https://www.marinespecies.org/aphia.php?p=webservice",
+        "license": null,
+        "license_url": "https://marinespecies.org/about.php",
+        "rights": {
+          "automated_access": null,
+          "redistribution": null,
+          "modification": null
+        },
+        "blockers": [
+          "MACHINE_ENDPOINT_UNKNOWN",
+          "AUTOMATION_PERMISSION_UNVERIFIED",
+          "REUSE_SCOPE_INCOMPLETE",
+          "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED",
+          "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED"
+        ],
+        "diagnostic_actions": [
+          "Identify exact documented file/API endpoint, or leave as link-only.",
+          "Check provider-specific access terms, rate limits and authorization; verify in execution environment.",
+          "Verify scoped licence, attribution, redistribution and permitted modifications.",
+          "Retrieve a minimal authorized sample; parse schema and validate data before ingestion."
+        ],
+        "next_action": "Verify taxonomy, sampling effort, dataset licence and sensitive records; no precise sensitive sites or inferred abundance.",
+        "allowed_mode": "review_only_no_values"
+      },
+      {
+        "source_id": "iucn-redlist",
+        "category": "biodiversity",
+        "priority": "P2_extended",
+        "approval_status": "pending",
+        "technical_status": "documentation_identified_payload_not_tested",
+        "source_url": "https://api.iucnredlist.org/",
+        "license": null,
+        "license_url": null,
+        "rights": {
+          "automated_access": null,
+          "redistribution": null,
+          "modification": null
+        },
+        "blockers": [
+          "MACHINE_ENDPOINT_UNKNOWN",
+          "AUTOMATION_PERMISSION_UNVERIFIED",
+          "REUSE_SCOPE_INCOMPLETE",
+          "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED",
+          "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED"
+        ],
+        "diagnostic_actions": [
+          "Identify exact documented file/API endpoint, or leave as link-only.",
+          "Check provider-specific access terms, rate limits and authorization; verify in execution environment.",
+          "Verify scoped licence, attribution, redistribution and permitted modifications.",
+          "Retrieve a minimal authorized sample; parse schema and validate data before ingestion."
+        ],
+        "next_action": "Verify taxonomy, sampling effort, dataset licence and sensitive records; no precise sensitive sites or inferred abundance.",
+        "allowed_mode": "review_only_no_values"
+      },
+      {
+        "source_id": "openalex-works",
+        "category": "research",
+        "priority": "P2_extended",
+        "approval_status": "conditional",
+        "technical_status": "documentation_identified_payload_not_tested",
+        "source_url": "https://help.openalex.org/access/pricing/",
+        "license": "CC0",
+        "license_url": "https://help.openalex.org/access/pricing/",
+        "rights": {
+          "automated_access": true,
+          "redistribution": true,
+          "modification": true
+        },
+        "blockers": [
+          "MACHINE_ENDPOINT_UNKNOWN",
+          "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED",
+          "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED"
+        ],
+        "diagnostic_actions": [
+          "Identify exact documented file/API endpoint, or leave as link-only.",
+          "Retrieve a minimal authorized sample; parse schema and validate data before ingestion."
+        ],
+        "next_action": "Validate exact bibliographic record and licence/field scope; exclude full text or abstracts unless separately cleared.",
+        "allowed_mode": "review_only_no_values"
+      },
+      {
+        "source_id": "crossref-works",
+        "category": "research",
+        "priority": "P0_reference",
+        "approval_status": "approved",
+        "technical_status": "payload_validated",
+        "source_url": "https://www.crossref.org/documentation/retrieve-metadata/rest-api/",
+        "license": "Bibliographic factual metadata (CC0/public domain scope); no abstracts or publisher content",
+        "license_url": "https://www.crossref.org/documentation/retrieve-metadata/rest-api/rest-api-metadata-license-information",
+        "rights": {
+          "automated_access": true,
+          "redistribution": true,
+          "modification": true
+        },
+        "blockers": [],
+        "diagnostic_actions": [
+          "Use exact allowlisted manual reference only; any later changed payload or expanded scope requires a new review. Separate runner gate before scheduled collection."
+        ],
+        "next_action": "Preserve exact approved one-record field allowlist; review changed payload or scope separately.",
+        "allowed_mode": "manual_reference_only"
+      },
+      {
+        "source_id": "datacite-metadata",
+        "category": "research",
+        "priority": "P0_reference",
+        "approval_status": "approved",
+        "technical_status": "payload_validated",
+        "source_url": "https://support.datacite.org/docs/datacite-public-data-file",
+        "license": "CC0 public DataCite DOI metadata, not linked file rights",
+        "license_url": "https://support.datacite.org/docs/datacite-data-file-use-policy",
+        "rights": {
+          "automated_access": true,
+          "redistribution": true,
+          "modification": true
+        },
+        "blockers": [],
+        "diagnostic_actions": [
+          "Use exact allowlisted manual reference only; any later changed payload or expanded scope requires a new review. Separate runner gate before scheduled collection."
+        ],
+        "next_action": "Preserve exact approved one-record field allowlist; review changed payload or scope separately.",
+        "allowed_mode": "manual_reference_only"
+      },
+      {
+        "source_id": "openaire-graph",
+        "category": "research",
+        "priority": "P2_extended",
+        "approval_status": "conditional",
+        "technical_status": "documentation_identified_payload_not_tested",
+        "source_url": "https://graph.openaire.eu/docs/8.0.0/license/",
+        "license": "CC BY (Graph version 8.0.0)",
+        "license_url": "https://graph.openaire.eu/docs/8.0.0/license/",
+        "rights": {
+          "automated_access": true,
+          "redistribution": true,
+          "modification": true
+        },
+        "blockers": [
+          "MACHINE_ENDPOINT_UNKNOWN",
+          "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED",
+          "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED"
+        ],
+        "diagnostic_actions": [
+          "Identify exact documented file/API endpoint, or leave as link-only.",
+          "Retrieve a minimal authorized sample; parse schema and validate data before ingestion."
+        ],
+        "next_action": "Validate exact bibliographic record and licence/field scope; exclude full text or abstracts unless separately cleared.",
+        "allowed_mode": "review_only_no_values"
+      },
+      {
+        "source_id": "digital-csic-pfas-study",
+        "category": "research",
+        "priority": "P3_link_only",
+        "approval_status": "link_only",
+        "technical_status": "documentation_identified_payload_not_tested",
+        "source_url": "https://digital.csic.es/bitstream/10261/321065/4/STOTEN%20Phthatales%20OTCs%20and%20PFAS%20in%20coastal%20areas%20Concha-Grana%20et%20al%202021%201pag.pdf#page=3",
+        "license": null,
+        "license_url": null,
+        "rights": {
+          "automated_access": null,
+          "redistribution": null,
+          "modification": null
+        },
+        "blockers": [
+          "LINK_ONLY_NO_INGESTION"
+        ],
+        "diagnostic_actions": [
+          "Keep as link; if publication of copied data desired, review rights and obtain a distinct dataset record."
+        ],
+        "next_action": "Validate exact bibliographic record and licence/field scope; exclude full text or abstracts unless separately cleared.",
+        "allowed_mode": "link_only"
+      },
+      {
+        "source_id": "pubmed-eutils",
+        "category": "research",
+        "priority": "P2_extended",
+        "approval_status": "conditional",
+        "technical_status": "documentation_identified_payload_not_tested",
+        "source_url": "https://www.ncbi.nlm.nih.gov/books/NBK25501/",
+        "license": null,
+        "license_url": "https://www.ncbi.nlm.nih.gov/home/about/policies/",
+        "rights": {
+          "automated_access": true,
+          "redistribution": null,
+          "modification": null
+        },
+        "blockers": [
+          "MACHINE_ENDPOINT_UNKNOWN",
+          "REUSE_SCOPE_INCOMPLETE",
+          "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED",
+          "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED"
+        ],
+        "diagnostic_actions": [
+          "Identify exact documented file/API endpoint, or leave as link-only.",
+          "Verify scoped licence, attribution, redistribution and permitted modifications.",
+          "Retrieve a minimal authorized sample; parse schema and validate data before ingestion."
+        ],
+        "next_action": "Validate exact bibliographic record and licence/field scope; exclude full text or abstracts unless separately cleared.",
+        "allowed_mode": "review_only_no_values"
+      },
+      {
+        "source_id": "ine-statistics",
+        "category": "economy_funding",
+        "priority": "P2_extended",
+        "approval_status": "pending",
+        "technical_status": "documentation_identified_payload_not_tested",
+        "source_url": "https://www.ine.es/dyngs/AYU/es/index.htm?cid=125",
+        "license": null,
+        "license_url": "https://www.ine.es/dyngs/AYU/es/index.htm?cid=125",
+        "rights": {
+          "automated_access": null,
+          "redistribution": null,
+          "modification": null
+        },
+        "blockers": [
+          "MACHINE_ENDPOINT_UNKNOWN",
+          "AUTOMATION_PERMISSION_UNVERIFIED",
+          "REUSE_SCOPE_INCOMPLETE",
+          "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED",
+          "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED"
+        ],
+        "diagnostic_actions": [
+          "Identify exact documented file/API endpoint, or leave as link-only.",
+          "Check provider-specific access terms, rate limits and authorization; verify in execution environment.",
+          "Verify scoped licence, attribution, redistribution and permitted modifications.",
+          "Retrieve a minimal authorized sample; parse schema and validate data before ingestion."
+        ],
+        "next_action": "Verify project identifiers, local scope, dates and event types; keep awarded, contracted, paid and executed amounts separate.",
+        "allowed_mode": "review_only_no_values"
+      },
+      {
+        "source_id": "eurostat-data",
+        "category": "economy_funding",
+        "priority": "P2_extended",
+        "approval_status": "conditional",
+        "technical_status": "documentation_identified_payload_not_tested",
+        "source_url": "https://ec.europa.eu/eurostat/en/web/user-guides/data-browser/api-data-access/api-introduction",
+        "license": null,
+        "license_url": "https://ec.europa.eu/eurostat/help/copyright-notice",
+        "rights": {
+          "automated_access": true,
+          "redistribution": null,
+          "modification": null
+        },
+        "blockers": [
+          "MACHINE_ENDPOINT_UNKNOWN",
+          "REUSE_SCOPE_INCOMPLETE",
+          "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED",
+          "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED"
+        ],
+        "diagnostic_actions": [
+          "Identify exact documented file/API endpoint, or leave as link-only.",
+          "Verify scoped licence, attribution, redistribution and permitted modifications.",
+          "Retrieve a minimal authorized sample; parse schema and validate data before ingestion."
+        ],
+        "next_action": "Verify project identifiers, local scope, dates and event types; keep awarded, contracted, paid and executed amounts separate.",
+        "allowed_mode": "review_only_no_values"
+      },
+      {
+        "source_id": "placsp-open-data",
+        "category": "economy_funding",
+        "priority": "P2_extended",
+        "approval_status": "pending",
+        "technical_status": "documentation_identified_payload_not_tested",
+        "source_url": "https://contrataciondelestado.es/datosabiertos/DGPE_PLACSP_ResumenDatosAbiertos.pdf#page=1",
+        "license": null,
+        "license_url": null,
+        "rights": {
+          "automated_access": null,
+          "redistribution": null,
+          "modification": null
+        },
+        "blockers": [
+          "MACHINE_ENDPOINT_UNKNOWN",
+          "AUTOMATION_PERMISSION_UNVERIFIED",
+          "REUSE_SCOPE_INCOMPLETE",
+          "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED",
+          "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED"
+        ],
+        "diagnostic_actions": [
+          "Identify exact documented file/API endpoint, or leave as link-only.",
+          "Check provider-specific access terms, rate limits and authorization; verify in execution environment.",
+          "Verify scoped licence, attribution, redistribution and permitted modifications.",
+          "Retrieve a minimal authorized sample; parse schema and validate data before ingestion."
+        ],
+        "next_action": "Use contract IDs, award vs execution vs payment distinctions; do not sum overlapping contract notices.",
+        "allowed_mode": "review_only_no_values"
+      },
+      {
+        "source_id": "bdns-api",
+        "category": "economy_funding",
+        "priority": "P2_extended",
+        "approval_status": "conditional",
+        "technical_status": "documentation_identified_payload_not_tested",
+        "source_url": "https://www.infosubvenciones.es/bdnstrans/doc/swagger",
+        "license": null,
+        "license_url": null,
+        "rights": {
+          "automated_access": true,
+          "redistribution": null,
+          "modification": null
+        },
+        "blockers": [
+          "MACHINE_ENDPOINT_UNKNOWN",
+          "REUSE_SCOPE_INCOMPLETE",
+          "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED",
+          "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED",
+          "MANUAL_PROBE_BLOCKED_2026_12_30"
+        ],
+        "diagnostic_actions": [
+          "Identify exact documented file/API endpoint, or leave as link-only.",
+          "Verify scoped licence, attribution, redistribution and permitted modifications.",
+          "Retrieve a minimal authorized sample; parse schema and validate data before ingestion."
+        ],
+        "next_action": "Use verified grant/event IDs and omit personal data; do not equate grant awards with actual payments.",
+        "allowed_mode": "review_only_no_values"
+      },
+      {
+        "source_id": "cordis-smartlagoon",
+        "category": "economy_funding",
+        "priority": "P3_link_only",
+        "approval_status": "link_only",
+        "technical_status": "documentation_identified_payload_not_tested",
+        "source_url": "https://cordis.europa.eu/project/id/101017861",
+        "license": null,
+        "license_url": null,
+        "rights": {
+          "automated_access": null,
+          "redistribution": null,
+          "modification": null
+        },
+        "blockers": [
+          "LINK_ONLY_NO_INGESTION"
+        ],
+        "diagnostic_actions": [
+          "Keep as link; if publication of copied data desired, review rights and obtain a distinct dataset record."
+        ],
+        "next_action": "Verify project identifiers, local scope, dates and event types; keep awarded, contracted, paid and executed amounts separate.",
+        "allowed_mode": "link_only"
+      },
+      {
+        "source_id": "cordis-services",
+        "category": "economy_funding",
+        "priority": "P2_extended",
+        "approval_status": "conditional",
+        "technical_status": "documentation_identified_payload_not_tested",
+        "source_url": "https://cordis.europa.eu/about/services/en",
+        "license": null,
+        "license_url": null,
+        "rights": {
+          "automated_access": true,
+          "redistribution": null,
+          "modification": null
+        },
+        "blockers": [
+          "MACHINE_ENDPOINT_UNKNOWN",
+          "REUSE_SCOPE_INCOMPLETE",
+          "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED",
+          "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED"
+        ],
+        "diagnostic_actions": [
+          "Identify exact documented file/API endpoint, or leave as link-only.",
+          "Verify scoped licence, attribution, redistribution and permitted modifications.",
+          "Retrieve a minimal authorized sample; parse schema and validate data before ingestion."
+        ],
+        "next_action": "Verify project identifiers, local scope, dates and event types; keep awarded, contracted, paid and executed amounts separate.",
+        "allowed_mode": "review_only_no_values"
+      },
+      {
+        "source_id": "datos-gob-catalogue",
+        "category": "economy_funding",
+        "priority": "P2_extended",
+        "approval_status": "conditional",
+        "technical_status": "documentation_identified_payload_not_tested",
+        "source_url": "https://datos.gob.es/es/apidata",
+        "license": null,
+        "license_url": null,
+        "rights": {
+          "automated_access": true,
+          "redistribution": null,
+          "modification": null
+        },
+        "blockers": [
+          "MACHINE_ENDPOINT_UNKNOWN",
+          "REUSE_SCOPE_INCOMPLETE",
+          "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED",
+          "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED",
+          "MANUAL_PROBE_BLOCKED_2026_12_30"
+        ],
+        "diagnostic_actions": [
+          "Identify exact documented file/API endpoint, or leave as link-only.",
+          "Verify scoped licence, attribution, redistribution and permitted modifications.",
+          "Retrieve a minimal authorized sample; parse schema and validate data before ingestion."
+        ],
+        "next_action": "Verify project identifiers, local scope, dates and event types; keep awarded, contracted, paid and executed amounts separate.",
+        "allowed_mode": "review_only_no_values"
+      },
+      {
+        "source_id": "upct-l2-cdom",
+        "category": "historical_science",
+        "priority": "P2_extended",
+        "approval_status": "pending",
+        "technical_status": "metadata_schema_verified_payload_not_tested",
+        "source_url": "https://marmenor.upct.es/thredds/catalog/L2/catalog.html?dataset=datal2/CDOM.nc",
+        "license": null,
+        "license_url": null,
+        "rights": {
+          "automated_access": null,
+          "redistribution": null,
+          "modification": null
+        },
+        "blockers": [
+          "AUTOMATION_PERMISSION_UNVERIFIED",
+          "REUSE_SCOPE_INCOMPLETE",
+          "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED",
+          "TIME_COVERAGE_UNKNOWN",
+          "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED",
+          "L2_EPOCH_ZERO_UNRESOLVED",
+          "L2_NON_MONOTONIC_TIME"
+        ],
+        "diagnostic_actions": [
+          "Check provider-specific access terms, rate limits and authorization; verify in execution environment.",
+          "Verify scoped licence, attribution, redistribution and permitted modifications.",
+          "Retrieve a minimal authorized sample; parse schema and validate data before ingestion."
+        ],
+        "next_action": "Resolve epoch-zero, nonmonotone/duplicate times, calendar, measurement endpoint and licenced use.",
+        "allowed_mode": "review_only_no_values"
+      },
+      {
+        "source_id": "upct-l2-clorofila",
+        "category": "historical_science",
+        "priority": "P2_extended",
+        "approval_status": "pending",
+        "technical_status": "catalog_verified_schema_unreadable",
+        "source_url": "https://marmenor.upct.es/thredds/catalog/L2/catalog.html?dataset=datal2/Clorofila.nc",
+        "license": null,
+        "license_url": null,
+        "rights": {
+          "automated_access": null,
+          "redistribution": null,
+          "modification": null
+        },
+        "blockers": [
+          "AUTOMATION_PERMISSION_UNVERIFIED",
+          "REUSE_SCOPE_INCOMPLETE",
+          "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED",
+          "TIME_COVERAGE_UNKNOWN",
+          "VARIABLE_UNITS_UNVERIFIED",
+          "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED",
+          "L2_EPOCH_ZERO_UNRESOLVED",
+          "L2_NON_MONOTONIC_TIME",
+          "L2_DUPLICATE_TIME_INDICES"
+        ],
+        "diagnostic_actions": [
+          "Check provider-specific access terms, rate limits and authorization; verify in execution environment.",
+          "Verify scoped licence, attribution, redistribution and permitted modifications.",
+          "Retrieve a minimal authorized sample; parse schema and validate data before ingestion."
+        ],
+        "next_action": "Resolve epoch-zero, nonmonotone/duplicate times, calendar, measurement endpoint and licenced use.",
+        "allowed_mode": "review_only_no_values"
+      },
+      {
+        "source_id": "upct-l2-oxigeno",
+        "category": "historical_science",
+        "priority": "P2_extended",
+        "approval_status": "pending",
+        "technical_status": "metadata_schema_verified_payload_not_tested",
+        "source_url": "https://marmenor.upct.es/thredds/catalog/L2/catalog.html?dataset=datal2/Oxigeno.nc",
+        "license": null,
+        "license_url": null,
+        "rights": {
+          "automated_access": null,
+          "redistribution": null,
+          "modification": null
+        },
+        "blockers": [
+          "AUTOMATION_PERMISSION_UNVERIFIED",
+          "REUSE_SCOPE_INCOMPLETE",
+          "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED",
+          "TIME_COVERAGE_UNKNOWN",
+          "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED",
+          "L2_EPOCH_ZERO_UNRESOLVED",
+          "L2_NON_MONOTONIC_TIME",
+          "L2_DUPLICATE_TIME_INDICES"
+        ],
+        "diagnostic_actions": [
+          "Check provider-specific access terms, rate limits and authorization; verify in execution environment.",
+          "Verify scoped licence, attribution, redistribution and permitted modifications.",
+          "Retrieve a minimal authorized sample; parse schema and validate data before ingestion."
+        ],
+        "next_action": "Resolve epoch-zero, nonmonotone/duplicate times, calendar, measurement endpoint and licenced use.",
+        "allowed_mode": "review_only_no_values"
+      },
+      {
+        "source_id": "upct-l2-pe",
+        "category": "historical_science",
+        "priority": "P2_extended",
+        "approval_status": "pending",
+        "technical_status": "catalog_verified_schema_unreadable",
+        "source_url": "https://marmenor.upct.es/thredds/catalog/L2/catalog.html?dataset=datal2/PE.nc",
+        "license": null,
+        "license_url": null,
+        "rights": {
+          "automated_access": null,
+          "redistribution": null,
+          "modification": null
+        },
+        "blockers": [
+          "AUTOMATION_PERMISSION_UNVERIFIED",
+          "REUSE_SCOPE_INCOMPLETE",
+          "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED",
+          "TIME_COVERAGE_UNKNOWN",
+          "VARIABLE_UNITS_UNVERIFIED",
+          "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED",
+          "L2_EPOCH_ZERO_UNRESOLVED",
+          "L2_NON_MONOTONIC_TIME"
+        ],
+        "diagnostic_actions": [
+          "Check provider-specific access terms, rate limits and authorization; verify in execution environment.",
+          "Verify scoped licence, attribution, redistribution and permitted modifications.",
+          "Retrieve a minimal authorized sample; parse schema and validate data before ingestion."
+        ],
+        "next_action": "Resolve epoch-zero, nonmonotone/duplicate times, calendar, measurement endpoint and licenced use.",
+        "allowed_mode": "review_only_no_values"
+      },
+      {
+        "source_id": "upct-l2-salinidad",
+        "category": "historical_science",
+        "priority": "P2_extended",
+        "approval_status": "pending",
+        "technical_status": "pinned_l2_axes_recrosschecked_measurement_request_http_error",
+        "source_url": "https://marmenor.upct.es/thredds/catalog/L2/catalog.html?dataset=datal2/Salinidad.nc",
+        "license": null,
+        "license_url": null,
+        "rights": {
+          "automated_access": null,
+          "redistribution": null,
+          "modification": null
+        },
+        "blockers": [
+          "AUTOMATION_PERMISSION_UNVERIFIED",
+          "REUSE_SCOPE_INCOMPLETE",
+          "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED",
+          "TIME_COVERAGE_UNKNOWN",
+          "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED",
+          "L2_EPOCH_ZERO_UNRESOLVED",
+          "L2_NON_MONOTONIC_TIME",
+          "L2_DUPLICATE_TIME_INDICES",
+          "L2_BOUNDED_MEASUREMENT_REQUEST_HTTP_ERROR"
+        ],
+        "diagnostic_actions": [
+          "Use provider-authorized bounded measurement access after clarification; validate mask, depth, time-axis anomalies and rights.",
+          "Do not retry failed access automatically or treat interpolation as direct observation."
+        ],
+        "next_action": "Resolve epoch-zero, nonmonotone/duplicate times, calendar, measurement endpoint and licenced use.",
+        "allowed_mode": "review_only_no_values"
+      },
+      {
+        "source_id": "upct-l2-temperatura",
+        "category": "historical_science",
+        "priority": "P2_extended",
+        "approval_status": "pending",
+        "technical_status": "pinned_l2_axes_recrosschecked_measurement_request_http_error",
+        "source_url": "https://marmenor.upct.es/thredds/catalog/L2/catalog.html?dataset=datal2/Temperatura.nc",
+        "license": null,
+        "license_url": null,
+        "rights": {
+          "automated_access": null,
+          "redistribution": null,
+          "modification": null
+        },
+        "blockers": [
+          "AUTOMATION_PERMISSION_UNVERIFIED",
+          "REUSE_SCOPE_INCOMPLETE",
+          "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED",
+          "TIME_COVERAGE_UNKNOWN",
+          "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED",
+          "L2_EPOCH_ZERO_UNRESOLVED",
+          "L2_NON_MONOTONIC_TIME",
+          "L2_DUPLICATE_TIME_INDICES",
+          "L2_BOUNDED_MEASUREMENT_REQUEST_HTTP_ERROR"
+        ],
+        "diagnostic_actions": [
+          "Use provider-authorized bounded measurement access after clarification; validate mask, depth, time-axis anomalies and rights.",
+          "Do not retry failed access automatically or treat interpolation as direct observation."
+        ],
+        "next_action": "Resolve epoch-zero, nonmonotone/duplicate times, calendar, measurement endpoint and licenced use.",
+        "allowed_mode": "review_only_no_values"
+      },
+      {
+        "source_id": "upct-l2-transparency",
+        "category": "historical_science",
+        "priority": "P2_extended",
+        "approval_status": "pending",
+        "technical_status": "catalog_verified_schema_unreadable",
+        "source_url": "https://marmenor.upct.es/thredds/catalog/L2/catalog.html?dataset=datal2/Transparency.nc",
+        "license": null,
+        "license_url": null,
+        "rights": {
+          "automated_access": null,
+          "redistribution": null,
+          "modification": null
+        },
+        "blockers": [
+          "AUTOMATION_PERMISSION_UNVERIFIED",
+          "REUSE_SCOPE_INCOMPLETE",
+          "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED",
+          "TIME_COVERAGE_UNKNOWN",
+          "VARIABLE_UNITS_UNVERIFIED",
+          "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED",
+          "L2_NON_MONOTONIC_TIME",
+          "L2_DUPLICATE_TIME_INDICES",
+          "L2_CF_CALENDAR_CONVERSION_REQUIRED"
+        ],
+        "diagnostic_actions": [
+          "Check provider-specific access terms, rate limits and authorization; verify in execution environment.",
+          "Verify scoped licence, attribution, redistribution and permitted modifications.",
+          "Retrieve a minimal authorized sample; parse schema and validate data before ingestion."
+        ],
+        "next_action": "Resolve epoch-zero, nonmonotone/duplicate times, calendar, measurement endpoint and licenced use.",
+        "allowed_mode": "review_only_no_values"
+      },
+      {
+        "source_id": "upct-l2-turbidez",
+        "category": "historical_science",
+        "priority": "P2_extended",
+        "approval_status": "pending",
+        "technical_status": "metadata_schema_verified_payload_not_tested",
+        "source_url": "https://marmenor.upct.es/thredds/catalog/L2/catalog.html?dataset=datal2/Turbidez.nc",
+        "license": null,
+        "license_url": null,
+        "rights": {
+          "automated_access": null,
+          "redistribution": null,
+          "modification": null
+        },
+        "blockers": [
+          "AUTOMATION_PERMISSION_UNVERIFIED",
+          "REUSE_SCOPE_INCOMPLETE",
+          "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED",
+          "TIME_COVERAGE_UNKNOWN",
+          "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED",
+          "L2_EPOCH_ZERO_UNRESOLVED",
+          "L2_NON_MONOTONIC_TIME",
+          "L2_DUPLICATE_TIME_INDICES"
+        ],
+        "diagnostic_actions": [
+          "Check provider-specific access terms, rate limits and authorization; verify in execution environment.",
+          "Verify scoped licence, attribution, redistribution and permitted modifications.",
+          "Retrieve a minimal authorized sample; parse schema and validate data before ingestion."
+        ],
+        "next_action": "Resolve epoch-zero, nonmonotone/duplicate times, calendar, measurement endpoint and licenced use.",
+        "allowed_mode": "review_only_no_values"
+      },
+      {
+        "source_id": "upct-l4-pe",
+        "category": "regional_monitoring",
+        "priority": "P1_core",
+        "approval_status": "pending",
+        "technical_status": "payload_parsed_quality_review_required",
+        "source_url": "https://marmenor.upct.es/thredds/catalog/L4/catalog.html?dataset=datal4/PE.csv",
+        "license": null,
+        "license_url": null,
+        "rights": {
+          "automated_access": null,
+          "redistribution": null,
+          "modification": null
+        },
+        "blockers": [
+          "AUTOMATION_PERMISSION_UNVERIFIED",
+          "REUSE_SCOPE_INCOMPLETE",
+          "VARIABLE_UNITS_UNVERIFIED",
+          "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED",
+          "STALE_FOR_CURRENT_DASHBOARD",
+          "L4_DERIVED_AGGREGATION_UNVERIFIED",
+          "NEWER_STRUCTURED_SERIES_NOT_VERIFIED"
+        ],
+        "diagnostic_actions": [
+          "Check provider-specific access terms, rate limits and authorization; verify in execution environment.",
+          "Verify scoped licence, attribution, redistribution and permitted modifications.",
+          "Keep original data; verify units and aggregation, document duplicate policy, preserve gaps, mark historical only.",
+          "Ask source operator about post-2024 L4 series and period/measurement method; use the current official report only as a link."
+        ],
+        "next_action": "Request exact aggregation, depth/units, sign, duplicate/conflict policy and metadata; no matching CKAN mirror established for this specific product; historic only, no current inference.",
+        "allowed_mode": "review_only_no_values"
+      },
+      {
+        "source_id": "upct-l4-cdom",
+        "category": "regional_monitoring",
+        "priority": "P1_core",
+        "approval_status": "pending",
+        "technical_status": "payload_parsed_quality_review_required",
+        "source_url": "https://marmenor.upct.es/thredds/catalog/L4/catalog.html?dataset=datal4/CDOM.csv",
+        "license": null,
+        "license_url": null,
+        "rights": {
+          "automated_access": null,
+          "redistribution": null,
+          "modification": null
+        },
+        "blockers": [
+          "AUTOMATION_PERMISSION_UNVERIFIED",
+          "REUSE_SCOPE_INCOMPLETE",
+          "VARIABLE_UNITS_UNVERIFIED",
+          "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED",
+          "STALE_FOR_CURRENT_DASHBOARD",
+          "L4_DERIVED_AGGREGATION_UNVERIFIED",
+          "NEWER_STRUCTURED_SERIES_NOT_VERIFIED"
+        ],
+        "diagnostic_actions": [
+          "Check provider-specific access terms, rate limits and authorization; verify in execution environment.",
+          "Verify scoped licence, attribution, redistribution and permitted modifications.",
+          "Keep original data; verify units and aggregation, document duplicate policy, preserve gaps, mark historical only.",
+          "Ask source operator about post-2024 L4 series and period/measurement method; use the current official report only as a link."
+        ],
+        "next_action": "Request exact aggregation, depth/units, sign, duplicate/conflict policy and metadata; no matching CKAN mirror established for this specific product; historic only, no current inference.",
+        "allowed_mode": "review_only_no_values"
+      },
+      {
+        "source_id": "upct-l1-serviciodepesca",
+        "category": "historical_science",
+        "priority": "P2_extended",
+        "approval_status": "pending",
+        "technical_status": "catalog_visible_data_access_restricted",
+        "source_url": "https://marmenor.upct.es/thredds/catalog/L1/SERVICIODEPESCA/catalog.html",
+        "license": null,
+        "license_url": null,
+        "rights": {
+          "automated_access": null,
+          "redistribution": null,
+          "modification": null
+        },
+        "blockers": [
+          "MACHINE_ENDPOINT_UNKNOWN",
+          "AUTOMATION_PERMISSION_UNVERIFIED",
+          "REUSE_SCOPE_INCOMPLETE",
+          "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED",
+          "ACCESS_CONTROL"
+        ],
+        "diagnostic_actions": [
+          "Identify exact documented file/API endpoint, or leave as link-only.",
+          "Check provider-specific access terms, rate limits and authorization; verify in execution environment.",
+          "Verify scoped licence, attribution, redistribution and permitted modifications.",
+          "Retrieve a minimal authorized sample; parse schema and validate data before ingestion.",
+          "Do not attempt protected file access without explicit authorization."
+        ],
+        "next_action": "Request documented authorized raw access; catalog visibility alone does not grant use.",
+        "allowed_mode": "review_only_no_values"
+      },
+      {
+        "source_id": "upct-l1-secchi",
+        "category": "historical_science",
+        "priority": "P2_extended",
+        "approval_status": "pending",
+        "technical_status": "catalog_visible_data_access_restricted",
+        "source_url": "https://marmenor.upct.es/thredds/catalog/L1/SECCHI/catalog.html",
+        "license": null,
+        "license_url": null,
+        "rights": {
+          "automated_access": null,
+          "redistribution": null,
+          "modification": null
+        },
+        "blockers": [
+          "MACHINE_ENDPOINT_UNKNOWN",
+          "AUTOMATION_PERMISSION_UNVERIFIED",
+          "REUSE_SCOPE_INCOMPLETE",
+          "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED",
+          "ACCESS_CONTROL"
+        ],
+        "diagnostic_actions": [
+          "Identify exact documented file/API endpoint, or leave as link-only.",
+          "Check provider-specific access terms, rate limits and authorization; verify in execution environment.",
+          "Verify scoped licence, attribution, redistribution and permitted modifications.",
+          "Retrieve a minimal authorized sample; parse schema and validate data before ingestion.",
+          "Do not attempt protected file access without explicit authorization."
+        ],
+        "next_action": "Request documented authorized raw access; catalog visibility alone does not grant use.",
+        "allowed_mode": "review_only_no_values"
+      },
+      {
+        "source_id": "upct-l1-oisma",
+        "category": "historical_science",
+        "priority": "P2_extended",
+        "approval_status": "pending",
+        "technical_status": "catalog_visible_data_access_restricted",
+        "source_url": "https://marmenor.upct.es/thredds/catalog/L1/OISMA/catalog.html",
+        "license": null,
+        "license_url": null,
+        "rights": {
+          "automated_access": null,
+          "redistribution": null,
+          "modification": null
+        },
+        "blockers": [
+          "MACHINE_ENDPOINT_UNKNOWN",
+          "AUTOMATION_PERMISSION_UNVERIFIED",
+          "REUSE_SCOPE_INCOMPLETE",
+          "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED",
+          "ACCESS_CONTROL"
+        ],
+        "diagnostic_actions": [
+          "Identify exact documented file/API endpoint, or leave as link-only.",
+          "Check provider-specific access terms, rate limits and authorization; verify in execution environment.",
+          "Verify scoped licence, attribution, redistribution and permitted modifications.",
+          "Retrieve a minimal authorized sample; parse schema and validate data before ingestion.",
+          "Do not attempt protected file access without explicit authorization."
+        ],
+        "next_action": "Request documented authorized raw access; catalog visibility alone does not grant use.",
+        "allowed_mode": "review_only_no_values"
+      },
+      {
+        "source_id": "upct-current-model",
+        "category": "satellite_marine",
+        "priority": "P2_extended",
+        "approval_status": "pending",
+        "technical_status": "bounded_model_payload_grid_time_verified_scientific_validation_pending",
+        "source_url": "https://marmenor.upct.es/thredds/catalog/modelo/catalog.html",
+        "license": null,
+        "license_url": null,
+        "rights": {
+          "automated_access": null,
+          "redistribution": null,
+          "modification": null
+        },
+        "blockers": [
+          "AUTOMATION_PERMISSION_UNVERIFIED",
+          "REUSE_SCOPE_INCOMPLETE",
+          "FULL_MODEL_PRODUCT_SCOPE_AND_VALIDATION_PENDING",
+          "MODEL_TIME_AND_GRID_SEMANTICS_REVIEW_REQUIRED"
+        ],
+        "diagnostic_actions": [
+          "Identify exact documented file/API endpoint, or leave as link-only.",
+          "Check provider-specific access terms, rate limits and authorization; verify in execution environment.",
+          "Verify scoped licence, attribution, redistribution and permitted modifications.",
+          "Retrieve a minimal authorized sample; parse schema and validate data before ingestion.",
+          "Use decoded model coordinates, not names; verify complete domain, masks, grid rotation/vertical transformation, source model skill and exact rights."
+        ],
+        "next_action": "Decode actual model times, not filenames; verify staggered-grid rotation, masks, vertical transformations, skill and rights.",
+        "allowed_mode": "review_only_no_values"
+      },
+      {
+        "source_id": "csic-sgd-general",
+        "category": "hydrology",
+        "priority": "P1_core",
+        "approval_status": "conditional",
+        "technical_status": "publisher_mirror_checksum_verified_workbook_scoped_quality_pending",
+        "source_url": "https://datos.gob.es/es/catalogo/ea0041268-hydrological-physicochemical-and-microbial-characterization-of-the-mar-menor-lagoon-and-its-groundwater-sources-general-dataset-dataset",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "rights": {
+          "automated_access": null,
+          "redistribution": true,
+          "modification": true
+        },
+        "blockers": [
+          "AUTOMATION_PERMISSION_UNVERIFIED",
+          "SCIENTIFIC_QUALITY_AND_VARIABLE_METHODS_UNVERIFIED",
+          "COORDINATE_DATUM_UNVERIFIED",
+          "SAMPLING_AND_DEPTH_REPRESENTATIVENESS_REVIEW_REQUIRED",
+          "PUBLIC_DATAPRODUCT_SCOPE_NOT_APPROVED"
+        ],
+        "diagnostic_actions": [
+          "Confirm horizontal datum, row/campaign-specific methods and QC, detection/sentinel codes, depth metadata and attribution.",
+          "Keep source labels, DO % and DO mg/L separate; 136 strict inner lagoon rows are a candidate only. No latest-dashboard use or production automation."
+        ],
+        "next_action": "Resolve water type, depth, coordinate datum and method for 136 strict-lagoon candidate rows; do not pool all 272 workbook rows.",
+        "allowed_mode": "review_only_no_values"
+      },
+      {
+        "source_id": "zenodo-ect-track-6798292",
+        "category": "historical_science",
+        "priority": "P2_extended",
+        "approval_status": "conditional",
+        "technical_status": "documentation_identified_payload_not_tested",
+        "source_url": "https://zenodo.org/records/6798292",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "rights": {
+          "automated_access": null,
+          "redistribution": true,
+          "modification": true
+        },
+        "blockers": [
+          "MACHINE_ENDPOINT_UNKNOWN",
+          "AUTOMATION_PERMISSION_UNVERIFIED",
+          "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED",
+          "TIME_COVERAGE_UNKNOWN",
+          "VARIABLE_UNITS_UNVERIFIED",
+          "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED"
+        ],
+        "diagnostic_actions": [
+          "Identify exact documented file/API endpoint, or leave as link-only.",
+          "Check provider-specific access terms, rate limits and authorization; verify in execution environment.",
+          "Retrieve a minimal authorized sample; parse schema and validate data before ingestion."
+        ],
+        "next_action": "Pin the exact member/version, verify variable methods, source licence, coordinates, flags, time, depth and independently scoped quality.",
+        "allowed_mode": "review_only_no_values"
+      },
+      {
+        "source_id": "cora-sediment-metals",
+        "category": "historical_science",
+        "priority": "P2_extended",
+        "approval_status": "pending",
+        "technical_status": "documentation_identified_payload_not_tested",
+        "source_url": "https://portalrecerca.uab.cat/en/datasets/replication-data-for-a-century-of-sediment-metal-contamination-of/",
+        "license": null,
+        "license_url": null,
+        "rights": {
+          "automated_access": null,
+          "redistribution": null,
+          "modification": null
+        },
+        "blockers": [
+          "MACHINE_ENDPOINT_UNKNOWN",
+          "AUTOMATION_PERMISSION_UNVERIFIED",
+          "REUSE_SCOPE_INCOMPLETE",
+          "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED",
+          "TIME_COVERAGE_UNKNOWN",
+          "VARIABLE_UNITS_UNVERIFIED",
+          "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED"
+        ],
+        "diagnostic_actions": [
+          "Identify exact documented file/API endpoint, or leave as link-only.",
+          "Check provider-specific access terms, rate limits and authorization; verify in execution environment.",
+          "Verify scoped licence, attribution, redistribution and permitted modifications.",
+          "Retrieve a minimal authorized sample; parse schema and validate data before ingestion."
+        ],
+        "next_action": "Pin the exact member/version, verify variable methods, source licence, coordinates, flags, time, depth and independently scoped quality.",
+        "allowed_mode": "review_only_no_values"
+      },
+      {
+        "source_id": "zenodo-sediment-carbon-23170105",
+        "category": "historical_science",
+        "priority": "P2_extended",
+        "approval_status": "conditional",
+        "technical_status": "metadata_and_file_endpoint_verified_payload_http_406",
+        "source_url": "https://portalinvestigacion.upct.es/documentos/6ac91d28050abc2326aaa7b9",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "rights": {
+          "automated_access": null,
+          "redistribution": true,
+          "modification": true
+        },
+        "blockers": [
+          "PAYLOAD_DOWNLOAD_HTTP_406",
+          "AUTOMATION_PERMISSION_UNVERIFIED",
+          "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED",
+          "TIME_COVERAGE_UNKNOWN",
+          "VARIABLE_UNITS_UNVERIFIED",
+          "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED"
+        ],
+        "diagnostic_actions": [
+          "Download original XLSX from publisher record page manually and supply for size/MD5 validation.",
+          "Inspect sediment versus endmember, chronology/age model, sampling dates, location and units. Do not retry access failures automatically."
+        ],
+        "next_action": "Resolve documented 406 via publisher-authorized access; inspect exact workbook before any reuse.",
+        "allowed_mode": "review_only_no_values"
+      },
+      {
+        "source_id": "csic-sgd-microbial-supplement",
+        "category": "hydrology",
+        "priority": "P2_extended",
+        "approval_status": "pending",
+        "technical_status": "documentation_identified_payload_not_tested",
+        "source_url": "https://datos.gob.es/en/catalogo/ea0041268-informacion-de-apoyo-impacto-de-la-descarga-submarina-de-aguas-subterraneas-en-comunidades-microbianas-en-una-laguna-costera-altamente-antropizada-mar-menor-se-espana-dataset-traduccion-automatica",
+        "license": null,
+        "license_url": null,
+        "rights": {
+          "automated_access": null,
+          "redistribution": null,
+          "modification": null
+        },
+        "blockers": [
+          "MACHINE_ENDPOINT_UNKNOWN",
+          "AUTOMATION_PERMISSION_UNVERIFIED",
+          "REUSE_SCOPE_INCOMPLETE",
+          "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED",
+          "TIME_COVERAGE_UNKNOWN",
+          "VARIABLE_UNITS_UNVERIFIED",
+          "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED",
+          "ADVERTISED_CC_BY_NC_ND_SCOPE_REVIEW_REQUIRED"
+        ],
+        "diagnostic_actions": [
+          "Identify exact documented file/API endpoint, or leave as link-only.",
+          "Check provider-specific access terms, rate limits and authorization; verify in execution environment.",
+          "Verify scoped licence, attribution, redistribution and permitted modifications.",
+          "Retrieve a minimal authorized sample; parse schema and validate data before ingestion.",
+          "Verify permission and licence scope before adapting or publicly reusing the supporting dataset; do not treat NC/ND metadata as blanket permission."
+        ],
+        "next_action": "Resolve NC-ND rights for exact supplementary content; no public adaptations before clearance.",
+        "allowed_mode": "review_only_no_values"
+      },
+      {
+        "source_id": "zenodo-system-dynamics-7142764",
+        "category": "historical_science",
+        "priority": "P2_extended",
+        "approval_status": "pending",
+        "technical_status": "documentation_identified_payload_not_tested",
+        "source_url": "https://zenodo.org/records/7142764",
+        "license": null,
+        "license_url": null,
+        "rights": {
+          "automated_access": null,
+          "redistribution": null,
+          "modification": null
+        },
+        "blockers": [
+          "MACHINE_ENDPOINT_UNKNOWN",
+          "AUTOMATION_PERMISSION_UNVERIFIED",
+          "REUSE_SCOPE_INCOMPLETE",
+          "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED",
+          "TIME_COVERAGE_UNKNOWN",
+          "VARIABLE_UNITS_UNVERIFIED",
+          "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED"
+        ],
+        "diagnostic_actions": [
+          "Identify exact documented file/API endpoint, or leave as link-only.",
+          "Check provider-specific access terms, rate limits and authorization; verify in execution environment.",
+          "Verify scoped licence, attribution, redistribution and permitted modifications.",
+          "Retrieve a minimal authorized sample; parse schema and validate data before ingestion."
+        ],
+        "next_action": "Pin the exact member/version, verify variable methods, source licence, coordinates, flags, time, depth and independently scoped quality.",
+        "allowed_mode": "review_only_no_values"
+      },
+      {
+        "source_id": "zenodo-sentinel-chl-18769187",
+        "category": "satellite_marine",
+        "priority": "P2_extended",
+        "approval_status": "conditional",
+        "technical_status": "documentation_identified_payload_not_tested",
+        "source_url": "https://zenodo.org/records/18769187",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "rights": {
+          "automated_access": null,
+          "redistribution": true,
+          "modification": true
+        },
+        "blockers": [
+          "MACHINE_ENDPOINT_UNKNOWN",
+          "AUTOMATION_PERMISSION_UNVERIFIED",
+          "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED"
+        ],
+        "diagnostic_actions": [
+          "Identify exact documented file/API endpoint, or leave as link-only.",
+          "Check provider-specific access terms, rate limits and authorization; verify in execution environment.",
+          "Retrieve a minimal authorized sample; parse schema and validate data before ingestion."
+        ],
+        "next_action": "Verify product mask, model/observation kind, timing, resolution, licence and local scientific fitness; do not infer lagoon coverage.",
+        "allowed_mode": "review_only_no_values"
+      },
+      {
+        "source_id": "chs-piezometry-series",
+        "category": "hydrology",
+        "priority": "P1_core",
+        "approval_status": "conditional",
+        "technical_status": "interactive_form_verified_no_payload",
+        "source_url": "https://www.chsegura.es/es/cuenca/redes-de-control/piezometria/series-piezometria/",
+        "license": "CHS CC BY-SA 4.0 unless otherwise stated",
+        "license_url": "https://www.chsegura.es/es/aviso-legal/",
+        "rights": {
+          "automated_access": null,
+          "redistribution": true,
+          "modification": true
+        },
+        "blockers": [
+          "MACHINE_ENDPOINT_UNKNOWN",
+          "AUTOMATION_PERMISSION_UNVERIFIED",
+          "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED"
+        ],
+        "diagnostic_actions": [
+          "Identify exact documented file/API endpoint, or leave as link-only.",
+          "Check provider-specific access terms, rate limits and authorization; verify in execution environment.",
+          "Retrieve a minimal authorized sample; parse schema and validate data before ingestion."
+        ],
+        "next_action": "Resolve station-specific public series route; prior bounded public requests returned 404.",
+        "allowed_mode": "review_only_no_values"
+      },
+      {
+        "source_id": "chs-coastal-groundwater",
+        "category": "hydrology",
+        "priority": "P1_core",
+        "approval_status": "conditional",
+        "technical_status": "interactive_viewer_verified_no_payload",
+        "source_url": "https://www.chsegura.es/descargas/enlacesexternos/Red-de-control-aguas-subterraneas-Mar-Menor",
+        "license": "CHS CC BY-SA 4.0 unless otherwise stated",
+        "license_url": "https://www.chsegura.es/es/aviso-legal/",
+        "rights": {
+          "automated_access": null,
+          "redistribution": true,
+          "modification": true
+        },
+        "blockers": [
+          "MACHINE_ENDPOINT_UNKNOWN",
+          "AUTOMATION_PERMISSION_UNVERIFIED",
+          "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED"
+        ],
+        "diagnostic_actions": [
+          "Identify exact documented file/API endpoint, or leave as link-only.",
+          "Check provider-specific access terms, rate limits and authorization; verify in execution environment.",
+          "Retrieve a minimal authorized sample; parse schema and validate data before ingestion."
+        ],
+        "next_action": "Resolve authorized numeric endpoint and hydrogeological scope; map is not series.",
+        "allowed_mode": "review_only_no_values"
+      },
+      {
+        "source_id": "canal-imida-nutrients",
+        "category": "regional_monitoring",
+        "priority": "P1_core",
+        "approval_status": "link_only",
+        "technical_status": "newer_imida_documentation_api_unverified_link_only",
+        "source_url": "https://canalmarmenor.carm.es/laguna/informe-de-monitorizacion-del-imida-2/",
+        "license": null,
+        "license_url": null,
+        "rights": {
+          "automated_access": null,
+          "redistribution": null,
+          "modification": null
+        },
+        "blockers": [
+          "LINK_ONLY_NO_INGESTION"
+        ],
+        "diagnostic_actions": [
+          "Keep as link; if publication of copied data desired, review rights and obtain a distinct dataset record."
+        ],
+        "next_action": "Request IMIDA station-level nutrient data and LOD/censoring policy; report index not measurement.",
+        "allowed_mode": "link_only"
+      },
+      {
+        "source_id": "miteco-mapmm-projects",
+        "category": "restoration",
+        "priority": "P3_link_only",
+        "approval_status": "link_only",
+        "technical_status": "documentation_identified_payload_not_tested",
+        "source_url": "https://www.miteco.gob.es/gl/ministerio/planes-estrategias/mar-menor/mapa-actuaciones-prioritarias.html",
+        "license": null,
+        "license_url": null,
+        "rights": {
+          "automated_access": null,
+          "redistribution": null,
+          "modification": null
+        },
+        "blockers": [
+          "LINK_ONLY_NO_INGESTION"
+        ],
+        "diagnostic_actions": [
+          "Keep as link; if publication of copied data desired, review rights and obtain a distinct dataset record."
+        ],
+        "next_action": "Verify exact project ID, dated stage and official source; separate plans from physical completion and expenditure.",
+        "allowed_mode": "link_only"
+      },
+      {
+        "source_id": "miteco-mapmm-progress",
+        "category": "restoration",
+        "priority": "P3_link_only",
+        "approval_status": "link_only",
+        "technical_status": "documentation_identified_payload_not_tested",
+        "source_url": "https://www.miteco.gob.es/es/ministerio/planes-estrategias/mar-menor/novedades-avances.html",
+        "license": null,
+        "license_url": null,
+        "rights": {
+          "automated_access": null,
+          "redistribution": null,
+          "modification": null
+        },
+        "blockers": [
+          "LINK_ONLY_NO_INGESTION"
+        ],
+        "diagnostic_actions": [
+          "Keep as link; if publication of copied data desired, review rights and obtain a distinct dataset record."
+        ],
+        "next_action": "Verify exact project ID, dated stage and official source; separate plans from physical completion and expenditure.",
+        "allowed_mode": "link_only"
+      },
+      {
+        "source_id": "iepnb-marmenor-geoportal",
+        "category": "biodiversity",
+        "priority": "P2_extended",
+        "approval_status": "pending",
+        "technical_status": "documentation_identified_payload_not_tested",
+        "source_url": "https://pro.iepnb.gob.es/visores/geoportales",
+        "license": null,
+        "license_url": null,
+        "rights": {
+          "automated_access": null,
+          "redistribution": null,
+          "modification": null
+        },
+        "blockers": [
+          "MACHINE_ENDPOINT_UNKNOWN",
+          "AUTOMATION_PERMISSION_UNVERIFIED",
+          "REUSE_SCOPE_INCOMPLETE",
+          "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED"
+        ],
+        "diagnostic_actions": [
+          "Identify exact documented file/API endpoint, or leave as link-only.",
+          "Check provider-specific access terms, rate limits and authorization; verify in execution environment.",
+          "Verify scoped licence, attribution, redistribution and permitted modifications.",
+          "Retrieve a minimal authorized sample; parse schema and validate data before ingestion."
+        ],
+        "next_action": "Verify taxonomy, sampling effort, dataset licence and sensitive records; no precise sensitive sites or inferred abundance.",
+        "allowed_mode": "review_only_no_values"
+      },
+      {
+        "source_id": "boe-stc-142-2024",
+        "category": "legislation",
+        "priority": "P3_link_only",
+        "approval_status": "link_only",
+        "technical_status": "documentation_identified_payload_not_tested",
+        "source_url": "https://boe.es/diario_boe/txt.php?id=BOE-A-2024-27140",
+        "license": null,
+        "license_url": null,
+        "rights": {
+          "automated_access": null,
+          "redistribution": null,
+          "modification": null
+        },
+        "blockers": [
+          "LINK_ONLY_NO_INGESTION"
+        ],
+        "diagnostic_actions": [
+          "Keep as link; if publication of copied data desired, review rights and obtain a distinct dataset record."
+        ],
+        "next_action": "Verify official document identifier, original/consolidated distinction and relevant status/date; link rather than infer legal applicability.",
+        "allowed_mode": "link_only"
+      },
+      {
+        "source_id": "boe-stc-126-2023",
+        "category": "legislation",
+        "priority": "P3_link_only",
+        "approval_status": "link_only",
+        "technical_status": "documentation_identified_payload_not_tested",
+        "source_url": "https://boe.es/diario_boe/txt.php?id=BOE-A-2023-22421&lang=es",
+        "license": null,
+        "license_url": null,
+        "rights": {
+          "automated_access": null,
+          "redistribution": null,
+          "modification": null
+        },
+        "blockers": [
+          "LINK_ONLY_NO_INGESTION"
+        ],
+        "diagnostic_actions": [
+          "Keep as link; if publication of copied data desired, review rights and obtain a distinct dataset record."
+        ],
+        "next_action": "Verify official document identifier, original/consolidated distinction and relevant status/date; link rather than infer legal applicability.",
+        "allowed_mode": "link_only"
+      },
+      {
+        "source_id": "boe-stc-112-2021",
+        "category": "legislation",
+        "priority": "P3_link_only",
+        "approval_status": "link_only",
+        "technical_status": "documentation_identified_payload_not_tested",
+        "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2021-10025",
+        "license": null,
+        "license_url": null,
+        "rights": {
+          "automated_access": null,
+          "redistribution": null,
+          "modification": null
+        },
+        "blockers": [
+          "LINK_ONLY_NO_INGESTION"
+        ],
+        "diagnostic_actions": [
+          "Keep as link; if publication of copied data desired, review rights and obtain a distinct dataset record."
+        ],
+        "next_action": "Verify official document identifier, original/consolidated distinction and relevant status/date; link rather than infer legal applicability.",
+        "allowed_mode": "link_only"
+      },
+      {
+        "source_id": "boe-rd-118-2024",
+        "category": "legislation",
+        "priority": "P3_link_only",
+        "approval_status": "link_only",
+        "technical_status": "documentation_identified_payload_not_tested",
+        "source_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-2850",
+        "license": null,
+        "license_url": null,
+        "rights": {
+          "automated_access": null,
+          "redistribution": null,
+          "modification": null
+        },
+        "blockers": [
+          "LINK_ONLY_NO_INGESTION"
+        ],
+        "diagnostic_actions": [
+          "Keep as link; if publication of copied data desired, review rights and obtain a distinct dataset record."
+        ],
+        "next_action": "Verify official document identifier, original/consolidated distinction and relevant status/date; link rather than infer legal applicability.",
+        "allowed_mode": "link_only"
+      },
+      {
+        "source_id": "borm-repeal-dl-3-2023",
+        "category": "legislation",
+        "priority": "P3_link_only",
+        "approval_status": "link_only",
+        "technical_status": "documentation_identified_payload_not_tested",
+        "source_url": "https://boe.es/buscar/doc.php?id=BORM-s-2023-90262&lang=es",
+        "license": null,
+        "license_url": null,
+        "rights": {
+          "automated_access": null,
+          "redistribution": null,
+          "modification": null
+        },
+        "blockers": [
+          "LINK_ONLY_NO_INGESTION"
+        ],
+        "diagnostic_actions": [
+          "Keep as link; if publication of copied data desired, review rights and obtain a distinct dataset record."
+        ],
+        "next_action": "Verify official document identifier, original/consolidated distinction and relevant status/date; link rather than infer legal applicability.",
+        "allowed_mode": "link_only"
+      },
+      {
+        "source_id": "umu-monitoring-2023",
+        "category": "historical_science",
+        "priority": "P3_link_only",
+        "approval_status": "link_only",
+        "technical_status": "documentation_identified_payload_not_tested",
+        "source_url": "https://canalmarmenor.carm.es/wp-content/uploads/Seguimiento-Mar-Menor_Informe_final_2023.pdf",
+        "license": null,
+        "license_url": null,
+        "rights": {
+          "automated_access": null,
+          "redistribution": null,
+          "modification": null
+        },
+        "blockers": [
+          "LINK_ONLY_NO_INGESTION"
+        ],
+        "diagnostic_actions": [
+          "Keep as link; if publication of copied data desired, review rights and obtain a distinct dataset record."
+        ],
+        "next_action": "Pin the exact member/version, verify variable methods, source licence, coordinates, flags, time, depth and independently scoped quality.",
+        "allowed_mode": "link_only"
+      }
+    ]
+  },
+  "candidate_review": {
+    "scope": "Private artifact structure, member SHA linkage, totals and label coverage only; no recalculation or scientific approval. No values/coordinates/station IDs exported.",
+    "products": [
+      {
+        "product_id": "belich_temperature",
+        "source_id": "historical-integrated-24086446",
+        "source_doi": "10.5281/zenodo.25014052",
+        "source_member": "Oceanography/TEMP_SW/DMMEM_BELICH_TEMP_SW.nc",
+        "member_sha256": "43eda236cb2330b26b1fd6c10a11d2f99ebe6305afa2c39eae7730a760481701",
+        "unit": "degree_Celsius",
+        "display_mode": "private_historical_candidate_only",
+        "gate": "Confirm station mappings, source depth and upstream attribution; sample means not lagoon means.",
+        "records": 99,
+        "input_cells": 200,
+        "series_count": 4,
+        "first_month": "2022-10",
+        "last_month": "2025-02",
+        "interior_absent_series_month_labels": 2,
+        "unique_series_month_keys": true,
+        "finite_numeric_and_positive_counts": true,
+        "no_imputation": true,
+        "test_period_2023_records": 45
+      },
+      {
+        "product_id": "oxygen",
+        "source_id": "historical-integrated-24086446",
+        "source_doi": "10.5281/zenodo.25014052",
+        "source_member": "Biogeochemical/OXY/SMLG_OXY.nc",
+        "member_sha256": "757887409c012e39a5414ab4a5d1ae5071fd7804fce9d5b2aa2be729c4d40328",
+        "unit": "mg/l",
+        "display_mode": "private_historical_candidate_only",
+        "gate": "Separate oxygen and saturation; verify depth, sampling and lab/fluorescence distinction.",
+        "records": 61,
+        "input_cells": 39712,
+        "series_count": 3,
+        "first_month": "2022-10",
+        "last_month": "2024-06",
+        "interior_absent_series_month_labels": 2,
+        "unique_series_month_keys": true,
+        "finite_numeric_and_positive_counts": true,
+        "no_imputation": true,
+        "test_period_2023_records": 34
+      },
+      {
+        "product_id": "oxygen_saturation",
+        "source_id": "historical-integrated-24086446",
+        "source_doi": "10.5281/zenodo.25014052",
+        "source_member": "Biogeochemical/OXY_SAT/SMLG_OXY_SAT.nc",
+        "member_sha256": "bb66e0ccc6729052a1424d161bed7f5d9121148565f4266687cb003e8c8f9ab2",
+        "unit": "%",
+        "display_mode": "private_historical_candidate_only",
+        "gate": "Separate oxygen and saturation; verify depth, sampling and lab/fluorescence distinction.",
+        "records": 63,
+        "input_cells": 39712,
+        "series_count": 3,
+        "first_month": "2022-10",
+        "last_month": "2024-06",
+        "interior_absent_series_month_labels": 0,
+        "unique_series_month_keys": true,
+        "finite_numeric_and_positive_counts": true,
+        "no_imputation": true,
+        "test_period_2023_records": 36
+      },
+      {
+        "product_id": "chlorophyll",
+        "source_id": "historical-integrated-24086446",
+        "source_doi": "10.5281/zenodo.25014052",
+        "source_member": "Biogeochemical/CHL/DMMEM_BELICH_CHL.nc",
+        "member_sha256": "60770280b8b0daace75b8badb0c2b25f40ce7aa38e26c17ecbf8feba4c9a96d2",
+        "unit": "mg m-3",
+        "display_mode": "private_historical_candidate_only",
+        "gate": "Separate oxygen and saturation; verify depth, sampling and lab/fluorescence distinction.",
+        "records": 106,
+        "input_cells": 198,
+        "series_count": 4,
+        "first_month": "2022-10",
+        "last_month": "2025-02",
+        "interior_absent_series_month_labels": 4,
+        "unique_series_month_keys": true,
+        "finite_numeric_and_positive_counts": true,
+        "no_imputation": true,
+        "test_period_2023_records": 41
+      },
+      {
+        "product_id": "NO3",
+        "source_id": "historical-integrated-24086446",
+        "source_doi": "10.5281/zenodo.25014052",
+        "source_member": "Biogeochemical/NO3/DMMEM_BELICH_NO3.nc",
+        "member_sha256": "24caa5d36bb3e111061f11773319308180ced61e02200fa30699bbf768859b13",
+        "unit": "umol L-1",
+        "display_mode": "private_historical_candidate_only",
+        "gate": "Verify depth, analytical method, censoring/LOD, source precision and attribution; no nutrient load.",
+        "records": 232,
+        "input_cells": 270,
+        "series_count": 4,
+        "first_month": "2016-06",
+        "last_month": "2023-10",
+        "interior_absent_series_month_labels": 42,
+        "unique_series_month_keys": true,
+        "finite_numeric_and_positive_counts": true,
+        "no_imputation": true,
+        "test_period_2023_records": 37
+      },
+      {
+        "product_id": "NO2",
+        "source_id": "historical-integrated-24086446",
+        "source_doi": "10.5281/zenodo.25014052",
+        "source_member": "Biogeochemical/NO2/DMMEM_BELICH_NO2.nc",
+        "member_sha256": "679c75f1783f49878f8ef416e33f60ff1484fee89dcb144db782cef91408f8bc",
+        "unit": "umol L-1",
+        "display_mode": "private_historical_candidate_only",
+        "gate": "Verify depth, analytical method, censoring/LOD, source precision and attribution; no nutrient load.",
+        "records": 232,
+        "input_cells": 270,
+        "series_count": 4,
+        "first_month": "2016-06",
+        "last_month": "2023-10",
+        "interior_absent_series_month_labels": 42,
+        "unique_series_month_keys": true,
+        "finite_numeric_and_positive_counts": true,
+        "no_imputation": true,
+        "test_period_2023_records": 37
+      },
+      {
+        "product_id": "NH4",
+        "source_id": "historical-integrated-24086446",
+        "source_doi": "10.5281/zenodo.25014052",
+        "source_member": "Biogeochemical/NH4/DMMEM_BELICH_NH4.nc",
+        "member_sha256": "7d88651ff315350427a6e2d192814ba563d779c530aeeed6bc0e567a049b2a8a",
+        "unit": "umol L-1",
+        "display_mode": "private_historical_candidate_only",
+        "gate": "Verify depth, analytical method, censoring/LOD, source precision and attribution; no nutrient load.",
+        "records": 223,
+        "input_cells": 261,
+        "series_count": 4,
+        "first_month": "2016-06",
+        "last_month": "2023-10",
+        "interior_absent_series_month_labels": 51,
+        "unique_series_month_keys": true,
+        "finite_numeric_and_positive_counts": true,
+        "no_imputation": true,
+        "test_period_2023_records": 37
+      },
+      {
+        "product_id": "PO4",
+        "source_id": "historical-integrated-24086446",
+        "source_doi": "10.5281/zenodo.25014052",
+        "source_member": "Biogeochemical/PO4/DMMEM_BELICH_PO4.nc",
+        "member_sha256": "ac5d4ff8d86679f5b7e565af11b6e437fa9c42b073ed62b8ef9723bd8f7b68c4",
+        "unit": "umol L-1",
+        "display_mode": "private_historical_candidate_only",
+        "gate": "Verify depth, analytical method, censoring/LOD, source precision and attribution; no nutrient load.",
+        "records": 232,
+        "input_cells": 270,
+        "series_count": 4,
+        "first_month": "2016-06",
+        "last_month": "2023-10",
+        "interior_absent_series_month_labels": 42,
+        "unique_series_month_keys": true,
+        "finite_numeric_and_positive_counts": true,
+        "no_imputation": true,
+        "test_period_2023_records": 37
+      },
+      {
+        "product_id": "SiO4",
+        "source_id": "historical-integrated-24086446",
+        "source_doi": "10.5281/zenodo.25014052",
+        "source_member": "Biogeochemical/SiO4/DMMEM_BELICH_SiO4.nc",
+        "member_sha256": "6fe44241f0edcdc00e89ec7e7c7c6758b2293ecac71572c6af792b4e4e586573",
+        "unit": "umol L-1",
+        "display_mode": "private_historical_candidate_only",
+        "gate": "Verify depth, analytical method, censoring/LOD, source precision and attribution; no nutrient load.",
+        "records": 232,
+        "input_cells": 270,
+        "series_count": 4,
+        "first_month": "2016-06",
+        "last_month": "2023-10",
+        "interior_absent_series_month_labels": 42,
+        "unique_series_month_keys": true,
+        "finite_numeric_and_positive_counts": true,
+        "no_imputation": true,
+        "test_period_2023_records": 37
+      },
+      {
+        "product_id": "pH_total_scale_source_label",
+        "source_id": "historical-integrated-24086446",
+        "source_doi": "10.5281/zenodo.25014052",
+        "source_member": "Biogeochemical/pH/DMMEM_BELICH_pH.nc",
+        "member_sha256": "c6addc8b5e655a2c631d9758c3d71299ecd01ce1edf844104ae277270fdbfa6c",
+        "unit": "pH (source total-scale label)",
+        "display_mode": "private_historical_candidate_only",
+        "gate": "Confirm pH scale/QC and instrument change; conductivity raw vs 25°C not independent observations.",
+        "records": 98,
+        "input_cells": 198,
+        "series_count": 4,
+        "first_month": "2022-10",
+        "last_month": "2024-11",
+        "interior_absent_series_month_labels": 0,
+        "unique_series_month_keys": true,
+        "finite_numeric_and_positive_counts": true,
+        "no_imputation": true,
+        "test_period_2023_records": 45
+      },
+      {
+        "product_id": "conductivity",
+        "source_id": "historical-integrated-24086446",
+        "source_doi": "10.5281/zenodo.25014052",
+        "source_member": "Oceanography/COND/SMLG_COND.nc",
+        "member_sha256": "ba839cc12b70eab3bcb3820a0021ab8b36dcc578508dcc112a542a43db869ad9",
+        "unit": "S/m",
+        "display_mode": "private_historical_candidate_only",
+        "gate": "Confirm pH scale/QC and instrument change; conductivity raw vs 25°C not independent observations.",
+        "records": 63,
+        "input_cells": 36816,
+        "series_count": 3,
+        "first_month": "2022-10",
+        "last_month": "2024-06",
+        "interior_absent_series_month_labels": 0,
+        "unique_series_month_keys": true,
+        "finite_numeric_and_positive_counts": true,
+        "no_imputation": true,
+        "test_period_2023_records": 36
+      },
+      {
+        "product_id": "conductivity_normalized_25C",
+        "source_id": "historical-integrated-24086446",
+        "source_doi": "10.5281/zenodo.25014052",
+        "source_member": "Oceanography/COND/SMLG_COND_25C.nc",
+        "member_sha256": "419b00c9c2b399a4dad5f246d8873d02bdfcad3a231ecc8e4c9cae9293d7f85b",
+        "unit": "S/m",
+        "display_mode": "private_historical_candidate_only",
+        "gate": "Confirm pH scale/QC and instrument change; conductivity raw vs 25°C not independent observations.",
+        "records": 63,
+        "input_cells": 36815,
+        "series_count": 3,
+        "first_month": "2022-10",
+        "last_month": "2024-06",
+        "interior_absent_series_month_labels": 0,
+        "unique_series_month_keys": true,
+        "finite_numeric_and_positive_counts": true,
+        "no_imputation": true,
+        "test_period_2023_records": 36
+      },
+      {
+        "product_id": "siam_precipitation",
+        "source_id": "historical-integrated-24086446",
+        "source_doi": "10.5281/zenodo.25014052",
+        "source_member": "Hydrology/PR/SIAM_PR.nc",
+        "member_sha256": "cf287b89e9f7429a5ed4228b0ea369260a83e5dda67734ca83092130b6b2e295",
+        "unit": "mm",
+        "display_mode": "private_historical_candidate_only",
+        "gate": "Full nominal source-labelled hours, not timezone-confirmed; independent complete catchment geometry unresolved.",
+        "records": 318,
+        "input_cells": 233208,
+        "series_count": 12,
+        "first_month": "1996-07",
+        "last_month": "2025-11",
+        "interior_absent_series_month_labels": 2608,
+        "unique_series_month_keys": true,
+        "finite_numeric_and_positive_counts": true,
+        "no_imputation": true,
+        "test_period_2023_records": 3
+      }
+    ],
+    "product_count": 13,
+    "records": 2022,
+    "input_cells": 388200,
+    "counts_overlap": true,
+    "production_approved": false
+  },
+  "display_policy": {
+    "status": "integration_preflight_only",
+    "source_register": "data/kilderegister.json",
+    "approved_manual_reference_scopes": [
+      {
+        "source_id": "boe-api",
+        "payload_url": "https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2022-16019/metadatos",
+        "payload_sha256": "eceb65c2dc68ad35512ebe6489414d632451baab11967f00b6dab0c794b10794",
+        "allowed_fields": [
+          "identifier",
+          "number",
+          "publication_date",
+          "provider_metadata_updated",
+          "source_link"
+        ],
+        "scope": "Exactly BOE-A-2022-16019/metadatos (Ley 19/2022), only BOE ID, law number, publication date, provider update date and official link. Manual reference only; not consolidated text or any conclusion about validity, scope or interpretation.",
+        "reference_only": true
+      },
+      {
+        "source_id": "crossref-works",
+        "payload_url": "https://api.crossref.org/works/10.1016/j.marpolbul.2025.118347",
+        "payload_sha256": "2b52584073b8819f18ccba453ea9589e1913b6de69d43a0c4870d21ebabec3ab",
+        "allowed_fields": [
+          "doi",
+          "publication_month",
+          "type",
+          "source_link"
+        ],
+        "scope": "Exactly DOI 10.1016/j.marpolbul.2025.118347, only DOI, print publication month 2025-11, document type, and DOI link as a manual reference. Other Crossref records and full text excluded.",
+        "reference_only": true
+      },
+      {
+        "source_id": "datacite-metadata",
+        "payload_url": "https://api.datacite.org/dois/10.5281/zenodo.25014052",
+        "payload_sha256": "8b599f580f7b699afc2864a5159f77166ec4aff42f463968216d813eb06314f2",
+        "allowed_fields": [
+          "doi",
+          "publication_date",
+          "type",
+          "source_link"
+        ],
+        "scope": "Exactly the findable public DOI 10.5281/zenodo.25014052, only DOI, Issued day, dataset type and DOI link; not any file content or other records. Manual reference snapshot.",
+        "reference_only": true
+      }
+    ],
+    "approved_measurement_products": [],
+    "current_dashboard": {
+      "temperature": "not_verified",
+      "oxygen": "not_verified",
+      "transparency": "not_verified",
+      "precipitation": "not_verified"
+    },
+    "historical_graphs": {
+      "approved_series": [],
+      "period_selection": "filter existing approved labels only; preserve missing intervals; no extrapolation/interpolation"
+    },
+    "map": {
+      "approved_station_products": [],
+      "approved_environmental_layers": [],
+      "note": "No map geometry cleared here."
+    },
+    "other_modules": {
+      "law": "approved manual reference scope or official links; no interpretation/validity claim",
+      "research": "approved manual reference scope or original links",
+      "restoration": "original links only",
+      "agriculture": "original links only",
+      "hydrology": "original links only",
+      "biodiversity": "original links only",
+      "funding": "original links only"
+    },
+    "export_ui": false,
+    "access_control_claim": false,
+    "automation_enabled": false,
+    "website_published": false,
+    "note": "No download button is a UI decision, not an assurance against copying publicly delivered data. Third-party licence rights are preserved."
+  }
+}
