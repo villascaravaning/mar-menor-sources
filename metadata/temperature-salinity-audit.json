@@ -1,0 +1,1648 @@
+{
+  "historical": {
+    "source_id": "historical-integrated-24086446",
+    "version_doi": "10.5281/zenodo.25014052",
+    "archive_sha256": "3fafd70545e35e30bb0094f18c4cc7efbad6b5c636bde824098c9733b36599ef",
+    "geometry_sha256": "1acb66a18a4e25c383942badee403da565ed4e39eac4239f7696dbe48aa1e06e",
+    "geometry_water_body": "ES070MSPF010300050",
+    "scope": "Numeric cell counts, not unique observations; versions/depths/instruments not merged; WGS84 interpretation for coordinates without explicit datum provisional. No raw measurements exported.",
+    "summary": {
+      "temperature": {
+        "files": 22,
+        "arrays": 23,
+        "numeric_cells": 319815,
+        "flag_1_inside_cells": 292614,
+        "flag_1_outside_cells": 12591,
+        "flag_1_unknown_spatial_cells": 14610
+      },
+      "salinity": {
+        "files": 16,
+        "arrays": 17,
+        "numeric_cells": 64024,
+        "flag_1_inside_cells": 51439,
+        "flag_1_outside_cells": 12585,
+        "flag_1_unknown_spatial_cells": 0
+      }
+    },
+    "files": [
+      {
+        "file": "Oceanography/SAL/DECOMAR_SAL.nc",
+        "sha256": "7f616c20b1d012a846bb5e630edbe6bb6117352dc20d2c617bfc8814c9ca27ba",
+        "source_kind": "in_situ_source",
+        "display_scope": "historical_observation_candidate",
+        "explicit_wgs84_metadata": true,
+        "fields": [
+          {
+            "variable": "seawater_salinity",
+            "units": "1",
+            "numeric": 256,
+            "missing": 54,
+            "source_flag_1_numeric": 256,
+            "numeric_with_other_flag": 0,
+            "missing_with_flag_1": 0,
+            "flag_unknown": 0,
+            "source_flag_1_spatial_cell_counts": {
+              "inside": 256,
+              "outside": 0,
+              "boundary": 0,
+              "unknown": 0
+            },
+            "inside_with_time": 256,
+            "inside_with_time_and_numeric_nonnegative_depth": 0,
+            "inside_source_date_range": [
+              "2009-04-22",
+              "2015-10-01"
+            ],
+            "inside_distinct_source_dates": 10,
+            "time_comment_present": false,
+            "depth_comment_present": false,
+            "nominal_or_representative_depth_not_actual_measurement": false,
+            "scientific_quality_verified": false
+          }
+        ]
+      },
+      {
+        "file": "Oceanography/SAL/DMMEM_BELICH_SAL.nc",
+        "sha256": "39e36ecfb45d871fabeafa2fcd7847509890f63811cdecfbb6fabd7f2b3efcef",
+        "source_kind": "in_situ_source",
+        "display_scope": "historical_observation_candidate",
+        "explicit_wgs84_metadata": true,
+        "fields": [
+          {
+            "variable": "seawater_salinity",
+            "units": "1",
+            "numeric": 1058,
+            "missing": 514,
+            "source_flag_1_numeric": 1058,
+            "numeric_with_other_flag": 0,
+            "missing_with_flag_1": 0,
+            "flag_unknown": 0,
+            "source_flag_1_spatial_cell_counts": {
+              "inside": 1058,
+              "outside": 0,
+              "boundary": 0,
+              "unknown": 0
+            },
+            "inside_with_time": 1058,
+            "inside_with_time_and_numeric_nonnegative_depth": 1058,
+            "inside_source_date_range": [
+              "2016-06-15",
+              "2024-11-19"
+            ],
+            "inside_distinct_source_dates": 125,
+            "time_comment_present": false,
+            "depth_comment_present": false,
+            "nominal_or_representative_depth_not_actual_measurement": true,
+            "scientific_quality_verified": false,
+            "belich_post_transition_nominal_4m": {
+              "numeric_flag_1": 199,
+              "distinct_source_days": 52,
+              "exact_spatial_depth_keys": 199,
+              "distinct_coordinate_pairs": 4,
+              "source_date_range": [
+                "2022-10-26",
+                "2024-11-19"
+              ],
+              "outside_documented_instrument_accuracy_range": 176,
+              "instrument_accuracy_range_screen_only": true
+            }
+          }
+        ]
+      },
+      {
+        "file": "Oceanography/SAL/DMMEM_ESTACIO_FEB2017_SAL.nc",
+        "sha256": "4fb689cca4b1bb761858f89317cc48739edb071b5bd85c3fe9078ec9fa2c4aed",
+        "source_kind": "in_situ_source",
+        "display_scope": "exchange_channel_separate",
+        "explicit_wgs84_metadata": true,
+        "fields": [
+          {
+            "variable": "sea_water_practical_salinity",
+            "units": "1",
+            "numeric": 5030,
+            "missing": 0,
+            "source_flag_1_numeric": 5030,
+            "numeric_with_other_flag": 0,
+            "missing_with_flag_1": 0,
+            "flag_unknown": 0,
+            "source_flag_1_spatial_cell_counts": {
+              "inside": 0,
+              "outside": 5030,
+              "boundary": 0,
+              "unknown": 0
+            },
+            "inside_with_time": 0,
+            "inside_with_time_and_numeric_nonnegative_depth": 0,
+            "inside_source_date_range": null,
+            "inside_distinct_source_dates": 0,
+            "time_comment_present": false,
+            "depth_comment_present": true,
+            "nominal_or_representative_depth_not_actual_measurement": false,
+            "scientific_quality_verified": false
+          }
+        ]
+      },
+      {
+        "file": "Oceanography/SAL/DMMEM_ESTACIO_JUN2017_SAL.nc",
+        "sha256": "2c0c0d1f8cc448295b5e3d68446ae92a76a079058cc1943c6f073856de4b991f",
+        "source_kind": "in_situ_source",
+        "display_scope": "exchange_channel_separate",
+        "explicit_wgs84_metadata": true,
+        "fields": [
+          {
+            "variable": "sea_water_practical_salinity",
+            "units": "1",
+            "numeric": 1790,
+            "missing": 0,
+            "source_flag_1_numeric": 1790,
+            "numeric_with_other_flag": 0,
+            "missing_with_flag_1": 0,
+            "flag_unknown": 0,
+            "source_flag_1_spatial_cell_counts": {
+              "inside": 0,
+              "outside": 1790,
+              "boundary": 0,
+              "unknown": 0
+            },
+            "inside_with_time": 0,
+            "inside_with_time_and_numeric_nonnegative_depth": 0,
+            "inside_source_date_range": null,
+            "inside_distinct_source_dates": 0,
+            "time_comment_present": false,
+            "depth_comment_present": true,
+            "nominal_or_representative_depth_not_actual_measurement": false,
+            "scientific_quality_verified": false
+          }
+        ]
+      },
+      {
+        "file": "Oceanography/SAL/DMMEM_ESTACIO_SEP2017_SAL.nc",
+        "sha256": "51f3fe402f30009838b2539a3b1059cb7b971d0904809cad71cdb930442be7a9",
+        "source_kind": "in_situ_source",
+        "display_scope": "exchange_channel_separate",
+        "explicit_wgs84_metadata": true,
+        "fields": [
+          {
+            "variable": "sea_water_practical_salinity",
+            "units": "1",
+            "numeric": 5199,
+            "missing": 0,
+            "source_flag_1_numeric": 5199,
+            "numeric_with_other_flag": 0,
+            "missing_with_flag_1": 0,
+            "flag_unknown": 0,
+            "source_flag_1_spatial_cell_counts": {
+              "inside": 0,
+              "outside": 5199,
+              "boundary": 0,
+              "unknown": 0
+            },
+            "inside_with_time": 0,
+            "inside_with_time_and_numeric_nonnegative_depth": 0,
+            "inside_source_date_range": null,
+            "inside_distinct_source_dates": 0,
+            "time_comment_present": false,
+            "depth_comment_present": true,
+            "nominal_or_representative_depth_not_actual_measurement": false,
+            "scientific_quality_verified": false
+          }
+        ]
+      },
+      {
+        "file": "Oceanography/SAL/DMMEM_LAGOON_FEB2017_SAL.nc",
+        "sha256": "34a3f0469991ad3280a2a77934e516d4b454261860c3749c826afa6ba9004b7d",
+        "source_kind": "in_situ_source",
+        "display_scope": "historical_observation_candidate",
+        "explicit_wgs84_metadata": true,
+        "fields": [
+          {
+            "variable": "sea_water_practical_salinity",
+            "units": "1",
+            "numeric": 1858,
+            "missing": 1082,
+            "source_flag_1_numeric": 1858,
+            "numeric_with_other_flag": 0,
+            "missing_with_flag_1": 0,
+            "flag_unknown": 0,
+            "source_flag_1_spatial_cell_counts": {
+              "inside": 1858,
+              "outside": 0,
+              "boundary": 0,
+              "unknown": 0
+            },
+            "inside_with_time": 1858,
+            "inside_with_time_and_numeric_nonnegative_depth": 1858,
+            "inside_source_date_range": [
+              "2017-02-25",
+              "2017-02-27"
+            ],
+            "inside_distinct_source_dates": 3,
+            "time_comment_present": false,
+            "depth_comment_present": false,
+            "nominal_or_representative_depth_not_actual_measurement": false,
+            "scientific_quality_verified": false
+          }
+        ]
+      },
+      {
+        "file": "Oceanography/SAL/DMMEM_LAGOON_JUN2017_SAL.nc",
+        "sha256": "7974f7884e58af5b525830656925d453b2420ad0fc1d6efa2ec6e6de31ed7687",
+        "source_kind": "in_situ_source",
+        "display_scope": "historical_observation_candidate",
+        "explicit_wgs84_metadata": true,
+        "fields": [
+          {
+            "variable": "sea_water_practical_salinity",
+            "units": "1",
+            "numeric": 1918,
+            "missing": 1022,
+            "source_flag_1_numeric": 1918,
+            "numeric_with_other_flag": 0,
+            "missing_with_flag_1": 0,
+            "flag_unknown": 0,
+            "source_flag_1_spatial_cell_counts": {
+              "inside": 1918,
+              "outside": 0,
+              "boundary": 0,
+              "unknown": 0
+            },
+            "inside_with_time": 1918,
+            "inside_with_time_and_numeric_nonnegative_depth": 1918,
+            "inside_source_date_range": [
+              "2017-06-14",
+              "2017-06-16"
+            ],
+            "inside_distinct_source_dates": 3,
+            "time_comment_present": false,
+            "depth_comment_present": false,
+            "nominal_or_representative_depth_not_actual_measurement": false,
+            "scientific_quality_verified": false
+          }
+        ]
+      },
+      {
+        "file": "Oceanography/SAL/DMMEM_LAGOON_NOV2016_SAL.nc",
+        "sha256": "0b38db9bbed659937249ac5c85302b71076686124feb9cab02f7d8dfc2a4bb5f",
+        "source_kind": "in_situ_source",
+        "display_scope": "historical_observation_candidate",
+        "explicit_wgs84_metadata": true,
+        "fields": [
+          {
+            "variable": "sea_water_practical_salinity",
+            "units": "1",
+            "numeric": 1773,
+            "missing": 1027,
+            "source_flag_1_numeric": 1773,
+            "numeric_with_other_flag": 0,
+            "missing_with_flag_1": 0,
+            "flag_unknown": 0,
+            "source_flag_1_spatial_cell_counts": {
+              "inside": 1773,
+              "outside": 0,
+              "boundary": 0,
+              "unknown": 0
+            },
+            "inside_with_time": 1773,
+            "inside_with_time_and_numeric_nonnegative_depth": 1773,
+            "inside_source_date_range": [
+              "2016-11-24",
+              "2016-11-26"
+            ],
+            "inside_distinct_source_dates": 3,
+            "time_comment_present": false,
+            "depth_comment_present": false,
+            "nominal_or_representative_depth_not_actual_measurement": false,
+            "scientific_quality_verified": false
+          }
+        ]
+      },
+      {
+        "file": "Oceanography/SAL/DMMEM_LAGOON_SEP2017_SAL.nc",
+        "sha256": "93f32fff19162794efc5be51707b10434a1e986697299350e8ee76a8cbb2aab9",
+        "source_kind": "in_situ_source",
+        "display_scope": "historical_observation_candidate",
+        "explicit_wgs84_metadata": true,
+        "fields": [
+          {
+            "variable": "sea_water_practical_salinity",
+            "units": "1",
+            "numeric": 1908,
+            "missing": 1032,
+            "source_flag_1_numeric": 1908,
+            "numeric_with_other_flag": 0,
+            "missing_with_flag_1": 0,
+            "flag_unknown": 0,
+            "source_flag_1_spatial_cell_counts": {
+              "inside": 1908,
+              "outside": 0,
+              "boundary": 0,
+              "unknown": 0
+            },
+            "inside_with_time": 1908,
+            "inside_with_time_and_numeric_nonnegative_depth": 1908,
+            "inside_source_date_range": [
+              "2017-09-26",
+              "2017-09-28"
+            ],
+            "inside_distinct_source_dates": 3,
+            "time_comment_present": false,
+            "depth_comment_present": false,
+            "nominal_or_representative_depth_not_actual_measurement": false,
+            "scientific_quality_verified": false
+          }
+        ]
+      },
+      {
+        "file": "Oceanography/SAL/EUROGEL_SAL.nc",
+        "sha256": "7e4f60604316b484ef2a8eafae6d6bb273bd7fbe0da3aa03020a75f030c3e991",
+        "source_kind": "in_situ_source",
+        "display_scope": "historical_observation_candidate",
+        "explicit_wgs84_metadata": true,
+        "fields": [
+          {
+            "variable": "seawater_salinity",
+            "units": "1",
+            "numeric": 8760,
+            "missing": 5016,
+            "source_flag_1_numeric": 8760,
+            "numeric_with_other_flag": 0,
+            "missing_with_flag_1": 0,
+            "flag_unknown": 0,
+            "source_flag_1_spatial_cell_counts": {
+              "inside": 8550,
+              "outside": 210,
+              "boundary": 0,
+              "unknown": 0
+            },
+            "inside_with_time": 8550,
+            "inside_with_time_and_numeric_nonnegative_depth": 8550,
+            "inside_source_date_range": [
+              "2003-01-09",
+              "2004-12-16"
+            ],
+            "inside_distinct_source_dates": 82,
+            "time_comment_present": false,
+            "depth_comment_present": false,
+            "nominal_or_representative_depth_not_actual_measurement": false,
+            "scientific_quality_verified": false
+          },
+          {
+            "variable": "seawater_salinity_at_bottom",
+            "units": "1",
+            "numeric": 1589,
+            "missing": 379,
+            "source_flag_1_numeric": 1589,
+            "numeric_with_other_flag": 0,
+            "missing_with_flag_1": 0,
+            "flag_unknown": 0,
+            "source_flag_1_spatial_cell_counts": {
+              "inside": 1530,
+              "outside": 59,
+              "boundary": 0,
+              "unknown": 0
+            },
+            "inside_with_time": 1530,
+            "inside_with_time_and_numeric_nonnegative_depth": 0,
+            "inside_source_date_range": [
+              "2003-01-09",
+              "2004-12-16"
+            ],
+            "inside_distinct_source_dates": 78,
+            "time_comment_present": false,
+            "depth_comment_present": false,
+            "nominal_or_representative_depth_not_actual_measurement": false,
+            "scientific_quality_verified": false
+          }
+        ]
+      },
+      {
+        "file": "Oceanography/SAL/IEO_COMUHIST_1_SAL.nc",
+        "sha256": "ffd0d1120534ae79fe98de0def68ea3d545a8a79885862f4851fea02dfb7b987",
+        "source_kind": "in_situ_source",
+        "display_scope": "historical_observation_candidate",
+        "explicit_wgs84_metadata": true,
+        "fields": [
+          {
+            "variable": "seawater_salinity",
+            "units": "1",
+            "numeric": 64,
+            "missing": 2,
+            "source_flag_1_numeric": 64,
+            "numeric_with_other_flag": 0,
+            "missing_with_flag_1": 0,
+            "flag_unknown": 0,
+            "source_flag_1_spatial_cell_counts": {
+              "inside": 64,
+              "outside": 0,
+              "boundary": 0,
+              "unknown": 0
+            },
+            "inside_with_time": 64,
+            "inside_with_time_and_numeric_nonnegative_depth": 64,
+            "inside_source_date_range": [
+              "1981-04-14",
+              "1982-03-15"
+            ],
+            "inside_distinct_source_dates": 11,
+            "time_comment_present": false,
+            "depth_comment_present": true,
+            "nominal_or_representative_depth_not_actual_measurement": true,
+            "scientific_quality_verified": false
+          }
+        ]
+      },
+      {
+        "file": "Oceanography/SAL/IEO_COMUHIST_2_SAL.nc",
+        "sha256": "d24e669ee6fd5e4af94dd1bfda070c73ea6494dbd82fa49026d229a85ed36d6a",
+        "source_kind": "in_situ_source",
+        "display_scope": "historical_observation_candidate",
+        "explicit_wgs84_metadata": true,
+        "fields": [
+          {
+            "variable": "seawater_salinity",
+            "units": "1",
+            "numeric": 117,
+            "missing": 0,
+            "source_flag_1_numeric": 117,
+            "numeric_with_other_flag": 0,
+            "missing_with_flag_1": 0,
+            "flag_unknown": 0,
+            "source_flag_1_spatial_cell_counts": {
+              "inside": 117,
+              "outside": 0,
+              "boundary": 0,
+              "unknown": 0
+            },
+            "inside_with_time": 117,
+            "inside_with_time_and_numeric_nonnegative_depth": 117,
+            "inside_source_date_range": [
+              "1986-02-15",
+              "1987-02-15"
+            ],
+            "inside_distinct_source_dates": 13,
+            "time_comment_present": false,
+            "depth_comment_present": true,
+            "nominal_or_representative_depth_not_actual_measurement": false,
+            "scientific_quality_verified": false
+          }
+        ]
+      },
+      {
+        "file": "Oceanography/SAL/IMIDA_CTD_SAL.nc",
+        "sha256": "834ebc14713ebe3315d2f25f7749cfc81fef48e435a18bd07901a1f5164c6494",
+        "source_kind": "in_situ_source",
+        "display_scope": "historical_observation_candidate",
+        "explicit_wgs84_metadata": false,
+        "fields": [
+          {
+            "variable": "sea_water_practical_salinity",
+            "units": "1",
+            "numeric": 2757,
+            "missing": 3249,
+            "source_flag_1_numeric": 2757,
+            "numeric_with_other_flag": 0,
+            "missing_with_flag_1": 0,
+            "flag_unknown": 0,
+            "source_flag_1_spatial_cell_counts": {
+              "inside": 2460,
+              "outside": 297,
+              "boundary": 0,
+              "unknown": 0
+            },
+            "inside_with_time": 2460,
+            "inside_with_time_and_numeric_nonnegative_depth": 2460,
+            "inside_source_date_range": [
+              "2022-03-08",
+              "2023-02-01"
+            ],
+            "inside_distinct_source_dates": 26,
+            "time_comment_present": false,
+            "depth_comment_present": false,
+            "nominal_or_representative_depth_not_actual_measurement": false,
+            "scientific_quality_verified": false
+          }
+        ]
+      },
+      {
+        "file": "Oceanography/SAL/OSMOGRASS_SAL.nc",
+        "sha256": "4740eb524dfec999026561ecf57ca6242f987fc576ab3fa57dba11954f130cc6",
+        "source_kind": "in_situ_source",
+        "display_scope": "historical_observation_candidate",
+        "explicit_wgs84_metadata": true,
+        "fields": [
+          {
+            "variable": "seawater_salinity",
+            "units": "1",
+            "numeric": 8,
+            "missing": 0,
+            "source_flag_1_numeric": 8,
+            "numeric_with_other_flag": 0,
+            "missing_with_flag_1": 0,
+            "flag_unknown": 0,
+            "source_flag_1_spatial_cell_counts": {
+              "inside": 8,
+              "outside": 0,
+              "boundary": 0,
+              "unknown": 0
+            },
+            "inside_with_time": 8,
+            "inside_with_time_and_numeric_nonnegative_depth": 0,
+            "inside_source_date_range": [
+              "2009-04-01",
+              "2011-01-01"
+            ],
+            "inside_distinct_source_dates": 8,
+            "time_comment_present": false,
+            "depth_comment_present": false,
+            "nominal_or_representative_depth_not_actual_measurement": false,
+            "scientific_quality_verified": false
+          }
+        ]
+      },
+      {
+        "file": "Oceanography/SAL/SMLG_SAL.nc",
+        "sha256": "4d19ddd1912a68b741a028bcb99d4d291aa1429633527628a386c8e9d88fbef4",
+        "source_kind": "in_situ_source",
+        "display_scope": "version_overlap_review",
+        "explicit_wgs84_metadata": false,
+        "fields": [
+          {
+            "variable": "sea_water_salinity",
+            "units": "1",
+            "numeric": 21980,
+            "missing": 19915,
+            "source_flag_1_numeric": 21980,
+            "numeric_with_other_flag": 0,
+            "missing_with_flag_1": 0,
+            "flag_unknown": 0,
+            "source_flag_1_spatial_cell_counts": {
+              "inside": 21980,
+              "outside": 0,
+              "boundary": 0,
+              "unknown": 0
+            },
+            "inside_with_time": 21980,
+            "inside_with_time_and_numeric_nonnegative_depth": 21980,
+            "inside_source_date_range": [
+              "2023-05-25",
+              "2024-06-15"
+            ],
+            "inside_distinct_source_dates": 379,
+            "time_comment_present": false,
+            "depth_comment_present": false,
+            "nominal_or_representative_depth_not_actual_measurement": true,
+            "scientific_quality_verified": false
+          }
+        ]
+      },
+      {
+        "file": "Oceanography/SAL/SMLG_SAL_V2.nc",
+        "sha256": "e13ff5d052131d0450ced569e40bbccec3a54600213ae09ca58aad3463e6787d",
+        "source_kind": "in_situ_source",
+        "display_scope": "version_overlap_review",
+        "explicit_wgs84_metadata": false,
+        "fields": [
+          {
+            "variable": "sea_water_salinity",
+            "units": "1",
+            "numeric": 7959,
+            "missing": 393,
+            "source_flag_1_numeric": 7959,
+            "numeric_with_other_flag": 0,
+            "missing_with_flag_1": 0,
+            "flag_unknown": 0,
+            "source_flag_1_spatial_cell_counts": {
+              "inside": 7959,
+              "outside": 0,
+              "boundary": 0,
+              "unknown": 0
+            },
+            "inside_with_time": 7959,
+            "inside_with_time_and_numeric_nonnegative_depth": 7959,
+            "inside_source_date_range": [
+              "2023-05-26",
+              "2024-05-07"
+            ],
+            "inside_distinct_source_dates": 337,
+            "time_comment_present": true,
+            "depth_comment_present": false,
+            "nominal_or_representative_depth_not_actual_measurement": true,
+            "scientific_quality_verified": false
+          }
+        ]
+      },
+      {
+        "file": "Oceanography/TEMP_SW/DECOMAR_TEMP_SW.nc",
+        "sha256": "3662502ed703bd7e093d8ab35ddf17cf467c1dcc2ec45f28114c2574278af9d8",
+        "source_kind": "in_situ_source",
+        "display_scope": "historical_observation_candidate",
+        "explicit_wgs84_metadata": true,
+        "fields": [
+          {
+            "variable": "seawater_temperature",
+            "units": "degree_Celsius",
+            "numeric": 163,
+            "missing": 54,
+            "source_flag_1_numeric": 163,
+            "numeric_with_other_flag": 0,
+            "missing_with_flag_1": 0,
+            "flag_unknown": 0,
+            "source_flag_1_spatial_cell_counts": {
+              "inside": 163,
+              "outside": 0,
+              "boundary": 0,
+              "unknown": 0
+            },
+            "inside_with_time": 163,
+            "inside_with_time_and_numeric_nonnegative_depth": 0,
+            "inside_source_date_range": [
+              "2009-04-23",
+              "2015-10-01"
+            ],
+            "inside_distinct_source_dates": 7,
+            "time_comment_present": false,
+            "depth_comment_present": false,
+            "nominal_or_representative_depth_not_actual_measurement": false,
+            "scientific_quality_verified": false
+          }
+        ]
+      },
+      {
+        "file": "Oceanography/TEMP_SW/DMMEM_BELICH_TEMP_SW.nc",
+        "sha256": "43eda236cb2330b26b1fd6c10a11d2f99ebe6305afa2c39eae7730a760481701",
+        "source_kind": "in_situ_source",
+        "display_scope": "historical_observation_candidate",
+        "explicit_wgs84_metadata": true,
+        "fields": [
+          {
+            "variable": "seawater_temperature",
+            "units": "degree_Celsius",
+            "numeric": 1056,
+            "missing": 528,
+            "source_flag_1_numeric": 1056,
+            "numeric_with_other_flag": 0,
+            "missing_with_flag_1": 0,
+            "flag_unknown": 0,
+            "source_flag_1_spatial_cell_counts": {
+              "inside": 1056,
+              "outside": 0,
+              "boundary": 0,
+              "unknown": 0
+            },
+            "inside_with_time": 1056,
+            "inside_with_time_and_numeric_nonnegative_depth": 1056,
+            "inside_source_date_range": [
+              "2016-06-15",
+              "2025-02-18"
+            ],
+            "inside_distinct_source_dates": 126,
+            "time_comment_present": false,
+            "depth_comment_present": false,
+            "nominal_or_representative_depth_not_actual_measurement": true,
+            "scientific_quality_verified": false,
+            "belich_post_transition_nominal_4m": {
+              "numeric_flag_1": 200,
+              "distinct_source_days": 53,
+              "exact_spatial_depth_keys": 200,
+              "distinct_coordinate_pairs": 4,
+              "source_date_range": [
+                "2022-10-26",
+                "2025-02-18"
+              ],
+              "outside_documented_instrument_accuracy_range": 0,
+              "instrument_accuracy_range_screen_only": true
+            }
+          }
+        ]
+      },
+      {
+        "file": "Oceanography/TEMP_SW/DMMEM_ESTACIO_FEB2017_TEMP_SW.nc",
+        "sha256": "74930040f938d885773e978e9e3a66dcfcd44371a46a486eb453e9b96e32771e",
+        "source_kind": "in_situ_source",
+        "display_scope": "exchange_channel_separate",
+        "explicit_wgs84_metadata": true,
+        "fields": [
+          {
+            "variable": "sea_water_temperature",
+            "units": "degree_Celsius",
+            "numeric": 5030,
+            "missing": 0,
+            "source_flag_1_numeric": 5030,
+            "numeric_with_other_flag": 0,
+            "missing_with_flag_1": 0,
+            "flag_unknown": 0,
+            "source_flag_1_spatial_cell_counts": {
+              "inside": 0,
+              "outside": 5030,
+              "boundary": 0,
+              "unknown": 0
+            },
+            "inside_with_time": 0,
+            "inside_with_time_and_numeric_nonnegative_depth": 0,
+            "inside_source_date_range": null,
+            "inside_distinct_source_dates": 0,
+            "time_comment_present": false,
+            "depth_comment_present": true,
+            "nominal_or_representative_depth_not_actual_measurement": false,
+            "scientific_quality_verified": false
+          }
+        ]
+      },
+      {
+        "file": "Oceanography/TEMP_SW/DMMEM_ESTACIO_JUN2017_TEMP_SW.nc",
+        "sha256": "780956c3c2740cde54cceca15866434117b9c31efab3417bd2aaa5a77f93f424",
+        "source_kind": "in_situ_source",
+        "display_scope": "exchange_channel_separate",
+        "explicit_wgs84_metadata": true,
+        "fields": [
+          {
+            "variable": "sea_water_temperature",
+            "units": "degree_Celsius",
+            "numeric": 1790,
+            "missing": 0,
+            "source_flag_1_numeric": 1790,
+            "numeric_with_other_flag": 0,
+            "missing_with_flag_1": 0,
+            "flag_unknown": 0,
+            "source_flag_1_spatial_cell_counts": {
+              "inside": 0,
+              "outside": 1790,
+              "boundary": 0,
+              "unknown": 0
+            },
+            "inside_with_time": 0,
+            "inside_with_time_and_numeric_nonnegative_depth": 0,
+            "inside_source_date_range": null,
+            "inside_distinct_source_dates": 0,
+            "time_comment_present": false,
+            "depth_comment_present": true,
+            "nominal_or_representative_depth_not_actual_measurement": false,
+            "scientific_quality_verified": false
+          }
+        ]
+      },
+      {
+        "file": "Oceanography/TEMP_SW/DMMEM_ESTACIO_SEP2017_TEMP_SW.nc",
+        "sha256": "4d7b21bf0b68446763dd72ea96d82705f38a0a337757da89bc46b49f7a1f9313",
+        "source_kind": "in_situ_source",
+        "display_scope": "exchange_channel_separate",
+        "explicit_wgs84_metadata": true,
+        "fields": [
+          {
+            "variable": "sea_water_temperature",
+            "units": "degree_Celsius",
+            "numeric": 5199,
+            "missing": 0,
+            "source_flag_1_numeric": 5199,
+            "numeric_with_other_flag": 0,
+            "missing_with_flag_1": 0,
+            "flag_unknown": 0,
+            "source_flag_1_spatial_cell_counts": {
+              "inside": 0,
+              "outside": 5199,
+              "boundary": 0,
+              "unknown": 0
+            },
+            "inside_with_time": 0,
+            "inside_with_time_and_numeric_nonnegative_depth": 0,
+            "inside_source_date_range": null,
+            "inside_distinct_source_dates": 0,
+            "time_comment_present": false,
+            "depth_comment_present": true,
+            "nominal_or_representative_depth_not_actual_measurement": false,
+            "scientific_quality_verified": false
+          }
+        ]
+      },
+      {
+        "file": "Oceanography/TEMP_SW/DMMEM_LAGOON_FEB2017_TEMP_SW.nc",
+        "sha256": "10b92fe019132a9e0266f1b29294d94a23880b88e079d4f04f051a741b4861da",
+        "source_kind": "in_situ_source",
+        "display_scope": "historical_observation_candidate",
+        "explicit_wgs84_metadata": true,
+        "fields": [
+          {
+            "variable": "sea_water_temperature",
+            "units": "degree_Celsius",
+            "numeric": 1859,
+            "missing": 1081,
+            "source_flag_1_numeric": 1859,
+            "numeric_with_other_flag": 0,
+            "missing_with_flag_1": 0,
+            "flag_unknown": 0,
+            "source_flag_1_spatial_cell_counts": {
+              "inside": 1859,
+              "outside": 0,
+              "boundary": 0,
+              "unknown": 0
+            },
+            "inside_with_time": 1859,
+            "inside_with_time_and_numeric_nonnegative_depth": 1859,
+            "inside_source_date_range": [
+              "2017-02-25",
+              "2017-02-27"
+            ],
+            "inside_distinct_source_dates": 3,
+            "time_comment_present": false,
+            "depth_comment_present": false,
+            "nominal_or_representative_depth_not_actual_measurement": false,
+            "scientific_quality_verified": false
+          }
+        ]
+      },
+      {
+        "file": "Oceanography/TEMP_SW/DMMEM_LAGOON_JUN2017_TEMP_SW.nc",
+        "sha256": "3824fb48c37c7c8a2bda8c40293d7e342995ac5fbf364cda64a4eea3980b33a6",
+        "source_kind": "in_situ_source",
+        "display_scope": "historical_observation_candidate",
+        "explicit_wgs84_metadata": true,
+        "fields": [
+          {
+            "variable": "sea_water_temperature",
+            "units": "degree_Celsius",
+            "numeric": 1918,
+            "missing": 1022,
+            "source_flag_1_numeric": 1918,
+            "numeric_with_other_flag": 0,
+            "missing_with_flag_1": 0,
+            "flag_unknown": 0,
+            "source_flag_1_spatial_cell_counts": {
+              "inside": 1918,
+              "outside": 0,
+              "boundary": 0,
+              "unknown": 0
+            },
+            "inside_with_time": 1918,
+            "inside_with_time_and_numeric_nonnegative_depth": 1918,
+            "inside_source_date_range": [
+              "2017-06-14",
+              "2017-06-16"
+            ],
+            "inside_distinct_source_dates": 3,
+            "time_comment_present": false,
+            "depth_comment_present": false,
+            "nominal_or_representative_depth_not_actual_measurement": false,
+            "scientific_quality_verified": false
+          }
+        ]
+      },
+      {
+        "file": "Oceanography/TEMP_SW/DMMEM_LAGOON_NOV2016_TEMP_SW.nc",
+        "sha256": "bcd92dd59f2672d2094280d507b91fc5abaed621b319e7b3e37b78e45335921e",
+        "source_kind": "in_situ_source",
+        "display_scope": "historical_observation_candidate",
+        "explicit_wgs84_metadata": true,
+        "fields": [
+          {
+            "variable": "sea_water_temperature",
+            "units": "degree_Celsius",
+            "numeric": 1773,
+            "missing": 1027,
+            "source_flag_1_numeric": 1773,
+            "numeric_with_other_flag": 0,
+            "missing_with_flag_1": 0,
+            "flag_unknown": 0,
+            "source_flag_1_spatial_cell_counts": {
+              "inside": 1773,
+              "outside": 0,
+              "boundary": 0,
+              "unknown": 0
+            },
+            "inside_with_time": 1773,
+            "inside_with_time_and_numeric_nonnegative_depth": 1773,
+            "inside_source_date_range": [
+              "2016-11-24",
+              "2016-11-26"
+            ],
+            "inside_distinct_source_dates": 3,
+            "time_comment_present": false,
+            "depth_comment_present": false,
+            "nominal_or_representative_depth_not_actual_measurement": false,
+            "scientific_quality_verified": false
+          }
+        ]
+      },
+      {
+        "file": "Oceanography/TEMP_SW/DMMEM_LAGOON_SEP2017_TEMP_SW.nc",
+        "sha256": "cf6d7ebeb58be645ea0299f64ba32778c030c4fd5e6dc332c7e294570c70bbcb",
+        "source_kind": "in_situ_source",
+        "display_scope": "historical_observation_candidate",
+        "explicit_wgs84_metadata": true,
+        "fields": [
+          {
+            "variable": "sea_water_temperature",
+            "units": "degree_Celsius",
+            "numeric": 1908,
+            "missing": 1032,
+            "source_flag_1_numeric": 1908,
+            "numeric_with_other_flag": 0,
+            "missing_with_flag_1": 0,
+            "flag_unknown": 0,
+            "source_flag_1_spatial_cell_counts": {
+              "inside": 1908,
+              "outside": 0,
+              "boundary": 0,
+              "unknown": 0
+            },
+            "inside_with_time": 1908,
+            "inside_with_time_and_numeric_nonnegative_depth": 1908,
+            "inside_source_date_range": [
+              "2017-09-26",
+              "2017-09-28"
+            ],
+            "inside_distinct_source_dates": 3,
+            "time_comment_present": false,
+            "depth_comment_present": false,
+            "nominal_or_representative_depth_not_actual_measurement": false,
+            "scientific_quality_verified": false
+          }
+        ]
+      },
+      {
+        "file": "Oceanography/TEMP_SW/EUROGEL_TEMP_SW.nc",
+        "sha256": "8f395eda894282e9d8566b232bd99dd8337431fa00ebe4ab563a04478c5e37f8",
+        "source_kind": "in_situ_source",
+        "display_scope": "historical_observation_candidate",
+        "explicit_wgs84_metadata": true,
+        "fields": [
+          {
+            "variable": "seawater_temperature",
+            "units": "degree_Celsius",
+            "numeric": 8927,
+            "missing": 4849,
+            "source_flag_1_numeric": 8927,
+            "numeric_with_other_flag": 0,
+            "missing_with_flag_1": 0,
+            "flag_unknown": 0,
+            "source_flag_1_spatial_cell_counts": {
+              "inside": 8711,
+              "outside": 216,
+              "boundary": 0,
+              "unknown": 0
+            },
+            "inside_with_time": 8711,
+            "inside_with_time_and_numeric_nonnegative_depth": 8711,
+            "inside_source_date_range": [
+              "2003-01-09",
+              "2004-12-16"
+            ],
+            "inside_distinct_source_dates": 82,
+            "time_comment_present": false,
+            "depth_comment_present": false,
+            "nominal_or_representative_depth_not_actual_measurement": false,
+            "scientific_quality_verified": false
+          },
+          {
+            "variable": "seawater_temperature_at_bottom",
+            "units": "degree_Celsius",
+            "numeric": 1601,
+            "missing": 367,
+            "source_flag_1_numeric": 1601,
+            "numeric_with_other_flag": 0,
+            "missing_with_flag_1": 0,
+            "flag_unknown": 0,
+            "source_flag_1_spatial_cell_counts": {
+              "inside": 1542,
+              "outside": 59,
+              "boundary": 0,
+              "unknown": 0
+            },
+            "inside_with_time": 1542,
+            "inside_with_time_and_numeric_nonnegative_depth": 0,
+            "inside_source_date_range": [
+              "2003-01-09",
+              "2004-12-16"
+            ],
+            "inside_distinct_source_dates": 78,
+            "time_comment_present": false,
+            "depth_comment_present": false,
+            "nominal_or_representative_depth_not_actual_measurement": false,
+            "scientific_quality_verified": false
+          }
+        ]
+      },
+      {
+        "file": "Oceanography/TEMP_SW/IEO_COMUHIST_1_TEMP_SW.nc",
+        "sha256": "fdb4c65066c66d41af0b408cf3795439877831ab129fef5ed8c679ab8cc1948b",
+        "source_kind": "in_situ_source",
+        "display_scope": "historical_observation_candidate",
+        "explicit_wgs84_metadata": true,
+        "fields": [
+          {
+            "variable": "seawater_temperature",
+            "units": "degree_Celsius",
+            "numeric": 65,
+            "missing": 1,
+            "source_flag_1_numeric": 65,
+            "numeric_with_other_flag": 0,
+            "missing_with_flag_1": 0,
+            "flag_unknown": 0,
+            "source_flag_1_spatial_cell_counts": {
+              "inside": 65,
+              "outside": 0,
+              "boundary": 0,
+              "unknown": 0
+            },
+            "inside_with_time": 65,
+            "inside_with_time_and_numeric_nonnegative_depth": 65,
+            "inside_source_date_range": [
+              "1981-04-14",
+              "1982-03-15"
+            ],
+            "inside_distinct_source_dates": 11,
+            "time_comment_present": false,
+            "depth_comment_present": true,
+            "nominal_or_representative_depth_not_actual_measurement": true,
+            "scientific_quality_verified": false
+          }
+        ]
+      },
+      {
+        "file": "Oceanography/TEMP_SW/IEO_COMUHIST_2_TEMP_SW.nc",
+        "sha256": "c714f0ee459bac37b8b43d6922a03aea0ae33a65631a7c833afa48583e66a03c",
+        "source_kind": "in_situ_source",
+        "display_scope": "historical_observation_candidate",
+        "explicit_wgs84_metadata": true,
+        "fields": [
+          {
+            "variable": "seawater_temperature",
+            "units": "degree_Celsius",
+            "numeric": 117,
+            "missing": 0,
+            "source_flag_1_numeric": 117,
+            "numeric_with_other_flag": 0,
+            "missing_with_flag_1": 0,
+            "flag_unknown": 0,
+            "source_flag_1_spatial_cell_counts": {
+              "inside": 117,
+              "outside": 0,
+              "boundary": 0,
+              "unknown": 0
+            },
+            "inside_with_time": 117,
+            "inside_with_time_and_numeric_nonnegative_depth": 117,
+            "inside_source_date_range": [
+              "1986-02-15",
+              "1987-02-15"
+            ],
+            "inside_distinct_source_dates": 13,
+            "time_comment_present": false,
+            "depth_comment_present": true,
+            "nominal_or_representative_depth_not_actual_measurement": false,
+            "scientific_quality_verified": false
+          }
+        ]
+      },
+      {
+        "file": "Oceanography/TEMP_SW/IEO_COMUHIST_3_TEMP_SW.nc",
+        "sha256": "94d4458118470e93090849e6404bf146dedffd279ca037a79db2f6574f809ec4",
+        "source_kind": "in_situ_source",
+        "display_scope": "historical_observation_candidate",
+        "explicit_wgs84_metadata": true,
+        "fields": [
+          {
+            "variable": "seawater_temperature",
+            "units": "degree_Celsius",
+            "numeric": 987,
+            "missing": 125,
+            "source_flag_1_numeric": 987,
+            "numeric_with_other_flag": 0,
+            "missing_with_flag_1": 0,
+            "flag_unknown": 0,
+            "source_flag_1_spatial_cell_counts": {
+              "inside": 987,
+              "outside": 0,
+              "boundary": 0,
+              "unknown": 0
+            },
+            "inside_with_time": 987,
+            "inside_with_time_and_numeric_nonnegative_depth": 987,
+            "inside_source_date_range": [
+              "1988-02-03",
+              "1992-12-23"
+            ],
+            "inside_distinct_source_dates": 139,
+            "time_comment_present": false,
+            "depth_comment_present": true,
+            "nominal_or_representative_depth_not_actual_measurement": true,
+            "scientific_quality_verified": false
+          }
+        ]
+      },
+      {
+        "file": "Oceanography/TEMP_SW/IEO_HOBO_TEMP_SW_V1.nc",
+        "sha256": "4deedb9c71daa486aca6759ab77676b8e576a93ddf4c874c4d3adbe8c0b08477",
+        "source_kind": "in_situ_source",
+        "display_scope": "separate_deployments_representative_depth",
+        "explicit_wgs84_metadata": true,
+        "fields": [
+          {
+            "variable": "sea_water_temperature",
+            "units": "degree_Celsius",
+            "numeric": 3299,
+            "missing": 774,
+            "source_flag_1_numeric": 3299,
+            "numeric_with_other_flag": 0,
+            "missing_with_flag_1": 0,
+            "flag_unknown": 0,
+            "source_flag_1_spatial_cell_counts": {
+              "inside": 3299,
+              "outside": 0,
+              "boundary": 0,
+              "unknown": 0
+            },
+            "inside_with_time": 3299,
+            "inside_with_time_and_numeric_nonnegative_depth": 3299,
+            "inside_source_date_range": [
+              "2012-02-25",
+              "2023-04-20"
+            ],
+            "inside_distinct_source_dates": 3299,
+            "time_comment_present": false,
+            "depth_comment_present": true,
+            "nominal_or_representative_depth_not_actual_measurement": true,
+            "scientific_quality_verified": false
+          }
+        ]
+      },
+      {
+        "file": "Oceanography/TEMP_SW/IEO_HOBO_TEMP_SW_V2.nc",
+        "sha256": "c5849979bab0737dfed42664c3806b265d31643783a4b3977f924baa8f103e14",
+        "source_kind": "in_situ_source",
+        "display_scope": "separate_deployments_representative_depth",
+        "explicit_wgs84_metadata": true,
+        "fields": [
+          {
+            "variable": "sea_water_temperature",
+            "units": "degree_Celsius",
+            "numeric": 559,
+            "missing": 21,
+            "source_flag_1_numeric": 559,
+            "numeric_with_other_flag": 0,
+            "missing_with_flag_1": 0,
+            "flag_unknown": 0,
+            "source_flag_1_spatial_cell_counts": {
+              "inside": 559,
+              "outside": 0,
+              "boundary": 0,
+              "unknown": 0
+            },
+            "inside_with_time": 559,
+            "inside_with_time_and_numeric_nonnegative_depth": 559,
+            "inside_source_date_range": [
+              "2023-05-12",
+              "2024-11-20"
+            ],
+            "inside_distinct_source_dates": 559,
+            "time_comment_present": false,
+            "depth_comment_present": true,
+            "nominal_or_representative_depth_not_actual_measurement": true,
+            "scientific_quality_verified": false
+          }
+        ]
+      },
+      {
+        "file": "Oceanography/TEMP_SW/IEO_SAT_TEMP_SW.nc",
+        "sha256": "832966d672c07a277eb5e88bb45a4ac48180e208ca3b0ce076e562143ec7d06d",
+        "source_kind": "satellite",
+        "display_scope": "remote_sensing_separate",
+        "explicit_wgs84_metadata": false,
+        "fields": [
+          {
+            "variable": "sea_surface_temperature",
+            "units": "degree_Celsius",
+            "numeric": 14610,
+            "missing": 0,
+            "source_flag_1_numeric": 14610,
+            "numeric_with_other_flag": 0,
+            "missing_with_flag_1": 0,
+            "flag_unknown": 0,
+            "source_flag_1_spatial_cell_counts": {
+              "inside": 0,
+              "outside": 0,
+              "boundary": 0,
+              "unknown": 14610
+            },
+            "inside_with_time": 0,
+            "inside_with_time_and_numeric_nonnegative_depth": 0,
+            "inside_source_date_range": null,
+            "inside_distinct_source_dates": 0,
+            "time_comment_present": false,
+            "depth_comment_present": false,
+            "nominal_or_representative_depth_not_actual_measurement": false,
+            "scientific_quality_verified": false
+          }
+        ]
+      },
+      {
+        "file": "Oceanography/TEMP_SW/IMIDA_CTD_TEMP_SW.nc",
+        "sha256": "41c426ef2d9577256a87deb7e844bb2e950bac468d20e5d81618dce101aba7e5",
+        "source_kind": "in_situ_source",
+        "display_scope": "historical_observation_candidate",
+        "explicit_wgs84_metadata": false,
+        "fields": [
+          {
+            "variable": "sea_water_temperature",
+            "units": "degree_Celsius",
+            "numeric": 2757,
+            "missing": 3249,
+            "source_flag_1_numeric": 2757,
+            "numeric_with_other_flag": 0,
+            "missing_with_flag_1": 0,
+            "flag_unknown": 0,
+            "source_flag_1_spatial_cell_counts": {
+              "inside": 2460,
+              "outside": 297,
+              "boundary": 0,
+              "unknown": 0
+            },
+            "inside_with_time": 2460,
+            "inside_with_time_and_numeric_nonnegative_depth": 2460,
+            "inside_source_date_range": [
+              "2022-03-08",
+              "2023-02-01"
+            ],
+            "inside_distinct_source_dates": 26,
+            "time_comment_present": false,
+            "depth_comment_present": false,
+            "nominal_or_representative_depth_not_actual_measurement": false,
+            "scientific_quality_verified": false
+          }
+        ]
+      },
+      {
+        "file": "Oceanography/TEMP_SW/SMLG_CND_TEMP_SW.nc",
+        "sha256": "d53ab0ec71ea305ebd89f15eb897b4a1e920d9dd31df6427d47535e43d2b2241",
+        "source_kind": "in_situ_source",
+        "display_scope": "version_overlap_review",
+        "explicit_wgs84_metadata": false,
+        "fields": [
+          {
+            "variable": "seawater_temperature",
+            "units": "degree_Celsius",
+            "numeric": 41892,
+            "missing": 3,
+            "source_flag_1_numeric": 41892,
+            "numeric_with_other_flag": 0,
+            "missing_with_flag_1": 0,
+            "flag_unknown": 0,
+            "source_flag_1_spatial_cell_counts": {
+              "inside": 41892,
+              "outside": 0,
+              "boundary": 0,
+              "unknown": 0
+            },
+            "inside_with_time": 41892,
+            "inside_with_time_and_numeric_nonnegative_depth": 41892,
+            "inside_source_date_range": [
+              "2022-10-14",
+              "2024-06-15"
+            ],
+            "inside_distinct_source_dates": 586,
+            "time_comment_present": false,
+            "depth_comment_present": false,
+            "nominal_or_representative_depth_not_actual_measurement": true,
+            "scientific_quality_verified": false
+          }
+        ]
+      },
+      {
+        "file": "Oceanography/TEMP_SW/SMLG_CND_TEMP_SW_V2.nc",
+        "sha256": "2efb5d56ed7733b8d0a00f4d682d1c27a2e946732a036ed3fd5ccceda623e4af",
+        "source_kind": "in_situ_source",
+        "display_scope": "version_overlap_review",
+        "explicit_wgs84_metadata": false,
+        "fields": [
+          {
+            "variable": "seawater_temperature",
+            "units": "degree_Celsius",
+            "numeric": 44589,
+            "missing": 2679,
+            "source_flag_1_numeric": 44589,
+            "numeric_with_other_flag": 0,
+            "missing_with_flag_1": 0,
+            "flag_unknown": 0,
+            "source_flag_1_spatial_cell_counts": {
+              "inside": 44589,
+              "outside": 0,
+              "boundary": 0,
+              "unknown": 0
+            },
+            "inside_with_time": 44589,
+            "inside_with_time_and_numeric_nonnegative_depth": 44589,
+            "inside_source_date_range": [
+              "2022-10-14",
+              "2024-07-31"
+            ],
+            "inside_distinct_source_dates": 628,
+            "time_comment_present": true,
+            "depth_comment_present": false,
+            "nominal_or_representative_depth_not_actual_measurement": true,
+            "scientific_quality_verified": false
+          }
+        ]
+      },
+      {
+        "file": "Oceanography/TEMP_SW/SMLG_DOX_TEMP_SW.nc",
+        "sha256": "dcd3a4f331a1cc7795dca207625cce77dbcefb55f37a8871ad44febb0646e9e3",
+        "source_kind": "in_situ_source",
+        "display_scope": "version_overlap_review",
+        "explicit_wgs84_metadata": false,
+        "fields": [
+          {
+            "variable": "seawater_temperature",
+            "units": "degree_Celsius",
+            "numeric": 33890,
+            "missing": 8005,
+            "source_flag_1_numeric": 33890,
+            "numeric_with_other_flag": 0,
+            "missing_with_flag_1": 0,
+            "flag_unknown": 0,
+            "source_flag_1_spatial_cell_counts": {
+              "inside": 33890,
+              "outside": 0,
+              "boundary": 0,
+              "unknown": 0
+            },
+            "inside_with_time": 33890,
+            "inside_with_time_and_numeric_nonnegative_depth": 33890,
+            "inside_source_date_range": [
+              "2022-10-14",
+              "2024-06-15"
+            ],
+            "inside_distinct_source_dates": 586,
+            "time_comment_present": false,
+            "depth_comment_present": false,
+            "nominal_or_representative_depth_not_actual_measurement": true,
+            "scientific_quality_verified": false
+          }
+        ]
+      },
+      {
+        "file": "Oceanography/TEMP_SW/SMLG_THM_TEMP_SW.nc",
+        "sha256": "c4e607da67d3b59d212ed117e79b73910525f19220a4b069921f67abc4cf547a",
+        "source_kind": "in_situ_source",
+        "display_scope": "version_overlap_review",
+        "explicit_wgs84_metadata": false,
+        "fields": [
+          {
+            "variable": "seawater_temperature",
+            "units": "degree_Celsius",
+            "numeric": 72076,
+            "missing": 11714,
+            "source_flag_1_numeric": 72076,
+            "numeric_with_other_flag": 0,
+            "missing_with_flag_1": 0,
+            "flag_unknown": 0,
+            "source_flag_1_spatial_cell_counts": {
+              "inside": 72076,
+              "outside": 0,
+              "boundary": 0,
+              "unknown": 0
+            },
+            "inside_with_time": 72076,
+            "inside_with_time_and_numeric_nonnegative_depth": 72076,
+            "inside_source_date_range": [
+              "2022-10-14",
+              "2024-06-15"
+            ],
+            "inside_distinct_source_dates": 586,
+            "time_comment_present": false,
+            "depth_comment_present": false,
+            "nominal_or_representative_depth_not_actual_measurement": true,
+            "scientific_quality_verified": false
+          }
+        ]
+      },
+      {
+        "file": "Oceanography/TEMP_SW/SMLG_THM_TEMP_SW_V2.nc",
+        "sha256": "c5590e832584364ea5c11330d6403269bc1ed1e90a81fd028c789f6572af0546",
+        "source_kind": "in_situ_source",
+        "display_scope": "version_overlap_review",
+        "explicit_wgs84_metadata": false,
+        "fields": [
+          {
+            "variable": "seawater_temperature",
+            "units": "degree_Celsius",
+            "numeric": 73750,
+            "missing": 20786,
+            "source_flag_1_numeric": 73750,
+            "numeric_with_other_flag": 0,
+            "missing_with_flag_1": 0,
+            "flag_unknown": 0,
+            "source_flag_1_spatial_cell_counts": {
+              "inside": 73750,
+              "outside": 0,
+              "boundary": 0,
+              "unknown": 0
+            },
+            "inside_with_time": 73750,
+            "inside_with_time_and_numeric_nonnegative_depth": 73750,
+            "inside_source_date_range": [
+              "2022-10-14",
+              "2024-07-31"
+            ],
+            "inside_distinct_source_dates": 634,
+            "time_comment_present": true,
+            "depth_comment_present": false,
+            "nominal_or_representative_depth_not_actual_measurement": true,
+            "scientific_quality_verified": false
+          }
+        ]
+      }
+    ],
+    "belich_exact_pairing": {
+      "temperature_cells": 200,
+      "salinity_cells": 199,
+      "paired_cells": 199,
+      "temperature_only": 1,
+      "salinity_only": 0,
+      "basis": "Exact file time, coordinate pair and nominal 4 m depth after 2022-10-26; no tolerance, imputation or aggregation."
+    },
+    "local_temperature_preview_summary": {
+      "status": "private_candidate_not_approved",
+      "monthly_station_slot_records": 99,
+      "input_samples": 200,
+      "station_slots": 4,
+      "source_member_sha256": "43eda236cb2330b26b1fd6c10a11d2f99ebe6305afa2c39eae7730a760481701",
+      "written_locally": true
+    },
+    "production_approved": false,
+    "paper": {
+      "url": "https://doi.org/10.1038/s41597-026-09151-6",
+      "published": "2026-12-22",
+      "article_license": "CC BY-NC-ND 4.0",
+      "dataset_license": "CC BY 4.0 (version 25014052 metadata)",
+      "findings": [
+        "Authors describe origin-specific QC and calibration and availability flags; no common retrospective QC across all datasets.",
+        "Authors report CF Checker 4.1.0; project has not independently run CF Checker.",
+        "DMMEM/BELICH changed to AAQ176 from 2022-10-26; comparative instrument checks at nominal 0 and 4 m; depth sampling schedule changed subsequently.",
+        "Author paper cites concept DOI 24086446; use exact version DOI 25014052 and pinned hashes for our audit."
+      ]
+    },
+    "documented_accuracy_range_basis": {
+      "source": "measurement_and_analytical_methods.xlsx, publisher MD5 previously verified",
+      "BELICH_temperature_degC": [
+        -3,
+        45
+      ],
+      "BELICH_practical_salinity": [
+        2,
+        42
+      ],
+      "interpretation": "Accuracy specifications are not hard physical bounds; do not delete, cap or declare incorrect values above 42."
+    }
+  },
+  "upct": {
+    "variables": {
+      "Temperatura": {
+        "l4_csv": {
+          "rows": 384,
+          "start": "2017-03-22",
+          "end": "2024-07-18",
+          "distinct_dates": 380,
+          "duplicate_date_rows": 4,
+          "identical_duplicate_rows": 4,
+          "conflicting_dates": [],
+          "invalid_rows": 0,
+          "missing_value_rows": 0,
+          "negative_means": 0,
+          "negative_sd": 0,
+          "ordered": true,
+          "units_declared": false
+        },
+        "sha256": "cf8a4d40237fe0882fbe89a9cff588cde3f6f2e3de7c1dc8827edaac92067474",
+        "l4_dates_by_year": {
+          "2017": 34,
+          "2018": 46,
+          "2019": 57,
+          "2020": 56,
+          "2021": 55,
+          "2022": 52,
+          "2023": 52,
+          "2024": 28
+        },
+        "largest_l4_gap_days": 35,
+        "l2_axes": {
+          "time_indices": 388,
+          "zero_time_indices": 1,
+          "raw_time_min": 0,
+          "raw_time_max": 19922,
+          "duplicate_time_indices": 7,
+          "time_ordered": false,
+          "latitude_extent": [
+            37.62538,
+            37.829697
+          ],
+          "longitude_extent": [
+            -0.868477,
+            -0.705214
+          ],
+          "grid_water_mask_verified": false,
+          "measurement_arrays_downloaded": false,
+          "measurement_coverage_verified": false,
+          "time_start": "1970-01-01",
+          "time_end": "2024-07-18",
+          "time_conversion": "1970 epoch; zero value not assumed valid measurement",
+          "earliest_nonzero_time": "2017-03-22"
+        },
+        "l2_axis_sha256": "9e17bb233dcbb913af09126fab2de23ed2fbdf2233a46a0d08c97aff063c6f58",
+        "l2_das_sha256": "2ebfe106ca8ab410effec0dbc095be21fe8e75b4e2f17e4f149c0fa9298b5973",
+        "l2_units": "C",
+        "l4_distinct_days_also_on_nonzero_l2_axis": 380,
+        "l4_only_days": 0,
+        "l2_only_nonzero_days": 0,
+        "l4_aggregation_reproduced": false
+      },
+      "Salinidad": {
+        "l4_csv": {
+          "rows": 384,
+          "start": "2017-03-22",
+          "end": "2024-07-18",
+          "distinct_dates": 380,
+          "duplicate_date_rows": 4,
+          "identical_duplicate_rows": 4,
+          "conflicting_dates": [],
+          "invalid_rows": 0,
+          "missing_value_rows": 0,
+          "negative_means": 0,
+          "negative_sd": 0,
+          "ordered": true,
+          "units_declared": false
+        },
+        "sha256": "fa2d5486bec3becc526ce6728659b09cee6f3cbdbe1b63c9bd53d1f4723b6bc2",
+        "l4_dates_by_year": {
+          "2017": 34,
+          "2018": 46,
+          "2019": 57,
+          "2020": 56,
+          "2021": 55,
+          "2022": 52,
+          "2023": 52,
+          "2024": 28
+        },
+        "largest_l4_gap_days": 35,
+        "l2_axes": {
+          "time_indices": 388,
+          "zero_time_indices": 1,
+          "raw_time_min": 0,
+          "raw_time_max": 19922,
+          "duplicate_time_indices": 7,
+          "time_ordered": false,
+          "latitude_extent": [
+            37.62538,
+            37.829697
+          ],
+          "longitude_extent": [
+            -0.868477,
+            -0.705214
+          ],
+          "grid_water_mask_verified": false,
+          "measurement_arrays_downloaded": false,
+          "measurement_coverage_verified": false,
+          "time_start": "1970-01-01",
+          "time_end": "2024-07-18",
+          "time_conversion": "1970 epoch; zero value not assumed valid measurement",
+          "earliest_nonzero_time": "2017-03-22"
+        },
+        "l2_axis_sha256": "6b3d530f65eaf0e8585522be5ac14d5d0c048c4bacd0d984715009329cd4a5c2",
+        "l2_das_sha256": "4850180d292e31826972fda3f86dc26819c925a9bde1c095a25d82b3aac1fb77",
+        "l2_units": "PSU",
+        "l4_distinct_days_also_on_nonzero_l2_axis": 380,
+        "l4_only_days": 0,
+        "l2_only_nonzero_days": 0,
+        "l4_aggregation_reproduced": false
+      }
+    },
+    "l4_identical_date_sets": true,
+    "scope": "Pinned real CSV + metadata/axes, not interpolated arrays. L4 dates and L2 dates are not a proof of same data or aggregation. Unit documentation for parameters is not machine-readable unit metadata in L4 CSV.",
+    "live_probe": {
+      "csv_http_200": 2,
+      "das_http_200": 2,
+      "axes_http_200": 2,
+      "bounded_l2_measurement_requests_failed": 2,
+      "failure_kind": "HTTP error; exact response status not captured",
+      "aggregation_reproduced": false
+    },
+    "provider_docs": {
+      "levels": "https://marmenor.upct.es/docs/",
+      "l4_catalog": "https://marmenor.upct.es/thredds/catalog/L4/catalog.html",
+      "carm_terms": "https://datosabiertos.regiondemurcia.es/avisolegal",
+      "salinity_catalogue": "https://datos.gob.es/es/catalogo/a14002961-parametros-fisico-quimicos-biologicos-del-mar-menor-salinidad",
+      "temperature_resource": "https://datosabiertos.regiondemurcia.es/admin/dataset/parametros-fisico-quimicos-biologicos-del-mar-menor-temperatura/resource/dbafcaf1-820c-4fee-9209-e7dd10560a8b",
+      "temperature_parameter_unit": "°C",
+      "salinity_parameter_unit": "PSU (practical salinity, dimensionless)",
+      "l4_csv_units_explicit": false,
+      "L1": "QC observation; current viewer indicates restricted access, no attempt to bypass",
+      "L2": "interpolated grid",
+      "L3": "maps generated from interpolation",
+      "L4": "derived from L2; precise weighting still unresolved"
+    }
+  },
+  "review_date": "2026-12-30",
+  "scope": "Diagnostic aggregate counts from pinned real files and UPCT endpoints. Private derived temperature prototype created locally; no measurement values, raw files, station coordinates or preview data committed. No production authorization.",
+  "software_tests": {
+    "system_python_normal_passed": 96,
+    "system_python_optimized_passed": 96
+  }
+}
