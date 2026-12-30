@@ -191,5 +191,24 @@
   "historical_wave_series_found": false,
   "marine_new_wave_payload_verified": false,
   "oceanography_software_tests_passed": 137,
-  "oceanography_software_tests_optimized_passed": 137
+  "oceanography_software_tests_optimized_passed": 137,
+  "final_readiness_audit": "metadata/final-readiness-audit.json",
+  "final_readiness_review": "metadata/final-readiness-review.md",
+  "priority_source_questions": "metadata/priority-source-questions.md",
+  "final_readiness_reviewed_sources": 106,
+  "final_readiness_priority_counts": {
+    "P1_core": 21,
+    "P2_extended": 52,
+    "P3_link_only": 30,
+    "P0_reference": 3
+  },
+  "final_readiness_private_products_checked": 13,
+  "final_readiness_private_summary_records_checked": 2022,
+  "final_readiness_private_overlapping_input_cells": 388200,
+  "final_readiness_interior_absent_series_month_labels": 2835,
+  "final_readiness_new_live_probes": 0,
+  "final_readiness_external_requests_sent": false,
+  "final_readiness_display_policy": "integration_preflight_only",
+  "final_readiness_software_tests_passed": 150,
+  "final_readiness_software_tests_optimized_passed": 150
 }
