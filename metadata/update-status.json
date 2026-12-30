@@ -98,5 +98,16 @@
   "upct_l2_recrosschecked_metadata_axes": 2,
   "upct_l2_measurement_requests_failed": 2,
   "temperature_salinity_software_tests_passed": 96,
-  "temperature_salinity_software_tests_optimized_passed": 96
+  "temperature_salinity_software_tests_optimized_passed": 96,
+  "water_quality_audit": "metadata/water-quality-audit.json",
+  "water_quality_historical_members_screened": 39,
+  "water_quality_arrays_screened": 42,
+  "water_quality_historical_numeric_cells": 2012894,
+  "water_quality_private_candidate_products": 3,
+  "water_quality_private_monthly_station_depth_records": 230,
+  "water_quality_smlg_exact_paired_cells": 37605,
+  "water_quality_upct_new_csv_retrievals": 0,
+  "water_quality_belich_new_structured_endpoint_verified": false,
+  "water_quality_software_tests_passed": 103,
+  "water_quality_software_tests_optimized_passed": 103
 }
