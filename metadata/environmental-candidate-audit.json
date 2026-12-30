@@ -1,0 +1,379 @@
+{
+  "csic": {
+    "source_id": "csic-sgd-general",
+    "archive_sha256": "a22316e2ffc87c03499c96875b330a0c41e9d9f1290ba0cf11f1b75efbbc67ae",
+    "publisher_mirror": {
+      "record_id": 17045205,
+      "version_doi": "10.5281/zenodo.17045205",
+      "metadata_sha256": "1dbc933c8529a6c4fc096af144959462dc2307d2f789396cc0a1941acbcdf816",
+      "rights_identifier": "cc-by-4.0",
+      "public_record_and_files": true,
+      "source_url": "https://zenodo.org/records/17045205",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "publisher_files": [
+        {
+          "name": "Mar_Menor_SGD_general_database.xlsx",
+          "size": 239401,
+          "publisher_md5": "0ee21e57b72757f948d173b7f0c5265a"
+        },
+        {
+          "name": "README_MarMenor_SGD",
+          "size": 2936,
+          "publisher_md5": "ad495e863723778da7fc9af75900b756"
+        }
+      ]
+    },
+    "matched_file_checksums": {
+      "Mar_Menor_SGD_general_database.xlsx": {
+        "bytes": 239401,
+        "md5_verified": true,
+        "sha256": "7d1daf219fbaeb3aaf2fd7e4130ed7da1453463e5ce8575237882d391cccc048"
+      },
+      "README_MarMenor_SGD": {
+        "bytes": 2936,
+        "md5_verified": true,
+        "sha256": "03d485b775af24e94afe75ee91d363876bc4b57f276e46f91e44e3dd44512c23"
+      }
+    },
+    "geometry": {
+      "water_body_id": "ES070MSPF010300050",
+      "geometry_sha256": "1acb66a18a4e25c383942badee403da565ed4e39eac4239f7696dbe48aa1e06e"
+    },
+    "result": {
+      "all_rows": 272,
+      "sample_group_by_polygon": {
+        "Lagoon": {
+          "inside": 136,
+          "invalid": 2
+        },
+        "Lagoon_shore": {
+          "inside": 15,
+          "outside": 3
+        },
+        "Piezometer": {
+          "outside": 36,
+          "inside": 34
+        },
+        "Rambla": {
+          "outside": 7
+        },
+        "Sea": {
+          "outside": 2
+        },
+        "Soil": {
+          "outside": 18,
+          "inside": 3
+        },
+        "Well": {
+          "outside": 16
+        }
+      },
+      "strict_inner_lagoon": {
+        "rows": 136,
+        "distinct_days": 20,
+        "distinct_station_labels": 27,
+        "date_start": "2021-03-10",
+        "date_end": "2022-05-10",
+        "repeated_station_day_time_depth_rows": 0,
+        "typed_sampling_depth": 112,
+        "variables": {
+          "TEMP": {
+            "source_unit": "ºC",
+            "numeric": 133,
+            "missing": 3,
+            "non_numeric": 0,
+            "negative": 0,
+            "zero": 0,
+            "date_start": "2021-03-10",
+            "date_end": "2022-05-10"
+          },
+          "DO": {
+            "source_unit": "%",
+            "numeric": 52,
+            "missing": 84,
+            "non_numeric": 0,
+            "negative": 0,
+            "zero": 0,
+            "date_start": "2021-06-09",
+            "date_end": "2021-11-23"
+          },
+          "DO_mgL": {
+            "source_unit": "mg/L",
+            "numeric": 54,
+            "missing": 82,
+            "non_numeric": 0,
+            "negative": 0,
+            "zero": 0,
+            "date_start": "2021-06-09",
+            "date_end": "2021-11-23"
+          },
+          "SAL": {
+            "source_unit": "PSU",
+            "numeric": 133,
+            "missing": 3,
+            "non_numeric": 0,
+            "negative": 0,
+            "zero": 0,
+            "date_start": "2021-03-10",
+            "date_end": "2022-05-10"
+          },
+          "pH": {
+            "source_unit": "pH",
+            "numeric": 55,
+            "missing": 81,
+            "non_numeric": 0,
+            "negative": 0,
+            "zero": 0,
+            "date_start": "2021-06-09",
+            "date_end": "2021-11-23"
+          },
+          "COND": {
+            "source_unit": "Conductivity (mS/cm)",
+            "numeric": 55,
+            "missing": 81,
+            "non_numeric": 0,
+            "negative": 0,
+            "zero": 0,
+            "date_start": "2021-06-09",
+            "date_end": "2021-11-23"
+          },
+          "Turbidity": {
+            "source_unit": "NTU",
+            "numeric": 54,
+            "missing": 82,
+            "non_numeric": 0,
+            "negative": 0,
+            "zero": 0,
+            "date_start": "2021-03-15",
+            "date_end": "2022-05-10"
+          },
+          "NO3": {
+            "source_unit": "µM",
+            "numeric": 77,
+            "missing": 59,
+            "non_numeric": 0,
+            "negative": 0,
+            "zero": 2,
+            "date_start": "2021-03-10",
+            "date_end": "2021-11-23"
+          },
+          "NO2": {
+            "source_unit": "µM",
+            "numeric": 77,
+            "missing": 59,
+            "non_numeric": 0,
+            "negative": 0,
+            "zero": 0,
+            "date_start": "2021-03-10",
+            "date_end": "2021-11-23"
+          },
+          "NH4": {
+            "source_unit": "µM",
+            "numeric": 75,
+            "missing": 61,
+            "non_numeric": 0,
+            "negative": 0,
+            "zero": 0,
+            "date_start": "2021-03-10",
+            "date_end": "2021-11-23"
+          },
+          "PO4": {
+            "source_unit": "µM",
+            "numeric": 77,
+            "missing": 59,
+            "non_numeric": 0,
+            "negative": 0,
+            "zero": 0,
+            "date_start": "2021-03-10",
+            "date_end": "2021-11-23"
+          }
+        }
+      },
+      "strict_inner_lagoon_known_depth": {
+        "rows": 112,
+        "distinct_days": 18,
+        "distinct_station_labels": 26,
+        "date_start": "2021-03-10",
+        "date_end": "2022-05-10",
+        "repeated_station_day_time_depth_rows": 0,
+        "typed_sampling_depth": 112,
+        "variables": {
+          "TEMP": {
+            "source_unit": "ºC",
+            "numeric": 109,
+            "missing": 3,
+            "non_numeric": 0,
+            "negative": 0,
+            "zero": 0,
+            "date_start": "2021-03-10",
+            "date_end": "2022-05-10"
+          },
+          "DO": {
+            "source_unit": "%",
+            "numeric": 30,
+            "missing": 82,
+            "non_numeric": 0,
+            "negative": 0,
+            "zero": 0,
+            "date_start": "2021-06-09",
+            "date_end": "2021-11-23"
+          },
+          "DO_mgL": {
+            "source_unit": "mg/L",
+            "numeric": 30,
+            "missing": 82,
+            "non_numeric": 0,
+            "negative": 0,
+            "zero": 0,
+            "date_start": "2021-06-09",
+            "date_end": "2021-11-23"
+          },
+          "SAL": {
+            "source_unit": "PSU",
+            "numeric": 109,
+            "missing": 3,
+            "non_numeric": 0,
+            "negative": 0,
+            "zero": 0,
+            "date_start": "2021-03-10",
+            "date_end": "2022-05-10"
+          },
+          "pH": {
+            "source_unit": "pH",
+            "numeric": 31,
+            "missing": 81,
+            "non_numeric": 0,
+            "negative": 0,
+            "zero": 0,
+            "date_start": "2021-06-09",
+            "date_end": "2021-11-23"
+          },
+          "COND": {
+            "source_unit": "Conductivity (mS/cm)",
+            "numeric": 31,
+            "missing": 81,
+            "non_numeric": 0,
+            "negative": 0,
+            "zero": 0,
+            "date_start": "2021-06-09",
+            "date_end": "2021-11-23"
+          },
+          "Turbidity": {
+            "source_unit": "NTU",
+            "numeric": 54,
+            "missing": 58,
+            "non_numeric": 0,
+            "negative": 0,
+            "zero": 0,
+            "date_start": "2021-03-15",
+            "date_end": "2022-05-10"
+          },
+          "NO3": {
+            "source_unit": "µM",
+            "numeric": 53,
+            "missing": 59,
+            "non_numeric": 0,
+            "negative": 0,
+            "zero": 2,
+            "date_start": "2021-03-10",
+            "date_end": "2021-11-23"
+          },
+          "NO2": {
+            "source_unit": "µM",
+            "numeric": 53,
+            "missing": 59,
+            "non_numeric": 0,
+            "negative": 0,
+            "zero": 0,
+            "date_start": "2021-03-10",
+            "date_end": "2021-11-23"
+          },
+          "NH4": {
+            "source_unit": "µM",
+            "numeric": 51,
+            "missing": 61,
+            "non_numeric": 0,
+            "negative": 0,
+            "zero": 0,
+            "date_start": "2021-03-10",
+            "date_end": "2021-11-23"
+          },
+          "PO4": {
+            "source_unit": "µM",
+            "numeric": 53,
+            "missing": 59,
+            "non_numeric": 0,
+            "negative": 0,
+            "zero": 0,
+            "date_start": "2021-03-10",
+            "date_end": "2021-11-23"
+          }
+        }
+      },
+      "source_lagoon_rows": 138,
+      "scope": "Strict intersection of three source water-system labels, valid typed day and polygon interior; known-depth subset additionally requires numeric nonnegative depth. No coordinate repair, interpolation, unit conversion or duplicate collapse. Counts are rows/station labels, not independently verified sites.",
+      "coordinate_datum": "unspecified in workbook; provisionally interpreted as EPSG:4326, current 2022–27 MITECO polygon",
+      "quality_limit": "Numeric counts and sign/zero screens do not establish instrument calibration, detection limits, flags, sampling representativeness, or scientific approval."
+    },
+    "production_approved": false,
+    "related_method_references": [
+      {
+        "url": "https://doi.org/10.1111/mec.70201",
+        "scope": "Methods in this article document in-situ temperature, dissolved oxygen, pH and salinity using YSI Professional Plus for the study campaigns; not proof of methods for every workbook row."
+      },
+      {
+        "url": "https://doi.org/10.1016/j.jhydrol.2025.133616",
+        "scope": "SGD pathway research; workbook README requests appropriate citation for variables/papers."
+      },
+      {
+        "url": "https://doi.org/10.1021/acs.est.5c07191",
+        "scope": "Related work as listed by publisher; not reviewed for this candidate."
+      }
+    ],
+    "decision": "conditional_historical_candidate_not_approved"
+  },
+  "sediment": {
+    "source_id": "zenodo-sediment-carbon-23170105",
+    "publisher_inventory": {
+      "record_id": 23170105,
+      "version_doi": "10.5281/zenodo.23170105",
+      "metadata_sha256": "03b4f57d5e4b856d70408bb1f7cf4ee41ed1f0b90be1cab36921503517b8c752",
+      "rights_identifier": "cc-by-4.0",
+      "public_record_and_files": true,
+      "source_url": "https://zenodo.org/records/23170105",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "publisher_files": [
+        {
+          "name": "Dataset_CN_Alorda-Montiel.xlsx",
+          "size": 63634,
+          "publisher_md5": "3f1b305cecf210ada2759caf8307d378"
+        }
+      ]
+    },
+    "file_endpoint": "https://zenodo.org/api/records/23170105/files/Dataset_CN_Alorda-Montiel.xlsx/content",
+    "production_approved": false,
+    "payload_status": "not_supplied",
+    "content_review": "blocked; no workbook opened",
+    "live_transport_attempts": [
+      {
+        "accept": "application/octet-stream",
+        "http_status": 406
+      },
+      {
+        "accept": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+        "http_status": 406
+      }
+    ],
+    "next_action": "Use publisher landing page for a manual download; user can supply original XLSX. Stop automated retries; confirm size and MD5 before any review."
+  },
+  "review_date": "2026-12-30",
+  "scope": "Read-only actual payload and publisher metadata review. No measurement values, station names, coordinates, source worksheet text, or raw data committed. No production authorization.",
+  "software_tests": {
+    "system_python_normal_passed": 90,
+    "system_python_optimized_passed": 90,
+    "project_python_normal_passed": 85,
+    "project_python_normal_skipped": 5,
+    "project_python_optimized_passed": 85,
+    "project_python_optimized_skipped": 5
+  }
+}
