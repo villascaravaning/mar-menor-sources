@@ -1,0 +1,960 @@
+{
+  "checked_at": "2026-12-30T08:18:30.977889+00:00",
+  "scope": "Read-only pre-ingestion diagnostics, no source approval",
+  "results": [
+    {
+      "source_id": "assembly-sidi-0962",
+      "status": "blocked",
+      "reason": "http_error",
+      "http_status": 400,
+      "url": "https://www.asambleamurcia.es/iniciativas/11lsidi-0962?language=es"
+    },
+    {
+      "source_id": "bdns-api",
+      "status": "blocked",
+      "reason": "http_error",
+      "http_status": 400,
+      "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias?page=0&pageSize=2&descripcion=Mar+Menor",
+      "alternate_attempts": [
+        {
+          "source_id": "bdns-api",
+          "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/busqueda?page=0&pageSize=2&order=numeroConvocatoria&direccion=asc&vpd=GE&descripcion=Mar+Menor&descripcionTipoBusqueda=2",
+          "status": "blocked",
+          "reason": "response_validation_failed",
+          "error_type": "ValidationError"
+        }
+      ]
+    },
+    {
+      "source_id": "belich-2023-12",
+      "status": "blocked",
+      "reason": "response_validation_failed",
+      "error_type": "ValidationError",
+      "url": "https://www.ieo.es/documents/10640/7712843/Informe_BELICH_DICIEMBRE_2023.pdf/c0e3a04e-d96c-4203-bcda-46cf3befee82"
+    },
+    {
+      "source_id": "belich-2024-08",
+      "status": "blocked",
+      "reason": "response_validation_failed",
+      "error_type": "ValidationError",
+      "url": "https://www.ieo.es/documents/10640/7712843/informe%2BAGOSTO%2B2024.pdf/7f68d4a5-cc0d-414f-bc38-240c7ea3a0b0"
+    },
+    {
+      "source_id": "boe-api",
+      "url": "https://www.boe.es/datosabiertos/api/api.php?lang=es",
+      "status": "previously_verified",
+      "summary": {
+        "scope": "Two exact law API tests 2026-12-29; no full legal analysis",
+        "manifest": "metadata/priority-api-test-results.json"
+      }
+    },
+    {
+      "source_id": "boe-rd-118-2024",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-2850",
+      "status": "portal_only",
+      "evidence": {
+        "http_status": 200,
+        "content_type": "text/html",
+        "bytes_read": 66955,
+        "sha256_of_bytes_read": "8f2f74ce10bc889160ec405e5b0201f5c2b4bae231af491cde2c655401abbe0c",
+        "response_scope": "bounded prefix only"
+      },
+      "summary": {
+        "page_title": "BOE-A-2024-2850 Real Decreto 118/2024, de 30 de enero, por el que se establecen limitaciones a la navegación marítima para la protección y recuperación del Mar Menor.",
+        "scope": "HTML prefix; no document content, data values or completeness verified"
+      }
+    },
+    {
+      "source_id": "boe-rd-90-2025",
+      "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2025-2577",
+      "status": "portal_only",
+      "evidence": {
+        "http_status": 200,
+        "content_type": "text/html",
+        "bytes_read": 61727,
+        "sha256_of_bytes_read": "270a4a0f6b494780eac872ca5ecf47e2666c8348c6b36fcbd49480403966006d",
+        "response_scope": "bounded prefix only"
+      },
+      "summary": {
+        "page_title": "BOE-A-2025-2577 Real Decreto 90/2025, de 11 de febrero, por el que se regula el régimen de constitución, composición y funcionamiento de los órganos de representación y gobernanza de la laguna del Mar",
+        "scope": "HTML prefix; no document content, data values or completeness verified"
+      }
+    },
+    {
+      "source_id": "boe-stc-112-2021",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2021-10025",
+      "status": "portal_only",
+      "evidence": {
+        "http_status": 200,
+        "content_type": "text/html",
+        "bytes_read": 149779,
+        "sha256_of_bytes_read": "b4d53dcdac7f3079b5e2f2cc85ed4bf0203a6989b2adcce291ca3ab080efd4f4",
+        "response_scope": "bounded prefix only"
+      },
+      "summary": {
+        "page_title": "BOE-A-2021-10025 Pleno. Sentencia 112/2021, de 13 de mayo de 2021. Recurso de inconstitucionalidad 5178-2020. Interpuesto por más de cincuenta diputados del Grupo Parlamentario Vox del Congreso en rel",
+        "scope": "HTML prefix; no document content, data values or completeness verified"
+      }
+    },
+    {
+      "source_id": "boe-stc-126-2023",
+      "url": "https://boe.es/diario_boe/txt.php?id=BOE-A-2023-22421&lang=es",
+      "status": "portal_only",
+      "evidence": {
+        "http_status": 200,
+        "content_type": "text/html",
+        "bytes_read": 90564,
+        "sha256_of_bytes_read": "8c6fc67878a70e8029baf42c8b8c92cbda3026f934797872b15b9d4bf2193591",
+        "response_scope": "bounded prefix only"
+      },
+      "summary": {
+        "page_title": "BOE-A-2023-22421 Pleno. Sentencia 126/2023, de 27 de septiembre de 2023. Recurso de inconstitucionalidad 3839-2022. Interpuesto por el presidente del Gobierno en relación con diversos preceptos del De",
+        "scope": "HTML prefix; no document content, data values or completeness verified"
+      }
+    },
+    {
+      "source_id": "boe-stc-142-2024",
+      "url": "https://boe.es/diario_boe/txt.php?id=BOE-A-2024-27140",
+      "status": "portal_only",
+      "evidence": {
+        "http_status": 200,
+        "content_type": "text/html",
+        "bytes_read": 153938,
+        "sha256_of_bytes_read": "a3d95b998768fc4b26c23337422d21fa1bbb27df814396614b1dcdde4fd7f487",
+        "response_scope": "bounded prefix only"
+      },
+      "summary": {
+        "page_title": "BOE-A-2024-27140 Pleno. Sentencia 142/2024, de 20 de noviembre de 2024. Recurso de inconstitucionalidad 8583-2022. Interpuesto por más de cincuenta diputados del Grupo Parlamentario Vox en el Congreso",
+        "scope": "HTML prefix; no document content, data values or completeness verified"
+      }
+    },
+    {
+      "source_id": "borm-ley-3-2020",
+      "url": "https://www.borm.es/services/anuncio/ano/2020/numero/4172/pdf?id=786682",
+      "status": "document_prefix_pass",
+      "evidence": {
+        "http_status": 200,
+        "content_type": "application/pdf",
+        "bytes_read": 1024,
+        "sha256_of_bytes_read": "79672174a2ffac5970966a5ea339c29f7c5594dba16a2bcaf7eb264d8df92c9a",
+        "response_scope": "bounded prefix only"
+      },
+      "summary": {
+        "scope": "PDF signature only, not document text or legal/reuse validation"
+      }
+    },
+    {
+      "source_id": "borm-repeal-dl-3-2023",
+      "url": "https://boe.es/buscar/doc.php?id=BORM-s-2023-90262&lang=es",
+      "status": "portal_only",
+      "evidence": {
+        "http_status": 200,
+        "content_type": "text/html",
+        "bytes_read": 16295,
+        "sha256_of_bytes_read": "3076822b8152a8d48fbd244ad6ac688fa48c86d55f93172c3a8fdf6a9cf291a2",
+        "response_scope": "bounded prefix only"
+      },
+      "summary": {
+        "page_title": "BOE.es - BORM-s-2023-90262 Resolución por la que se ordena la publicación del acuerdo de la Diputación Permanente de la Asamblea Regional de Murcia, de fecha 1 de septiembre de 2023, por el que se acu",
+        "scope": "HTML prefix; no document content, data values or completeness verified"
+      }
+    },
+    {
+      "source_id": "catastro-inspire",
+      "url": "https://ovc.catastro.meh.es/cartografia/INSPIRE/spadgcwms.aspx?service=WMS&version=1.3.0&request=GetCapabilities",
+      "status": "bounded_api_pass",
+      "evidence": {
+        "http_status": 200,
+        "content_type": "text/xml",
+        "bytes_read": 38363,
+        "sha256_of_bytes_read": "3d284b58f72e9177a033beff3709c7647aaca11df2b4a275075569b1668090e0",
+        "response_scope": "full response within cap"
+      },
+      "summary": {
+        "named_layers": 7,
+        "layer_names": [
+          "AD.Address",
+          "AU.AdministrativeBoundary",
+          "AU.AdministrativeUnit",
+          "BU.Building",
+          "BU.BuildingPart",
+          "CP.CadastralParcel",
+          "CP.CadastralZoning"
+        ],
+        "scope": "service capabilities only; no parcels, pixels, ownership, measurements or exact local coverage verified"
+      }
+    },
+    {
+      "source_id": "cds-agromet",
+      "url": "https://cds.climate.copernicus.eu/datasets/sis-agrometeorological-indicators-timeseries?tab=overview",
+      "status": "not_tested",
+      "reason": "CDS personal API token and dataset terms acceptance required; product selection and coverage unresolved"
+    },
+    {
+      "source_id": "cds-era5",
+      "url": "https://cds.climate.copernicus.eu/datasets/reanalysis-era5-single-levels-timeseries?tab=download",
+      "status": "not_tested",
+      "reason": "CDS personal API token and dataset terms acceptance required for selected access method"
+    },
+    {
+      "source_id": "cendoj",
+      "url": "https://www.poderjudicial.es/stfls/EXTRANET/AN%C3%81LISIS%20DE%20JURISPRUDENCIA/Manual%20de%20Usuario%20-%20Analisis%20CENDOJ%2020191118%20v%208%200.pdf",
+      "status": "document_prefix_pass",
+      "evidence": {
+        "http_status": 206,
+        "content_type": "application/octet-stream",
+        "bytes_read": 1024,
+        "sha256_of_bytes_read": "292afcfce763168fce2094de2c2564e1574536123af70a25a0e4e532181aebd0",
+        "response_scope": "bounded prefix only"
+      },
+      "summary": {
+        "scope": "PDF signature only, not document text or legal/reuse validation"
+      }
+    },
+    {
+      "source_id": "chs-albujon-2025",
+      "url": "https://www.chsegura.es/export/sites/chs/descargas/cuenca/redesdecontrol/manantialesyhumedales/docsdescarga/ManantialesHumedales_202510.pdf",
+      "status": "document_prefix_pass",
+      "evidence": {
+        "http_status": 206,
+        "content_type": "application/pdf",
+        "bytes_read": 1024,
+        "sha256_of_bytes_read": "4aa7cf75a146c7ac1d9636b80239605e2fcc4f4d196695008e663dc593daf746",
+        "response_scope": "bounded prefix only"
+      },
+      "summary": {
+        "scope": "PDF signature only, not document text or legal/reuse validation"
+      }
+    },
+    {
+      "source_id": "chs-groundwater-2021",
+      "url": "https://www.chsegura.es/export/sites/chs/descargas/cuenca/redesdecontrol/calidadenaguassubterraneas/docsdescarga/Informe_Anual_MASub_Segura_2021.pdf",
+      "status": "document_prefix_pass",
+      "evidence": {
+        "http_status": 206,
+        "content_type": "application/pdf",
+        "bytes_read": 1024,
+        "sha256_of_bytes_read": "9bdf8a602db17740e6f7e30c4b8f9cbebecfa5d985a95cfe1235c831c9b49bb3",
+        "response_scope": "bounded prefix only"
+      },
+      "summary": {
+        "scope": "PDF signature only, not document text or legal/reuse validation"
+      }
+    },
+    {
+      "source_id": "chs-groundwater-2022",
+      "url": "https://chsegura.es/export/sites/chs/descargas/cuenca/redesdecontrol/calidadenaguassubterraneas/docsdescarga/Informe_Anual_MASub_Segura_2022.pdf",
+      "status": "document_prefix_pass",
+      "evidence": {
+        "http_status": 206,
+        "content_type": "application/pdf",
+        "bytes_read": 1024,
+        "sha256_of_bytes_read": "7f5936c94f7fc6eb7ce687f124fb1d396670b63aa0fc74a987c834aff38f11e9",
+        "response_scope": "bounded prefix only",
+        "final_url": "https://www.chsegura.es/export/sites/chs/descargas/cuenca/redesdecontrol/calidadenaguassubterraneas/docsdescarga/Informe_Anual_MASub_Segura_2022.pdf"
+      },
+      "summary": {
+        "scope": "PDF signature only, not document text or legal/reuse validation"
+      }
+    },
+    {
+      "source_id": "chs-piezometry",
+      "url": "https://www.chsegura.es/export/sites/chs/descargas/planificacionydma/planificacion21-27/docsdescarga/docplan2227BOE/A12_caracterizacion_masas_de_agua/Anexos/Anexo_I_Masub_IGME/070.052_Campo_de_Cartagena_2227.pdf",
+      "status": "document_prefix_pass",
+      "evidence": {
+        "http_status": 206,
+        "content_type": "application/pdf",
+        "bytes_read": 1024,
+        "sha256_of_bytes_read": "2182e99400608065d3fdc3e833f7be18e1b45bfaadb5157d119806553fedc474",
+        "response_scope": "bounded prefix only"
+      },
+      "summary": {
+        "scope": "PDF signature only, not document text or legal/reuse validation"
+      }
+    },
+    {
+      "source_id": "cora-sediment-metals",
+      "url": "https://api.datacite.org/dois/10.34810/data1894",
+      "status": "bounded_api_pass",
+      "evidence": {
+        "http_status": 200,
+        "content_type": "application/json",
+        "bytes_read": 25592,
+        "sha256_of_bytes_read": "ab9cbd48dea0142f20f968485c1489d89b055f4f4d816c2b38cfddaf43c90585",
+        "response_scope": "full response within cap"
+      },
+      "summary": {
+        "doi": "10.34810/data1894",
+        "rights_identifiers": [
+          "cc0-1.0"
+        ],
+        "scope": "dataset DOI metadata, not article DOI or sediment-data file"
+      }
+    },
+    {
+      "source_id": "cordis-services",
+      "url": "https://cordis.europa.eu/about/services/en",
+      "status": "portal_only",
+      "evidence": {
+        "http_status": 200,
+        "content_type": "text/html",
+        "bytes_read": 48808,
+        "sha256_of_bytes_read": "ef0d3d370cb6367e278b09d584e4ae8aedabd4c9fe8364df112a878359bc897f",
+        "response_scope": "bounded prefix only"
+      },
+      "summary": {
+        "page_title": "CORDIS services | CORDIS | European Commission Log in English Search",
+        "scope": "HTML prefix; no document content, data values or completeness verified"
+      }
+    },
+    {
+      "source_id": "cordis-smartlagoon",
+      "url": "https://cordis.europa.eu/project/id/101017861",
+      "status": "portal_only",
+      "evidence": {
+        "http_status": 200,
+        "content_type": "text/html",
+        "bytes_read": 174787,
+        "sha256_of_bytes_read": "3d3323fe1a58a8e2a4e4dd642dbd748c7e6ae35d0be1c96ce6755ff01998be13",
+        "response_scope": "bounded prefix only"
+      },
+      "summary": {
+        "page_title": "Innovative modelling approaches for predicting Socio-environMentAl evolution in highly anthRopized coasTal LAGOONs | SMARTLAGOON | Project | Fact Sheet | H2020 | CORDIS | European Commission Log in En",
+        "scope": "HTML prefix; no document content, data values or completeness verified"
+      }
+    },
+    {
+      "source_id": "csic-sgd-general",
+      "url": "https://digital.csic.es/bitstream/10261/402365/3/Rodriguez_et_al_2025_dataset.zip",
+      "status": "archive_structure_pass",
+      "evidence": {
+        "http_status": 200,
+        "content_type": "application/octet-stream",
+        "bytes_read": 242707,
+        "sha256_of_bytes_read": "a22316e2ffc87c03499c96875b330a0c41e9d9f1290ba0cf11f1b75efbbc67ae",
+        "response_scope": "full response within cap"
+      },
+      "summary": {
+        "members": 2,
+        "uncompressed_bytes": 242337,
+        "extensions": {
+          ".xlsx": 1,
+          "": 1
+        },
+        "scope": "ZIP structure and CRC only; publisher checksum, actual data content and QC not verified"
+      },
+      "initial_attempt": {
+        "source_id": "csic-sgd-general",
+        "status": "blocked",
+        "reason": "http_error",
+        "http_status": 900,
+        "url": "https://datos.gob.es/apidata/catalog/dataset/ea0041268-hydrological-physicochemical-and-microbial-characterization-of-the-mar-menor-lagoon-and-its-groundwater-sources-general-dataset-dataset"
+      },
+      "alternate_attempts": [
+        {
+          "source_id": "csic-sgd-general",
+          "url": "https://datos.gob.es/es/catalogo/ea0041268-hydrological-physicochemical-and-microbial-characterization-of-the-mar-menor-lagoon-and-its-groundwater-sources-general-dataset-dataset.xml",
+          "status": "blocked",
+          "reason": "response_validation_failed",
+          "error_type": "ParseError"
+        }
+      ]
+    },
+    {
+      "source_id": "csic-sgd-microbial-supplement",
+      "url": "https://api.datacite.org/dois/10.20350/digitalCSIC/17911",
+      "status": "related_api_pass",
+      "evidence": {
+        "http_status": 200,
+        "content_type": "application/json",
+        "bytes_read": 11236,
+        "sha256_of_bytes_read": "4456d02002a3ad76de84ac319c8b63397a390991c5c096826970bfbf99882680",
+        "response_scope": "full response within cap"
+      },
+      "summary": {
+        "doi": "10.20350/digitalcsic/17911",
+        "rights_identifiers": [
+          "cc-by-nc-nd-4.0"
+        ],
+        "scope": "supporting dataset metadata, not content or overlap verification"
+      },
+      "initial_attempt": {
+        "source_id": "csic-sgd-microbial-supplement",
+        "status": "blocked",
+        "reason": "http_error",
+        "http_status": 900,
+        "url": "https://datos.gob.es/apidata/catalog/dataset/ea0041268-informacion-de-apoyo-impacto-de-la-descarga-submarina-de-aguas-subterraneas-en-comunidades-microbianas-en-una-laguna-costera-altamente-antropizada-mar-menor-se-espana-dataset-traduccion-automatica"
+      },
+      "alternate_attempts": [
+        {
+          "source_id": "csic-sgd-microbial-supplement",
+          "url": "https://datos.gob.es/en/catalogo/ea0041268-informacion-de-apoyo-impacto-de-la-descarga-submarina-de-aguas-subterraneas-en-comunidades-microbianas-en-una-laguna-costera-altamente-antropizada-mar-menor-se-espana-dataset-traduccion-automatica.xml",
+          "status": "blocked",
+          "reason": "response_validation_failed",
+          "error_type": "ParseError"
+        }
+      ]
+    },
+    {
+      "source_id": "datos-gob-catalogue",
+      "status": "blocked",
+      "reason": "http_error",
+      "http_status": 900,
+      "url": "https://datos.gob.es/apidata/catalog/dataset/a14002961-estaciones-meteorologicas-de-la-red-siam-carm1",
+      "alternate_attempts": [
+        {
+          "source_id": "datos-gob-catalogue",
+          "url": "https://datos.gob.es/es/catalogo/a14002961-estaciones-meteorologicas-de-la-red-siam-carm1.xml",
+          "status": "blocked",
+          "reason": "response_validation_failed",
+          "error_type": "ParseError"
+        }
+      ]
+    },
+    {
+      "source_id": "digital-csic-pfas-study",
+      "url": "https://digital.csic.es/bitstream/10261/321065/4/STOTEN%20Phthatales%20OTCs%20and%20PFAS%20in%20coastal%20areas%20Concha-Grana%20et%20al%202021%201pag.pdf",
+      "status": "document_prefix_pass",
+      "evidence": {
+        "http_status": 206,
+        "content_type": "application/pdf",
+        "bytes_read": 1024,
+        "sha256_of_bytes_read": "a3d9a60860c6867a6b832740098a86bce33ac2bc7b90c73541e29fa20f81bb35",
+        "response_scope": "bounded prefix only"
+      },
+      "summary": {
+        "scope": "PDF signature only, not document text or legal/reuse validation"
+      }
+    },
+    {
+      "source_id": "econet-environment",
+      "url": "https://econet.carm.es/inicio/-/crem/anuario/actual/TomoI/pdf/R1.pdf",
+      "status": "document_prefix_pass",
+      "evidence": {
+        "http_status": 200,
+        "content_type": "application/pdf",
+        "bytes_read": 1024,
+        "sha256_of_bytes_read": "8b28355c29732098c3726e806c3258a6aca22b77de385522d7bc3012b78105a6",
+        "response_scope": "bounded prefix only"
+      },
+      "summary": {
+        "scope": "PDF signature only, not document text or legal/reuse validation"
+      }
+    },
+    {
+      "source_id": "eea-waterbase",
+      "url": "https://www.eea.europa.eu/en/datahub/datahubitem-view/fbf3717c-cd7b-4785-933a-d0cf510542e1",
+      "status": "portal_only",
+      "evidence": {
+        "http_status": 200,
+        "content_type": "text/html",
+        "bytes_read": 524288,
+        "sha256_of_bytes_read": "0d1158904b20253754cacf7a669122e7efa6570cc1d61323b0f451ed59a955c0",
+        "response_scope": "bounded prefix only"
+      },
+      "summary": {
+        "page_title": "Waterbase - Water Quality ICM",
+        "scope": "HTML prefix; no document content, data values or completeness verified"
+      },
+      "alternate_attempts": [
+        {
+          "source_id": "eea-waterbase",
+          "url": "https://discodata.eea.europa.eu/Help.html",
+          "status": "blocked",
+          "reason": "http_error",
+          "http_status": 503,
+          "scope": "Documented API help access, no database query"
+        }
+      ]
+    },
+    {
+      "source_id": "eurostat-data",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/demo_r_pjanaggr3?lang=EN&geo=ES62&time=2024&sex=T&age=TOTAL&unit=NR",
+      "status": "bounded_api_pass",
+      "evidence": {
+        "http_status": 200,
+        "content_type": "application/json",
+        "bytes_read": 2781,
+        "sha256_of_bytes_read": "347b9ef377e1cd33217409fc8b56d005b759cdb5ea5ea63cdea8bcb27ee793be",
+        "response_scope": "full response within cap"
+      },
+      "summary": {
+        "region": "ES62",
+        "year": 2024,
+        "dimensions": [
+          "freq",
+          "unit",
+          "sex",
+          "age",
+          "geo",
+          "time"
+        ],
+        "returned_cell_count": 1,
+        "unit": [
+          "NR"
+        ],
+        "scope": "Murcia NUTS2 demographic context; not Mar Menor municipality or catchment"
+      }
+    },
+    {
+      "source_id": "historical-integrated-24086446",
+      "url": "https://zenodo.org/records/25014052",
+      "status": "previously_verified",
+      "summary": {
+        "scope": "Prior pinned Zenodo v4 and 9 files verified 2026-12-29; not re-downloaded",
+        "manifest": "metadata/zenodo-api-test-results.json"
+      }
+    },
+    {
+      "source_id": "iepnb-marmenor-geoportal",
+      "url": "https://pro.iepnb.gob.es/visores/geoportales",
+      "status": "portal_only",
+      "evidence": {
+        "http_status": 200,
+        "content_type": "text/html",
+        "bytes_read": 44849,
+        "sha256_of_bytes_read": "330a3e0574c38da9ae23e47d5be74b0ed9d75aa6b9611a945b8f6401474450c2",
+        "response_scope": "bounded prefix only"
+      },
+      "summary": {
+        "page_title": "Otros geoportales | Inventario español del Patrimonio Natural y la Biodiversidad",
+        "scope": "HTML prefix; no document content, data values or completeness verified"
+      }
+    },
+    {
+      "source_id": "igme-gr009",
+      "url": "https://info.igme.es/ielig/LIGInfo.aspx?Codigo=GR009",
+      "status": "portal_only",
+      "evidence": {
+        "http_status": 200,
+        "content_type": "text/html",
+        "bytes_read": 29836,
+        "sha256_of_bytes_read": "521e1f7a7516a94282363471f5a55e06f27921d40368c37df497bfc87b11298b",
+        "response_scope": "bounded prefix only"
+      },
+      "summary": {
+        "page_title": "IELIG - GR009: Manga del Mar Menor",
+        "scope": "HTML prefix; no document content, data values or completeness verified"
+      }
+    },
+    {
+      "source_id": "igme-isopiezas",
+      "status": "blocked",
+      "reason": "http_error",
+      "http_status": 500,
+      "url": "https://mapas.igme.es/gis/services/Cartografia_Tematica/IGME_Hidrogeologico_200/MapServer/WMSServer?service=WMS&version=1.3.0&request=GetCapabilities"
+    },
+    {
+      "source_id": "ign-siose",
+      "url": "https://servicios.idee.es/wms-inspire/ocupacion-suelo?service=WMS&version=1.3.0&request=GetCapabilities",
+      "status": "related_api_pass",
+      "evidence": {
+        "http_status": 200,
+        "content_type": "text/xml",
+        "bytes_read": 21712,
+        "sha256_of_bytes_read": "e8ca99cb7b961c6a1feb97ef304203c760f8bf6212fc68d12081021fdaaf7ba6",
+        "response_scope": "full response within cap"
+      },
+      "summary": {
+        "named_layers": 2,
+        "layer_names": [
+          "LC.LandCoverSurfaces",
+          "LU.ExistingLandUse"
+        ],
+        "scope": "service capabilities only; no parcels, pixels, ownership, measurements or exact local coverage verified"
+      }
+    },
+    {
+      "source_id": "imida-siam",
+      "status": "blocked",
+      "reason": "response_validation_failed",
+      "error_type": "UnicodeDecodeError",
+      "url": "https://datosabiertos.carm.es/odata/Agricultura/IMIDA_estaciones.csv",
+      "alternate_attempts": [
+        {
+          "source_id": "imida-siam",
+          "url": "https://transparencia.carm.es/rest-services/services/restAPI/ImidaEstaciones",
+          "status": "blocked",
+          "reason": "http_error",
+          "http_status": 500
+        }
+      ]
+    },
+    {
+      "source_id": "ine-statistics",
+      "url": "https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/2883?nult=1",
+      "status": "bounded_api_pass",
+      "evidence": {
+        "http_status": 200,
+        "content_type": "application/json",
+        "bytes_read": 31560,
+        "sha256_of_bytes_read": "f6f02c4f98165434f661b7338991fc4216e6d7aae78ec9735310ba19d37dd578",
+        "response_scope": "full response within cap"
+      },
+      "summary": {
+        "series_returned": 138,
+        "lagoon_municipality_name_candidates": 12,
+        "nonmissing_sample_values": 12,
+        "scope": "municipality demographic statistics, not lagoon-specific indicators or catchment population"
+      }
+    },
+    {
+      "source_id": "iucn-redlist",
+      "url": "https://api.iucnredlist.org/",
+      "status": "not_tested",
+      "reason": "IUCN API v4 key and use/republication terms required"
+    },
+    {
+      "source_id": "mapa-wms",
+      "url": "https://wms.mapama.gob.es/sig/Agricultura/MapaCultivos2000-2010?service=WMS&version=1.3.0&request=GetCapabilities",
+      "status": "bounded_api_pass",
+      "evidence": {
+        "http_status": 200,
+        "content_type": "text/xml",
+        "bytes_read": 17149,
+        "sha256_of_bytes_read": "5c3202b2558280c7a7922c0c0dfe8e5c8679ff4e1d764704718b223bef6f47a7",
+        "response_scope": "full response within cap"
+      },
+      "summary": {
+        "named_layers": 1,
+        "layer_names": [
+          "LC.LandCoverSurfaces"
+        ],
+        "scope": "service capabilities only; no parcels, pixels, ownership, measurements or exact local coverage verified"
+      }
+    },
+    {
+      "source_id": "mapmm",
+      "url": "https://www.miteco.gob.es/es/ministerio/planes-estrategias/mar-menor/marco-actuaciones-prioritarias.html",
+      "status": "portal_only",
+      "evidence": {
+        "http_status": 200,
+        "content_type": "text/html",
+        "bytes_read": 130720,
+        "sha256_of_bytes_read": "9a426cfc6cab38b819a09c60fb05170ef7be79763ae02f0f92d565e9b774b9b7",
+        "response_scope": "bounded prefix only"
+      },
+      "summary": {
+        "page_title": "Marco actuaciones  prioritarias",
+        "scope": "HTML prefix; no document content, data values or completeness verified"
+      }
+    },
+    {
+      "source_id": "miteco-buoys",
+      "url": "https://www.miteco.gob.es/es/prensa/ultimas-noticias/2025/enero/el-gobierno-de-espana-instala-y-pone-en-marcha-la-red-de-boyas--.html",
+      "status": "portal_only",
+      "evidence": {
+        "http_status": 200,
+        "content_type": "text/html",
+        "bytes_read": 58732,
+        "sha256_of_bytes_read": "f81747388acd6f434fa2c73aac3819650ff035f1a6493630c0ae10227b0d15e1",
+        "response_scope": "bounded prefix only"
+      },
+      "summary": {
+        "page_title": "El Gobierno de España instala y pone en marcha la red de boyas, montes submarinos y sensores para suministrar información continua y en tiempo real del Mar Menor",
+        "scope": "HTML prefix; no document content, data values or completeness verified"
+      }
+    },
+    {
+      "source_id": "miteco-evaluation",
+      "url": "https://www.miteco.gob.es/es/prensa/ultimas-noticias/2026/abril/el-miteco-suscribe-un-convenio-con-las-universidades-de-murcia-y.html",
+      "status": "portal_only",
+      "evidence": {
+        "http_status": 200,
+        "content_type": "text/html",
+        "bytes_read": 61393,
+        "sha256_of_bytes_read": "e6f471dddbbe12b941acd9675092066650df1ef563370753cc2902025d3b770c",
+        "response_scope": "bounded prefix only"
+      },
+      "summary": {
+        "page_title": "El MITECO suscribe un convenio con las universidades de Murcia y Cartagena para evaluar las actuaciones del Marco de Actuaciones Prioritarias para Recuperar el Mar Menor",
+        "scope": "HTML prefix; no document content, data values or completeness verified"
+      }
+    },
+    {
+      "source_id": "murcia-annual-2025",
+      "url": "https://transparencia.carm.es/wres/transparencia/doc/Consejo_Gobierno/2026-09-17/punto_19_Informe_anual_Mar_Menor_2025.pdf",
+      "status": "document_prefix_pass",
+      "evidence": {
+        "http_status": 200,
+        "content_type": "application/pdf",
+        "bytes_read": 1024,
+        "sha256_of_bytes_read": "1e94b612446c98ea39d59e27633e7755075a3e96aa654d4020f728a631621ed9",
+        "response_scope": "bounded prefix only"
+      },
+      "summary": {
+        "scope": "PDF signature only, not document text or legal/reuse validation"
+      }
+    },
+    {
+      "source_id": "nereidas",
+      "url": "https://nereidas.um.es/",
+      "status": "portal_only",
+      "evidence": {
+        "http_status": 200,
+        "content_type": "text/html",
+        "bytes_read": 1642,
+        "sha256_of_bytes_read": "613d82f68a0873794cc23552c9dc429dbd5181ca99a1562b44f5b241b6e45bf5",
+        "response_scope": "bounded prefix only"
+      },
+      "summary": {
+        "page_title": "NEREIDAS - Espacio de Datos Marinos",
+        "scope": "HTML prefix; no document content, data values or completeness verified"
+      }
+    },
+    {
+      "source_id": "openaire-graph",
+      "url": "https://api.openaire.eu/graph/v4/research-products?search=Mar+Menor&page_size=2&select=id%2CmainTitle%2CpublicationDate",
+      "status": "bounded_api_pass",
+      "evidence": {
+        "http_status": 200,
+        "content_type": "application/json",
+        "bytes_read": 414,
+        "sha256_of_bytes_read": "5fe3c25b73a1c0cc4b0a95ca148f25ed28bb2085c68e205e97b5e22eadaeccd1",
+        "response_scope": "full response within cap"
+      },
+      "summary": {
+        "sample_records": 2,
+        "scope": "bibliographic candidates; not full text or independent scientific validation"
+      }
+    },
+    {
+      "source_id": "placsp-open-data",
+      "url": "https://contrataciondelestado.es/datosabiertos/DGPE_PLACSP_ResumenDatosAbiertos.pdf",
+      "status": "document_prefix_pass",
+      "evidence": {
+        "http_status": 200,
+        "content_type": "application/pdf",
+        "bytes_read": 1024,
+        "sha256_of_bytes_read": "3a470275d46d61b39f1a4116461982d9de539595710049f7567ebbe1ce3aec6c",
+        "response_scope": "bounded prefix only"
+      },
+      "summary": {
+        "scope": "PDF signature only, not document text or legal/reuse validation"
+      }
+    },
+    {
+      "source_id": "portuscopia",
+      "url": "https://portuscopia.puertos.es/",
+      "status": "portal_only",
+      "evidence": {
+        "http_status": 200,
+        "content_type": "text/html",
+        "bytes_read": 3404,
+        "sha256_of_bytes_read": "337ccd17fbf3b880225a6bdc96c595d67d899aa40af724d00a5be808c2376b2e",
+        "response_scope": "bounded prefix only"
+      },
+      "summary": {
+        "page_title": "Portuscopia Portuscopia",
+        "scope": "HTML prefix; no document content, data values or completeness verified"
+      }
+    },
+    {
+      "source_id": "sigpac-mapa-fega",
+      "url": "https://sigpac-hubcloud.es/wms?service=WMS&version=1.3.0&request=GetCapabilities",
+      "status": "bounded_api_pass",
+      "evidence": {
+        "http_status": 200,
+        "content_type": "text/xml",
+        "bytes_read": 20693,
+        "sha256_of_bytes_read": "6b5e4fe5f725fc3debf725120b5abecd83ec418bbd539d72cc021fcce4265f0d",
+        "response_scope": "full response within cap"
+      },
+      "summary": {
+        "named_layers": 5,
+        "layer_names": [
+          "AU.Sigpac:cultivo_declarado",
+          "AU.Sigpac:e_paisaje",
+          "AU.Sigpac:e_paisaje_linea",
+          "AU.Sigpac:e_paisaje_punto",
+          "AU.Sigpac:recinto"
+        ],
+        "scope": "service capabilities only; no parcels, pixels, ownership, measurements or exact local coverage verified"
+      },
+      "initial_attempt": {
+        "source_id": "sigpac-mapa-fega",
+        "status": "blocked",
+        "reason": "http_error",
+        "http_status": 502,
+        "url": "https://wms.mapa.gob.es/sigpac/wms?service=WMS&version=1.3.0&request=GetCapabilities"
+      },
+      "alternate_attempts": [
+        {
+          "source_id": "sigpac-mapa-fega",
+          "url": "https://www.fega.gob.es/atom/es.fega.sigpac.xml",
+          "status": "related_api_pass",
+          "evidence": {
+            "http_status": 200,
+            "content_type": "application/xml",
+            "bytes_read": 7393,
+            "sha256_of_bytes_read": "f51518a648ba17caeaf77107c7ebc9eca231fbe280240b48af4c7dbece27ce0b",
+            "response_scope": "full response within cap"
+          },
+          "summary": {
+            "entries": 5,
+            "scope": "download catalogue only; no agricultural parcels or local areas retrieved"
+          }
+        }
+      ]
+    },
+    {
+      "source_id": "tc-2024-115",
+      "status": "blocked",
+      "reason": "http_error",
+      "http_status": 403,
+      "url": "https://www.tribunalconstitucional.es/NotasDePrensaDocumentos/NP_2024_115/NOTA%20INFORMATIVA%20N%C2%BA%20115-2024.pdf"
+    },
+    {
+      "source_id": "umu-monitoring-2023",
+      "url": "https://canalmarmenor.carm.es/wp-content/uploads/Seguimiento-Mar-Menor_Informe_final_2023.pdf",
+      "status": "not_tested",
+      "reason": "Prior Canal Mar Menor access challenges; no automated PDF request attempted"
+    },
+    {
+      "source_id": "upct-current-model",
+      "url": "https://marmenor.upct.es/thredds/catalog/modelo/catalog.xml",
+      "status": "bounded_api_pass",
+      "evidence": {
+        "http_status": 200,
+        "content_type": "application/xml",
+        "bytes_read": 687568,
+        "sha256_of_bytes_read": "a9da8fbc51da19a70462cb051f59c0aef153cf5585752bf95050505e5b03e19b",
+        "response_scope": "full response within cap"
+      },
+      "summary": {
+        "child_catalogues": 5,
+        "dataset_entries": 2659,
+        "netcdf_entries": 2659,
+        "scope": "catalogue entries only, not time series or observations"
+      }
+    },
+    {
+      "source_id": "upct-l1",
+      "url": "https://marmenor.upct.es/thredds/catalog/L1/catalog.xml",
+      "status": "bounded_api_pass",
+      "evidence": {
+        "http_status": 200,
+        "content_type": "application/xml",
+        "bytes_read": 856,
+        "sha256_of_bytes_read": "d048f4223eec5f617505dc1d899ff5d6cc3afbd3254c55639f046b6b700c269b",
+        "response_scope": "full response within cap"
+      },
+      "summary": {
+        "child_catalogues": 3,
+        "dataset_entries": 0,
+        "netcdf_entries": 0,
+        "scope": "catalogue entries only, not time series or observations"
+      }
+    },
+    {
+      "source_id": "upct-l1-oisma",
+      "url": "https://marmenor.upct.es/thredds/catalog/L1/OISMA/catalog.xml",
+      "status": "bounded_api_pass",
+      "evidence": {
+        "http_status": 200,
+        "content_type": "application/xml",
+        "bytes_read": 24392,
+        "sha256_of_bytes_read": "9e6ee3ba8a50080e3698b7df8c4495a8f8ed08bf0d8f997d16253f986178dc17",
+        "response_scope": "full response within cap"
+      },
+      "summary": {
+        "child_catalogues": 213,
+        "dataset_entries": 0,
+        "netcdf_entries": 0,
+        "scope": "catalogue entries only, not time series or observations"
+      }
+    },
+    {
+      "source_id": "upct-l1-secchi",
+      "url": "https://marmenor.upct.es/thredds/catalog/L1/SECCHI/catalog.xml",
+      "status": "bounded_api_pass",
+      "evidence": {
+        "http_status": 200,
+        "content_type": "application/xml",
+        "bytes_read": 14663,
+        "sha256_of_bytes_read": "e74471ce8ad4816c1d7c2c7cf19269900e95ab1960a152f1a865d70e4cbd416d",
+        "response_scope": "full response within cap"
+      },
+      "summary": {
+        "child_catalogues": 125,
+        "dataset_entries": 0,
+        "netcdf_entries": 0,
+        "scope": "catalogue entries only, not time series or observations"
+      }
+    },
+    {
+      "source_id": "upct-l1-serviciodepesca",
+      "url": "https://marmenor.upct.es/thredds/catalog/L1/SERVICIODEPESCA/catalog.xml",
+      "status": "bounded_api_pass",
+      "evidence": {
+        "http_status": 200,
+        "content_type": "application/xml",
+        "bytes_read": 47404,
+        "sha256_of_bytes_read": "d7ce55b3e47d1389b89031cbb7abcfdd54a12c1114dbde041fcab96d64a235ed",
+        "response_scope": "full response within cap"
+      },
+      "summary": {
+        "child_catalogues": 384,
+        "dataset_entries": 0,
+        "netcdf_entries": 0,
+        "scope": "catalogue entries only, not time series or observations"
+      }
+    },
+    {
+      "source_id": "upct-l2",
+      "url": "https://marmenor.upct.es/thredds/catalog/L2/catalog.xml",
+      "status": "bounded_api_pass",
+      "evidence": {
+        "http_status": 200,
+        "content_type": "application/xml",
+        "bytes_read": 3888,
+        "sha256_of_bytes_read": "62dcdfe2f580dce62868ec127ce04ce85783fa11d0431de9f828b783ca75b26f",
+        "response_scope": "full response within cap"
+      },
+      "summary": {
+        "child_catalogues": 1,
+        "dataset_entries": 14,
+        "netcdf_entries": 14,
+        "scope": "catalogue entries only, not time series or observations"
+      }
+    },
+    {
+      "source_id": "upct-l3",
+      "url": "https://marmenor.upct.es/docs/",
+      "status": "portal_only",
+      "evidence": {
+        "http_status": 200,
+        "content_type": "text/html",
+        "bytes_read": 33854,
+        "sha256_of_bytes_read": "e91e198302b8d920e80c2dd4e970ae3debdc4aa62cdab952118901d35d7c6f8f",
+        "response_scope": "bounded prefix only"
+      },
+      "summary": {
+        "page_title": "Docs - UPCT",
+        "scope": "HTML prefix; no document content, data values or completeness verified"
+      }
+    },
+    {
+      "source_id": "wise-freshwater",
+      "status": "blocked",
+      "reason": "http_error",
+      "http_status": 502,
+      "url": "https://water.europa.eu/freshwater/policy-and-reporting/environmental-legislations/"
+    }
+  ],
+  "counts": {
+    "blocked": 9,
+    "previously_verified": 2,
+    "portal_only": 17,
+    "document_prefix_pass": 10,
+    "bounded_api_pass": 13,
+    "not_tested": 4,
+    "archive_structure_pass": 1,
+    "related_api_pass": 2
+  },
+  "github_runner_verified": false,
+  "approved_sources_added": 0,
+  "review_date": "2026-12-30",
+  "supplementary_probe_count": 10,
+  "software_tests_passed": 78
+}
