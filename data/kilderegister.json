@@ -35,7 +35,7 @@
       "last_verified": null,
       "technical_status": "payload_parsed_quality_review_required",
       "approval_status": "conditional",
-      "notes": "L4 values are derived from interpolated L2; may represent lagoon averages, not individual direct measurements. Official catalogue links the file; payload could not be read by web retrieval, not proof of server outage. Confirm headers, dates, units, missing values and automated access before approval. Browser download succeeded; file parsed locally; headers Fecha, Medias, Desviaciones. No unit metadata in CSV. 4 numerically identical repeat rows; deduplication rule requires validation. Last date 2024-07-18; do not call current. Point 7: UPCT describes L4 as derived from interpolated L2; the official monitoring report index lists reports through 2026-12-23. This is report publication, not confirmed observation date or continuation of L4. No newer structured L4 payload identified. Do not mix series. Manual runtime 2026-12-29: entire derived L4 CSV retrieved directly, SHA-256 matches prior browser copy; 384 rows, latest date 2024-07-18; previous quality/units/aggregation and stale-data blockers unchanged. Future GitHub runner not tested; production approval unchanged.",
+      "notes": "L4 values are derived from interpolated L2; may represent lagoon averages, not individual direct measurements. Official catalogue links the file; payload could not be read by web retrieval, not proof of server outage. Confirm headers, dates, units, missing values and automated access before approval. Browser download succeeded; file parsed locally; headers Fecha, Medias, Desviaciones. No unit metadata in CSV. 4 numerically identical repeat rows; deduplication rule requires validation. Last date 2024-07-18; do not call current. Point 7: UPCT describes L4 as derived from interpolated L2; the official monitoring report index lists reports through 2026-12-23. This is report publication, not confirmed observation date or continuation of L4. No newer structured L4 payload identified. Do not mix series. Manual runtime 2026-12-29: entire derived L4 CSV retrieved directly, SHA-256 matches prior browser copy; 384 rows, latest date 2024-07-18; previous quality/units/aggregation and stale-data blockers unchanged. Future GitHub runner not tested; production approval unchanged. Conditional-source review 2026-12-30: Official CARM reuse conditions and UPCT derived L4 label documented; six CSVs were read 2026-12-29, not confirmed current or directly measured. Exact weighting, units, sign, missingness and rights for automated use of this product remain unresolved. Next: Ask UPCT/CARM for unit, aggregation and time coverage definitions, duplicate/conflict handling, newest structured series and authorized automated access. Keep original values and do not infer missing data.",
       "documentation_url": "https://marmenor.upct.es/docs/",
       "payload_checked_on": "2026-12-29",
       "data_kind": "derived_l4",
@@ -71,7 +71,10 @@
       "method_review_url": "https://marmenor.upct.es/docs/",
       "newer_monitoring_reference": "https://canalmarmenor.carm.es/informe-semanal-consejo-de-gobierno-2/",
       "priority_api_probe_manifest": "metadata/priority-api-test-results.json",
-      "priority_api_probe_status": "manual_live_bounded_check_passed"
+      "priority_api_probe_status": "manual_live_bounded_check_passed",
+      "conditional_review_manifest": "metadata/conditional-approval-review.json",
+      "conditional_review_status": "continue_conditional",
+      "conditional_review_checked_on": "2026-12-30"
     },
     {
       "source_id": "upct-l4-salinity",
@@ -98,7 +101,7 @@
       "last_verified": null,
       "technical_status": "payload_parsed_quality_review_required",
       "approval_status": "conditional",
-      "notes": "L4 values are derived from interpolated L2; may represent lagoon averages, not individual direct measurements. Official catalogue links the file; payload could not be read by web retrieval, not proof of server outage. Confirm headers, dates, units, missing values and automated access before approval. Browser download succeeded; file parsed locally; headers Fecha, Medias, Desviaciones. No unit metadata in CSV. 4 numerically identical repeat rows; deduplication rule requires validation. Last date 2024-07-18; do not call current. Point 7: UPCT describes L4 as derived from interpolated L2; the official monitoring report index lists reports through 2026-12-23. This is report publication, not confirmed observation date or continuation of L4. No newer structured L4 payload identified. Do not mix series. Manual runtime 2026-12-29: entire derived L4 CSV retrieved directly, SHA-256 matches prior browser copy; 384 rows, latest date 2024-07-18; previous quality/units/aggregation and stale-data blockers unchanged. Future GitHub runner not tested; production approval unchanged.",
+      "notes": "L4 values are derived from interpolated L2; may represent lagoon averages, not individual direct measurements. Official catalogue links the file; payload could not be read by web retrieval, not proof of server outage. Confirm headers, dates, units, missing values and automated access before approval. Browser download succeeded; file parsed locally; headers Fecha, Medias, Desviaciones. No unit metadata in CSV. 4 numerically identical repeat rows; deduplication rule requires validation. Last date 2024-07-18; do not call current. Point 7: UPCT describes L4 as derived from interpolated L2; the official monitoring report index lists reports through 2026-12-23. This is report publication, not confirmed observation date or continuation of L4. No newer structured L4 payload identified. Do not mix series. Manual runtime 2026-12-29: entire derived L4 CSV retrieved directly, SHA-256 matches prior browser copy; 384 rows, latest date 2024-07-18; previous quality/units/aggregation and stale-data blockers unchanged. Future GitHub runner not tested; production approval unchanged. Conditional-source review 2026-12-30: Official CARM reuse conditions and UPCT derived L4 label documented; six CSVs were read 2026-12-29, not confirmed current or directly measured. Exact weighting, units, sign, missingness and rights for automated use of this product remain unresolved. Next: Ask UPCT/CARM for unit, aggregation and time coverage definitions, duplicate/conflict handling, newest structured series and authorized automated access. Keep original values and do not infer missing data.",
       "documentation_url": "https://marmenor.upct.es/docs/",
       "payload_checked_on": "2026-12-29",
       "data_kind": "derived_l4",
@@ -134,7 +137,10 @@
       "method_review_url": "https://marmenor.upct.es/docs/",
       "newer_monitoring_reference": "https://canalmarmenor.carm.es/informe-semanal-consejo-de-gobierno-2/",
       "priority_api_probe_manifest": "metadata/priority-api-test-results.json",
-      "priority_api_probe_status": "manual_live_bounded_check_passed"
+      "priority_api_probe_status": "manual_live_bounded_check_passed",
+      "conditional_review_manifest": "metadata/conditional-approval-review.json",
+      "conditional_review_status": "continue_conditional",
+      "conditional_review_checked_on": "2026-12-30"
     },
     {
       "source_id": "upct-l4-oxygen",
@@ -161,7 +167,7 @@
       "last_verified": null,
       "technical_status": "payload_parsed_quality_review_required",
       "approval_status": "conditional",
-      "notes": "L4 values are derived from interpolated L2; may represent lagoon averages, not individual direct measurements. Official catalogue links the file; payload could not be read by web retrieval, not proof of server outage. Confirm headers, dates, units, missing values and automated access before approval. Browser download succeeded; file parsed locally; headers Fecha, Medias, Desviaciones. No unit metadata in CSV. 4 numerically identical repeat rows; deduplication rule requires validation. Last date 2024-07-18; do not call current. Point 7: UPCT describes L4 as derived from interpolated L2; the official monitoring report index lists reports through 2026-12-23. This is report publication, not confirmed observation date or continuation of L4. No newer structured L4 payload identified. Do not mix series. Manual runtime 2026-12-29: entire derived L4 CSV retrieved directly, SHA-256 matches prior browser copy; 384 rows, latest date 2024-07-18; previous quality/units/aggregation and stale-data blockers unchanged. Future GitHub runner not tested; production approval unchanged.",
+      "notes": "L4 values are derived from interpolated L2; may represent lagoon averages, not individual direct measurements. Official catalogue links the file; payload could not be read by web retrieval, not proof of server outage. Confirm headers, dates, units, missing values and automated access before approval. Browser download succeeded; file parsed locally; headers Fecha, Medias, Desviaciones. No unit metadata in CSV. 4 numerically identical repeat rows; deduplication rule requires validation. Last date 2024-07-18; do not call current. Point 7: UPCT describes L4 as derived from interpolated L2; the official monitoring report index lists reports through 2026-12-23. This is report publication, not confirmed observation date or continuation of L4. No newer structured L4 payload identified. Do not mix series. Manual runtime 2026-12-29: entire derived L4 CSV retrieved directly, SHA-256 matches prior browser copy; 384 rows, latest date 2024-07-18; previous quality/units/aggregation and stale-data blockers unchanged. Future GitHub runner not tested; production approval unchanged. Conditional-source review 2026-12-30: Official CARM reuse conditions and UPCT derived L4 label documented; six CSVs were read 2026-12-29, not confirmed current or directly measured. Exact weighting, units, sign, missingness and rights for automated use of this product remain unresolved. Next: Ask UPCT/CARM for unit, aggregation and time coverage definitions, duplicate/conflict handling, newest structured series and authorized automated access. Keep original values and do not infer missing data.",
       "documentation_url": "https://marmenor.upct.es/docs/",
       "payload_checked_on": "2026-12-29",
       "data_kind": "derived_l4",
@@ -197,7 +203,10 @@
       "method_review_url": "https://marmenor.upct.es/docs/",
       "newer_monitoring_reference": "https://canalmarmenor.carm.es/informe-semanal-consejo-de-gobierno-2/",
       "priority_api_probe_manifest": "metadata/priority-api-test-results.json",
-      "priority_api_probe_status": "manual_live_bounded_check_passed"
+      "priority_api_probe_status": "manual_live_bounded_check_passed",
+      "conditional_review_manifest": "metadata/conditional-approval-review.json",
+      "conditional_review_status": "continue_conditional",
+      "conditional_review_checked_on": "2026-12-30"
     },
     {
       "source_id": "upct-l4-turbidity",
@@ -224,7 +233,7 @@
       "last_verified": null,
       "technical_status": "payload_parsed_quality_review_required",
       "approval_status": "conditional",
-      "notes": "L4 values are derived from interpolated L2; may represent lagoon averages, not individual direct measurements. Official catalogue links the file; payload could not be read by web retrieval, not proof of server outage. Confirm headers, dates, units, missing values and automated access before approval. Browser download succeeded; file parsed locally; headers Fecha, Medias, Desviaciones. No unit metadata in CSV. 4 numerically identical repeat rows; deduplication rule requires validation. Last date 2024-07-18; do not call current. Point 7: UPCT describes L4 as derived from interpolated L2; the official monitoring report index lists reports through 2026-12-23. This is report publication, not confirmed observation date or continuation of L4. No newer structured L4 payload identified. Do not mix series. Manual runtime 2026-12-29: entire derived L4 CSV retrieved directly, SHA-256 matches prior browser copy; 384 rows, latest date 2024-07-18; previous quality/units/aggregation and stale-data blockers unchanged. Future GitHub runner not tested; production approval unchanged.",
+      "notes": "L4 values are derived from interpolated L2; may represent lagoon averages, not individual direct measurements. Official catalogue links the file; payload could not be read by web retrieval, not proof of server outage. Confirm headers, dates, units, missing values and automated access before approval. Browser download succeeded; file parsed locally; headers Fecha, Medias, Desviaciones. No unit metadata in CSV. 4 numerically identical repeat rows; deduplication rule requires validation. Last date 2024-07-18; do not call current. Point 7: UPCT describes L4 as derived from interpolated L2; the official monitoring report index lists reports through 2026-12-23. This is report publication, not confirmed observation date or continuation of L4. No newer structured L4 payload identified. Do not mix series. Manual runtime 2026-12-29: entire derived L4 CSV retrieved directly, SHA-256 matches prior browser copy; 384 rows, latest date 2024-07-18; previous quality/units/aggregation and stale-data blockers unchanged. Future GitHub runner not tested; production approval unchanged. Conditional-source review 2026-12-30: Official CARM reuse conditions and UPCT derived L4 label documented; six CSVs were read 2026-12-29, not confirmed current or directly measured. Exact weighting, units, sign, missingness and rights for automated use of this product remain unresolved. Next: Ask UPCT/CARM for unit, aggregation and time coverage definitions, duplicate/conflict handling, newest structured series and authorized automated access. Keep original values and do not infer missing data.",
       "documentation_url": "https://marmenor.upct.es/docs/",
       "payload_checked_on": "2026-12-29",
       "data_kind": "derived_l4",
@@ -260,7 +269,10 @@
       "method_review_url": "https://marmenor.upct.es/docs/",
       "newer_monitoring_reference": "https://canalmarmenor.carm.es/informe-semanal-consejo-de-gobierno-2/",
       "priority_api_probe_manifest": "metadata/priority-api-test-results.json",
-      "priority_api_probe_status": "manual_live_bounded_check_passed"
+      "priority_api_probe_status": "manual_live_bounded_check_passed",
+      "conditional_review_manifest": "metadata/conditional-approval-review.json",
+      "conditional_review_status": "continue_conditional",
+      "conditional_review_checked_on": "2026-12-30"
     },
     {
       "source_id": "upct-l4-transparency",
@@ -287,7 +299,7 @@
       "last_verified": null,
       "technical_status": "payload_parsed_quality_review_required",
       "approval_status": "conditional",
-      "notes": "L4 values are derived from interpolated L2; may represent lagoon averages, not individual direct measurements. Official catalogue links the file; payload could not be read by web retrieval, not proof of server outage. Confirm headers, dates, units, missing values and automated access before approval. Browser download succeeded; file parsed locally; headers Fecha, Medias, Desviaciones. No unit metadata in CSV. All mean values negative; 3 dates contain differing values and rows are not chronological; verify sign/depth convention and duplicate interpretation before display. Last date 2024-07-18; do not call current. Point 7: UPCT describes L4 as derived from interpolated L2; the official monitoring report index lists reports through 2026-12-23. This is report publication, not confirmed observation date or continuation of L4. No newer structured L4 payload identified. Do not mix series. UPCT explicitly describes Secchi disc depth and a single observation per water column with maps per date; the L4 sign convention, specific units and three conflicting duplicated dates are not explained. No sign flip or deduplication authorized. Manual runtime 2026-12-29: entire derived L4 CSV retrieved directly, SHA-256 matches prior browser copy; 361 rows, latest date 2024-07-18; previous quality/units/aggregation and stale-data blockers unchanged. Future GitHub runner not tested; production approval unchanged.",
+      "notes": "L4 values are derived from interpolated L2; may represent lagoon averages, not individual direct measurements. Official catalogue links the file; payload could not be read by web retrieval, not proof of server outage. Confirm headers, dates, units, missing values and automated access before approval. Browser download succeeded; file parsed locally; headers Fecha, Medias, Desviaciones. No unit metadata in CSV. All mean values negative; 3 dates contain differing values and rows are not chronological; verify sign/depth convention and duplicate interpretation before display. Last date 2024-07-18; do not call current. Point 7: UPCT describes L4 as derived from interpolated L2; the official monitoring report index lists reports through 2026-12-23. This is report publication, not confirmed observation date or continuation of L4. No newer structured L4 payload identified. Do not mix series. UPCT explicitly describes Secchi disc depth and a single observation per water column with maps per date; the L4 sign convention, specific units and three conflicting duplicated dates are not explained. No sign flip or deduplication authorized. Manual runtime 2026-12-29: entire derived L4 CSV retrieved directly, SHA-256 matches prior browser copy; 361 rows, latest date 2024-07-18; previous quality/units/aggregation and stale-data blockers unchanged. Future GitHub runner not tested; production approval unchanged. Conditional-source review 2026-12-30: Official CARM reuse conditions and UPCT derived L4 label documented; six CSVs were read 2026-12-29, not confirmed current or directly measured. Exact weighting, units, sign, missingness and rights for automated use of this product remain unresolved. Next: Ask UPCT/CARM for unit, aggregation and time coverage definitions, duplicate/conflict handling, newest structured series and authorized automated access. Keep original values and do not infer missing data. Explicitly clarify 361 negative means, sign convention, three date conflicts and ordering; never invert sign by assumption.",
       "documentation_url": "https://marmenor.upct.es/docs/",
       "payload_checked_on": "2026-12-29",
       "data_kind": "derived_l4",
@@ -333,7 +345,10 @@
       "method_review_url": "https://marmenor.upct.es/docs/",
       "newer_monitoring_reference": "https://canalmarmenor.carm.es/informe-semanal-consejo-de-gobierno-2/",
       "priority_api_probe_manifest": "metadata/priority-api-test-results.json",
-      "priority_api_probe_status": "manual_live_bounded_check_passed"
+      "priority_api_probe_status": "manual_live_bounded_check_passed",
+      "conditional_review_manifest": "metadata/conditional-approval-review.json",
+      "conditional_review_status": "continue_conditional",
+      "conditional_review_checked_on": "2026-12-30"
     },
     {
       "source_id": "upct-l4-chlorophyll",
@@ -360,7 +375,7 @@
       "last_verified": null,
       "technical_status": "payload_parsed_quality_review_required",
       "approval_status": "conditional",
-      "notes": "L4 values are derived from interpolated L2; may represent lagoon averages, not individual direct measurements. Official catalogue links the file; payload could not be read by web retrieval, not proof of server outage. Confirm headers, dates, units, missing values and automated access before approval. Browser download succeeded; file parsed locally; headers Fecha, Medias, Desviaciones. No unit metadata in CSV. 4 numerically identical repeat rows; deduplication rule requires validation. Last date 2024-07-18; do not call current. Point 7: UPCT describes L4 as derived from interpolated L2; the official monitoring report index lists reports through 2026-12-23. This is report publication, not confirmed observation date or continuation of L4. No newer structured L4 payload identified. Do not mix series. Manual runtime 2026-12-29: entire derived L4 CSV retrieved directly, SHA-256 matches prior browser copy; 378 rows, latest date 2024-07-18; previous quality/units/aggregation and stale-data blockers unchanged. Future GitHub runner not tested; production approval unchanged.",
+      "notes": "L4 values are derived from interpolated L2; may represent lagoon averages, not individual direct measurements. Official catalogue links the file; payload could not be read by web retrieval, not proof of server outage. Confirm headers, dates, units, missing values and automated access before approval. Browser download succeeded; file parsed locally; headers Fecha, Medias, Desviaciones. No unit metadata in CSV. 4 numerically identical repeat rows; deduplication rule requires validation. Last date 2024-07-18; do not call current. Point 7: UPCT describes L4 as derived from interpolated L2; the official monitoring report index lists reports through 2026-12-23. This is report publication, not confirmed observation date or continuation of L4. No newer structured L4 payload identified. Do not mix series. Manual runtime 2026-12-29: entire derived L4 CSV retrieved directly, SHA-256 matches prior browser copy; 378 rows, latest date 2024-07-18; previous quality/units/aggregation and stale-data blockers unchanged. Future GitHub runner not tested; production approval unchanged. Conditional-source review 2026-12-30: Official CARM reuse conditions and UPCT derived L4 label documented; six CSVs were read 2026-12-29, not confirmed current or directly measured. Exact weighting, units, sign, missingness and rights for automated use of this product remain unresolved. Next: Ask UPCT/CARM for unit, aggregation and time coverage definitions, duplicate/conflict handling, newest structured series and authorized automated access. Keep original values and do not infer missing data.",
       "documentation_url": "https://marmenor.upct.es/docs/",
       "payload_checked_on": "2026-12-29",
       "data_kind": "derived_l4",
@@ -396,7 +411,10 @@
       "method_review_url": "https://marmenor.upct.es/docs/",
       "newer_monitoring_reference": "https://canalmarmenor.carm.es/informe-semanal-consejo-de-gobierno-2/",
       "priority_api_probe_manifest": "metadata/priority-api-test-results.json",
-      "priority_api_probe_status": "manual_live_bounded_check_passed"
+      "priority_api_probe_status": "manual_live_bounded_check_passed",
+      "conditional_review_manifest": "metadata/conditional-approval-review.json",
+      "conditional_review_status": "continue_conditional",
+      "conditional_review_checked_on": "2026-12-30"
     },
     {
       "source_id": "historical-integrated-24086446",
@@ -423,7 +441,7 @@
       "last_verified": null,
       "technical_status": "all_9_files_integrity_passed_geographic_screening_review_required",
       "approval_status": "conditional",
-      "notes": "Zenodo v4 version DOI 10.5281/zenodo.25014052. CC BY 4.0 confirmed by DataCite. All 9 publisher-listed files supplied locally: 5 ZIP archives and 4 documentation files match publisher MD5 and sizes. 154 NetCDF files and 188 arrays read; 7,694,403 nonmissing finite numeric cells, not independent/quality-approved observations; 42 missing cells flagged good, 75 differing unit labels. Numeric coordinates in 147 files screened against valid MITECO 2022–27 water-body polygon ES070MSPF010300050. 35 files include outside pairs; 20 mixed, 15 outside-only; 7 lack exact numeric pairs. SIAM PDF confirms 12 catchment and 5 external stations, not independently checked against catchment polygon. Source-specific outside/coastal/interface/aggregate and QC, formal CF, methodology, rights, automated runtime unresolved. No raw measurements committed; previous 504/timeouts resolved only for manual inspection. Follow-up API probe 2026-12-29: live HTTP JSON with explicit InvenioRDM media type confirmed pinned and latest v4 record 25014052. All 9 files (29,308,073 bytes, 154 NetCDF candidates) downloaded directly without access token, matched publisher size/MD5 and previously verified SHA-256, ZIP checks passed; each first attempt. Test occurred in project execution environment, not GitHub Actions production runner; automated usage/rights, scientific quality and public-data approval remain unresolved. No raw files committed. Remaining-source diagnostic 2026-12-30: Prior pinned Zenodo v4 and 9 files verified 2026-12-29; not re-downloaded. See metadata/zenodo-api-test-results.json. No ingestion approval; GitHub Actions runtime not verified.",
+      "notes": "Zenodo v4 version DOI 10.5281/zenodo.25014052. CC BY 4.0 confirmed by DataCite. All 9 publisher-listed files supplied locally: 5 ZIP archives and 4 documentation files match publisher MD5 and sizes. 154 NetCDF files and 188 arrays read; 7,694,403 nonmissing finite numeric cells, not independent/quality-approved observations; 42 missing cells flagged good, 75 differing unit labels. Numeric coordinates in 147 files screened against valid MITECO 2022–27 water-body polygon ES070MSPF010300050. 35 files include outside pairs; 20 mixed, 15 outside-only; 7 lack exact numeric pairs. SIAM PDF confirms 12 catchment and 5 external stations, not independently checked against catchment polygon. Source-specific outside/coastal/interface/aggregate and QC, formal CF, methodology, rights, automated runtime unresolved. No raw measurements committed; previous 504/timeouts resolved only for manual inspection. Follow-up API probe 2026-12-29: live HTTP JSON with explicit InvenioRDM media type confirmed pinned and latest v4 record 25014052. All 9 files (29,308,073 bytes, 154 NetCDF candidates) downloaded directly without access token, matched publisher size/MD5 and previously verified SHA-256, ZIP checks passed; each first attempt. Test occurred in project execution environment, not GitHub Actions production runner; automated usage/rights, scientific quality and public-data approval remain unresolved. No raw files committed. Remaining-source diagnostic 2026-12-30: Prior pinned Zenodo v4 and 9 files verified 2026-12-29; not re-downloaded. See metadata/zenodo-api-test-results.json. No ingestion approval; GitHub Actions runtime not verified. Conditional-source review 2026-12-30: Pinned version 25014052 and all nine files match publisher checksums; scientific/CF and geographic review and upstream rights remain unresolved. 35 files have outside pairs, seven lack exact pairs. Next: Review individual data products and methods, flag conflicts, independent catchment boundary, instrument shifts, units, upstream source conditions; approve only defined variable/station/period slices.",
       "documentation_url": "https://www.nature.com/articles/s41597-026-09151-6",
       "concept_doi": "10.5281/zenodo.24086446",
       "version_doi": "10.5281/zenodo.25014052",
@@ -566,7 +584,10 @@
       "api_probe_status": "manual_live_api_download_integrity_passed",
       "remaining_api_probe_manifest": "metadata/remaining-api-test-results.json",
       "remaining_api_probe_status": "previously_verified",
-      "remaining_api_probe_checked_on": "2026-12-30"
+      "remaining_api_probe_checked_on": "2026-12-30",
+      "conditional_review_manifest": "metadata/conditional-approval-review.json",
+      "conditional_review_status": "continue_conditional",
+      "conditional_review_checked_on": "2026-12-30"
     },
     {
       "source_id": "zenodo-nautilus-11359174",
@@ -593,9 +614,12 @@
       "last_verified": null,
       "technical_status": "documentation_identified_payload_not_tested",
       "approval_status": "conditional",
-      "notes": "Measured depth/time, dissolved oxygen, conductivity and other profiler variables. Record licence confirmed; data file not parsed. Secondary manual probe 2026-12-29: Matched record ID 11359174, DOI 10.5281/zenodo.11359174, public metadata and file access, 2 advertised files, metadata rights cc-by-4.0; no file contents or full rights scope verified. GitHub Actions runtime and full approval remain unverified.",
+      "notes": "Measured depth/time, dissolved oxygen, conductivity and other profiler variables. Record licence confirmed; data file not parsed. Secondary manual probe 2026-12-29: Matched record ID 11359174, DOI 10.5281/zenodo.11359174, public metadata and file access, 2 advertised files, metadata rights cc-by-4.0; no file contents or full rights scope verified. GitHub Actions runtime and full approval remain unverified. Conditional-source review 2026-12-30: Prior metadata passed; current bounded request timed out. No source-wide outage inferred. Next: Use authorized exact file links once available; validate profiler station, depth, time, unit and full payload.",
       "secondary_api_probe_manifest": "metadata/secondary-api-test-results.json",
-      "secondary_api_probe_status": "bounded_api_pass"
+      "secondary_api_probe_status": "bounded_api_pass",
+      "conditional_review_manifest": "metadata/conditional-approval-review.json",
+      "conditional_review_status": "continue_conditional",
+      "conditional_review_checked_on": "2026-12-30"
     },
     {
       "source_id": "upct-l1",
@@ -773,9 +797,12 @@
       "last_verified": null,
       "technical_status": "documentation_identified_payload_not_tested",
       "approval_status": "conditional",
-      "notes": "260.1 MB model setup, not an observational time series. Only use if a documented lagoon-related model result is relevant; no model projections presented as observations. Secondary manual probe 2026-12-29: Matched record ID 14929893, DOI 10.5281/zenodo.14929893, public metadata and file access, 1 advertised files, metadata rights cc-by-4.0; no file contents or full rights scope verified. Initial network timeout; one manual retry passed. GitHub Actions runtime and full approval remain unverified.",
+      "notes": "260.1 MB model setup, not an observational time series. Only use if a documented lagoon-related model result is relevant; no model projections presented as observations. Secondary manual probe 2026-12-29: Matched record ID 14929893, DOI 10.5281/zenodo.14929893, public metadata and file access, 1 advertised files, metadata rights cc-by-4.0; no file contents or full rights scope verified. Initial network timeout; one manual retry passed. GitHub Actions runtime and full approval remain unverified. Conditional-source review 2026-12-30: Public file inventory advertises 1 files (260145345 bytes), CC BY 4.0, publisher MD5 values; no files downloaded. Next: 260 MB model setup, not observations. Select documented lagoon-related model result instead of downloading or executing packages.",
       "secondary_api_probe_manifest": "metadata/secondary-api-test-results.json",
-      "secondary_api_probe_status": "bounded_api_pass"
+      "secondary_api_probe_status": "bounded_api_pass",
+      "conditional_review_manifest": "metadata/conditional-approval-review.json",
+      "conditional_review_status": "continue_conditional",
+      "conditional_review_checked_on": "2026-12-30"
     },
     {
       "source_id": "nereidas",
@@ -1445,28 +1472,111 @@
       "source_url": "https://www.boe.es/datosabiertos/api/api.php?lang=es",
       "resource_type": "service",
       "access_type": "API / XML",
-      "api_url": null,
-      "geographic_scope": "Mar Menor or documented relevance to lagoon only",
-      "coverage_start": null,
-      "coverage_end": null,
+      "api_url": "https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2022-16019/metadatos",
+      "geographic_scope": "Explicit Mar Menor reference identity; NOT environmental measurement geography.",
+      "coverage_start": "2022-10-03",
+      "coverage_end": "2022-10-03",
       "update_frequency": null,
-      "units": null,
-      "license": "BOE reuse conditions (full terms pending)",
-      "license_url": "https://www.boe.es/datosabiertos/faq/consolidada.php?lang=es",
-      "attribution": null,
+      "units": "Not applicable — reference metadata only",
+      "license": "AEBOE general reuse conditions, 27 June 2024 standard licence, metadata only, source link and update date required",
+      "license_url": "https://www.boe.es/informacion/aviso_legal/index.php",
+      "attribution": "Agencia Estatal Boletín Oficial del Estado (BOE), https://www.boe.es; publication date and provider metadata-update date; no endorsement, no logo.",
       "automated_access": true,
-      "redistribution": null,
-      "modification": null,
-      "personal_data": "not assessed",
-      "reviewed_on": "2026-12-29",
-      "last_verified": null,
-      "technical_status": "documentation_identified_payload_not_tested",
-      "approval_status": "conditional",
-      "notes": "API intended for reuse; consolidated versions merely informative. Confirm full reuse conditions before ingestion. Source links only until then. Two exact law metadata sub-endpoints returned XML successfully with Accept: application/xml. See priority-api-test-results.json; wider API endpoints and full legal content not tested. Remaining-source diagnostic 2026-12-30: Two exact law API tests 2026-12-29; no full legal analysis. See metadata/priority-api-test-results.json. No ingestion approval; GitHub Actions runtime not verified.",
+      "redistribution": true,
+      "modification": true,
+      "personal_data": "Only allowlisted factual reference fields; authors, names, personal identifiers, coordinates and raw responses excluded.",
+      "reviewed_on": "2026-12-30",
+      "last_verified": "2026-12-30",
+      "technical_status": "payload_validated",
+      "approval_status": "approved",
+      "notes": "API intended for reuse; consolidated versions merely informative. Confirm full reuse conditions before ingestion. Source links only until then. Two exact law metadata sub-endpoints returned XML successfully with Accept: application/xml. See priority-api-test-results.json; wider API endpoints and full legal content not tested. Remaining-source diagnostic 2026-12-30: Two exact law API tests 2026-12-29; no full legal analysis. See metadata/priority-api-test-results.json. No ingestion approval; GitHub Actions runtime not verified. Conditional-source review 2026-12-30: Exactly BOE-A-2022-16019/metadatos (Ley 19/2022), only BOE ID, law number, publication date, provider update date and official link. Manual reference only; not consolidated text or any conclusion about validity, scope or interpretation. Next: No scheduled collection. If future runner or expanded scope is wanted, revalidate terms, payload and runtime before permitting it.",
       "related_api_probe_manifest": "metadata/priority-api-test-results.json",
       "remaining_api_probe_manifest": "metadata/remaining-api-test-results.json",
       "remaining_api_probe_status": "previously_verified",
-      "remaining_api_probe_checked_on": "2026-12-30"
+      "remaining_api_probe_checked_on": "2026-12-30",
+      "data_kind": "administrative_record",
+      "payload_checked_on": "2026-12-30",
+      "metadata_verified_on": "2026-12-30",
+      "validation_evidence": {
+        "payload_url": "https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2022-16019/metadatos",
+        "sha256": "eceb65c2dc68ad35512ebe6489414d632451baab11967f00b6dab0c794b10794",
+        "payload_bytes": 1274,
+        "record_count": 1,
+        "approved_scope": "Exactly BOE-A-2022-16019/metadatos (Ley 19/2022), only BOE ID, law number, publication date, provider update date and official link. Manual reference only; not consolidated text or any conclusion about validity, scope or interpretation.",
+        "quality_policy": "Validate exact ID, number and title relevance, publication/update date syntax; no alteration of legal meaning, no logo/endorsement/framing; link to official BOE, indicate extracted fields and provider update date. Reject changed response for fresh review; no scheduled refresh.",
+        "display_mode": "reference_only",
+        "approval_scope_type": "manual_reference_snapshot",
+        "scheduled_collection_allowed": false,
+        "production_runtime_verified": false,
+        "allowed_fields": [
+          "identifier",
+          "number",
+          "publication_date",
+          "provider_metadata_updated",
+          "source_link"
+        ],
+        "source_link": "https://www.boe.es/buscar/doc.php?id=BOE-A-2022-16019",
+        "checks": {
+          "payload_integrity": {
+            "status": "passed",
+            "reference": "metadata/conditional-source-live-audit.json#boe-api; exact bounded HTTPS response bytes and SHA-256",
+            "checked_on": "2026-12-30"
+          },
+          "runtime_access": {
+            "status": "passed",
+            "reference": "metadata/conditional-source-live-audit.json#boe-api; manual project executor only, NOT GitHub Actions",
+            "checked_on": "2026-12-30"
+          },
+          "schema": {
+            "status": "passed",
+            "reference": "metadata/conditional-source-live-audit.json#boe-api; exact identifier/type/date and explicit output field allowlist",
+            "checked_on": "2026-12-30"
+          },
+          "temporal_coverage": {
+            "status": "passed",
+            "reference": "metadata/conditional-source-live-audit.json#boe-api; date basis/precision, calendar interval rather than inferred day",
+            "checked_on": "2026-12-30"
+          },
+          "geographic_scope": {
+            "status": "passed",
+            "reference": "metadata/conditional-source-live-audit.json#boe-api; exact identity and title directly names Mar Menor; reference relevance only, not measurement geography",
+            "checked_on": "2026-12-30"
+          },
+          "units_or_not_applicable": {
+            "status": "passed",
+            "reference": "metadata/conditional-source-live-audit.json#boe-api; factual reference metadata, no measured units",
+            "checked_on": "2026-12-30"
+          },
+          "data_kind": {
+            "status": "passed",
+            "reference": "metadata/conditional-source-live-audit.json#boe-api; reference metadata only",
+            "checked_on": "2026-12-30"
+          },
+          "quality": {
+            "status": "passed",
+            "reference": "metadata/conditional-source-live-audit.json#boe-api; Validate exact ID, number and title relevance, publication/update date syntax; no alteration of legal meaning, no logo/endorsement/framing; link to official BOE, indicate extracted fields and provider update date. Reject changed response for fresh review; no scheduled refresh.",
+            "checked_on": "2026-12-30"
+          },
+          "privacy_and_sensitive_locations": {
+            "status": "passed",
+            "reference": "metadata/conditional-source-live-audit.json#boe-api; output excludes names, personal IDs, coordinates, abstracts and raw payload",
+            "checked_on": "2026-12-30"
+          },
+          "rights_and_attribution": {
+            "status": "passed",
+            "reference": "https://www.boe.es/informacion/aviso_legal/index.php; https://www.boe.es/datosabiertos/api/api.php?lang=es; only exact factual allowlisted fields, attributed, no third-party text",
+            "checked_on": "2026-12-30"
+          },
+          "public_repository_scope": {
+            "status": "passed",
+            "reference": "metadata/conditional-approval-review.md; no raw payload, no scheduled collection or website publishing; exact metadata fields and citation only",
+            "checked_on": "2026-12-30"
+          }
+        }
+      },
+      "conditional_review_manifest": "metadata/conditional-approval-review.json",
+      "conditional_review_status": "approved_manual_reference_snapshot",
+      "conditional_review_checked_on": "2026-12-30"
     },
     {
       "source_id": "borm-ley-3-2020",
@@ -1734,10 +1844,13 @@
       "last_verified": null,
       "technical_status": "documentation_identified_payload_not_tested",
       "approval_status": "conditional",
-      "notes": "Licence compatible with CC BY 4.0 for covered products; preserve product-specific author credit. Filter to lagoon-relevant area; no separate regional atlas. Remaining-source diagnostic 2026-12-30: Bounded response: {\"named_layers\":2,\"layer_names\":[\"LC.LandCoverSurfaces\",\"LU.ExistingLandUse\"],\"scope\":\"service capabilities only; no parcels, pixels, ownership, measurements or exact local coverage verified\"}. No ingestion approval; GitHub Actions runtime not verified.",
+      "notes": "Licence compatible with CC BY 4.0 for covered products; preserve product-specific author credit. Filter to lagoon-relevant area; no separate regional atlas. Remaining-source diagnostic 2026-12-30: Bounded response: {\"named_layers\":2,\"layer_names\":[\"LC.LandCoverSurfaces\",\"LU.ExistingLandUse\"],\"scope\":\"service capabilities only; no parcels, pixels, ownership, measurements or exact local coverage verified\"}. No ingestion approval; GitHub Actions runtime not verified. Conditional-source review 2026-12-30: Related land-use WMS answered; product-specific CNIG attribution/licence and year/geographic slice still required. Next: Select and validate dated local layer, legend, exact area calculation, geometry and licence; no inference of agricultural production or ownership.",
       "remaining_api_probe_manifest": "metadata/remaining-api-test-results.json",
       "remaining_api_probe_status": "related_api_pass",
-      "remaining_api_probe_checked_on": "2026-12-30"
+      "remaining_api_probe_checked_on": "2026-12-30",
+      "conditional_review_manifest": "metadata/conditional-approval-review.json",
+      "conditional_review_status": "continue_conditional",
+      "conditional_review_checked_on": "2026-12-30"
     },
     {
       "source_id": "aemet-opendata",
@@ -1764,11 +1877,14 @@
       "last_verified": null,
       "technical_status": "documentation_identified_payload_not_tested",
       "approval_status": "conditional",
-      "notes": "API key required for relevant endpoints; official permitted reproduction with attribution. Confirm exact station IDs, data terms, limits and coverage. Official documentation explicitly supports scheduled API use for OpenData catalogue; OpenAPI lists ISO-8859-15 encoding for temporary data/metadata links. Specific endpoint, station IDs, API key and exact scoped terms still required. Secondary manual probe 2026-12-29: API key required; no authenticated probe performed. GitHub Actions runtime and full approval remain unverified.",
+      "notes": "API key required for relevant endpoints; official permitted reproduction with attribution. Confirm exact station IDs, data terms, limits and coverage. Official documentation explicitly supports scheduled API use for OpenData catalogue; OpenAPI lists ISO-8859-15 encoding for temporary data/metadata links. Specific endpoint, station IDs, API key and exact scoped terms still required. Secondary manual probe 2026-12-29: API key required; no authenticated probe performed. GitHub Actions runtime and full approval remain unverified. Conditional-source review 2026-12-30: Documented API key prerequisite and attribution; no key, station set or payload verified. Next: User obtains key in own account; store securely only when runner testing authorized. Select stations, catchment and methods; never place key in repo/chat.",
       "documentation_url": "https://opendata.aemet.es/dist/",
       "access_terms_url": "https://www.aemet.es/es/datos_abiertos/AEMET_OpenData",
       "secondary_api_probe_manifest": "metadata/secondary-api-test-results.json",
-      "secondary_api_probe_status": "not_tested"
+      "secondary_api_probe_status": "not_tested",
+      "conditional_review_manifest": "metadata/conditional-approval-review.json",
+      "conditional_review_status": "continue_conditional",
+      "conditional_review_checked_on": "2026-12-30"
     },
     {
       "source_id": "open-meteo-historical",
@@ -1795,7 +1911,7 @@
       "last_verified": null,
       "technical_status": "browser_http_502",
       "approval_status": "conditional",
-      "notes": "Gridded reanalysis, not local direct observations; noncommercial free tier with limits. Check provider attribution and no inference about lagoon conditions from grid cell alone. Browser query on 2026-12-29 returned HTTP 502 Bad Gateway (nginx); exact origin/cause unresolved. Official terms explicitly distinguish CC BY 4.0 data from non-commercial free API use and call limits; private hobby model appears compatible provided no commercial use, advertising or subscriptions. HTTP 502 remains unresolved; no measurement payload. Manual runtime 2026-12-29: HTTP 200 for separate ERA5-Land and ERA5 bounded 3-day model tests. ERA5-Land precipitation null 3/3, temperature 3/3 finite; ERA5 precipitation and air temperature 3/3 finite each, different grid locations. No blending or replacement, not direct observations. Earlier 502 not reproduced; production runtime and intended model/weather scope pending. Future GitHub runner not tested; production approval unchanged.",
+      "notes": "Gridded reanalysis, not local direct observations; noncommercial free tier with limits. Check provider attribution and no inference about lagoon conditions from grid cell alone. Browser query on 2026-12-29 returned HTTP 502 Bad Gateway (nginx); exact origin/cause unresolved. Official terms explicitly distinguish CC BY 4.0 data from non-commercial free API use and call limits; private hobby model appears compatible provided no commercial use, advertising or subscriptions. HTTP 502 remains unresolved; no measurement payload. Manual runtime 2026-12-29: HTTP 200 for separate ERA5-Land and ERA5 bounded 3-day model tests. ERA5-Land precipitation null 3/3, temperature 3/3 finite; ERA5 precipitation and air temperature 3/3 finite each, different grid locations. No blending or replacement, not direct observations. Earlier 502 not reproduced; production runtime and intended model/weather scope pending. Future GitHub runner not tested; production approval unchanged. Conditional-source review 2026-12-30: Data CC BY 4.0 distinct from free API terms (non-commercial and limits). Earlier ERA5-Land returned missing precipitation and ERA5 different grid; no replacement allowed. Next: Choose fixed verified model, grid and interval, label reanalysis distinctly and keep missing cells; check noncommercial purpose, attribution and runner.",
       "data_kind": "reanalysis",
       "access_terms_url": "https://open-meteo.com/en/terms",
       "api_limits": {
@@ -1805,7 +1921,10 @@
         "scope": "free noncommercial API; terms reviewed 2026-12-29"
       },
       "priority_api_probe_manifest": "metadata/priority-api-test-results.json",
-      "priority_api_probe_status": "manual_live_bounded_check_passed"
+      "priority_api_probe_status": "manual_live_bounded_check_passed",
+      "conditional_review_manifest": "metadata/conditional-approval-review.json",
+      "conditional_review_status": "continue_conditional",
+      "conditional_review_checked_on": "2026-12-30"
     },
     {
       "source_id": "cds-era5",
@@ -1832,13 +1951,16 @@
       "last_verified": null,
       "technical_status": "documentation_identified_payload_not_tested",
       "approval_status": "conditional",
-      "notes": "Reanalysis, not direct observations. Dataset from 1940 onward; account and specific licence acceptance may be required. Filter to Mar Menor-relevant grid cells. Exact time-series product catalogue lists CC-BY licence and DOI; login and licence acceptance are required before submitting request. No account terms accepted and no payload retrieved. Confirm full licence version and access rules rather than assuming a generic Copernicus licence. Remaining-source diagnostic 2026-12-30: CDS personal API token and dataset terms acceptance required for selected access method. No ingestion approval; GitHub Actions runtime not verified.",
+      "notes": "Reanalysis, not direct observations. Dataset from 1940 onward; account and specific licence acceptance may be required. Filter to Mar Menor-relevant grid cells. Exact time-series product catalogue lists CC-BY licence and DOI; login and licence acceptance are required before submitting request. No account terms accepted and no payload retrieved. Confirm full licence version and access rules rather than assuming a generic Copernicus licence. Remaining-source diagnostic 2026-12-30: CDS personal API token and dataset terms acceptance required for selected access method. No ingestion approval; GitHub Actions runtime not verified. Conditional-source review 2026-12-30: CDS product access needs selected account/token and dataset terms acceptance; no authorized full product request. Next: Select exact region, product, units, grid and dates; obtain authorization and accept terms as account owner. Climate reanalysis not direct lagoon observations.",
       "data_kind": "reanalysis",
       "product_doi": "10.24381/1cf1ad76",
       "documentation_url": "https://cds.climate.copernicus.eu/datasets/reanalysis-era5-single-levels-timeseries?tab=download",
       "remaining_api_probe_manifest": "metadata/remaining-api-test-results.json",
       "remaining_api_probe_status": "not_tested",
-      "remaining_api_probe_checked_on": "2026-12-30"
+      "remaining_api_probe_checked_on": "2026-12-30",
+      "conditional_review_manifest": "metadata/conditional-approval-review.json",
+      "conditional_review_status": "continue_conditional",
+      "conditional_review_checked_on": "2026-12-30"
     },
     {
       "source_id": "cds-agromet",
@@ -1865,13 +1987,16 @@
       "last_verified": null,
       "technical_status": "documentation_identified_payload_not_tested",
       "approval_status": "conditional",
-      "notes": "1979 onward derived indicators; check licence and relevance to lagoon before use. Exact time-series product catalogue lists CC-BY licence and DOI; login and licence acceptance are required before submitting request. No account terms accepted and no payload retrieved. Confirm full licence version and access rules rather than assuming a generic Copernicus licence. Remaining-source diagnostic 2026-12-30: CDS personal API token and dataset terms acceptance required; product selection and coverage unresolved. No ingestion approval; GitHub Actions runtime not verified.",
+      "notes": "1979 onward derived indicators; check licence and relevance to lagoon before use. Exact time-series product catalogue lists CC-BY licence and DOI; login and licence acceptance are required before submitting request. No account terms accepted and no payload retrieved. Confirm full licence version and access rules rather than assuming a generic Copernicus licence. Remaining-source diagnostic 2026-12-30: CDS personal API token and dataset terms acceptance required; product selection and coverage unresolved. No ingestion approval; GitHub Actions runtime not verified. Conditional-source review 2026-12-30: CDS product access needs selected account/token and dataset terms acceptance; no authorized full product request. Next: Select exact region, product, units, grid and dates; obtain authorization and accept terms as account owner. Climate reanalysis not direct lagoon observations.",
       "data_kind": "reanalysis",
       "product_doi": "10.24381/f9c1f09d",
       "documentation_url": "https://cds.climate.copernicus.eu/datasets/sis-agrometeorological-indicators-timeseries?tab=download",
       "remaining_api_probe_manifest": "metadata/remaining-api-test-results.json",
       "remaining_api_probe_status": "not_tested",
-      "remaining_api_probe_checked_on": "2026-12-30"
+      "remaining_api_probe_checked_on": "2026-12-30",
+      "conditional_review_manifest": "metadata/conditional-approval-review.json",
+      "conditional_review_status": "continue_conditional",
+      "conditional_review_checked_on": "2026-12-30"
     },
     {
       "source_id": "copernicus-dataspace",
@@ -1898,10 +2023,13 @@
       "last_verified": null,
       "technical_status": "documentation_identified_payload_not_tested",
       "approval_status": "conditional",
-      "notes": "Select suitable daytime Sentinel-2 scenes, cloud mask, product and licence; no generic marine pixels or arbitrary visual search images. Official legal notice permits reproduction, distribution and adaptation of Sentinel data, subject to exceptions; CDSE portal content and third-party data have separate rules. No individual product retrieved; no catalogue endpoint or geographic mask verified. Secondary manual probe 2026-12-29: One Sentinel-2 catalogue product for 2024-07-16 through 2024-07-18 intersects query point; no pixels, cloud masks or exact lagoon coverage verified. GitHub Actions runtime and full approval remain unverified.",
+      "notes": "Select suitable daytime Sentinel-2 scenes, cloud mask, product and licence; no generic marine pixels or arbitrary visual search images. Official legal notice permits reproduction, distribution and adaptation of Sentinel data, subject to exceptions; CDSE portal content and third-party data have separate rules. No individual product retrieved; no catalogue endpoint or geographic mask verified. Secondary manual probe 2026-12-29: One Sentinel-2 catalogue product for 2024-07-16 through 2024-07-18 intersects query point; no pixels, cloud masks or exact lagoon coverage verified. GitHub Actions runtime and full approval remain unverified. Conditional-source review 2026-12-30: One Sentinel-2 catalogue product matched a query point; quotas and Sentinel data use distinct from pixel/cloud processing. No downloaded data or mask. Next: Select scene and product, verify cloud/footprint, valid-water mask, atmospheric correction, attribution, service access and algorithm validation.",
       "access_terms_url": "https://dataspace.copernicus.eu/terms-and-conditions",
       "secondary_api_probe_manifest": "metadata/secondary-api-test-results.json",
-      "secondary_api_probe_status": "bounded_api_pass"
+      "secondary_api_probe_status": "bounded_api_pass",
+      "conditional_review_manifest": "metadata/conditional-approval-review.json",
+      "conditional_review_status": "continue_conditional",
+      "conditional_review_checked_on": "2026-12-30"
     },
     {
       "source_id": "copernicus-marine",
@@ -2049,11 +2177,14 @@
       "last_verified": null,
       "technical_status": "api_metadata_parsed_data_archive_pending",
       "approval_status": "conditional",
-      "notes": "Actual GBIF metadata JSON version 2.3 returned; historical project started 2006 but metadata temporalCoverage is 2011-03-10 to 2025-10-30. Noncommercial licence; occurrence/event archive not yet validated. Exclude contact details and sensitive exact locations. Use effort-adjusted indices, not record counts; review methodological changes. Manual runtime 2026-12-29: exact dataset metadata returned, version 2.3 and CC BY-NC 4.0 confirmed. No occurrence-population inference; scope and rights review remain. Future GitHub runner not tested; production approval unchanged.",
+      "notes": "Actual GBIF metadata JSON version 2.3 returned; historical project started 2006 but metadata temporalCoverage is 2011-03-10 to 2025-10-30. Noncommercial licence; occurrence/event archive not yet validated. Exclude contact details and sensitive exact locations. Use effort-adjusted indices, not record counts; review methodological changes. Manual runtime 2026-12-29: exact dataset metadata returned, version 2.3 and CC BY-NC 4.0 confirmed. No occurrence-population inference; scope and rights review remain. Future GitHub runner not tested; production approval unchanged. Conditional-source review 2026-12-30: Dataset-specific licence governs each occurrence. One dataset and bounded occurrence tested previously, not abundance. Seahorse source advertises CC BY-NC 4.0; sensitive locations and method changes remain. Next: Verify local polygon, per-record dataset licence, noncommercial scope, deduplication and sampling changes; exclude sensitive coordinates and personal data. No fixed locations or population inference.",
       "version": "2.3",
       "metadata_verified_on": "2026-12-29",
       "priority_api_probe_manifest": "metadata/priority-api-test-results.json",
-      "priority_api_probe_status": "manual_live_bounded_check_passed"
+      "priority_api_probe_status": "manual_live_bounded_check_passed",
+      "conditional_review_manifest": "metadata/conditional-approval-review.json",
+      "conditional_review_status": "continue_conditional",
+      "conditional_review_checked_on": "2026-12-30"
     },
     {
       "source_id": "gbif-occurrences",
@@ -2080,9 +2211,12 @@
       "last_verified": null,
       "technical_status": "documentation_identified_payload_not_tested",
       "approval_status": "conditional",
-      "notes": "Per-dataset CC0/CC BY/CC BY-NC licence and citation DOI; deduplicate records, avoid revealing sensitive coordinates, distinguish recording effort from abundance. Manual runtime 2026-12-29: bounded occurrence API returns one record from the exact seahorse dataset; API reports 1110 matching occurrence records, not individual animals or population size. No exact occurrence locations or personal fields exported. Future GitHub runner not tested; production approval unchanged.",
+      "notes": "Per-dataset CC0/CC BY/CC BY-NC licence and citation DOI; deduplicate records, avoid revealing sensitive coordinates, distinguish recording effort from abundance. Manual runtime 2026-12-29: bounded occurrence API returns one record from the exact seahorse dataset; API reports 1110 matching occurrence records, not individual animals or population size. No exact occurrence locations or personal fields exported. Future GitHub runner not tested; production approval unchanged. Conditional-source review 2026-12-30: Dataset-specific licence governs each occurrence. One dataset and bounded occurrence tested previously, not abundance. Seahorse source advertises CC BY-NC 4.0; sensitive locations and method changes remain. Next: Verify local polygon, per-record dataset licence, noncommercial scope, deduplication and sampling changes; exclude sensitive coordinates and personal data. No fixed locations or population inference.",
       "priority_api_probe_manifest": "metadata/priority-api-test-results.json",
-      "priority_api_probe_status": "manual_live_bounded_check_passed"
+      "priority_api_probe_status": "manual_live_bounded_check_passed",
+      "conditional_review_manifest": "metadata/conditional-approval-review.json",
+      "conditional_review_status": "continue_conditional",
+      "conditional_review_checked_on": "2026-12-30"
     },
     {
       "source_id": "obis-occurrences",
@@ -2109,9 +2243,12 @@
       "last_verified": null,
       "technical_status": "documentation_identified_payload_not_tested",
       "approval_status": "conditional",
-      "notes": "Licence per dataset; DOI/source citation, sensitive coordinates and local polygon verification required. No local record payload tested. Secondary manual probe 2026-12-29: 3710 rectangle candidate records; one occurrence sample classified inside against reviewed local MITECO water polygon. Not a lagoon count or population, no raw coordinates retained. GitHub Actions runtime and full approval remain unverified.",
+      "notes": "Licence per dataset; DOI/source citation, sensitive coordinates and local polygon verification required. No local record payload tested. Secondary manual probe 2026-12-29: 3710 rectangle candidate records; one occurrence sample classified inside against reviewed local MITECO water polygon. Not a lagoon count or population, no raw coordinates retained. GitHub Actions runtime and full approval remain unverified. Conditional-source review 2026-12-30: 3710 rectangle candidates, one inside-polygon sample; dataset-specific licensing and citation required, not lagoon observation count. Next: Filter whole set by verified geography only after dataset rights and privacy review; no species-sensitive coordinates, deduplicate and label occurrence count, not population.",
       "secondary_api_probe_manifest": "metadata/secondary-api-test-results.json",
-      "secondary_api_probe_status": "bounded_api_pass"
+      "secondary_api_probe_status": "bounded_api_pass",
+      "conditional_review_manifest": "metadata/conditional-approval-review.json",
+      "conditional_review_status": "continue_conditional",
+      "conditional_review_checked_on": "2026-12-30"
     },
     {
       "source_id": "worms-taxonomy",
@@ -2197,9 +2334,12 @@
       "last_verified": null,
       "technical_status": "documentation_identified_payload_not_tested",
       "approval_status": "conditional",
-      "notes": "CC0 records; API key/budget rules. Limit to lagoon-relevant titles, dates, DOIs and bibliographic facts; no full text. Secondary manual probe 2026-12-29: 3 search candidates, 3 titles contain Mar Menor; bibliographic only. GitHub Actions runtime and full approval remain unverified.",
+      "notes": "CC0 records; API key/budget rules. Limit to lagoon-relevant titles, dates, DOIs and bibliographic facts; no full text. Secondary manual probe 2026-12-29: 3 search candidates, 3 titles contain Mar Menor; bibliographic only. GitHub Actions runtime and full approval remain unverified. Conditional-source review 2026-12-30: CC0 data stated by provider; prior bounded title query passed. Current API access/pricing and exact relevant metadata scope not established. Next: Pin exact identifiers, verify API plan and rate policy; approve factual bibliographic fields only; no authors/personal data or full text.",
       "secondary_api_probe_manifest": "metadata/secondary-api-test-results.json",
-      "secondary_api_probe_status": "bounded_api_pass"
+      "secondary_api_probe_status": "bounded_api_pass",
+      "conditional_review_manifest": "metadata/conditional-approval-review.json",
+      "conditional_review_status": "continue_conditional",
+      "conditional_review_checked_on": "2026-12-30"
     },
     {
       "source_id": "crossref-works",
@@ -2209,27 +2349,108 @@
       "source_url": "https://www.crossref.org/documentation/retrieve-metadata/rest-api/",
       "resource_type": "service",
       "access_type": "JSON API",
-      "api_url": "https://api.crossref.org/works",
-      "geographic_scope": "Mar Menor or documented relevance to lagoon only",
-      "coverage_start": null,
-      "coverage_end": null,
+      "api_url": "https://api.crossref.org/works/10.1016/j.marpolbul.2025.118347",
+      "geographic_scope": "Explicit Mar Menor reference identity; NOT environmental measurement geography.",
+      "coverage_start": "2025-11-01",
+      "coverage_end": "2025-11-30",
       "update_frequency": null,
-      "units": null,
-      "license": "Bibliographic facts / Crossref-generated data CC0; abstracts excluded",
+      "units": "Not applicable — reference metadata only",
+      "license": "Bibliographic factual metadata (CC0/public domain scope); no abstracts or publisher content",
       "license_url": "https://www.crossref.org/documentation/retrieve-metadata/rest-api/rest-api-metadata-license-information",
-      "attribution": "Crossref and original DOI",
+      "attribution": "Crossref; DOI 10.1016/j.marpolbul.2025.118347; publication month as deposited by publisher.",
       "automated_access": true,
       "redistribution": true,
       "modification": true,
-      "personal_data": "review bibliographic personal data",
-      "reviewed_on": "2026-12-29",
-      "last_verified": null,
-      "technical_status": "api_sample_json_returned",
-      "approval_status": "conditional",
-      "notes": "Metadata facts reusable; exclude abstracts and publisher-owned content unless separately licensed. Filter actual relevance to lagoon. A one-record browser JSON query succeeded; broad query returned unrelated candidates as well; relevance filtering and rate-limit policy pending. Manual runtime 2026-12-29: Crossref three-record DOI/title query returned 3 titles explicitly containing Mar Menor. No complete publication list or full-text rights inferred. Future GitHub runner not tested; production approval unchanged.",
-      "metadata_verified_on": "2026-12-29",
+      "personal_data": "Only allowlisted factual reference fields; authors, names, personal identifiers, coordinates and raw responses excluded.",
+      "reviewed_on": "2026-12-30",
+      "last_verified": "2026-12-30",
+      "technical_status": "payload_validated",
+      "approval_status": "approved",
+      "notes": "Metadata facts reusable; exclude abstracts and publisher-owned content unless separately licensed. Filter actual relevance to lagoon. A one-record browser JSON query succeeded; broad query returned unrelated candidates as well; relevance filtering and rate-limit policy pending. Manual runtime 2026-12-29: Crossref three-record DOI/title query returned 3 titles explicitly containing Mar Menor. No complete publication list or full-text rights inferred. Future GitHub runner not tested; production approval unchanged. Conditional-source review 2026-12-30: Exactly DOI 10.1016/j.marpolbul.2025.118347, only DOI, print publication month 2025-11, document type, and DOI link as a manual reference. Other Crossref records and full text excluded. Next: No scheduled collection. If future runner or expanded scope is wanted, revalidate terms, payload and runtime before permitting it.",
+      "metadata_verified_on": "2026-12-30",
       "priority_api_probe_manifest": "metadata/priority-api-test-results.json",
-      "priority_api_probe_status": "manual_live_bounded_check_passed"
+      "priority_api_probe_status": "manual_live_bounded_check_passed",
+      "data_kind": "bibliographic_metadata",
+      "payload_checked_on": "2026-12-30",
+      "validation_evidence": {
+        "payload_url": "https://api.crossref.org/works/10.1016/j.marpolbul.2025.118347",
+        "sha256": "2b52584073b8819f18ccba453ea9589e1913b6de69d43a0c4870d21ebabec3ab",
+        "payload_bytes": 48791,
+        "record_count": 1,
+        "approved_scope": "Exactly DOI 10.1016/j.marpolbul.2025.118347, only DOI, print publication month 2025-11, document type, and DOI link as a manual reference. Other Crossref records and full text excluded.",
+        "quality_policy": "Require exact DOI, type and Mar Menor title match; print month only. Do not invent a day or online publication date; interval boundaries are calendar month, not event day. Reject changes, duplicates, missing identity/date and any de-identified fields not on the allowlist. Cache manually; single request, no scheduled refresh.",
+        "display_mode": "reference_only",
+        "approval_scope_type": "manual_reference_snapshot",
+        "scheduled_collection_allowed": false,
+        "production_runtime_verified": false,
+        "allowed_fields": [
+          "doi",
+          "publication_month",
+          "type",
+          "source_link"
+        ],
+        "source_link": "https://doi.org/10.1016/j.marpolbul.2025.118347",
+        "checks": {
+          "payload_integrity": {
+            "status": "passed",
+            "reference": "metadata/conditional-source-live-audit.json#crossref-works; exact bounded HTTPS response bytes and SHA-256",
+            "checked_on": "2026-12-30"
+          },
+          "runtime_access": {
+            "status": "passed",
+            "reference": "metadata/conditional-source-live-audit.json#crossref-works; manual project executor only, NOT GitHub Actions",
+            "checked_on": "2026-12-30"
+          },
+          "schema": {
+            "status": "passed",
+            "reference": "metadata/conditional-source-live-audit.json#crossref-works; exact identifier/type/date and explicit output field allowlist",
+            "checked_on": "2026-12-30"
+          },
+          "temporal_coverage": {
+            "status": "passed",
+            "reference": "metadata/conditional-source-live-audit.json#crossref-works; date basis/precision, calendar interval rather than inferred day",
+            "checked_on": "2026-12-30"
+          },
+          "geographic_scope": {
+            "status": "passed",
+            "reference": "metadata/conditional-source-live-audit.json#crossref-works; exact identity and title directly names Mar Menor; reference relevance only, not measurement geography",
+            "checked_on": "2026-12-30"
+          },
+          "units_or_not_applicable": {
+            "status": "passed",
+            "reference": "metadata/conditional-source-live-audit.json#crossref-works; factual reference metadata, no measured units",
+            "checked_on": "2026-12-30"
+          },
+          "data_kind": {
+            "status": "passed",
+            "reference": "metadata/conditional-source-live-audit.json#crossref-works; reference metadata only",
+            "checked_on": "2026-12-30"
+          },
+          "quality": {
+            "status": "passed",
+            "reference": "metadata/conditional-source-live-audit.json#crossref-works; Require exact DOI, type and Mar Menor title match; print month only. Do not invent a day or online publication date; interval boundaries are calendar month, not event day. Reject changes, duplicates, missing identity/date and any de-identified fields not on the allowlist. Cache manually; single request, no scheduled refresh.",
+            "checked_on": "2026-12-30"
+          },
+          "privacy_and_sensitive_locations": {
+            "status": "passed",
+            "reference": "metadata/conditional-source-live-audit.json#crossref-works; output excludes names, personal IDs, coordinates, abstracts and raw payload",
+            "checked_on": "2026-12-30"
+          },
+          "rights_and_attribution": {
+            "status": "passed",
+            "reference": "https://www.crossref.org/documentation/retrieve-metadata/rest-api/rest-api-metadata-license-information; https://www.crossref.org/documentation/retrieve-metadata/rest-api/access-and-authentication; only exact factual allowlisted fields, attributed, no third-party text",
+            "checked_on": "2026-12-30"
+          },
+          "public_repository_scope": {
+            "status": "passed",
+            "reference": "metadata/conditional-approval-review.md; no raw payload, no scheduled collection or website publishing; exact metadata fields and citation only",
+            "checked_on": "2026-12-30"
+          }
+        }
+      },
+      "conditional_review_manifest": "metadata/conditional-approval-review.json",
+      "conditional_review_status": "approved_manual_reference_snapshot",
+      "conditional_review_checked_on": "2026-12-30"
     },
     {
       "source_id": "datacite-metadata",
@@ -2239,27 +2460,108 @@
       "source_url": "https://support.datacite.org/docs/datacite-public-data-file",
       "resource_type": "service",
       "access_type": "Annual data file / REST API",
-      "api_url": "https://api.datacite.org/dois",
-      "geographic_scope": "Mar Menor or documented relevance to lagoon only",
-      "coverage_start": null,
-      "coverage_end": null,
+      "api_url": "https://api.datacite.org/dois/10.5281/zenodo.25014052",
+      "geographic_scope": "Explicit Mar Menor reference identity; NOT environmental measurement geography.",
+      "coverage_start": "2026-12-09",
+      "coverage_end": "2026-12-09",
       "update_frequency": null,
-      "units": null,
-      "license": "CC0 public metadata",
-      "license_url": "https://support.datacite.org/docs/datacite-public-data-file",
-      "attribution": "DataCite and original DOI",
+      "units": "Not applicable — reference metadata only",
+      "license": "CC0 public DataCite DOI metadata, not linked file rights",
+      "license_url": "https://support.datacite.org/docs/datacite-data-file-use-policy",
+      "attribution": "DataCite; DOI 10.5281/zenodo.25014052; attributed pinned Zenodo version.",
       "automated_access": true,
       "redistribution": true,
       "modification": true,
-      "personal_data": "review bibliographic personal data",
-      "reviewed_on": "2026-12-29",
-      "last_verified": null,
-      "technical_status": "api_sample_json_returned",
-      "approval_status": "conditional",
-      "notes": "CC0 public data file; use relevant metadata only; linked research files have separate licences. Version DOI 10.5281/zenodo.25014052 returned a valid metadata record; scope metadata only. Manual runtime 2026-12-29: exact version DOI 10.5281/zenodo.25014052 returned matching bibliographic metadata. No other dataset or content approval inferred. Future GitHub runner not tested; production approval unchanged.",
-      "metadata_verified_on": "2026-12-29",
+      "personal_data": "Only allowlisted factual reference fields; authors, names, personal identifiers, coordinates and raw responses excluded.",
+      "reviewed_on": "2026-12-30",
+      "last_verified": "2026-12-30",
+      "technical_status": "payload_validated",
+      "approval_status": "approved",
+      "notes": "CC0 public data file; use relevant metadata only; linked research files have separate licences. Version DOI 10.5281/zenodo.25014052 returned a valid metadata record; scope metadata only. Manual runtime 2026-12-29: exact version DOI 10.5281/zenodo.25014052 returned matching bibliographic metadata. No other dataset or content approval inferred. Future GitHub runner not tested; production approval unchanged. Conditional-source review 2026-12-30: Exactly the findable public DOI 10.5281/zenodo.25014052, only DOI, Issued day, dataset type and DOI link; not any file content or other records. Manual reference snapshot. Next: No scheduled collection. If future runner or expanded scope is wanted, revalidate terms, payload and runtime before permitting it.",
+      "metadata_verified_on": "2026-12-30",
       "priority_api_probe_manifest": "metadata/priority-api-test-results.json",
-      "priority_api_probe_status": "manual_live_bounded_check_passed"
+      "priority_api_probe_status": "manual_live_bounded_check_passed",
+      "data_kind": "bibliographic_metadata",
+      "payload_checked_on": "2026-12-30",
+      "validation_evidence": {
+        "payload_url": "https://api.datacite.org/dois/10.5281/zenodo.25014052",
+        "sha256": "8b599f580f7b699afc2864a5159f77166ec4aff42f463968216d813eb06314f2",
+        "payload_bytes": 26424,
+        "record_count": 1,
+        "approved_scope": "Exactly the findable public DOI 10.5281/zenodo.25014052, only DOI, Issued day, dataset type and DOI link; not any file content or other records. Manual reference snapshot.",
+        "quality_policy": "Match public DOI, dataset type and pinned record 25014052; reject missing/conflicting Issued date/year or changed version and any extra fields. No measurements or claims of full data reuse; no scheduled refresh.",
+        "display_mode": "reference_only",
+        "approval_scope_type": "manual_reference_snapshot",
+        "scheduled_collection_allowed": false,
+        "production_runtime_verified": false,
+        "allowed_fields": [
+          "doi",
+          "publication_date",
+          "type",
+          "source_link"
+        ],
+        "source_link": "https://doi.org/10.5281/zenodo.25014052",
+        "checks": {
+          "payload_integrity": {
+            "status": "passed",
+            "reference": "metadata/conditional-source-live-audit.json#datacite-metadata; exact bounded HTTPS response bytes and SHA-256",
+            "checked_on": "2026-12-30"
+          },
+          "runtime_access": {
+            "status": "passed",
+            "reference": "metadata/conditional-source-live-audit.json#datacite-metadata; manual project executor only, NOT GitHub Actions",
+            "checked_on": "2026-12-30"
+          },
+          "schema": {
+            "status": "passed",
+            "reference": "metadata/conditional-source-live-audit.json#datacite-metadata; exact identifier/type/date and explicit output field allowlist",
+            "checked_on": "2026-12-30"
+          },
+          "temporal_coverage": {
+            "status": "passed",
+            "reference": "metadata/conditional-source-live-audit.json#datacite-metadata; date basis/precision, calendar interval rather than inferred day",
+            "checked_on": "2026-12-30"
+          },
+          "geographic_scope": {
+            "status": "passed",
+            "reference": "metadata/conditional-source-live-audit.json#datacite-metadata; exact identity and title directly names Mar Menor; reference relevance only, not measurement geography",
+            "checked_on": "2026-12-30"
+          },
+          "units_or_not_applicable": {
+            "status": "passed",
+            "reference": "metadata/conditional-source-live-audit.json#datacite-metadata; factual reference metadata, no measured units",
+            "checked_on": "2026-12-30"
+          },
+          "data_kind": {
+            "status": "passed",
+            "reference": "metadata/conditional-source-live-audit.json#datacite-metadata; reference metadata only",
+            "checked_on": "2026-12-30"
+          },
+          "quality": {
+            "status": "passed",
+            "reference": "metadata/conditional-source-live-audit.json#datacite-metadata; Match public DOI, dataset type and pinned record 25014052; reject missing/conflicting Issued date/year or changed version and any extra fields. No measurements or claims of full data reuse; no scheduled refresh.",
+            "checked_on": "2026-12-30"
+          },
+          "privacy_and_sensitive_locations": {
+            "status": "passed",
+            "reference": "metadata/conditional-source-live-audit.json#datacite-metadata; output excludes names, personal IDs, coordinates, abstracts and raw payload",
+            "checked_on": "2026-12-30"
+          },
+          "rights_and_attribution": {
+            "status": "passed",
+            "reference": "https://support.datacite.org/docs/datacite-data-file-use-policy; https://support.datacite.org/docs/rest-api; https://support.datacite.org/docs/rate-limit; only exact factual allowlisted fields, attributed, no third-party text",
+            "checked_on": "2026-12-30"
+          },
+          "public_repository_scope": {
+            "status": "passed",
+            "reference": "metadata/conditional-approval-review.md; no raw payload, no scheduled collection or website publishing; exact metadata fields and citation only",
+            "checked_on": "2026-12-30"
+          }
+        }
+      },
+      "conditional_review_manifest": "metadata/conditional-approval-review.json",
+      "conditional_review_status": "approved_manual_reference_snapshot",
+      "conditional_review_checked_on": "2026-12-30"
     },
     {
       "source_id": "openaire-graph",
@@ -2286,10 +2588,13 @@
       "last_verified": null,
       "technical_status": "documentation_identified_payload_not_tested",
       "approval_status": "conditional",
-      "notes": "CC BY for graph, some parts CC0. Confirm current version and acknowledgement. Publications and full text have separate rights. Remaining-source diagnostic 2026-12-30: Bounded response: {\"sample_records\":2,\"scope\":\"bibliographic candidates; not full text or independent scientific validation\"}. No ingestion approval; GitHub Actions runtime not verified.",
+      "notes": "CC BY for graph, some parts CC0. Confirm current version and acknowledgement. Publications and full text have separate rights. Remaining-source diagnostic 2026-12-30: Bounded response: {\"sample_records\":2,\"scope\":\"bibliographic candidates; not full text or independent scientific validation\"}. No ingestion approval; GitHub Actions runtime not verified. Conditional-source review 2026-12-30: API terms describe CC BY, attribution and public access; v4 bounded candidates only and evolving schema. Next: Pin exact DOI and Graph response, verify date precision and metadata field allowlist, acknowledge changes and source; no publication text.",
       "remaining_api_probe_manifest": "metadata/remaining-api-test-results.json",
       "remaining_api_probe_status": "bounded_api_pass",
-      "remaining_api_probe_checked_on": "2026-12-30"
+      "remaining_api_probe_checked_on": "2026-12-30",
+      "conditional_review_manifest": "metadata/conditional-approval-review.json",
+      "conditional_review_status": "continue_conditional",
+      "conditional_review_checked_on": "2026-12-30"
     },
     {
       "source_id": "digital-csic-pfas-study",
@@ -2346,9 +2651,12 @@
       "last_verified": null,
       "technical_status": "documentation_identified_payload_not_tested",
       "approval_status": "conditional",
-      "notes": "Search metadata by Mar Menor; respect NCBI request rules and exclude copyrighted abstracts/full text. Review privacy. Secondary manual probe 2026-12-29: 133 phrase query candidates, 3 sample IDs; no article or abstract contents. GitHub Actions runtime and full approval remain unverified.",
+      "notes": "Search metadata by Mar Menor; respect NCBI request rules and exclude copyrighted abstracts/full text. Review privacy. Secondary manual probe 2026-12-29: 133 phrase query candidates, 3 sample IDs; no article or abstract contents. GitHub Actions runtime and full approval remain unverified. Conditional-source review 2026-12-30: E-utilities access documented (3 requests/second without key); prior phrase search returned candidate IDs, no exact record/date or reuse/privacy scope verified. Next: Resolve exact PMID/DOI, keep identifiers/factual dates only, exclude abstracts/authors unless separately approved, follow email/tool and rate policy.",
       "secondary_api_probe_manifest": "metadata/secondary-api-test-results.json",
-      "secondary_api_probe_status": "bounded_api_pass"
+      "secondary_api_probe_status": "bounded_api_pass",
+      "conditional_review_manifest": "metadata/conditional-approval-review.json",
+      "conditional_review_status": "continue_conditional",
+      "conditional_review_checked_on": "2026-12-30"
     },
     {
       "source_id": "ine-statistics",
@@ -2405,10 +2713,13 @@
       "last_verified": null,
       "technical_status": "documentation_identified_payload_not_tested",
       "approval_status": "conditional",
-      "notes": "API documented; specific indicator and geographic relevance not yet established. Regional proxy must not be presented as lagoon project cost. Remaining-source diagnostic 2026-12-30: Bounded response: {\"region\":\"ES62\",\"year\":2024,\"dimensions\":[\"freq\",\"unit\",\"sex\",\"age\",\"geo\",\"time\"],\"returned_cell_count\":1,\"unit\":[\"NR\"],\"scope\":\"Murcia NUTS2 demographic context; not Mar Menor municipality or catchment\"}. No ingestion approval; GitHub Actions runtime not verified.",
+      "notes": "API documented; specific indicator and geographic relevance not yet established. Regional proxy must not be presented as lagoon project cost. Remaining-source diagnostic 2026-12-30: Bounded response: {\"region\":\"ES62\",\"year\":2024,\"dimensions\":[\"freq\",\"unit\",\"sex\",\"age\",\"geo\",\"time\"],\"returned_cell_count\":1,\"unit\":[\"NR\"],\"scope\":\"Murcia NUTS2 demographic context; not Mar Menor municipality or catchment\"}. No ingestion approval; GitHub Actions runtime not verified. Conditional-source review 2026-12-30: Official statistical-data reuse permitted with attribution subject to individual exceptions. One ES62 Murcia regional demographic cell, not a lagoon/catchment population; no approved geographically relevant indicator. Next: Select relevant lagoon-related statistic, appropriate granularity/date/quality flags and exact source attribution; keep region proxy out of lagoon values.",
       "remaining_api_probe_manifest": "metadata/remaining-api-test-results.json",
       "remaining_api_probe_status": "bounded_api_pass",
-      "remaining_api_probe_checked_on": "2026-12-30"
+      "remaining_api_probe_checked_on": "2026-12-30",
+      "conditional_review_manifest": "metadata/conditional-approval-review.json",
+      "conditional_review_status": "continue_conditional",
+      "conditional_review_checked_on": "2026-12-30"
     },
     {
       "source_id": "placsp-open-data",
@@ -2465,10 +2776,13 @@
       "last_verified": null,
       "technical_status": "documentation_identified_payload_not_tested",
       "approval_status": "conditional",
-      "notes": "Public subsidy calls and awards; limit requests and cache, check dataset reuse and GDPR. Only relevant awards, not automatic evidence of payment. Remaining-source diagnostic 2026-12-30: http_error (HTTP 400); no source-wide outage inferred. Alternative/initial: blocked response_validation_failed. No ingestion approval; GitHub Actions runtime not verified.",
+      "notes": "Public subsidy calls and awards; limit requests and cache, check dataset reuse and GDPR. Only relevant awards, not automatic evidence of payment. Remaining-source diagnostic 2026-12-30: http_error (HTTP 400); no source-wide outage inferred. Alternative/initial: blocked response_validation_failed. No ingestion approval; GitHub Actions runtime not verified. Conditional-source review 2026-12-30: First 400 and alternate unverified filter response; no verified grant calls. Source rules and privacy need exact result scope. Next: Use documented filter or provider clarification; verify public institutional record and avoid personal awards/identifiers; separate calls, awards, payments and contracts.",
       "remaining_api_probe_manifest": "metadata/remaining-api-test-results.json",
       "remaining_api_probe_status": "blocked",
-      "remaining_api_probe_checked_on": "2026-12-30"
+      "remaining_api_probe_checked_on": "2026-12-30",
+      "conditional_review_manifest": "metadata/conditional-approval-review.json",
+      "conditional_review_status": "continue_conditional",
+      "conditional_review_checked_on": "2026-12-30"
     },
     {
       "source_id": "cordis-smartlagoon",
@@ -2525,10 +2839,13 @@
       "last_verified": null,
       "technical_status": "documentation_identified_payload_not_tested",
       "approval_status": "conditional",
-      "notes": "Project metadata search, exports and downloads documented; confirm exact licence and filter for lagoon. Remaining-source diagnostic 2026-12-30: Official HTML prefix accessible; no measured values, document or dataset content verified. No ingestion approval; GitHub Actions runtime not verified.",
+      "notes": "Project metadata search, exports and downloads documented; confirm exact licence and filter for lagoon. Remaining-source diagnostic 2026-12-30: Official HTML prefix accessible; no measured values, document or dataset content verified. No ingestion approval; GitHub Actions runtime not verified. Conditional-source review 2026-12-30: EU-owned editorial content generally CC BY 4.0 except specific notices; SMARTLAGOON project portal verified, no structured funding record or payment verified. Next: Select exact public project metadata via documented export/API; distinguish agreed funding/total costs and actual payments; no personal identifiers or unrelated data.",
       "remaining_api_probe_manifest": "metadata/remaining-api-test-results.json",
       "remaining_api_probe_status": "portal_only",
-      "remaining_api_probe_checked_on": "2026-12-30"
+      "remaining_api_probe_checked_on": "2026-12-30",
+      "conditional_review_manifest": "metadata/conditional-approval-review.json",
+      "conditional_review_status": "continue_conditional",
+      "conditional_review_checked_on": "2026-12-30"
     },
     {
       "source_id": "datos-gob-catalogue",
@@ -2555,10 +2872,13 @@
       "last_verified": null,
       "technical_status": "documentation_identified_payload_not_tested",
       "approval_status": "conditional",
-      "notes": "Discovery route, not a separate source of environmental measurements; linked datasets have independent rights. Remaining-source diagnostic 2026-12-30: http_error (HTTP 900); no source-wide outage inferred. Alternative/initial: blocked response_validation_failed. No ingestion approval; GitHub Actions runtime not verified.",
+      "notes": "Discovery route, not a separate source of environmental measurements; linked datasets have independent rights. Remaining-source diagnostic 2026-12-30: http_error (HTTP 900); no source-wide outage inferred. Alternative/initial: blocked response_validation_failed. No ingestion approval; GitHub Actions runtime not verified. Conditional-source review 2026-12-30: Documented public catalogue, current attempts yielded HTTP 900 or XML parse failure; catalogue access does not confer dataset rights. Next: Verify exact schema/endpoint with provider, keep links and individual data licence/provenance; no automated access bypass.",
       "remaining_api_probe_manifest": "metadata/remaining-api-test-results.json",
       "remaining_api_probe_status": "blocked",
-      "remaining_api_probe_checked_on": "2026-12-30"
+      "remaining_api_probe_checked_on": "2026-12-30",
+      "conditional_review_manifest": "metadata/conditional-approval-review.json",
+      "conditional_review_status": "continue_conditional",
+      "conditional_review_checked_on": "2026-12-30"
     },
     {
       "source_id": "upct-l2-cdom",
@@ -3101,11 +3421,14 @@
       "last_verified": null,
       "technical_status": "documentation_identified_payload_not_tested",
       "approval_status": "conditional",
-      "notes": "Official catalogue identifies 237.02 KB ZIP and CC BY 4.0. Web retrieval could not read ZIP; file-level dates, units and location types to verify. Date string in catalogue is ambiguous; no inferred exact dates. Remaining-source diagnostic 2026-12-30: Bounded response: {\"members\":2,\"uncompressed_bytes\":242337,\"extensions\":{\".xlsx\":1,\"\":1},\"scope\":\"ZIP structure and CRC only; publisher checksum, actual data content and QC not verified\"}. Alternative/initial: blocked (HTTP 900) http_error. Alternative/initial: blocked response_validation_failed. No ingestion approval; GitHub Actions runtime not verified.",
+      "notes": "Official catalogue identifies 237.02 KB ZIP and CC BY 4.0. Web retrieval could not read ZIP; file-level dates, units and location types to verify. Date string in catalogue is ambiguous; no inferred exact dates. Remaining-source diagnostic 2026-12-30: Bounded response: {\"members\":2,\"uncompressed_bytes\":242337,\"extensions\":{\".xlsx\":1,\"\":1},\"scope\":\"ZIP structure and CRC only; publisher checksum, actual data content and QC not verified\"}. Alternative/initial: blocked (HTTP 900) http_error. Alternative/initial: blocked response_validation_failed. No ingestion approval; GitHub Actions runtime not verified. Conditional-source review 2026-12-30: Pinned 242707-byte ZIP SHA matches; workbook has 272 nonempty rows, 57 columns, typed Day dates from 2021-03-09 through 2022-05-10. 188 coordinate rows inside current water polygon, 82 outside, 2 invalid. No repeated sample IDs in this sheet. Missingness and variable-definition labels counted, not measurement QC. Next: Check datum, sample matrix/system, units, methods, flags, possible sentinel values, and rights before approving a water-only product. Outside points may be valid groundwater/tillows; do not delete, reclassify by position alone, or merge DO and DO_mgL.",
       "documentation_url": null,
       "remaining_api_probe_manifest": "metadata/remaining-api-test-results.json",
       "remaining_api_probe_status": "archive_structure_pass",
-      "remaining_api_probe_checked_on": "2026-12-30"
+      "remaining_api_probe_checked_on": "2026-12-30",
+      "conditional_review_manifest": "metadata/conditional-approval-review.json",
+      "conditional_review_status": "continue_conditional",
+      "conditional_review_checked_on": "2026-12-30"
     },
     {
       "source_id": "zenodo-ect-track-6798292",
@@ -3132,10 +3455,13 @@
       "last_verified": null,
       "technical_status": "documentation_identified_payload_not_tested",
       "approval_status": "conditional",
-      "notes": "Record includes DB_Mar Menor.csv.csv; record is a journal article with attached data and software; CSV not read. Screen GPS traces for personal data. Do not import software archives. Secondary manual probe 2026-12-29: Matched record ID 6798292, DOI 10.5281/zenodo.6798292, public metadata and file access, 7 advertised files, metadata rights cc-by-4.0; no file contents or full rights scope verified. GitHub Actions runtime and full approval remain unverified.",
+      "notes": "Record includes DB_Mar Menor.csv.csv; record is a journal article with attached data and software; CSV not read. Screen GPS traces for personal data. Do not import software archives. Secondary manual probe 2026-12-29: Matched record ID 6798292, DOI 10.5281/zenodo.6798292, public metadata and file access, 7 advertised files, metadata rights cc-by-4.0; no file contents or full rights scope verified. GitHub Actions runtime and full approval remain unverified. Conditional-source review 2026-12-30: Public file inventory advertises 7 files (51789624 bytes), CC BY 4.0, publisher MD5 values; no files downloaded. Next: CSV schema/privacy review; do not download executable/software or expose GPS tracks and personal details.",
       "documentation_url": null,
       "secondary_api_probe_manifest": "metadata/secondary-api-test-results.json",
-      "secondary_api_probe_status": "bounded_api_pass"
+      "secondary_api_probe_status": "bounded_api_pass",
+      "conditional_review_manifest": "metadata/conditional-approval-review.json",
+      "conditional_review_status": "continue_conditional",
+      "conditional_review_checked_on": "2026-12-30"
     },
     {
       "source_id": "cora-sediment-metals",
@@ -3197,11 +3523,14 @@
       "last_verified": null,
       "technical_status": "documentation_identified_payload_not_tested",
       "approval_status": "conditional",
-      "notes": "UPCT research catalogue documents CC BY 4.0 and version DOI 10.5281/zenodo.23170105. Record files and units not inspected. Secondary manual probe 2026-12-29: Matched record ID 23170105, DOI 10.5281/zenodo.23170105, public metadata and file access, 1 advertised files, metadata rights cc-by-4.0; no file contents or full rights scope verified. GitHub Actions runtime and full approval remain unverified.",
+      "notes": "UPCT research catalogue documents CC BY 4.0 and version DOI 10.5281/zenodo.23170105. Record files and units not inspected. Secondary manual probe 2026-12-29: Matched record ID 23170105, DOI 10.5281/zenodo.23170105, public metadata and file access, 1 advertised files, metadata rights cc-by-4.0; no file contents or full rights scope verified. GitHub Actions runtime and full approval remain unverified. Conditional-source review 2026-12-30: Public file inventory advertises 1 files (63634 bytes), CC BY 4.0, publisher MD5 values; no files downloaded. Next: Small XLSX candidate: review exact publisher checksum, core geography, age model, chronology, units and rights before a data slice.",
       "documentation_url": null,
       "data_kind": "sediment_core",
       "secondary_api_probe_manifest": "metadata/secondary-api-test-results.json",
-      "secondary_api_probe_status": "bounded_api_pass"
+      "secondary_api_probe_status": "bounded_api_pass",
+      "conditional_review_manifest": "metadata/conditional-approval-review.json",
+      "conditional_review_status": "continue_conditional",
+      "conditional_review_checked_on": "2026-12-30"
     },
     {
       "source_id": "csic-sgd-microbial-supplement",
@@ -3293,11 +3622,14 @@
       "last_verified": null,
       "technical_status": "documentation_identified_payload_not_tested",
       "approval_status": "conditional",
-      "notes": "CC BY 4.0 record includes a 775.5 MB ZIP; not downloaded. Predicted chlorophyll from remote sensing and models, not direct measurements. Preprint status and publication/validation must be clearly disclosed. Secondary manual probe 2026-12-29: Matched record ID 18769187, DOI 10.5281/zenodo.18769187, public metadata and file access, 4 advertised files, metadata rights cc-by-4.0; no file contents or full rights scope verified. GitHub Actions runtime and full approval remain unverified.",
+      "notes": "CC BY 4.0 record includes a 775.5 MB ZIP; not downloaded. Predicted chlorophyll from remote sensing and models, not direct measurements. Preprint status and publication/validation must be clearly disclosed. Secondary manual probe 2026-12-29: Matched record ID 18769187, DOI 10.5281/zenodo.18769187, public metadata and file access, 4 advertised files, metadata rights cc-by-4.0; no file contents or full rights scope verified. GitHub Actions runtime and full approval remain unverified. Conditional-source review 2026-12-30: Public file inventory advertises 4 files (820327461 bytes), CC BY 4.0, publisher MD5 values; no files downloaded. Next: Large archive and predicted chlorophyll, no pixel tests; verify preprint, model validation, mask and product licence. Do not label predictions as direct chlorophyll observations.",
       "documentation_url": null,
       "data_kind": "model",
       "secondary_api_probe_manifest": "metadata/secondary-api-test-results.json",
-      "secondary_api_probe_status": "bounded_api_pass"
+      "secondary_api_probe_status": "bounded_api_pass",
+      "conditional_review_manifest": "metadata/conditional-approval-review.json",
+      "conditional_review_status": "continue_conditional",
+      "conditional_review_checked_on": "2026-12-30"
     },
     {
       "source_id": "chs-piezometry-series",
@@ -3324,10 +3656,13 @@
       "last_verified": null,
       "technical_status": "interactive_form_verified_no_payload",
       "approval_status": "conditional",
-      "notes": "Official form exposes water level relative to datum or depth, up to 10 points and date range. No public machine endpoint verified. Respect access constraints; confirm dataset-specific exceptions. Secondary manual probe 2026-12-29: Related public CHS MapServer layer 1 (Piezometría) count-only query returned 36 matching records. station-layer records only; no historical series. No timeseries, measurements or registered report payload verified. GitHub Actions runtime and full approval remain unverified.",
+      "notes": "Official form exposes water level relative to datum or depth, up to 10 points and date range. No public machine endpoint verified. Respect access constraints; confirm dataset-specific exceptions. Secondary manual probe 2026-12-29: Related public CHS MapServer layer 1 (Piezometría) count-only query returned 36 matching records. station-layer records only; no historical series. No timeseries, measurements or registered report payload verified. GitHub Actions runtime and full approval remain unverified. Conditional-source review 2026-12-30: Related ArcGIS station layers responded (36 and 66 records respectively), not verified measurement timeseries. General legal notice does not establish exact layer rights or series semantics. Next: Ask CHS for official machine-readable series/service terms, station identifiers, datum, depth/units, temporal coverage and quality. Do not infer nitrate or flow observations from station layer counts.",
       "documentation_url": null,
       "secondary_api_probe_manifest": "metadata/secondary-api-test-results.json",
-      "secondary_api_probe_status": "related_api_pass"
+      "secondary_api_probe_status": "related_api_pass",
+      "conditional_review_manifest": "metadata/conditional-approval-review.json",
+      "conditional_review_status": "continue_conditional",
+      "conditional_review_checked_on": "2026-12-30"
     },
     {
       "source_id": "chs-coastal-groundwater",
@@ -3354,10 +3689,13 @@
       "last_verified": null,
       "technical_status": "interactive_viewer_verified_no_payload",
       "approval_status": "conditional",
-      "notes": "CHS network page links this viewer and documents CSV export from piezometry attribute table. Interactive viewer verified; no machine data request established. Confirm separate viewer terms. Secondary manual probe 2026-12-29: Related public CHS MapServer layer 3 (Calidad subterranea) count-only query returned 66 matching records. related CHS groundwater layer; not the registered coastal viewer or its time series. No timeseries, measurements or registered report payload verified. GitHub Actions runtime and full approval remain unverified.",
+      "notes": "CHS network page links this viewer and documents CSV export from piezometry attribute table. Interactive viewer verified; no machine data request established. Confirm separate viewer terms. Secondary manual probe 2026-12-29: Related public CHS MapServer layer 3 (Calidad subterranea) count-only query returned 66 matching records. related CHS groundwater layer; not the registered coastal viewer or its time series. No timeseries, measurements or registered report payload verified. GitHub Actions runtime and full approval remain unverified. Conditional-source review 2026-12-30: Related ArcGIS station layers responded (36 and 66 records respectively), not verified measurement timeseries. General legal notice does not establish exact layer rights or series semantics. Next: Ask CHS for official machine-readable series/service terms, station identifiers, datum, depth/units, temporal coverage and quality. Do not infer nitrate or flow observations from station layer counts.",
       "documentation_url": "https://www.chsegura.es/es/cuenca/redes-de-control/piezometria/red-de-control-piezometrico/",
       "secondary_api_probe_manifest": "metadata/secondary-api-test-results.json",
-      "secondary_api_probe_status": "related_api_pass"
+      "secondary_api_probe_status": "related_api_pass",
+      "conditional_review_manifest": "metadata/conditional-approval-review.json",
+      "conditional_review_status": "continue_conditional",
+      "conditional_review_checked_on": "2026-12-30"
     },
     {
       "source_id": "canal-imida-nutrients",
