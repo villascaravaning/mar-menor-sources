@@ -1,4 +1,5 @@
 # Ilt, klorofyl og optiske indikatorer – 30. december 2026
+> **Senere upstream-kontrol (30. december 2026):** SMARTLAGOON-iltningsprocentens harmoniserede NetCDF-medlem og de 63 private måneds-/dybdeposter er i karantæne pga. dokumenteret tids-/dybdeordensafvigelse fra originalen. Tidligere nøgletællinger er alene formelle array-labels. Se [priority-four-review.md](priority-four-review.md).
 
 **39 pinned NetCDF-filer, 42 målearrays og 2.012.894 numeriske celler gennemgået.** Optællinger er kildeceller, inklusive satellitgridceller, ikke uafhængige prøver. Begge originale ZIP-filer og alle relevante medlemmers checksums matcher verificeret version 25014052. WGS84-tolkning foreløbig, når datum ikke er eksplicit; polygon ES070MSPF010300050. Ingen ny videnskabelig QC eller formel CF-test. Ingen rådata eller beregnede måleværdier committed.
 
