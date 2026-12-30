@@ -99,6 +99,15 @@ def approval(s, diagnostic, license_entry):
     need(nonempty(evidence.get("approved_scope")), "missing exact approved scope")
     need(nonempty(evidence.get("quality_policy")), "missing documented quality/missing/duplicate policy")
     need(evidence.get("display_mode") in {"historical_only", "current_eligible", "reference_only"}, "unknown display mode")
+    if evidence.get("approval_scope_type") == "manual_reference_snapshot":
+        need(evidence["display_mode"] == "reference_only", "manual reference snapshot cannot be a measurement")
+        need(evidence.get("scheduled_collection_allowed") is False, "manual reference snapshot cannot enable scheduling")
+        need(evidence.get("production_runtime_verified") is False, "manual reference snapshot cannot claim production runtime")
+        fields = evidence.get("allowed_fields")
+        need(isinstance(fields, list) and bool(fields) and all(nonempty(f) for f in fields)
+             and len(set(fields)) == len(fields), "explicit field allowlist required")
+        need(s["data_kind"] in {"bibliographic_metadata", "administrative_record", "taxonomic_metadata"},
+             "manual reference snapshot requires a reference data kind")
     if evidence["display_mode"] == "current_eligible":
         need(type(evidence.get("max_age_days")) is int and evidence["max_age_days"] >= 0,
              "missing freshness limit")
@@ -168,6 +177,27 @@ def validate(sources, licenses=None, diagnostics=None, *, expected_count=None):
     return len(by_id)
 
 
+def validate_automation_permission(status, sources):
+    """Separate an approved manual reference from authorization to schedule production collection."""
+    require(type(status.get("automation_enabled")) is bool, "automation flag must be boolean")
+    selected = status.get("production_source_ids", [])
+    require(isinstance(selected, list) and all(nonempty(x) for x in selected)
+            and len(set(selected)) == len(selected), "invalid production source list")
+    if not status["automation_enabled"]:
+        require(not selected, "production source list must be empty while automation is disabled")
+        return
+    require(bool(selected), "automation requires an explicit production source list")
+    by_id = index(sources, "register")
+    for sid in selected:
+        row = by_id.get(sid, {})
+        ev = row.get("validation_evidence", {})
+        require(row.get("approval_status") == "approved"
+                and ev.get("approval_scope_type") != "manual_reference_snapshot"
+                and ev.get("scheduled_collection_allowed") is True
+                and ev.get("production_runtime_verified") is True,
+                f"{sid}: approval does not authorize scheduled production collection")
+
+
 def validate_repository(root):
     root = Path(root)
     def read(rel):
@@ -184,8 +214,7 @@ def validate_repository(root):
     for state in STATUSES:
         require(status.get(state + "_sources") == sum(s["approval_status"] == state for s in sources),
                 f"update-status {state} count mismatch")
-    require(status.get("automation_enabled") is False or status.get("approved_sources", 0) > 0,
-            "automation cannot be enabled without approved sources")
+    validate_automation_permission(status, sources)
     return total
 
 
