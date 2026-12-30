@@ -86,5 +86,17 @@
   "csic_strict_lagoon_candidate_known_depth_rows": 112,
   "sediment_payload_http_status": 406,
   "environmental_candidate_software_tests_passed": 90,
-  "environmental_candidate_software_tests_optimized_passed": 90
+  "environmental_candidate_software_tests_optimized_passed": 90,
+  "temperature_salinity_audit": "metadata/temperature-salinity-audit.json",
+  "temperature_salinity_historical_members_screened": 38,
+  "temperature_salinity_arrays_screened": 40,
+  "belich_nominal_4m_temperature_candidate_cells": 200,
+  "belich_nominal_4m_salinity_candidate_cells": 199,
+  "belich_salinity_above_accuracy_spec_cells": 176,
+  "private_temperature_candidate_monthly_station_records": 99,
+  "upct_l4_recrosschecked_csvs": 2,
+  "upct_l2_recrosschecked_metadata_axes": 2,
+  "upct_l2_measurement_requests_failed": 2,
+  "temperature_salinity_software_tests_passed": 96,
+  "temperature_salinity_software_tests_optimized_passed": 96
 }
