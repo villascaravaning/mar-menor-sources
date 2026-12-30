@@ -423,7 +423,7 @@
       "last_verified": null,
       "technical_status": "all_9_files_integrity_passed_geographic_screening_review_required",
       "approval_status": "conditional",
-      "notes": "Zenodo v4 version DOI 10.5281/zenodo.25014052. CC BY 4.0 confirmed by DataCite. All 9 publisher-listed files supplied locally: 5 ZIP archives and 4 documentation files match publisher MD5 and sizes. 154 NetCDF files and 188 arrays read; 7,694,403 nonmissing finite numeric cells, not independent/quality-approved observations; 42 missing cells flagged good, 75 differing unit labels. Numeric coordinates in 147 files screened against valid MITECO 2022–27 water-body polygon ES070MSPF010300050. 35 files include outside pairs; 20 mixed, 15 outside-only; 7 lack exact numeric pairs. SIAM PDF confirms 12 catchment and 5 external stations, not independently checked against catchment polygon. Source-specific outside/coastal/interface/aggregate and QC, formal CF, methodology, rights, automated runtime unresolved. No raw measurements committed; previous 504/timeouts resolved only for manual inspection. Follow-up API probe 2026-12-29: live HTTP JSON with explicit InvenioRDM media type confirmed pinned and latest v4 record 25014052. All 9 files (29,308,073 bytes, 154 NetCDF candidates) downloaded directly without access token, matched publisher size/MD5 and previously verified SHA-256, ZIP checks passed; each first attempt. Test occurred in project execution environment, not GitHub Actions production runner; automated usage/rights, scientific quality and public-data approval remain unresolved. No raw files committed.",
+      "notes": "Zenodo v4 version DOI 10.5281/zenodo.25014052. CC BY 4.0 confirmed by DataCite. All 9 publisher-listed files supplied locally: 5 ZIP archives and 4 documentation files match publisher MD5 and sizes. 154 NetCDF files and 188 arrays read; 7,694,403 nonmissing finite numeric cells, not independent/quality-approved observations; 42 missing cells flagged good, 75 differing unit labels. Numeric coordinates in 147 files screened against valid MITECO 2022–27 water-body polygon ES070MSPF010300050. 35 files include outside pairs; 20 mixed, 15 outside-only; 7 lack exact numeric pairs. SIAM PDF confirms 12 catchment and 5 external stations, not independently checked against catchment polygon. Source-specific outside/coastal/interface/aggregate and QC, formal CF, methodology, rights, automated runtime unresolved. No raw measurements committed; previous 504/timeouts resolved only for manual inspection. Follow-up API probe 2026-12-29: live HTTP JSON with explicit InvenioRDM media type confirmed pinned and latest v4 record 25014052. All 9 files (29,308,073 bytes, 154 NetCDF candidates) downloaded directly without access token, matched publisher size/MD5 and previously verified SHA-256, ZIP checks passed; each first attempt. Test occurred in project execution environment, not GitHub Actions production runner; automated usage/rights, scientific quality and public-data approval remain unresolved. No raw files committed. Remaining-source diagnostic 2026-12-30: Prior pinned Zenodo v4 and 9 files verified 2026-12-29; not re-downloaded. See metadata/zenodo-api-test-results.json. No ingestion approval; GitHub Actions runtime not verified.",
       "documentation_url": "https://www.nature.com/articles/s41597-026-09151-6",
       "concept_doi": "10.5281/zenodo.24086446",
       "version_doi": "10.5281/zenodo.25014052",
@@ -563,7 +563,10 @@
         "no_numeric_coordinates": 7
       },
       "api_probe_manifest": "metadata/zenodo-api-test-results.json",
-      "api_probe_status": "manual_live_api_download_integrity_passed"
+      "api_probe_status": "manual_live_api_download_integrity_passed",
+      "remaining_api_probe_manifest": "metadata/remaining-api-test-results.json",
+      "remaining_api_probe_status": "previously_verified",
+      "remaining_api_probe_checked_on": "2026-12-30"
     },
     {
       "source_id": "zenodo-nautilus-11359174",
@@ -619,7 +622,10 @@
       "last_verified": null,
       "technical_status": "catalog_visible_data_access_restricted",
       "approval_status": "pending",
-      "notes": "L0 measurements after QC; password requested. Do not fetch without authorised access. Catalog listing visible; does not establish access to file payloads."
+      "notes": "L0 measurements after QC; password requested. Do not fetch without authorised access. Catalog listing visible; does not establish access to file payloads. Remaining-source diagnostic 2026-12-30: Bounded response: {\"child_catalogues\":3,\"dataset_entries\":0,\"netcdf_entries\":0,\"scope\":\"catalogue entries only, not time series or observations\"}. No ingestion approval; GitHub Actions runtime not verified.",
+      "remaining_api_probe_manifest": "metadata/remaining-api-test-results.json",
+      "remaining_api_probe_status": "bounded_api_pass",
+      "remaining_api_probe_checked_on": "2026-12-30"
     },
     {
       "source_id": "upct-l2",
@@ -646,8 +652,11 @@
       "last_verified": null,
       "technical_status": "catalog_verified",
       "approval_status": "pending",
-      "notes": "Open download according to UPCT documentation, already interpolated. Specific variable files, dates and reuse terms pending. Eight named NetCDF products recorded separately as children; parent is discovery, not independent observations.",
-      "documentation_url": "https://marmenor.upct.es/docs/"
+      "notes": "Open download according to UPCT documentation, already interpolated. Specific variable files, dates and reuse terms pending. Eight named NetCDF products recorded separately as children; parent is discovery, not independent observations. Remaining-source diagnostic 2026-12-30: Bounded response: {\"child_catalogues\":1,\"dataset_entries\":14,\"netcdf_entries\":14,\"scope\":\"catalogue entries only, not time series or observations\"}. No ingestion approval; GitHub Actions runtime not verified.",
+      "documentation_url": "https://marmenor.upct.es/docs/",
+      "remaining_api_probe_manifest": "metadata/remaining-api-test-results.json",
+      "remaining_api_probe_status": "bounded_api_pass",
+      "remaining_api_probe_checked_on": "2026-12-30"
     },
     {
       "source_id": "upct-l3",
@@ -674,7 +683,10 @@
       "last_verified": null,
       "technical_status": "documentation_identified_payload_not_tested",
       "approval_status": "link_only",
-      "notes": "Maps derived from linear/radial interpolation. Identify exact WMS/WPS endpoints and licence; not direct sampling."
+      "notes": "Maps derived from linear/radial interpolation. Identify exact WMS/WPS endpoints and licence; not direct sampling. Remaining-source diagnostic 2026-12-30: Official HTML prefix accessible; no measured values, document or dataset content verified. No ingestion approval; GitHub Actions runtime not verified.",
+      "remaining_api_probe_manifest": "metadata/remaining-api-test-results.json",
+      "remaining_api_probe_status": "portal_only",
+      "remaining_api_probe_checked_on": "2026-12-30"
     },
     {
       "source_id": "belich-2024-08",
@@ -701,7 +713,10 @@
       "last_verified": null,
       "technical_status": "documentation_identified_payload_not_tested",
       "approval_status": "link_only",
-      "notes": "Documents sampling since 2016, monthly initially and fortnightly after BELICH began in 2023; mixed in situ, buoy, satellite and optical data. Link to report, no copied charts."
+      "notes": "Documents sampling since 2016, monthly initially and fortnightly after BELICH began in 2023; mixed in situ, buoy, satellite and optical data. Link to report, no copied charts. Remaining-source diagnostic 2026-12-30: response_validation_failed (ValidationError); no source-wide outage inferred. No ingestion approval; GitHub Actions runtime not verified.",
+      "remaining_api_probe_manifest": "metadata/remaining-api-test-results.json",
+      "remaining_api_probe_status": "blocked",
+      "remaining_api_probe_checked_on": "2026-12-30"
     },
     {
       "source_id": "belich-2023-12",
@@ -728,7 +743,10 @@
       "last_verified": null,
       "technical_status": "documentation_identified_payload_not_tested",
       "approval_status": "link_only",
-      "notes": "Historical monitoring documentation; confirm original series before extracting values."
+      "notes": "Historical monitoring documentation; confirm original series before extracting values. Remaining-source diagnostic 2026-12-30: response_validation_failed (ValidationError); no source-wide outage inferred. No ingestion approval; GitHub Actions runtime not verified.",
+      "remaining_api_probe_manifest": "metadata/remaining-api-test-results.json",
+      "remaining_api_probe_status": "blocked",
+      "remaining_api_probe_checked_on": "2026-12-30"
     },
     {
       "source_id": "smartlagoon-swatplus-14929893",
@@ -784,9 +802,12 @@
       "last_verified": null,
       "technical_status": "service_documentation_verified",
       "approval_status": "link_only",
-      "notes": "Project and digital twin documented; specific downloadable dataset and reuse terms unconfirmed. Link only. Official services describe the integrated physical-chemical viewer (UPCT/IMIDA, mid-2017 to end-2024), and separately AI-based chlorophyll predictions. This does not establish a newer measured data series or permission to republish outputs.",
+      "notes": "Project and digital twin documented; specific downloadable dataset and reuse terms unconfirmed. Link only. Official services describe the integrated physical-chemical viewer (UPCT/IMIDA, mid-2017 to end-2024), and separately AI-based chlorophyll predictions. This does not establish a newer measured data series or permission to republish outputs. Remaining-source diagnostic 2026-12-30: Official HTML prefix accessible; no measured values, document or dataset content verified. No ingestion approval; GitHub Actions runtime not verified.",
       "documentation_url": "https://nereidas.um.es/services",
-      "viewer_code_url": "https://github.com/Antonio-MI/nereidas-dash"
+      "viewer_code_url": "https://github.com/Antonio-MI/nereidas-dash",
+      "remaining_api_probe_manifest": "metadata/remaining-api-test-results.json",
+      "remaining_api_probe_status": "portal_only",
+      "remaining_api_probe_checked_on": "2026-12-30"
     },
     {
       "source_id": "canal-dashboard",
@@ -873,7 +894,10 @@
       "last_verified": null,
       "technical_status": "documentation_identified_payload_not_tested",
       "approval_status": "link_only",
-      "notes": "2025 statutory implementation report confirms six open-data environmental parameters; use link and original document dates."
+      "notes": "2025 statutory implementation report confirms six open-data environmental parameters; use link and original document dates. Remaining-source diagnostic 2026-12-30: PDF prefix signature verified; no document content or scientific/legal interpretation validated. No ingestion approval; GitHub Actions runtime not verified.",
+      "remaining_api_probe_manifest": "metadata/remaining-api-test-results.json",
+      "remaining_api_probe_status": "document_prefix_pass",
+      "remaining_api_probe_checked_on": "2026-12-30"
     },
     {
       "source_id": "econet-environment",
@@ -900,7 +924,10 @@
       "last_verified": null,
       "technical_status": "documentation_identified_payload_not_tested",
       "approval_status": "link_only",
-      "notes": "Contains Mar Menor protected-area statistics; confirm edition, boundaries and licensing before republishing; no regional health statistics."
+      "notes": "Contains Mar Menor protected-area statistics; confirm edition, boundaries and licensing before republishing; no regional health statistics. Remaining-source diagnostic 2026-12-30: PDF prefix signature verified; no document content or scientific/legal interpretation validated. No ingestion approval; GitHub Actions runtime not verified.",
+      "remaining_api_probe_manifest": "metadata/remaining-api-test-results.json",
+      "remaining_api_probe_status": "document_prefix_pass",
+      "remaining_api_probe_checked_on": "2026-12-30"
     },
     {
       "source_id": "mapmm",
@@ -927,7 +954,10 @@
       "last_verified": null,
       "technical_status": "documentation_identified_payload_not_tested",
       "approval_status": "link_only",
-      "notes": "Programme and announced budget; separate funding, awarded contracts and actual expenditure. No aggregate amounts imported."
+      "notes": "Programme and announced budget; separate funding, awarded contracts and actual expenditure. No aggregate amounts imported. Remaining-source diagnostic 2026-12-30: Official HTML prefix accessible; no measured values, document or dataset content verified. No ingestion approval; GitHub Actions runtime not verified.",
+      "remaining_api_probe_manifest": "metadata/remaining-api-test-results.json",
+      "remaining_api_probe_status": "portal_only",
+      "remaining_api_probe_checked_on": "2026-12-30"
     },
     {
       "source_id": "miteco-buoys",
@@ -954,7 +984,10 @@
       "last_verified": null,
       "technical_status": "documentation_identified_payload_not_tested",
       "approval_status": "link_only",
-      "notes": "Official announcement; equipment deployment, not a sensor data endpoint."
+      "notes": "Official announcement; equipment deployment, not a sensor data endpoint. Remaining-source diagnostic 2026-12-30: Official HTML prefix accessible; no measured values, document or dataset content verified. No ingestion approval; GitHub Actions runtime not verified.",
+      "remaining_api_probe_manifest": "metadata/remaining-api-test-results.json",
+      "remaining_api_probe_status": "portal_only",
+      "remaining_api_probe_checked_on": "2026-12-30"
     },
     {
       "source_id": "miteco-evaluation",
@@ -981,7 +1014,10 @@
       "last_verified": null,
       "technical_status": "documentation_identified_payload_not_tested",
       "approval_status": "link_only",
-      "notes": "Evaluation agreement, not proof of completed measures."
+      "notes": "Evaluation agreement, not proof of completed measures. Remaining-source diagnostic 2026-12-30: Official HTML prefix accessible; no measured values, document or dataset content verified. No ingestion approval; GitHub Actions runtime not verified.",
+      "remaining_api_probe_manifest": "metadata/remaining-api-test-results.json",
+      "remaining_api_probe_status": "portal_only",
+      "remaining_api_probe_checked_on": "2026-12-30"
     },
     {
       "source_id": "chs-nitrates-2021",
@@ -1037,7 +1073,10 @@
       "last_verified": null,
       "technical_status": "documentation_identified_payload_not_tested",
       "approval_status": "link_only",
-      "notes": "Use only relevant Campo de Cartagena groundwater body 070.052. CHS general portal terms CC BY-SA 4.0 unless otherwise stated; verify document/third-party exceptions; keep link-only until scoped rights check."
+      "notes": "Use only relevant Campo de Cartagena groundwater body 070.052. CHS general portal terms CC BY-SA 4.0 unless otherwise stated; verify document/third-party exceptions; keep link-only until scoped rights check. Remaining-source diagnostic 2026-12-30: PDF prefix signature verified; no document content or scientific/legal interpretation validated. No ingestion approval; GitHub Actions runtime not verified.",
+      "remaining_api_probe_manifest": "metadata/remaining-api-test-results.json",
+      "remaining_api_probe_status": "document_prefix_pass",
+      "remaining_api_probe_checked_on": "2026-12-30"
     },
     {
       "source_id": "chs-groundwater-2022",
@@ -1064,7 +1103,10 @@
       "last_verified": null,
       "technical_status": "documentation_identified_payload_not_tested",
       "approval_status": "link_only",
-      "notes": "Filter to relevant groundwater body; do not aggregate entire Segura basin. CHS general portal terms CC BY-SA 4.0 unless otherwise stated; verify document/third-party exceptions; keep link-only until scoped rights check."
+      "notes": "Filter to relevant groundwater body; do not aggregate entire Segura basin. CHS general portal terms CC BY-SA 4.0 unless otherwise stated; verify document/third-party exceptions; keep link-only until scoped rights check. Remaining-source diagnostic 2026-12-30: PDF prefix signature verified; no document content or scientific/legal interpretation validated. No ingestion approval; GitHub Actions runtime not verified.",
+      "remaining_api_probe_manifest": "metadata/remaining-api-test-results.json",
+      "remaining_api_probe_status": "document_prefix_pass",
+      "remaining_api_probe_checked_on": "2026-12-30"
     },
     {
       "source_id": "chs-piezometry",
@@ -1091,7 +1133,10 @@
       "last_verified": null,
       "technical_status": "documentation_identified_payload_not_tested",
       "approval_status": "link_only",
-      "notes": "Historical piezometric records shown in assessment; station access and raw series pending. CHS general portal terms CC BY-SA 4.0 unless otherwise stated; verify document/third-party exceptions; keep link-only until scoped rights check."
+      "notes": "Historical piezometric records shown in assessment; station access and raw series pending. CHS general portal terms CC BY-SA 4.0 unless otherwise stated; verify document/third-party exceptions; keep link-only until scoped rights check. Remaining-source diagnostic 2026-12-30: PDF prefix signature verified; no document content or scientific/legal interpretation validated. No ingestion approval; GitHub Actions runtime not verified.",
+      "remaining_api_probe_manifest": "metadata/remaining-api-test-results.json",
+      "remaining_api_probe_status": "document_prefix_pass",
+      "remaining_api_probe_checked_on": "2026-12-30"
     },
     {
       "source_id": "chs-saih",
@@ -1147,7 +1192,10 @@
       "last_verified": null,
       "technical_status": "documentation_identified_payload_not_tested",
       "approval_status": "link_only",
-      "notes": "Discharge at the mouth; flow and nitrate context, no transcribed data yet. CHS general portal terms CC BY-SA 4.0 unless otherwise stated; verify document/third-party exceptions; keep link-only until scoped rights check."
+      "notes": "Discharge at the mouth; flow and nitrate context, no transcribed data yet. CHS general portal terms CC BY-SA 4.0 unless otherwise stated; verify document/third-party exceptions; keep link-only until scoped rights check. Remaining-source diagnostic 2026-12-30: PDF prefix signature verified; no document content or scientific/legal interpretation validated. No ingestion approval; GitHub Actions runtime not verified.",
+      "remaining_api_probe_manifest": "metadata/remaining-api-test-results.json",
+      "remaining_api_probe_status": "document_prefix_pass",
+      "remaining_api_probe_checked_on": "2026-12-30"
     },
     {
       "source_id": "igme-gr009",
@@ -1174,7 +1222,10 @@
       "last_verified": null,
       "technical_status": "documentation_identified_payload_not_tested",
       "approval_status": "link_only",
-      "notes": "Geological context only; not a groundwater time series."
+      "notes": "Geological context only; not a groundwater time series. Remaining-source diagnostic 2026-12-30: Official HTML prefix accessible; no measured values, document or dataset content verified. No ingestion approval; GitHub Actions runtime not verified.",
+      "remaining_api_probe_manifest": "metadata/remaining-api-test-results.json",
+      "remaining_api_probe_status": "portal_only",
+      "remaining_api_probe_checked_on": "2026-12-30"
     },
     {
       "source_id": "igme-isopiezas",
@@ -1201,7 +1252,10 @@
       "last_verified": null,
       "technical_status": "documentation_identified_payload_not_tested",
       "approval_status": "link_only",
-      "notes": "Historic map; determine date, rights and hydrogeological relevance before digitisation."
+      "notes": "Historic map; determine date, rights and hydrogeological relevance before digitisation. Remaining-source diagnostic 2026-12-30: http_error (HTTP 500); no source-wide outage inferred. No ingestion approval; GitHub Actions runtime not verified.",
+      "remaining_api_probe_manifest": "metadata/remaining-api-test-results.json",
+      "remaining_api_probe_status": "blocked",
+      "remaining_api_probe_checked_on": "2026-12-30"
     },
     {
       "source_id": "zenodo-nitrate-14865102",
@@ -1257,8 +1311,11 @@
       "last_verified": null,
       "technical_status": "documentation_identified_payload_not_tested",
       "approval_status": "pending",
-      "notes": "European collection; Mar Menor-specific station and water-body coverage not yet confirmed. Check product licence, filter and station coordinates. Official metadata for separate Waterbase ICM 2023 record lists CC BY 4.0, but not verified for exact registered record UUID fbf3717c-cd7b-4785-933a-d0cf510542e1; preserve pending rather than transferring licence from another record.",
-      "license_candidate_url": "https://sdi.eea.europa.eu/catalogue/datahub/api/records/beb570c1-4dd3-4edd-973c-9fe912cfaca5/formatters/xsl-view?approved=true&language=eng&output=pdf"
+      "notes": "European collection; Mar Menor-specific station and water-body coverage not yet confirmed. Check product licence, filter and station coordinates. Official metadata for separate Waterbase ICM 2023 record lists CC BY 4.0, but not verified for exact registered record UUID fbf3717c-cd7b-4785-933a-d0cf510542e1; preserve pending rather than transferring licence from another record. Remaining-source diagnostic 2026-12-30: Official HTML prefix accessible; no measured values, document or dataset content verified. Alternative/initial: blocked (HTTP 503) http_error. No ingestion approval; GitHub Actions runtime not verified.",
+      "license_candidate_url": "https://sdi.eea.europa.eu/catalogue/datahub/api/records/beb570c1-4dd3-4edd-973c-9fe912cfaca5/formatters/xsl-view?approved=true&language=eng&output=pdf",
+      "remaining_api_probe_manifest": "metadata/remaining-api-test-results.json",
+      "remaining_api_probe_status": "portal_only",
+      "remaining_api_probe_checked_on": "2026-12-30"
     },
     {
       "source_id": "wise-freshwater",
@@ -1285,7 +1342,10 @@
       "last_verified": null,
       "technical_status": "documentation_identified_payload_not_tested",
       "approval_status": "link_only",
-      "notes": "Water Framework Directive context, not a standalone data series."
+      "notes": "Water Framework Directive context, not a standalone data series. Remaining-source diagnostic 2026-12-30: http_error (HTTP 502); no source-wide outage inferred. No ingestion approval; GitHub Actions runtime not verified.",
+      "remaining_api_probe_manifest": "metadata/remaining-api-test-results.json",
+      "remaining_api_probe_status": "blocked",
+      "remaining_api_probe_checked_on": "2026-12-30"
     },
     {
       "source_id": "boe-ley-3-2020",
@@ -1372,7 +1432,10 @@
       "last_verified": null,
       "technical_status": "documentation_identified_payload_not_tested",
       "approval_status": "link_only",
-      "notes": "Official legal source; link to original."
+      "notes": "Official legal source; link to original. Remaining-source diagnostic 2026-12-30: Official HTML prefix accessible; no measured values, document or dataset content verified. No ingestion approval; GitHub Actions runtime not verified.",
+      "remaining_api_probe_manifest": "metadata/remaining-api-test-results.json",
+      "remaining_api_probe_status": "portal_only",
+      "remaining_api_probe_checked_on": "2026-12-30"
     },
     {
       "source_id": "boe-api",
@@ -1399,8 +1462,11 @@
       "last_verified": null,
       "technical_status": "documentation_identified_payload_not_tested",
       "approval_status": "conditional",
-      "notes": "API intended for reuse; consolidated versions merely informative. Confirm full reuse conditions before ingestion. Source links only until then. Two exact law metadata sub-endpoints returned XML successfully with Accept: application/xml. See priority-api-test-results.json; wider API endpoints and full legal content not tested.",
-      "related_api_probe_manifest": "metadata/priority-api-test-results.json"
+      "notes": "API intended for reuse; consolidated versions merely informative. Confirm full reuse conditions before ingestion. Source links only until then. Two exact law metadata sub-endpoints returned XML successfully with Accept: application/xml. See priority-api-test-results.json; wider API endpoints and full legal content not tested. Remaining-source diagnostic 2026-12-30: Two exact law API tests 2026-12-29; no full legal analysis. See metadata/priority-api-test-results.json. No ingestion approval; GitHub Actions runtime not verified.",
+      "related_api_probe_manifest": "metadata/priority-api-test-results.json",
+      "remaining_api_probe_manifest": "metadata/remaining-api-test-results.json",
+      "remaining_api_probe_status": "previously_verified",
+      "remaining_api_probe_checked_on": "2026-12-30"
     },
     {
       "source_id": "borm-ley-3-2020",
@@ -1427,7 +1493,10 @@
       "last_verified": null,
       "technical_status": "documentation_identified_payload_not_tested",
       "approval_status": "link_only",
-      "notes": "Original regional publication 1 August 2020; not a distinct legal event from BOE copy."
+      "notes": "Original regional publication 1 August 2020; not a distinct legal event from BOE copy. Remaining-source diagnostic 2026-12-30: PDF prefix signature verified; no document content or scientific/legal interpretation validated. No ingestion approval; GitHub Actions runtime not verified.",
+      "remaining_api_probe_manifest": "metadata/remaining-api-test-results.json",
+      "remaining_api_probe_status": "document_prefix_pass",
+      "remaining_api_probe_checked_on": "2026-12-30"
     },
     {
       "source_id": "assembly-sidi-0962",
@@ -1454,7 +1523,10 @@
       "last_verified": null,
       "technical_status": "documentation_identified_payload_not_tested",
       "approval_status": "link_only",
-      "notes": "Parliamentary initiative candidate; verify content and connection to lagoon before displaying."
+      "notes": "Parliamentary initiative candidate; verify content and connection to lagoon before displaying. Remaining-source diagnostic 2026-12-30: http_error (HTTP 400); no source-wide outage inferred. No ingestion approval; GitHub Actions runtime not verified.",
+      "remaining_api_probe_manifest": "metadata/remaining-api-test-results.json",
+      "remaining_api_probe_status": "blocked",
+      "remaining_api_probe_checked_on": "2026-12-30"
     },
     {
       "source_id": "tc-2024-115",
@@ -1481,7 +1553,10 @@
       "last_verified": null,
       "technical_status": "documentation_identified_payload_not_tested",
       "approval_status": "link_only",
-      "notes": "Press note about challenge to Ley 19/2022; obtain judgment itself before substantive legal presentation."
+      "notes": "Press note about challenge to Ley 19/2022; obtain judgment itself before substantive legal presentation. Remaining-source diagnostic 2026-12-30: http_error (HTTP 403); no source-wide outage inferred. No ingestion approval; GitHub Actions runtime not verified.",
+      "remaining_api_probe_manifest": "metadata/remaining-api-test-results.json",
+      "remaining_api_probe_status": "blocked",
+      "remaining_api_probe_checked_on": "2026-12-30"
     },
     {
       "source_id": "cendoj",
@@ -1508,7 +1583,10 @@
       "last_verified": null,
       "technical_status": "documentation_identified_payload_not_tested",
       "approval_status": "pending",
-      "notes": "General court archive route; exact lagoon judgments and conditions pending. Do not bulk ingest court documents or personal information."
+      "notes": "General court archive route; exact lagoon judgments and conditions pending. Do not bulk ingest court documents or personal information. Remaining-source diagnostic 2026-12-30: PDF prefix signature verified; no document content or scientific/legal interpretation validated. No ingestion approval; GitHub Actions runtime not verified.",
+      "remaining_api_probe_manifest": "metadata/remaining-api-test-results.json",
+      "remaining_api_probe_status": "document_prefix_pass",
+      "remaining_api_probe_checked_on": "2026-12-30"
     },
     {
       "source_id": "sigpac-mapa-fega",
@@ -1535,8 +1613,11 @@
       "last_verified": null,
       "technical_status": "documentation_identified_payload_not_tested",
       "approval_status": "pending",
-      "notes": "Use aggregate land-use context only where relevant to lagoon; dataset licence, service endpoints and dates pending.",
-      "documentation_url": "https://www.mapa.gob.es/es/agricultura/temas/sistema-de-informacion-geografica-de-parcelas-agricolas-sigpac-/"
+      "notes": "Use aggregate land-use context only where relevant to lagoon; dataset licence, service endpoints and dates pending. Remaining-source diagnostic 2026-12-30: Bounded response: {\"named_layers\":5,\"layer_names\":[\"AU.Sigpac:cultivo_declarado\",\"AU.Sigpac:e_paisaje\",\"AU.Sigpac:e_paisaje_linea\",\"AU.Sigpac:e_paisaje_punto\",\"AU.Sigpac:recinto\"],\"scope\":\"service capabilities only; no parcels, pixels, ownership, measurements or exact local coverage verified\"}. Alternative/initial: blocked (HTTP 502) http_error. Alternative/initial: related_api_pass. No ingestion approval; GitHub Actions runtime not verified.",
+      "documentation_url": "https://www.mapa.gob.es/es/agricultura/temas/sistema-de-informacion-geografica-de-parcelas-agricolas-sigpac-/",
+      "remaining_api_probe_manifest": "metadata/remaining-api-test-results.json",
+      "remaining_api_probe_status": "bounded_api_pass",
+      "remaining_api_probe_checked_on": "2026-12-30"
     },
     {
       "source_id": "mapa-wms",
@@ -1563,7 +1644,10 @@
       "last_verified": null,
       "technical_status": "documentation_identified_payload_not_tested",
       "approval_status": "pending",
-      "notes": "Service for discovery; layer-specific licence and coverage pending. WMS not necessarily suitable for download."
+      "notes": "Service for discovery; layer-specific licence and coverage pending. WMS not necessarily suitable for download. Remaining-source diagnostic 2026-12-30: Bounded response: {\"named_layers\":1,\"layer_names\":[\"LC.LandCoverSurfaces\"],\"scope\":\"service capabilities only; no parcels, pixels, ownership, measurements or exact local coverage verified\"}. No ingestion approval; GitHub Actions runtime not verified.",
+      "remaining_api_probe_manifest": "metadata/remaining-api-test-results.json",
+      "remaining_api_probe_status": "bounded_api_pass",
+      "remaining_api_probe_checked_on": "2026-12-30"
     },
     {
       "source_id": "imida-siam",
@@ -1590,7 +1674,10 @@
       "last_verified": null,
       "technical_status": "documentation_identified_payload_not_tested",
       "approval_status": "pending",
-      "notes": "Documented regional automatic station network. Exact relevant station data download/API, terms and dates pending."
+      "notes": "Documented regional automatic station network. Exact relevant station data download/API, terms and dates pending. Remaining-source diagnostic 2026-12-30: response_validation_failed (UnicodeDecodeError); no source-wide outage inferred. Alternative/initial: blocked (HTTP 500) http_error. No ingestion approval; GitHub Actions runtime not verified.",
+      "remaining_api_probe_manifest": "metadata/remaining-api-test-results.json",
+      "remaining_api_probe_status": "blocked",
+      "remaining_api_probe_checked_on": "2026-12-30"
     },
     {
       "source_id": "catastro-inspire",
@@ -1617,7 +1704,10 @@
       "last_verified": null,
       "technical_status": "documentation_identified_payload_not_tested",
       "approval_status": "pending",
-      "notes": "Use only non-personal geometry if relevant; no ownership/occupant information. Review full service-specific terms."
+      "notes": "Use only non-personal geometry if relevant; no ownership/occupant information. Review full service-specific terms. Remaining-source diagnostic 2026-12-30: Bounded response: {\"named_layers\":7,\"layer_names\":[\"AD.Address\",\"AU.AdministrativeBoundary\",\"AU.AdministrativeUnit\",\"BU.Building\",\"BU.BuildingPart\",\"CP.CadastralParcel\",\"CP.CadastralZoning\"],\"scope\":\"service capabilities only; no parcels, pixels, ownership, measurements or exact local coverage verified\"}. No ingestion approval; GitHub Actions runtime not verified.",
+      "remaining_api_probe_manifest": "metadata/remaining-api-test-results.json",
+      "remaining_api_probe_status": "bounded_api_pass",
+      "remaining_api_probe_checked_on": "2026-12-30"
     },
     {
       "source_id": "ign-siose",
@@ -1644,7 +1734,10 @@
       "last_verified": null,
       "technical_status": "documentation_identified_payload_not_tested",
       "approval_status": "conditional",
-      "notes": "Licence compatible with CC BY 4.0 for covered products; preserve product-specific author credit. Filter to lagoon-relevant area; no separate regional atlas."
+      "notes": "Licence compatible with CC BY 4.0 for covered products; preserve product-specific author credit. Filter to lagoon-relevant area; no separate regional atlas. Remaining-source diagnostic 2026-12-30: Bounded response: {\"named_layers\":2,\"layer_names\":[\"LC.LandCoverSurfaces\",\"LU.ExistingLandUse\"],\"scope\":\"service capabilities only; no parcels, pixels, ownership, measurements or exact local coverage verified\"}. No ingestion approval; GitHub Actions runtime not verified.",
+      "remaining_api_probe_manifest": "metadata/remaining-api-test-results.json",
+      "remaining_api_probe_status": "related_api_pass",
+      "remaining_api_probe_checked_on": "2026-12-30"
     },
     {
       "source_id": "aemet-opendata",
@@ -1739,10 +1832,13 @@
       "last_verified": null,
       "technical_status": "documentation_identified_payload_not_tested",
       "approval_status": "conditional",
-      "notes": "Reanalysis, not direct observations. Dataset from 1940 onward; account and specific licence acceptance may be required. Filter to Mar Menor-relevant grid cells. Exact time-series product catalogue lists CC-BY licence and DOI; login and licence acceptance are required before submitting request. No account terms accepted and no payload retrieved. Confirm full licence version and access rules rather than assuming a generic Copernicus licence.",
+      "notes": "Reanalysis, not direct observations. Dataset from 1940 onward; account and specific licence acceptance may be required. Filter to Mar Menor-relevant grid cells. Exact time-series product catalogue lists CC-BY licence and DOI; login and licence acceptance are required before submitting request. No account terms accepted and no payload retrieved. Confirm full licence version and access rules rather than assuming a generic Copernicus licence. Remaining-source diagnostic 2026-12-30: CDS personal API token and dataset terms acceptance required for selected access method. No ingestion approval; GitHub Actions runtime not verified.",
       "data_kind": "reanalysis",
       "product_doi": "10.24381/1cf1ad76",
-      "documentation_url": "https://cds.climate.copernicus.eu/datasets/reanalysis-era5-single-levels-timeseries?tab=download"
+      "documentation_url": "https://cds.climate.copernicus.eu/datasets/reanalysis-era5-single-levels-timeseries?tab=download",
+      "remaining_api_probe_manifest": "metadata/remaining-api-test-results.json",
+      "remaining_api_probe_status": "not_tested",
+      "remaining_api_probe_checked_on": "2026-12-30"
     },
     {
       "source_id": "cds-agromet",
@@ -1769,10 +1865,13 @@
       "last_verified": null,
       "technical_status": "documentation_identified_payload_not_tested",
       "approval_status": "conditional",
-      "notes": "1979 onward derived indicators; check licence and relevance to lagoon before use. Exact time-series product catalogue lists CC-BY licence and DOI; login and licence acceptance are required before submitting request. No account terms accepted and no payload retrieved. Confirm full licence version and access rules rather than assuming a generic Copernicus licence.",
+      "notes": "1979 onward derived indicators; check licence and relevance to lagoon before use. Exact time-series product catalogue lists CC-BY licence and DOI; login and licence acceptance are required before submitting request. No account terms accepted and no payload retrieved. Confirm full licence version and access rules rather than assuming a generic Copernicus licence. Remaining-source diagnostic 2026-12-30: CDS personal API token and dataset terms acceptance required; product selection and coverage unresolved. No ingestion approval; GitHub Actions runtime not verified.",
       "data_kind": "reanalysis",
       "product_doi": "10.24381/f9c1f09d",
-      "documentation_url": "https://cds.climate.copernicus.eu/datasets/sis-agrometeorological-indicators-timeseries?tab=download"
+      "documentation_url": "https://cds.climate.copernicus.eu/datasets/sis-agrometeorological-indicators-timeseries?tab=download",
+      "remaining_api_probe_manifest": "metadata/remaining-api-test-results.json",
+      "remaining_api_probe_status": "not_tested",
+      "remaining_api_probe_checked_on": "2026-12-30"
     },
     {
       "source_id": "copernicus-dataspace",
@@ -1889,8 +1988,11 @@
       "last_verified": null,
       "technical_status": "documentation_identified_payload_not_tested",
       "approval_status": "pending",
-      "notes": "Locate relevant stations and assess if outside lagoon; do not represent coastal sea values as lagoon measurements.",
-      "documentation_url": "https://www.puertos.es/servicios/oceanografia/faqs"
+      "notes": "Locate relevant stations and assess if outside lagoon; do not represent coastal sea values as lagoon measurements. Remaining-source diagnostic 2026-12-30: Official HTML prefix accessible; no measured values, document or dataset content verified. No ingestion approval; GitHub Actions runtime not verified.",
+      "documentation_url": "https://www.puertos.es/servicios/oceanografia/faqs",
+      "remaining_api_probe_manifest": "metadata/remaining-api-test-results.json",
+      "remaining_api_probe_status": "portal_only",
+      "remaining_api_probe_checked_on": "2026-12-30"
     },
     {
       "source_id": "socib-data",
@@ -2065,7 +2167,10 @@
       "last_verified": null,
       "technical_status": "documentation_identified_payload_not_tested",
       "approval_status": "pending",
-      "notes": "Account/key and applicable data-use terms required. Global threat status not local lagoon abundance."
+      "notes": "Account/key and applicable data-use terms required. Global threat status not local lagoon abundance. Remaining-source diagnostic 2026-12-30: IUCN API v4 key and use/republication terms required. No ingestion approval; GitHub Actions runtime not verified.",
+      "remaining_api_probe_manifest": "metadata/remaining-api-test-results.json",
+      "remaining_api_probe_status": "not_tested",
+      "remaining_api_probe_checked_on": "2026-12-30"
     },
     {
       "source_id": "openalex-works",
@@ -2181,7 +2286,10 @@
       "last_verified": null,
       "technical_status": "documentation_identified_payload_not_tested",
       "approval_status": "conditional",
-      "notes": "CC BY for graph, some parts CC0. Confirm current version and acknowledgement. Publications and full text have separate rights."
+      "notes": "CC BY for graph, some parts CC0. Confirm current version and acknowledgement. Publications and full text have separate rights. Remaining-source diagnostic 2026-12-30: Bounded response: {\"sample_records\":2,\"scope\":\"bibliographic candidates; not full text or independent scientific validation\"}. No ingestion approval; GitHub Actions runtime not verified.",
+      "remaining_api_probe_manifest": "metadata/remaining-api-test-results.json",
+      "remaining_api_probe_status": "bounded_api_pass",
+      "remaining_api_probe_checked_on": "2026-12-30"
     },
     {
       "source_id": "digital-csic-pfas-study",
@@ -2208,7 +2316,10 @@
       "last_verified": null,
       "technical_status": "documentation_identified_payload_not_tested",
       "approval_status": "link_only",
-      "notes": "Research candidate; verify Mar Menor relevance, publication metadata and licence. Link only; no copy."
+      "notes": "Research candidate; verify Mar Menor relevance, publication metadata and licence. Link only; no copy. Remaining-source diagnostic 2026-12-30: PDF prefix signature verified; no document content or scientific/legal interpretation validated. No ingestion approval; GitHub Actions runtime not verified.",
+      "remaining_api_probe_manifest": "metadata/remaining-api-test-results.json",
+      "remaining_api_probe_status": "document_prefix_pass",
+      "remaining_api_probe_checked_on": "2026-12-30"
     },
     {
       "source_id": "pubmed-eutils",
@@ -2264,7 +2375,10 @@
       "last_verified": null,
       "technical_status": "documentation_identified_payload_not_tested",
       "approval_status": "pending",
-      "notes": "Use only directly relevant statistics; exact series ID, technical API and reuse terms pending."
+      "notes": "Use only directly relevant statistics; exact series ID, technical API and reuse terms pending. Remaining-source diagnostic 2026-12-30: Bounded response: {\"series_returned\":138,\"lagoon_municipality_name_candidates\":12,\"nonmissing_sample_values\":12,\"scope\":\"municipality demographic statistics, not lagoon-specific indicators or catchment population\"}. No ingestion approval; GitHub Actions runtime not verified.",
+      "remaining_api_probe_manifest": "metadata/remaining-api-test-results.json",
+      "remaining_api_probe_status": "bounded_api_pass",
+      "remaining_api_probe_checked_on": "2026-12-30"
     },
     {
       "source_id": "eurostat-data",
@@ -2291,7 +2405,10 @@
       "last_verified": null,
       "technical_status": "documentation_identified_payload_not_tested",
       "approval_status": "conditional",
-      "notes": "API documented; specific indicator and geographic relevance not yet established. Regional proxy must not be presented as lagoon project cost."
+      "notes": "API documented; specific indicator and geographic relevance not yet established. Regional proxy must not be presented as lagoon project cost. Remaining-source diagnostic 2026-12-30: Bounded response: {\"region\":\"ES62\",\"year\":2024,\"dimensions\":[\"freq\",\"unit\",\"sex\",\"age\",\"geo\",\"time\"],\"returned_cell_count\":1,\"unit\":[\"NR\"],\"scope\":\"Murcia NUTS2 demographic context; not Mar Menor municipality or catchment\"}. No ingestion approval; GitHub Actions runtime not verified.",
+      "remaining_api_probe_manifest": "metadata/remaining-api-test-results.json",
+      "remaining_api_probe_status": "bounded_api_pass",
+      "remaining_api_probe_checked_on": "2026-12-30"
     },
     {
       "source_id": "placsp-open-data",
@@ -2318,7 +2435,10 @@
       "last_verified": null,
       "technical_status": "documentation_identified_payload_not_tested",
       "approval_status": "pending",
-      "notes": "Find unique contract records related to MAPMM, distinguish tender budget, awarded contract, actual payment; confirm exact download and rights."
+      "notes": "Find unique contract records related to MAPMM, distinguish tender budget, awarded contract, actual payment; confirm exact download and rights. Remaining-source diagnostic 2026-12-30: PDF prefix signature verified; no document content or scientific/legal interpretation validated. No ingestion approval; GitHub Actions runtime not verified.",
+      "remaining_api_probe_manifest": "metadata/remaining-api-test-results.json",
+      "remaining_api_probe_status": "document_prefix_pass",
+      "remaining_api_probe_checked_on": "2026-12-30"
     },
     {
       "source_id": "bdns-api",
@@ -2345,7 +2465,10 @@
       "last_verified": null,
       "technical_status": "documentation_identified_payload_not_tested",
       "approval_status": "conditional",
-      "notes": "Public subsidy calls and awards; limit requests and cache, check dataset reuse and GDPR. Only relevant awards, not automatic evidence of payment."
+      "notes": "Public subsidy calls and awards; limit requests and cache, check dataset reuse and GDPR. Only relevant awards, not automatic evidence of payment. Remaining-source diagnostic 2026-12-30: http_error (HTTP 400); no source-wide outage inferred. Alternative/initial: blocked response_validation_failed. No ingestion approval; GitHub Actions runtime not verified.",
+      "remaining_api_probe_manifest": "metadata/remaining-api-test-results.json",
+      "remaining_api_probe_status": "blocked",
+      "remaining_api_probe_checked_on": "2026-12-30"
     },
     {
       "source_id": "cordis-smartlagoon",
@@ -2372,7 +2495,10 @@
       "last_verified": null,
       "technical_status": "documentation_identified_payload_not_tested",
       "approval_status": "link_only",
-      "notes": "Project dates 2021–2024. EU grant, total project budget and realised spending are distinct; no amounts imported."
+      "notes": "Project dates 2021–2024. EU grant, total project budget and realised spending are distinct; no amounts imported. Remaining-source diagnostic 2026-12-30: Official HTML prefix accessible; no measured values, document or dataset content verified. No ingestion approval; GitHub Actions runtime not verified.",
+      "remaining_api_probe_manifest": "metadata/remaining-api-test-results.json",
+      "remaining_api_probe_status": "portal_only",
+      "remaining_api_probe_checked_on": "2026-12-30"
     },
     {
       "source_id": "cordis-services",
@@ -2399,7 +2525,10 @@
       "last_verified": null,
       "technical_status": "documentation_identified_payload_not_tested",
       "approval_status": "conditional",
-      "notes": "Project metadata search, exports and downloads documented; confirm exact licence and filter for lagoon."
+      "notes": "Project metadata search, exports and downloads documented; confirm exact licence and filter for lagoon. Remaining-source diagnostic 2026-12-30: Official HTML prefix accessible; no measured values, document or dataset content verified. No ingestion approval; GitHub Actions runtime not verified.",
+      "remaining_api_probe_manifest": "metadata/remaining-api-test-results.json",
+      "remaining_api_probe_status": "portal_only",
+      "remaining_api_probe_checked_on": "2026-12-30"
     },
     {
       "source_id": "datos-gob-catalogue",
@@ -2426,7 +2555,10 @@
       "last_verified": null,
       "technical_status": "documentation_identified_payload_not_tested",
       "approval_status": "conditional",
-      "notes": "Discovery route, not a separate source of environmental measurements; linked datasets have independent rights."
+      "notes": "Discovery route, not a separate source of environmental measurements; linked datasets have independent rights. Remaining-source diagnostic 2026-12-30: http_error (HTTP 900); no source-wide outage inferred. Alternative/initial: blocked response_validation_failed. No ingestion approval; GitHub Actions runtime not verified.",
+      "remaining_api_probe_manifest": "metadata/remaining-api-test-results.json",
+      "remaining_api_probe_status": "blocked",
+      "remaining_api_probe_checked_on": "2026-12-30"
     },
     {
       "source_id": "upct-l2-cdom",
@@ -2835,11 +2967,14 @@
       "last_verified": null,
       "technical_status": "catalog_visible_data_access_restricted",
       "approval_status": "pending",
-      "notes": "Public folder listing readable; L1 access protection documented. No raw file retrieved or access control bypassed. Authorised access and reuse licence required.",
+      "notes": "Public folder listing readable; L1 access protection documented. No raw file retrieved or access control bypassed. Authorised access and reuse licence required. Remaining-source diagnostic 2026-12-30: Bounded response: {\"child_catalogues\":384,\"dataset_entries\":0,\"netcdf_entries\":0,\"scope\":\"catalogue entries only, not time series or observations\"}. No ingestion approval; GitHub Actions runtime not verified.",
       "documentation_url": null,
       "parent_source_id": "upct-l1",
       "data_kind": "quality_controlled_observation",
-      "metadata_verified_on": "2026-12-29"
+      "metadata_verified_on": "2026-12-29",
+      "remaining_api_probe_manifest": "metadata/remaining-api-test-results.json",
+      "remaining_api_probe_status": "bounded_api_pass",
+      "remaining_api_probe_checked_on": "2026-12-30"
     },
     {
       "source_id": "upct-l1-secchi",
@@ -2866,11 +3001,14 @@
       "last_verified": null,
       "technical_status": "catalog_visible_data_access_restricted",
       "approval_status": "pending",
-      "notes": "Public folder listing readable; L1 access protection documented. No raw file retrieved or access control bypassed. Authorised access and reuse licence required.",
+      "notes": "Public folder listing readable; L1 access protection documented. No raw file retrieved or access control bypassed. Authorised access and reuse licence required. Remaining-source diagnostic 2026-12-30: Bounded response: {\"child_catalogues\":125,\"dataset_entries\":0,\"netcdf_entries\":0,\"scope\":\"catalogue entries only, not time series or observations\"}. No ingestion approval; GitHub Actions runtime not verified.",
       "documentation_url": null,
       "parent_source_id": "upct-l1",
       "data_kind": "quality_controlled_observation",
-      "metadata_verified_on": "2026-12-29"
+      "metadata_verified_on": "2026-12-29",
+      "remaining_api_probe_manifest": "metadata/remaining-api-test-results.json",
+      "remaining_api_probe_status": "bounded_api_pass",
+      "remaining_api_probe_checked_on": "2026-12-30"
     },
     {
       "source_id": "upct-l1-oisma",
@@ -2897,11 +3035,14 @@
       "last_verified": null,
       "technical_status": "catalog_visible_data_access_restricted",
       "approval_status": "pending",
-      "notes": "Public folder listing readable; L1 access protection documented. No raw file retrieved or access control bypassed. Authorised access and reuse licence required.",
+      "notes": "Public folder listing readable; L1 access protection documented. No raw file retrieved or access control bypassed. Authorised access and reuse licence required. Remaining-source diagnostic 2026-12-30: Bounded response: {\"child_catalogues\":213,\"dataset_entries\":0,\"netcdf_entries\":0,\"scope\":\"catalogue entries only, not time series or observations\"}. No ingestion approval; GitHub Actions runtime not verified.",
       "documentation_url": null,
       "parent_source_id": "upct-l1",
       "data_kind": "quality_controlled_observation",
-      "metadata_verified_on": "2026-12-29"
+      "metadata_verified_on": "2026-12-29",
+      "remaining_api_probe_manifest": "metadata/remaining-api-test-results.json",
+      "remaining_api_probe_status": "bounded_api_pass",
+      "remaining_api_probe_checked_on": "2026-12-30"
     },
     {
       "source_id": "upct-current-model",
@@ -2928,9 +3069,12 @@
       "last_verified": null,
       "technical_status": "catalog_verified_payload_not_tested",
       "approval_status": "pending",
-      "notes": "Numerical current model, multiple large files and hourly products. Do not mix with observations. Model time span, validation, exact product and licence pending.",
+      "notes": "Numerical current model, multiple large files and hourly products. Do not mix with observations. Model time span, validation, exact product and licence pending. Remaining-source diagnostic 2026-12-30: Bounded response: {\"child_catalogues\":5,\"dataset_entries\":2659,\"netcdf_entries\":2659,\"scope\":\"catalogue entries only, not time series or observations\"}. No ingestion approval; GitHub Actions runtime not verified.",
       "documentation_url": null,
-      "data_kind": "model"
+      "data_kind": "model",
+      "remaining_api_probe_manifest": "metadata/remaining-api-test-results.json",
+      "remaining_api_probe_status": "bounded_api_pass",
+      "remaining_api_probe_checked_on": "2026-12-30"
     },
     {
       "source_id": "csic-sgd-general",
@@ -2957,8 +3101,11 @@
       "last_verified": null,
       "technical_status": "documentation_identified_payload_not_tested",
       "approval_status": "conditional",
-      "notes": "Official catalogue identifies 237.02 KB ZIP and CC BY 4.0. Web retrieval could not read ZIP; file-level dates, units and location types to verify. Date string in catalogue is ambiguous; no inferred exact dates.",
-      "documentation_url": null
+      "notes": "Official catalogue identifies 237.02 KB ZIP and CC BY 4.0. Web retrieval could not read ZIP; file-level dates, units and location types to verify. Date string in catalogue is ambiguous; no inferred exact dates. Remaining-source diagnostic 2026-12-30: Bounded response: {\"members\":2,\"uncompressed_bytes\":242337,\"extensions\":{\".xlsx\":1,\"\":1},\"scope\":\"ZIP structure and CRC only; publisher checksum, actual data content and QC not verified\"}. Alternative/initial: blocked (HTTP 900) http_error. Alternative/initial: blocked response_validation_failed. No ingestion approval; GitHub Actions runtime not verified.",
+      "documentation_url": null,
+      "remaining_api_probe_manifest": "metadata/remaining-api-test-results.json",
+      "remaining_api_probe_status": "archive_structure_pass",
+      "remaining_api_probe_checked_on": "2026-12-30"
     },
     {
       "source_id": "zenodo-ect-track-6798292",
@@ -3015,9 +3162,15 @@
       "last_verified": null,
       "technical_status": "documentation_identified_payload_not_tested",
       "approval_status": "pending",
-      "notes": "University record describes sediment core sections and metal concentrations. DOI 10.34810/data1894; DOI could not be opened by web retrieval. Do not use depth as calendar year; age model and licence required.",
+      "notes": "University record describes sediment core sections and metal concentrations. DOI 10.34810/data1894; DOI could not be opened by web retrieval. Do not use depth as calendar year; age model and licence required. Remaining-source diagnostic 2026-12-30: Bounded response: {\"doi\":\"10.34810/data1894\",\"rights_identifiers\":[\"cc0-1.0\"],\"scope\":\"dataset DOI metadata, not article DOI or sediment-data file\"}. No ingestion approval; GitHub Actions runtime not verified.",
       "documentation_url": null,
-      "data_kind": "sediment_core"
+      "data_kind": "sediment_core",
+      "remaining_api_probe_manifest": "metadata/remaining-api-test-results.json",
+      "remaining_api_probe_status": "bounded_api_pass",
+      "remaining_api_probe_checked_on": "2026-12-30",
+      "advertised_metadata_rights_identifiers": [
+        "cc0-1.0"
+      ]
     },
     {
       "source_id": "zenodo-sediment-carbon-23170105",
@@ -3075,8 +3228,14 @@
       "last_verified": null,
       "technical_status": "documentation_identified_payload_not_tested",
       "approval_status": "pending",
-      "notes": "Candidate supplementary dataset in national catalogue; verify original record, licence, and overlap with general SGD dataset before adding any values.",
-      "documentation_url": null
+      "notes": "Candidate supplementary dataset in national catalogue; verify original record, licence, and overlap with general SGD dataset before adding any values. Remaining-source diagnostic 2026-12-30: Bounded response: {\"doi\":\"10.20350/digitalcsic/17911\",\"rights_identifiers\":[\"cc-by-nc-nd-4.0\"],\"scope\":\"supporting dataset metadata, not content or overlap verification\"}. Alternative/initial: blocked (HTTP 900) http_error. Alternative/initial: blocked response_validation_failed. No ingestion approval; GitHub Actions runtime not verified.",
+      "documentation_url": null,
+      "remaining_api_probe_manifest": "metadata/remaining-api-test-results.json",
+      "remaining_api_probe_status": "related_api_pass",
+      "remaining_api_probe_checked_on": "2026-12-30",
+      "advertised_metadata_rights_identifiers": [
+        "cc-by-nc-nd-4.0"
+      ]
     },
     {
       "source_id": "zenodo-system-dynamics-7142764",
@@ -3315,8 +3474,11 @@
       "last_verified": null,
       "technical_status": "documentation_identified_payload_not_tested",
       "approval_status": "pending",
-      "notes": "Official page lists interactive cartographic viewer for Mar Menor catchment/lagoon. Need exact layers, service, CRS, licence and geometric validation.",
-      "documentation_url": null
+      "notes": "Official page lists interactive cartographic viewer for Mar Menor catchment/lagoon. Need exact layers, service, CRS, licence and geometric validation. Remaining-source diagnostic 2026-12-30: Official HTML prefix accessible; no measured values, document or dataset content verified. No ingestion approval; GitHub Actions runtime not verified.",
+      "documentation_url": null,
+      "remaining_api_probe_manifest": "metadata/remaining-api-test-results.json",
+      "remaining_api_probe_status": "portal_only",
+      "remaining_api_probe_checked_on": "2026-12-30"
     },
     {
       "source_id": "boe-stc-142-2024",
@@ -3343,8 +3505,11 @@
       "last_verified": null,
       "technical_status": "documentation_identified_payload_not_tested",
       "approval_status": "link_only",
-      "notes": "Original Constitutional Court judgment; supersedes press-note-only analysis. Link to original; separate legal review before summary.",
-      "documentation_url": null
+      "notes": "Original Constitutional Court judgment; supersedes press-note-only analysis. Link to original; separate legal review before summary. Remaining-source diagnostic 2026-12-30: Official HTML prefix accessible; no measured values, document or dataset content verified. No ingestion approval; GitHub Actions runtime not verified.",
+      "documentation_url": null,
+      "remaining_api_probe_manifest": "metadata/remaining-api-test-results.json",
+      "remaining_api_probe_status": "portal_only",
+      "remaining_api_probe_checked_on": "2026-12-30"
     },
     {
       "source_id": "boe-stc-126-2023",
@@ -3371,8 +3536,11 @@
       "last_verified": null,
       "technical_status": "documentation_identified_payload_not_tested",
       "approval_status": "link_only",
-      "notes": "Original judgment about regional amendment of Ley 3/2020. Confirm scope and operative part before timeline.",
-      "documentation_url": null
+      "notes": "Original judgment about regional amendment of Ley 3/2020. Confirm scope and operative part before timeline. Remaining-source diagnostic 2026-12-30: Official HTML prefix accessible; no measured values, document or dataset content verified. No ingestion approval; GitHub Actions runtime not verified.",
+      "documentation_url": null,
+      "remaining_api_probe_manifest": "metadata/remaining-api-test-results.json",
+      "remaining_api_probe_status": "portal_only",
+      "remaining_api_probe_checked_on": "2026-12-30"
     },
     {
       "source_id": "boe-stc-112-2021",
@@ -3399,8 +3567,11 @@
       "last_verified": null,
       "technical_status": "documentation_identified_payload_not_tested",
       "approval_status": "link_only",
-      "notes": "Original constitutional judgment regarding agricultural restrictions; confirm operative part and later legal changes.",
-      "documentation_url": null
+      "notes": "Original constitutional judgment regarding agricultural restrictions; confirm operative part and later legal changes. Remaining-source diagnostic 2026-12-30: Official HTML prefix accessible; no measured values, document or dataset content verified. No ingestion approval; GitHub Actions runtime not verified.",
+      "documentation_url": null,
+      "remaining_api_probe_manifest": "metadata/remaining-api-test-results.json",
+      "remaining_api_probe_status": "portal_only",
+      "remaining_api_probe_checked_on": "2026-12-30"
     },
     {
       "source_id": "boe-rd-118-2024",
@@ -3427,8 +3598,11 @@
       "last_verified": null,
       "technical_status": "documentation_identified_payload_not_tested",
       "approval_status": "link_only",
-      "notes": "Official law; confirm current version, geographical scope and dates.",
-      "documentation_url": null
+      "notes": "Official law; confirm current version, geographical scope and dates. Remaining-source diagnostic 2026-12-30: Official HTML prefix accessible; no measured values, document or dataset content verified. No ingestion approval; GitHub Actions runtime not verified.",
+      "documentation_url": null,
+      "remaining_api_probe_manifest": "metadata/remaining-api-test-results.json",
+      "remaining_api_probe_status": "portal_only",
+      "remaining_api_probe_checked_on": "2026-12-30"
     },
     {
       "source_id": "borm-repeal-dl-3-2023",
@@ -3455,8 +3629,11 @@
       "last_verified": null,
       "technical_status": "documentation_identified_payload_not_tested",
       "approval_status": "link_only",
-      "notes": "Official repeal resolution, not current binding amendment. Maintain legislative version history.",
-      "documentation_url": null
+      "notes": "Official repeal resolution, not current binding amendment. Maintain legislative version history. Remaining-source diagnostic 2026-12-30: Official HTML prefix accessible; no measured values, document or dataset content verified. No ingestion approval; GitHub Actions runtime not verified.",
+      "documentation_url": null,
+      "remaining_api_probe_manifest": "metadata/remaining-api-test-results.json",
+      "remaining_api_probe_status": "portal_only",
+      "remaining_api_probe_checked_on": "2026-12-30"
     },
     {
       "source_id": "umu-monitoring-2023",
@@ -3483,8 +3660,11 @@
       "last_verified": null,
       "technical_status": "documentation_identified_payload_not_tested",
       "approval_status": "link_only",
-      "notes": "Scientific monitoring of lagoon water quality, plankton, currents and weather. Contains internal and open-ocean reference stations; do not mix. Link only; rights and raw series pending.",
-      "documentation_url": null
+      "notes": "Scientific monitoring of lagoon water quality, plankton, currents and weather. Contains internal and open-ocean reference stations; do not mix. Link only; rights and raw series pending. Remaining-source diagnostic 2026-12-30: Prior Canal Mar Menor access challenges; no automated PDF request attempted. No ingestion approval; GitHub Actions runtime not verified.",
+      "documentation_url": null,
+      "remaining_api_probe_manifest": "metadata/remaining-api-test-results.json",
+      "remaining_api_probe_status": "not_tested",
+      "remaining_api_probe_checked_on": "2026-12-30"
     }
   ]
 }
