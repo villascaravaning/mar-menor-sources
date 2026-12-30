@@ -1,0 +1,2695 @@
+{
+  "source_doi": "10.5281/zenodo.25014052",
+  "archive_sha256": {
+    "Biogeochemical.zip": "9e97c5c832c804ee5ad467473910dba8682a9b833a9f28817ba59d3da507d13b",
+    "Oceanography.zip": "3fafd70545e35e30bb0094f18c4cc7efbad6b5c636bde824098c9733b36599ef",
+    "Particles and Optics.zip": "157483306657f34d328c95337d5056827359bf155cea002cd1eae89324f0f6a6"
+  },
+  "methods_workbook_sha256": "bdb2bc893baf08b442dca67b0e8e21ecdfc32ebb7bcb52fe2b4ce13acaaf552f",
+  "geometry_sha256": "1acb66a18a4e25c383942badee403da565ed4e39eac4239f7696dbe48aa1e06e",
+  "water_body_id": "ES070MSPF010300050",
+  "summary": {
+    "pH": {
+      "files": 7,
+      "arrays": 7,
+      "numeric": 9536,
+      "missing": 4671,
+      "no_qc_numeric": 1908,
+      "flag_conflict_cells": 0,
+      "numeric_inside": 9536,
+      "numeric_outside": 0,
+      "numeric_unknown": 0,
+      "negative_numeric": 0,
+      "zero_numeric": 0
+    },
+    "REDOX": {
+      "files": 4,
+      "arrays": 4,
+      "numeric": 5936,
+      "missing": 4304,
+      "no_qc_numeric": 0,
+      "flag_conflict_cells": 0,
+      "numeric_inside": 5936,
+      "numeric_outside": 0,
+      "numeric_unknown": 0,
+      "negative_numeric": 1806,
+      "zero_numeric": 2
+    },
+    "COND": {
+      "files": 3,
+      "arrays": 3,
+      "numeric": 76388,
+      "missing": 13408,
+      "no_qc_numeric": 0,
+      "flag_conflict_cells": 0,
+      "numeric_inside": 76091,
+      "numeric_outside": 297,
+      "numeric_unknown": 0,
+      "negative_numeric": 0,
+      "zero_numeric": 0
+    },
+    "CURR": {
+      "files": 7,
+      "arrays": 28,
+      "numeric": 585700,
+      "missing": 49276,
+      "no_qc_numeric": 0,
+      "flag_conflict_cells": 0,
+      "numeric_inside": 25984,
+      "numeric_outside": 559716,
+      "numeric_unknown": 0,
+      "negative_numeric": 163608,
+      "zero_numeric": 1377
+    },
+    "DENS": {
+      "files": 4,
+      "arrays": 4,
+      "numeric": 7457,
+      "missing": 4163,
+      "no_qc_numeric": 0,
+      "flag_conflict_cells": 0,
+      "numeric_inside": 7457,
+      "numeric_outside": 0,
+      "numeric_unknown": 0,
+      "negative_numeric": 0,
+      "zero_numeric": 0
+    },
+    "PTEMP": {
+      "files": 4,
+      "arrays": 4,
+      "numeric": 7458,
+      "missing": 4162,
+      "no_qc_numeric": 0,
+      "flag_conflict_cells": 0,
+      "numeric_inside": 7458,
+      "numeric_outside": 0,
+      "numeric_unknown": 0,
+      "negative_numeric": 0,
+      "zero_numeric": 0
+    },
+    "SL": {
+      "files": 1,
+      "arrays": 1,
+      "numeric": 397573,
+      "missing": 91298,
+      "no_qc_numeric": 0,
+      "flag_conflict_cells": 0,
+      "numeric_inside": 397573,
+      "numeric_outside": 0,
+      "numeric_unknown": 0,
+      "negative_numeric": 170800,
+      "zero_numeric": 0
+    },
+    "PAR": {
+      "files": 3,
+      "arrays": 4,
+      "numeric": 12302,
+      "missing": 7640,
+      "no_qc_numeric": 0,
+      "flag_conflict_cells": 0,
+      "numeric_inside": 11778,
+      "numeric_outside": 524,
+      "numeric_unknown": 0,
+      "negative_numeric": 0,
+      "zero_numeric": 2
+    },
+    "SPM": {
+      "files": 2,
+      "arrays": 2,
+      "numeric": 919,
+      "missing": 140,
+      "no_qc_numeric": 0,
+      "flag_conflict_cells": 0,
+      "numeric_inside": 919,
+      "numeric_outside": 0,
+      "numeric_unknown": 0,
+      "negative_numeric": 0,
+      "zero_numeric": 0
+    }
+  },
+  "files": [
+    {
+      "file": "Biogeochemical/REDOX/DMMEM_BELICH_REDOX.nc",
+      "sha256": "c5405e874c28da4f78eb1d0f1a94bea75e8d5fcffd2e883642de138f628152ad",
+      "category": "REDOX",
+      "fields": [
+        {
+          "variable": "oxidation_reduction_potential",
+          "units": "mV",
+          "scope": "redox_potential_signed_reference_electrode_review",
+          "numeric": 387,
+          "missing": 1173,
+          "source_flag_1_numeric": 387,
+          "numeric_without_QC_reference": 0,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "numeric_spatial_counts": {
+            "unknown": 0,
+            "inside": 387,
+            "outside": 0,
+            "boundary": 0
+          },
+          "flag1_spatial_counts": {
+            "unknown": 0,
+            "inside": 387,
+            "outside": 0,
+            "boundary": 0
+          },
+          "source_date_range": [
+            "2019-10-16",
+            "2024-11-19"
+          ],
+          "numeric_without_time": 0,
+          "vertical_axis_role": "representative_standardized_depth_label",
+          "numeric_with_nonnegative_vertical_coordinate": 387,
+          "negative_numeric": 9,
+          "zero_numeric": 0,
+          "scientific_quality_verified": false
+        }
+      ]
+    },
+    {
+      "file": "Biogeochemical/REDOX/DMMEM_LAGOON_FEB2017_REDOX.nc",
+      "sha256": "417f847c298a044ae9cad686f564e42ceb3e4076554238f0d85aa00c4494d7c7",
+      "category": "REDOX",
+      "fields": [
+        {
+          "variable": "oxidation_reduction_potential",
+          "units": "mV",
+          "scope": "redox_potential_signed_reference_electrode_review",
+          "numeric": 1859,
+          "missing": 1081,
+          "source_flag_1_numeric": 1859,
+          "numeric_without_QC_reference": 0,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "numeric_spatial_counts": {
+            "unknown": 0,
+            "inside": 1859,
+            "outside": 0,
+            "boundary": 0
+          },
+          "flag1_spatial_counts": {
+            "unknown": 0,
+            "inside": 1859,
+            "outside": 0,
+            "boundary": 0
+          },
+          "source_date_range": [
+            "2017-02-25",
+            "2017-02-27"
+          ],
+          "numeric_without_time": 0,
+          "vertical_axis_role": "profile_depth",
+          "numeric_with_nonnegative_vertical_coordinate": 1859,
+          "negative_numeric": 24,
+          "zero_numeric": 2,
+          "scientific_quality_verified": false
+        }
+      ]
+    },
+    {
+      "file": "Biogeochemical/REDOX/DMMEM_LAGOON_JUN2017_REDOX.nc",
+      "sha256": "12fb4a0c88c4e6dd847f1876ba40f791fe388474051ac393717121ebd9b101fc",
+      "category": "REDOX",
+      "fields": [
+        {
+          "variable": "oxidation_reduction_potential",
+          "units": "mV",
+          "scope": "redox_potential_signed_reference_electrode_review",
+          "numeric": 1917,
+          "missing": 1023,
+          "source_flag_1_numeric": 1917,
+          "numeric_without_QC_reference": 0,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "numeric_spatial_counts": {
+            "unknown": 0,
+            "inside": 1917,
+            "outside": 0,
+            "boundary": 0
+          },
+          "flag1_spatial_counts": {
+            "unknown": 0,
+            "inside": 1917,
+            "outside": 0,
+            "boundary": 0
+          },
+          "source_date_range": [
+            "2017-06-14",
+            "2017-06-16"
+          ],
+          "numeric_without_time": 0,
+          "vertical_axis_role": "profile_depth",
+          "numeric_with_nonnegative_vertical_coordinate": 1917,
+          "negative_numeric": 0,
+          "zero_numeric": 0,
+          "scientific_quality_verified": false
+        }
+      ]
+    },
+    {
+      "file": "Biogeochemical/REDOX/DMMEM_LAGOON_NOV2016_REDOX.nc",
+      "sha256": "6ebcdb18ce8de24f5eb026036fe8bdf0e835b3eb16f8acffba2035693c1c0c87",
+      "category": "REDOX",
+      "fields": [
+        {
+          "variable": "oxidation_reduction_potential",
+          "units": "mV",
+          "scope": "redox_potential_signed_reference_electrode_review",
+          "numeric": 1773,
+          "missing": 1027,
+          "source_flag_1_numeric": 1773,
+          "numeric_without_QC_reference": 0,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "numeric_spatial_counts": {
+            "unknown": 0,
+            "inside": 1773,
+            "outside": 0,
+            "boundary": 0
+          },
+          "flag1_spatial_counts": {
+            "unknown": 0,
+            "inside": 1773,
+            "outside": 0,
+            "boundary": 0
+          },
+          "source_date_range": [
+            "2016-11-24",
+            "2016-11-26"
+          ],
+          "numeric_without_time": 0,
+          "vertical_axis_role": "profile_depth",
+          "numeric_with_nonnegative_vertical_coordinate": 1773,
+          "negative_numeric": 1773,
+          "zero_numeric": 0,
+          "scientific_quality_verified": false
+        }
+      ]
+    },
+    {
+      "file": "Biogeochemical/pH/DECOMAR_pH.nc",
+      "sha256": "2e2c84f8fb35ab675fab113f7cf2d3fe58a9c4a11b83b098d8574b422534c0c2",
+      "category": "pH",
+      "fields": [
+        {
+          "variable": "pH",
+          "units": "1",
+          "scope": "pH_logarithmic_scale_method_specific",
+          "numeric": 153,
+          "missing": 2,
+          "source_flag_1_numeric": 153,
+          "numeric_without_QC_reference": 0,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "numeric_spatial_counts": {
+            "unknown": 0,
+            "inside": 153,
+            "outside": 0,
+            "boundary": 0
+          },
+          "flag1_spatial_counts": {
+            "unknown": 0,
+            "inside": 153,
+            "outside": 0,
+            "boundary": 0
+          },
+          "source_date_range": [
+            "2009-04-23",
+            "2010-10-15"
+          ],
+          "numeric_without_time": 0,
+          "vertical_axis_role": "unknown_or_not_applicable",
+          "numeric_with_nonnegative_vertical_coordinate": 0,
+          "negative_numeric": 0,
+          "zero_numeric": 0,
+          "scientific_quality_verified": false,
+          "reported_scale": "total scale (source attribute; method/scale not independently confirmed for all programs)",
+          "outside_0_14_screen_only": 0
+        }
+      ]
+    },
+    {
+      "file": "Biogeochemical/pH/DMMEM_BELICH_pH.nc",
+      "sha256": "c6addc8b5e655a2c631d9758c3d71299ecd01ce1edf844104ae277270fdbfa6c",
+      "category": "pH",
+      "fields": [
+        {
+          "variable": "pH",
+          "units": "1",
+          "scope": "pH_logarithmic_scale_method_specific",
+          "numeric": 1059,
+          "missing": 501,
+          "source_flag_1_numeric": 1059,
+          "numeric_without_QC_reference": 0,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "numeric_spatial_counts": {
+            "unknown": 0,
+            "inside": 1059,
+            "outside": 0,
+            "boundary": 0
+          },
+          "flag1_spatial_counts": {
+            "unknown": 0,
+            "inside": 1059,
+            "outside": 0,
+            "boundary": 0
+          },
+          "source_date_range": [
+            "2016-06-15",
+            "2024-11-19"
+          ],
+          "numeric_without_time": 0,
+          "vertical_axis_role": "representative_standardized_depth_label",
+          "numeric_with_nonnegative_vertical_coordinate": 1059,
+          "negative_numeric": 0,
+          "zero_numeric": 0,
+          "scientific_quality_verified": false,
+          "reported_scale": "total scale (source attribute; method/scale not independently confirmed for all programs)",
+          "outside_0_14_screen_only": 0,
+          "post_2022_10_26_outside_documented_accuracy_range_screen_only": 0,
+          "candidate_inputs": {
+            "cells": 198,
+            "date_range": [
+              "2022-10-26",
+              "2024-11-19"
+            ],
+            "depth_labels_m": [
+              0.0
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "file": "Biogeochemical/pH/DMMEM_LAGOON_FEB2017_pH.nc",
+      "sha256": "42fea521776fd339a9c0fe1aadc8d8fc12402331ce4353786c64b5dfaee32ff7",
+      "category": "pH",
+      "fields": [
+        {
+          "variable": "pH",
+          "units": "1",
+          "scope": "pH_logarithmic_scale_method_specific",
+          "numeric": 1855,
+          "missing": 1085,
+          "source_flag_1_numeric": 1855,
+          "numeric_without_QC_reference": 0,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "numeric_spatial_counts": {
+            "unknown": 0,
+            "inside": 1855,
+            "outside": 0,
+            "boundary": 0
+          },
+          "flag1_spatial_counts": {
+            "unknown": 0,
+            "inside": 1855,
+            "outside": 0,
+            "boundary": 0
+          },
+          "source_date_range": [
+            "2017-02-25",
+            "2017-02-27"
+          ],
+          "numeric_without_time": 0,
+          "vertical_axis_role": "profile_depth",
+          "numeric_with_nonnegative_vertical_coordinate": 1855,
+          "negative_numeric": 0,
+          "zero_numeric": 0,
+          "scientific_quality_verified": false,
+          "reported_scale": "total scale (source attribute; method/scale not independently confirmed for all programs)",
+          "outside_0_14_screen_only": 0
+        }
+      ]
+    },
+    {
+      "file": "Biogeochemical/pH/DMMEM_LAGOON_JUN2017_pH.nc",
+      "sha256": "c3b08120ddfe9881a2a85e9ae4bcc162d8062e9ecd26c5439b9ee65d28e89d69",
+      "category": "pH",
+      "fields": [
+        {
+          "variable": "pH",
+          "units": "1",
+          "scope": "pH_logarithmic_scale_method_specific",
+          "numeric": 1918,
+          "missing": 1022,
+          "source_flag_1_numeric": 1918,
+          "numeric_without_QC_reference": 0,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "numeric_spatial_counts": {
+            "unknown": 0,
+            "inside": 1918,
+            "outside": 0,
+            "boundary": 0
+          },
+          "flag1_spatial_counts": {
+            "unknown": 0,
+            "inside": 1918,
+            "outside": 0,
+            "boundary": 0
+          },
+          "source_date_range": [
+            "2017-06-14",
+            "2017-06-16"
+          ],
+          "numeric_without_time": 0,
+          "vertical_axis_role": "profile_depth",
+          "numeric_with_nonnegative_vertical_coordinate": 1918,
+          "negative_numeric": 0,
+          "zero_numeric": 0,
+          "scientific_quality_verified": false,
+          "reported_scale": "total scale (source attribute; method/scale not independently confirmed for all programs)",
+          "outside_0_14_screen_only": 0
+        }
+      ]
+    },
+    {
+      "file": "Biogeochemical/pH/DMMEM_LAGOON_NOV2016_pH.nc",
+      "sha256": "a802c3e8b926028ade7e805bf7a66370d8255f15911a3480f7d45c35de96b060",
+      "category": "pH",
+      "fields": [
+        {
+          "variable": "pH",
+          "units": "1",
+          "scope": "pH_logarithmic_scale_method_specific",
+          "numeric": 1773,
+          "missing": 1027,
+          "source_flag_1_numeric": 1773,
+          "numeric_without_QC_reference": 0,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "numeric_spatial_counts": {
+            "unknown": 0,
+            "inside": 1773,
+            "outside": 0,
+            "boundary": 0
+          },
+          "flag1_spatial_counts": {
+            "unknown": 0,
+            "inside": 1773,
+            "outside": 0,
+            "boundary": 0
+          },
+          "source_date_range": [
+            "2016-11-24",
+            "2016-11-26"
+          ],
+          "numeric_without_time": 0,
+          "vertical_axis_role": "profile_depth",
+          "numeric_with_nonnegative_vertical_coordinate": 1773,
+          "negative_numeric": 0,
+          "zero_numeric": 0,
+          "scientific_quality_verified": false,
+          "reported_scale": "total scale (source attribute; method/scale not independently confirmed for all programs)",
+          "outside_0_14_screen_only": 0
+        }
+      ]
+    },
+    {
+      "file": "Biogeochemical/pH/DMMEM_LAGOON_SEP2017_pH.nc",
+      "sha256": "6145dd45fe7ec0649cb5662f97017babcf7036d6f10e9dc3fcce737ea9661da5",
+      "category": "pH",
+      "fields": [
+        {
+          "variable": "pH",
+          "units": "1",
+          "scope": "pH_logarithmic_scale_method_specific",
+          "numeric": 1908,
+          "missing": 1032,
+          "source_flag_1_numeric": 0,
+          "numeric_without_QC_reference": 1908,
+          "flag_consistency": null,
+          "numeric_spatial_counts": {
+            "unknown": 0,
+            "inside": 1908,
+            "outside": 0,
+            "boundary": 0
+          },
+          "flag1_spatial_counts": {
+            "unknown": 0,
+            "inside": 0,
+            "outside": 0,
+            "boundary": 0
+          },
+          "source_date_range": [
+            "2017-09-26",
+            "2017-09-28"
+          ],
+          "numeric_without_time": 0,
+          "vertical_axis_role": "profile_depth",
+          "numeric_with_nonnegative_vertical_coordinate": 1908,
+          "negative_numeric": 0,
+          "zero_numeric": 0,
+          "scientific_quality_verified": false,
+          "reported_scale": "total scale (source attribute; method/scale not independently confirmed for all programs)",
+          "outside_0_14_screen_only": 0
+        }
+      ]
+    },
+    {
+      "file": "Biogeochemical/pH/IEO_COMUHIST_3_pH.nc",
+      "sha256": "42199397f15bb50ab5df4b268853be6e4409d8f63a8f3ebdb4c3c0c840dbb47b",
+      "category": "pH",
+      "fields": [
+        {
+          "variable": "pH",
+          "units": "1",
+          "scope": "pH_logarithmic_scale_method_specific",
+          "numeric": 870,
+          "missing": 2,
+          "source_flag_1_numeric": 870,
+          "numeric_without_QC_reference": 0,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "numeric_spatial_counts": {
+            "unknown": 0,
+            "inside": 870,
+            "outside": 0,
+            "boundary": 0
+          },
+          "flag1_spatial_counts": {
+            "unknown": 0,
+            "inside": 870,
+            "outside": 0,
+            "boundary": 0
+          },
+          "source_date_range": [
+            "1990-06-14",
+            "1992-12-23"
+          ],
+          "numeric_without_time": 0,
+          "vertical_axis_role": "relative_surface_bottom_not_measured_depth",
+          "numeric_with_nonnegative_vertical_coordinate": 870,
+          "negative_numeric": 0,
+          "zero_numeric": 0,
+          "scientific_quality_verified": false,
+          "reported_scale": "total scale (source attribute; method/scale not independently confirmed for all programs)",
+          "outside_0_14_screen_only": 0
+        }
+      ]
+    },
+    {
+      "file": "Oceanography/COND/IMIDA_CTD_COND.nc",
+      "sha256": "312bf8b3ce2bf407e5829ee3ab9e99fbc026f612f8edd59391f0b8963d2215ad",
+      "category": "COND",
+      "fields": [
+        {
+          "variable": "sea_water_electrical_conductivity",
+          "units": "S m-1",
+          "scope": "in_situ_conductivity_not_salinity",
+          "numeric": 2757,
+          "missing": 3249,
+          "source_flag_1_numeric": 2757,
+          "numeric_without_QC_reference": 0,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "numeric_spatial_counts": {
+            "unknown": 0,
+            "inside": 2460,
+            "outside": 297,
+            "boundary": 0
+          },
+          "flag1_spatial_counts": {
+            "unknown": 0,
+            "inside": 2460,
+            "outside": 297,
+            "boundary": 0
+          },
+          "source_date_range": [
+            "2022-03-08",
+            "2023-02-01"
+          ],
+          "numeric_without_time": 0,
+          "vertical_axis_role": "numeric_depth",
+          "numeric_with_nonnegative_vertical_coordinate": 2757,
+          "negative_numeric": 0,
+          "zero_numeric": 0,
+          "scientific_quality_verified": false
+        }
+      ]
+    },
+    {
+      "file": "Oceanography/COND/SMLG_COND.nc",
+      "sha256": "ba839cc12b70eab3bcb3820a0021ab8b36dcc578508dcc112a542a43db869ad9",
+      "category": "COND",
+      "fields": [
+        {
+          "variable": "sea_water_electrical_conductivity",
+          "units": "S m-1",
+          "scope": "in_situ_conductivity_not_salinity",
+          "numeric": 36816,
+          "missing": 5079,
+          "source_flag_1_numeric": 36816,
+          "numeric_without_QC_reference": 0,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "numeric_spatial_counts": {
+            "unknown": 0,
+            "inside": 36816,
+            "outside": 0,
+            "boundary": 0
+          },
+          "flag1_spatial_counts": {
+            "unknown": 0,
+            "inside": 36816,
+            "outside": 0,
+            "boundary": 0
+          },
+          "source_date_range": [
+            "2022-10-14",
+            "2024-06-15"
+          ],
+          "numeric_without_time": 0,
+          "vertical_axis_role": "nominal_buoy_depth",
+          "numeric_with_nonnegative_vertical_coordinate": 36816,
+          "negative_numeric": 0,
+          "zero_numeric": 0,
+          "scientific_quality_verified": false,
+          "candidate_inputs": {
+            "cells": 36816,
+            "date_range": [
+              "2022-10-14",
+              "2024-06-15"
+            ],
+            "depth_labels_m": [
+              1.0,
+              3.0,
+              6.0
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "file": "Oceanography/COND/SMLG_COND_25C.nc",
+      "sha256": "419b00c9c2b399a4dad5f246d8873d02bdfcad3a231ecc8e4c9cae9293d7f85b",
+      "category": "COND",
+      "fields": [
+        {
+          "variable": "sea_water_electrical_conductivity",
+          "units": "S m-1",
+          "scope": "temperature_normalized_25C_derived",
+          "numeric": 36815,
+          "missing": 5080,
+          "source_flag_1_numeric": 36815,
+          "numeric_without_QC_reference": 0,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "numeric_spatial_counts": {
+            "unknown": 0,
+            "inside": 36815,
+            "outside": 0,
+            "boundary": 0
+          },
+          "flag1_spatial_counts": {
+            "unknown": 0,
+            "inside": 36815,
+            "outside": 0,
+            "boundary": 0
+          },
+          "source_date_range": [
+            "2022-10-14",
+            "2024-06-15"
+          ],
+          "numeric_without_time": 0,
+          "vertical_axis_role": "nominal_buoy_depth",
+          "numeric_with_nonnegative_vertical_coordinate": 36815,
+          "negative_numeric": 0,
+          "zero_numeric": 0,
+          "scientific_quality_verified": false,
+          "candidate_inputs": {
+            "cells": 36815,
+            "date_range": [
+              "2022-10-14",
+              "2024-06-15"
+            ],
+            "depth_labels_m": [
+              1.0,
+              3.0,
+              6.0
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "file": "Oceanography/CURR/DMMEM_ESTACIO_FEB2017_CURR.nc",
+      "sha256": "3d4bb917af8f4f4da89371548afa323fb7204f0a25ee7a30c1dc37b44137b869",
+      "category": "CURR",
+      "fields": [
+        {
+          "variable": "eastward_sea_water_velocity",
+          "units": "m s-1",
+          "scope": "exchange_channel_height_above_floor",
+          "numeric": 31511,
+          "missing": 953,
+          "source_flag_1_numeric": 31511,
+          "numeric_without_QC_reference": 0,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "numeric_spatial_counts": {
+            "unknown": 0,
+            "inside": 0,
+            "outside": 31511,
+            "boundary": 0
+          },
+          "flag1_spatial_counts": {
+            "unknown": 0,
+            "inside": 0,
+            "outside": 31511,
+            "boundary": 0
+          },
+          "source_date_range": [
+            "2017-02-21",
+            "2017-02-28"
+          ],
+          "numeric_without_time": 0,
+          "vertical_axis_role": "height_above_seafloor_not_depth",
+          "numeric_with_nonnegative_vertical_coordinate": 31511,
+          "negative_numeric": 16623,
+          "zero_numeric": 12,
+          "scientific_quality_verified": false
+        },
+        {
+          "variable": "northward_sea_water_velocity",
+          "units": "m s-1",
+          "scope": "exchange_channel_height_above_floor",
+          "numeric": 31511,
+          "missing": 953,
+          "source_flag_1_numeric": 31511,
+          "numeric_without_QC_reference": 0,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "numeric_spatial_counts": {
+            "unknown": 0,
+            "inside": 0,
+            "outside": 31511,
+            "boundary": 0
+          },
+          "flag1_spatial_counts": {
+            "unknown": 0,
+            "inside": 0,
+            "outside": 31511,
+            "boundary": 0
+          },
+          "source_date_range": [
+            "2017-02-21",
+            "2017-02-28"
+          ],
+          "numeric_without_time": 0,
+          "vertical_axis_role": "height_above_seafloor_not_depth",
+          "numeric_with_nonnegative_vertical_coordinate": 31511,
+          "negative_numeric": 17940,
+          "zero_numeric": 271,
+          "scientific_quality_verified": false
+        },
+        {
+          "variable": "sea_water_speed",
+          "units": "m s-1",
+          "scope": "exchange_channel_height_above_floor",
+          "numeric": 31511,
+          "missing": 953,
+          "source_flag_1_numeric": 31511,
+          "numeric_without_QC_reference": 0,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "numeric_spatial_counts": {
+            "unknown": 0,
+            "inside": 0,
+            "outside": 31511,
+            "boundary": 0
+          },
+          "flag1_spatial_counts": {
+            "unknown": 0,
+            "inside": 0,
+            "outside": 31511,
+            "boundary": 0
+          },
+          "source_date_range": [
+            "2017-02-21",
+            "2017-02-28"
+          ],
+          "numeric_without_time": 0,
+          "vertical_axis_role": "height_above_seafloor_not_depth",
+          "numeric_with_nonnegative_vertical_coordinate": 31511,
+          "negative_numeric": 0,
+          "zero_numeric": 1,
+          "scientific_quality_verified": false
+        },
+        {
+          "variable": "sea_water_velocity_to_direction",
+          "units": "degree",
+          "scope": "exchange_channel_height_above_floor",
+          "numeric": 31511,
+          "missing": 953,
+          "source_flag_1_numeric": 31511,
+          "numeric_without_QC_reference": 0,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "numeric_spatial_counts": {
+            "unknown": 0,
+            "inside": 0,
+            "outside": 31511,
+            "boundary": 0
+          },
+          "flag1_spatial_counts": {
+            "unknown": 0,
+            "inside": 0,
+            "outside": 31511,
+            "boundary": 0
+          },
+          "source_date_range": [
+            "2017-02-21",
+            "2017-02-28"
+          ],
+          "numeric_without_time": 0,
+          "vertical_axis_role": "height_above_seafloor_not_depth",
+          "numeric_with_nonnegative_vertical_coordinate": 31511,
+          "negative_numeric": 0,
+          "zero_numeric": 5,
+          "scientific_quality_verified": false
+        }
+      ]
+    },
+    {
+      "file": "Oceanography/CURR/DMMEM_ESTACIO_JUN2017_CURR.nc",
+      "sha256": "4f6b3f734b785e21d3d9d0e96b2be62328958bdd63b97e025b67378b21f0602f",
+      "category": "CURR",
+      "fields": [
+        {
+          "variable": "eastward_sea_water_velocity",
+          "units": "m s-1",
+          "scope": "exchange_channel_height_above_floor",
+          "numeric": 64484,
+          "missing": 3304,
+          "source_flag_1_numeric": 64484,
+          "numeric_without_QC_reference": 0,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "numeric_spatial_counts": {
+            "unknown": 0,
+            "inside": 0,
+            "outside": 64484,
+            "boundary": 0
+          },
+          "flag1_spatial_counts": {
+            "unknown": 0,
+            "inside": 0,
+            "outside": 64484,
+            "boundary": 0
+          },
+          "source_date_range": [
+            "2017-06-06",
+            "2017-06-19"
+          ],
+          "numeric_without_time": 0,
+          "vertical_axis_role": "height_above_seafloor_not_depth",
+          "numeric_with_nonnegative_vertical_coordinate": 64484,
+          "negative_numeric": 38957,
+          "zero_numeric": 20,
+          "scientific_quality_verified": false
+        },
+        {
+          "variable": "northward_sea_water_velocity",
+          "units": "m s-1",
+          "scope": "exchange_channel_height_above_floor",
+          "numeric": 64484,
+          "missing": 3304,
+          "source_flag_1_numeric": 64484,
+          "numeric_without_QC_reference": 0,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "numeric_spatial_counts": {
+            "unknown": 0,
+            "inside": 0,
+            "outside": 64484,
+            "boundary": 0
+          },
+          "flag1_spatial_counts": {
+            "unknown": 0,
+            "inside": 0,
+            "outside": 64484,
+            "boundary": 0
+          },
+          "source_date_range": [
+            "2017-06-06",
+            "2017-06-19"
+          ],
+          "numeric_without_time": 0,
+          "vertical_axis_role": "height_above_seafloor_not_depth",
+          "numeric_with_nonnegative_vertical_coordinate": 64484,
+          "negative_numeric": 32535,
+          "zero_numeric": 610,
+          "scientific_quality_verified": false
+        },
+        {
+          "variable": "sea_water_speed",
+          "units": "m s-1",
+          "scope": "exchange_channel_height_above_floor",
+          "numeric": 64484,
+          "missing": 3304,
+          "source_flag_1_numeric": 64484,
+          "numeric_without_QC_reference": 0,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "numeric_spatial_counts": {
+            "unknown": 0,
+            "inside": 0,
+            "outside": 64484,
+            "boundary": 0
+          },
+          "flag1_spatial_counts": {
+            "unknown": 0,
+            "inside": 0,
+            "outside": 64484,
+            "boundary": 0
+          },
+          "source_date_range": [
+            "2017-06-06",
+            "2017-06-19"
+          ],
+          "numeric_without_time": 0,
+          "vertical_axis_role": "height_above_seafloor_not_depth",
+          "numeric_with_nonnegative_vertical_coordinate": 64484,
+          "negative_numeric": 0,
+          "zero_numeric": 1,
+          "scientific_quality_verified": false
+        },
+        {
+          "variable": "sea_water_velocity_to_direction",
+          "units": "degree",
+          "scope": "exchange_channel_height_above_floor",
+          "numeric": 64484,
+          "missing": 3304,
+          "source_flag_1_numeric": 64484,
+          "numeric_without_QC_reference": 0,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "numeric_spatial_counts": {
+            "unknown": 0,
+            "inside": 0,
+            "outside": 64484,
+            "boundary": 0
+          },
+          "flag1_spatial_counts": {
+            "unknown": 0,
+            "inside": 0,
+            "outside": 64484,
+            "boundary": 0
+          },
+          "source_date_range": [
+            "2017-06-06",
+            "2017-06-19"
+          ],
+          "numeric_without_time": 0,
+          "vertical_axis_role": "height_above_seafloor_not_depth",
+          "numeric_with_nonnegative_vertical_coordinate": 64484,
+          "negative_numeric": 0,
+          "zero_numeric": 8,
+          "scientific_quality_verified": false
+        }
+      ]
+    },
+    {
+      "file": "Oceanography/CURR/DMMEM_ESTACIO_SEP2017_CURR.nc",
+      "sha256": "83609347251e2188bcfcd5a7653a73d7c14c2e7936345383274c370a31f53833",
+      "category": "CURR",
+      "fields": [
+        {
+          "variable": "eastward_sea_water_velocity",
+          "units": "m s-1",
+          "scope": "exchange_channel_height_above_floor",
+          "numeric": 43934,
+          "missing": 2938,
+          "source_flag_1_numeric": 43934,
+          "numeric_without_QC_reference": 0,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "numeric_spatial_counts": {
+            "unknown": 0,
+            "inside": 0,
+            "outside": 43934,
+            "boundary": 0
+          },
+          "flag1_spatial_counts": {
+            "unknown": 0,
+            "inside": 0,
+            "outside": 43934,
+            "boundary": 0
+          },
+          "source_date_range": [
+            "2017-09-21",
+            "2017-09-30"
+          ],
+          "numeric_without_time": 0,
+          "vertical_axis_role": "height_above_seafloor_not_depth",
+          "numeric_with_nonnegative_vertical_coordinate": 43934,
+          "negative_numeric": 22690,
+          "zero_numeric": 18,
+          "scientific_quality_verified": false
+        },
+        {
+          "variable": "northward_sea_water_velocity",
+          "units": "m s-1",
+          "scope": "exchange_channel_height_above_floor",
+          "numeric": 43934,
+          "missing": 2938,
+          "source_flag_1_numeric": 43934,
+          "numeric_without_QC_reference": 0,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "numeric_spatial_counts": {
+            "unknown": 0,
+            "inside": 0,
+            "outside": 43934,
+            "boundary": 0
+          },
+          "flag1_spatial_counts": {
+            "unknown": 0,
+            "inside": 0,
+            "outside": 43934,
+            "boundary": 0
+          },
+          "source_date_range": [
+            "2017-09-21",
+            "2017-09-30"
+          ],
+          "numeric_without_time": 0,
+          "vertical_axis_role": "height_above_seafloor_not_depth",
+          "numeric_with_nonnegative_vertical_coordinate": 43934,
+          "negative_numeric": 28386,
+          "zero_numeric": 422,
+          "scientific_quality_verified": false
+        },
+        {
+          "variable": "sea_water_speed",
+          "units": "m s-1",
+          "scope": "exchange_channel_height_above_floor",
+          "numeric": 43934,
+          "missing": 2938,
+          "source_flag_1_numeric": 43934,
+          "numeric_without_QC_reference": 0,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "numeric_spatial_counts": {
+            "unknown": 0,
+            "inside": 0,
+            "outside": 43934,
+            "boundary": 0
+          },
+          "flag1_spatial_counts": {
+            "unknown": 0,
+            "inside": 0,
+            "outside": 43934,
+            "boundary": 0
+          },
+          "source_date_range": [
+            "2017-09-21",
+            "2017-09-30"
+          ],
+          "numeric_without_time": 0,
+          "vertical_axis_role": "height_above_seafloor_not_depth",
+          "numeric_with_nonnegative_vertical_coordinate": 43934,
+          "negative_numeric": 0,
+          "zero_numeric": 0,
+          "scientific_quality_verified": false
+        },
+        {
+          "variable": "sea_water_velocity_to_direction",
+          "units": "degree",
+          "scope": "exchange_channel_height_above_floor",
+          "numeric": 43934,
+          "missing": 2938,
+          "source_flag_1_numeric": 43934,
+          "numeric_without_QC_reference": 0,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "numeric_spatial_counts": {
+            "unknown": 0,
+            "inside": 0,
+            "outside": 43934,
+            "boundary": 0
+          },
+          "flag1_spatial_counts": {
+            "unknown": 0,
+            "inside": 0,
+            "outside": 43934,
+            "boundary": 0
+          },
+          "source_date_range": [
+            "2017-09-21",
+            "2017-09-30"
+          ],
+          "numeric_without_time": 0,
+          "vertical_axis_role": "height_above_seafloor_not_depth",
+          "numeric_with_nonnegative_vertical_coordinate": 43934,
+          "negative_numeric": 0,
+          "zero_numeric": 9,
+          "scientific_quality_verified": false
+        }
+      ]
+    },
+    {
+      "file": "Oceanography/CURR/DMMEM_LAGOON_FEB2017_CURR.nc",
+      "sha256": "e222eff9b2feb86c1435bd6341aa320a5c771b80d3ece0e6d18e56b584aef9c3",
+      "category": "CURR",
+      "fields": [
+        {
+          "variable": "eastward_sea_water_velocity",
+          "units": "m s-1",
+          "scope": "lagoon_transect_ADCP_depth_axis",
+          "numeric": 1616,
+          "missing": 1324,
+          "source_flag_1_numeric": 1616,
+          "numeric_without_QC_reference": 0,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "numeric_spatial_counts": {
+            "unknown": 0,
+            "inside": 1616,
+            "outside": 0,
+            "boundary": 0
+          },
+          "flag1_spatial_counts": {
+            "unknown": 0,
+            "inside": 1616,
+            "outside": 0,
+            "boundary": 0
+          },
+          "source_date_range": [
+            "2017-02-25",
+            "2017-02-27"
+          ],
+          "numeric_without_time": 0,
+          "vertical_axis_role": "numeric_depth",
+          "numeric_with_nonnegative_vertical_coordinate": 1616,
+          "negative_numeric": 851,
+          "zero_numeric": 0,
+          "scientific_quality_verified": false
+        },
+        {
+          "variable": "northward_sea_water_velocity",
+          "units": "m s-1",
+          "scope": "lagoon_transect_ADCP_depth_axis",
+          "numeric": 1614,
+          "missing": 1326,
+          "source_flag_1_numeric": 1614,
+          "numeric_without_QC_reference": 0,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "numeric_spatial_counts": {
+            "unknown": 0,
+            "inside": 1614,
+            "outside": 0,
+            "boundary": 0
+          },
+          "flag1_spatial_counts": {
+            "unknown": 0,
+            "inside": 1614,
+            "outside": 0,
+            "boundary": 0
+          },
+          "source_date_range": [
+            "2017-02-25",
+            "2017-02-27"
+          ],
+          "numeric_without_time": 0,
+          "vertical_axis_role": "numeric_depth",
+          "numeric_with_nonnegative_vertical_coordinate": 1614,
+          "negative_numeric": 842,
+          "zero_numeric": 0,
+          "scientific_quality_verified": false
+        },
+        {
+          "variable": "sea_water_speed",
+          "units": "m s-1",
+          "scope": "lagoon_transect_ADCP_depth_axis",
+          "numeric": 1613,
+          "missing": 1327,
+          "source_flag_1_numeric": 1613,
+          "numeric_without_QC_reference": 0,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "numeric_spatial_counts": {
+            "unknown": 0,
+            "inside": 1613,
+            "outside": 0,
+            "boundary": 0
+          },
+          "flag1_spatial_counts": {
+            "unknown": 0,
+            "inside": 1613,
+            "outside": 0,
+            "boundary": 0
+          },
+          "source_date_range": [
+            "2017-02-25",
+            "2017-02-27"
+          ],
+          "numeric_without_time": 0,
+          "vertical_axis_role": "numeric_depth",
+          "numeric_with_nonnegative_vertical_coordinate": 1613,
+          "negative_numeric": 0,
+          "zero_numeric": 0,
+          "scientific_quality_verified": false
+        },
+        {
+          "variable": "sea_water_velocity_to_direction",
+          "units": "degree",
+          "scope": "lagoon_transect_ADCP_depth_axis",
+          "numeric": 1613,
+          "missing": 1327,
+          "source_flag_1_numeric": 1613,
+          "numeric_without_QC_reference": 0,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "numeric_spatial_counts": {
+            "unknown": 0,
+            "inside": 1613,
+            "outside": 0,
+            "boundary": 0
+          },
+          "flag1_spatial_counts": {
+            "unknown": 0,
+            "inside": 1613,
+            "outside": 0,
+            "boundary": 0
+          },
+          "source_date_range": [
+            "2017-02-25",
+            "2017-02-27"
+          ],
+          "numeric_without_time": 0,
+          "vertical_axis_role": "numeric_depth",
+          "numeric_with_nonnegative_vertical_coordinate": 1613,
+          "negative_numeric": 0,
+          "zero_numeric": 0,
+          "scientific_quality_verified": false
+        }
+      ]
+    },
+    {
+      "file": "Oceanography/CURR/DMMEM_LAGOON_JUN2017_CURR.nc",
+      "sha256": "4f078bf065db6abc0a72fb7eed02255da9d8246cf183d7ed5b0e64c44de505fe",
+      "category": "CURR",
+      "fields": [
+        {
+          "variable": "eastward_sea_water_velocity",
+          "units": "m s-1",
+          "scope": "lagoon_transect_ADCP_depth_axis",
+          "numeric": 1651,
+          "missing": 1289,
+          "source_flag_1_numeric": 1651,
+          "numeric_without_QC_reference": 0,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "numeric_spatial_counts": {
+            "unknown": 0,
+            "inside": 1651,
+            "outside": 0,
+            "boundary": 0
+          },
+          "flag1_spatial_counts": {
+            "unknown": 0,
+            "inside": 1651,
+            "outside": 0,
+            "boundary": 0
+          },
+          "source_date_range": [
+            "2017-06-14",
+            "2017-06-16"
+          ],
+          "numeric_without_time": 0,
+          "vertical_axis_role": "numeric_depth",
+          "numeric_with_nonnegative_vertical_coordinate": 1651,
+          "negative_numeric": 803,
+          "zero_numeric": 0,
+          "scientific_quality_verified": false
+        },
+        {
+          "variable": "northward_sea_water_velocity",
+          "units": "m s-1",
+          "scope": "lagoon_transect_ADCP_depth_axis",
+          "numeric": 1646,
+          "missing": 1294,
+          "source_flag_1_numeric": 1646,
+          "numeric_without_QC_reference": 0,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "numeric_spatial_counts": {
+            "unknown": 0,
+            "inside": 1646,
+            "outside": 0,
+            "boundary": 0
+          },
+          "flag1_spatial_counts": {
+            "unknown": 0,
+            "inside": 1646,
+            "outside": 0,
+            "boundary": 0
+          },
+          "source_date_range": [
+            "2017-06-14",
+            "2017-06-16"
+          ],
+          "numeric_without_time": 0,
+          "vertical_axis_role": "numeric_depth",
+          "numeric_with_nonnegative_vertical_coordinate": 1646,
+          "negative_numeric": 838,
+          "zero_numeric": 0,
+          "scientific_quality_verified": false
+        },
+        {
+          "variable": "sea_water_speed",
+          "units": "m s-1",
+          "scope": "lagoon_transect_ADCP_depth_axis",
+          "numeric": 1646,
+          "missing": 1294,
+          "source_flag_1_numeric": 1646,
+          "numeric_without_QC_reference": 0,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "numeric_spatial_counts": {
+            "unknown": 0,
+            "inside": 1646,
+            "outside": 0,
+            "boundary": 0
+          },
+          "flag1_spatial_counts": {
+            "unknown": 0,
+            "inside": 1646,
+            "outside": 0,
+            "boundary": 0
+          },
+          "source_date_range": [
+            "2017-06-14",
+            "2017-06-16"
+          ],
+          "numeric_without_time": 0,
+          "vertical_axis_role": "numeric_depth",
+          "numeric_with_nonnegative_vertical_coordinate": 1646,
+          "negative_numeric": 0,
+          "zero_numeric": 0,
+          "scientific_quality_verified": false
+        },
+        {
+          "variable": "sea_water_velocity_to_direction",
+          "units": "degree",
+          "scope": "lagoon_transect_ADCP_depth_axis",
+          "numeric": 1646,
+          "missing": 1294,
+          "source_flag_1_numeric": 1646,
+          "numeric_without_QC_reference": 0,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "numeric_spatial_counts": {
+            "unknown": 0,
+            "inside": 1646,
+            "outside": 0,
+            "boundary": 0
+          },
+          "flag1_spatial_counts": {
+            "unknown": 0,
+            "inside": 1646,
+            "outside": 0,
+            "boundary": 0
+          },
+          "source_date_range": [
+            "2017-06-14",
+            "2017-06-16"
+          ],
+          "numeric_without_time": 0,
+          "vertical_axis_role": "numeric_depth",
+          "numeric_with_nonnegative_vertical_coordinate": 1646,
+          "negative_numeric": 0,
+          "zero_numeric": 0,
+          "scientific_quality_verified": false
+        }
+      ]
+    },
+    {
+      "file": "Oceanography/CURR/DMMEM_LAGOON_NOV2016_CURR.nc",
+      "sha256": "1b68d612a898cefda1360547069179b73bb576165b729a7e9b1841071393acdd",
+      "category": "CURR",
+      "fields": [
+        {
+          "variable": "eastward_sea_water_velocity",
+          "units": "m s-1",
+          "scope": "lagoon_transect_ADCP_depth_axis",
+          "numeric": 1563,
+          "missing": 1237,
+          "source_flag_1_numeric": 1563,
+          "numeric_without_QC_reference": 0,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "numeric_spatial_counts": {
+            "unknown": 0,
+            "inside": 1563,
+            "outside": 0,
+            "boundary": 0
+          },
+          "flag1_spatial_counts": {
+            "unknown": 0,
+            "inside": 1563,
+            "outside": 0,
+            "boundary": 0
+          },
+          "source_date_range": [
+            "2016-11-24",
+            "2016-11-26"
+          ],
+          "numeric_without_time": 0,
+          "vertical_axis_role": "numeric_depth",
+          "numeric_with_nonnegative_vertical_coordinate": 1563,
+          "negative_numeric": 690,
+          "zero_numeric": 0,
+          "scientific_quality_verified": false
+        },
+        {
+          "variable": "northward_sea_water_velocity",
+          "units": "m s-1",
+          "scope": "lagoon_transect_ADCP_depth_axis",
+          "numeric": 1563,
+          "missing": 1237,
+          "source_flag_1_numeric": 1563,
+          "numeric_without_QC_reference": 0,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "numeric_spatial_counts": {
+            "unknown": 0,
+            "inside": 1563,
+            "outside": 0,
+            "boundary": 0
+          },
+          "flag1_spatial_counts": {
+            "unknown": 0,
+            "inside": 1563,
+            "outside": 0,
+            "boundary": 0
+          },
+          "source_date_range": [
+            "2016-11-24",
+            "2016-11-26"
+          ],
+          "numeric_without_time": 0,
+          "vertical_axis_role": "numeric_depth",
+          "numeric_with_nonnegative_vertical_coordinate": 1563,
+          "negative_numeric": 803,
+          "zero_numeric": 0,
+          "scientific_quality_verified": false
+        },
+        {
+          "variable": "sea_water_speed",
+          "units": "m s-1",
+          "scope": "lagoon_transect_ADCP_depth_axis",
+          "numeric": 1563,
+          "missing": 1237,
+          "source_flag_1_numeric": 1563,
+          "numeric_without_QC_reference": 0,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "numeric_spatial_counts": {
+            "unknown": 0,
+            "inside": 1563,
+            "outside": 0,
+            "boundary": 0
+          },
+          "flag1_spatial_counts": {
+            "unknown": 0,
+            "inside": 1563,
+            "outside": 0,
+            "boundary": 0
+          },
+          "source_date_range": [
+            "2016-11-24",
+            "2016-11-26"
+          ],
+          "numeric_without_time": 0,
+          "vertical_axis_role": "numeric_depth",
+          "numeric_with_nonnegative_vertical_coordinate": 1563,
+          "negative_numeric": 0,
+          "zero_numeric": 0,
+          "scientific_quality_verified": false
+        },
+        {
+          "variable": "sea_water_velocity_to_direction",
+          "units": "degree",
+          "scope": "lagoon_transect_ADCP_depth_axis",
+          "numeric": 1563,
+          "missing": 1237,
+          "source_flag_1_numeric": 1563,
+          "numeric_without_QC_reference": 0,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "numeric_spatial_counts": {
+            "unknown": 0,
+            "inside": 1563,
+            "outside": 0,
+            "boundary": 0
+          },
+          "flag1_spatial_counts": {
+            "unknown": 0,
+            "inside": 1563,
+            "outside": 0,
+            "boundary": 0
+          },
+          "source_date_range": [
+            "2016-11-24",
+            "2016-11-26"
+          ],
+          "numeric_without_time": 0,
+          "vertical_axis_role": "numeric_depth",
+          "numeric_with_nonnegative_vertical_coordinate": 1563,
+          "negative_numeric": 0,
+          "zero_numeric": 0,
+          "scientific_quality_verified": false
+        }
+      ]
+    },
+    {
+      "file": "Oceanography/CURR/DMMEM_LAGOON_SEP2017_CURR.nc",
+      "sha256": "c20f0ba675ca557ee0db1e6e2c3ee743224f9d7a5747f692513cdd5333001e16",
+      "category": "CURR",
+      "fields": [
+        {
+          "variable": "eastward_sea_water_velocity",
+          "units": "m s-1",
+          "scope": "lagoon_transect_ADCP_depth_axis",
+          "numeric": 1675,
+          "missing": 1265,
+          "source_flag_1_numeric": 1675,
+          "numeric_without_QC_reference": 0,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "numeric_spatial_counts": {
+            "unknown": 0,
+            "inside": 1675,
+            "outside": 0,
+            "boundary": 0
+          },
+          "flag1_spatial_counts": {
+            "unknown": 0,
+            "inside": 1675,
+            "outside": 0,
+            "boundary": 0
+          },
+          "source_date_range": [
+            "2017-09-26",
+            "2017-09-28"
+          ],
+          "numeric_without_time": 0,
+          "vertical_axis_role": "numeric_depth",
+          "numeric_with_nonnegative_vertical_coordinate": 1675,
+          "negative_numeric": 744,
+          "zero_numeric": 0,
+          "scientific_quality_verified": false
+        },
+        {
+          "variable": "northward_sea_water_velocity",
+          "units": "m s-1",
+          "scope": "lagoon_transect_ADCP_depth_axis",
+          "numeric": 1672,
+          "missing": 1268,
+          "source_flag_1_numeric": 1672,
+          "numeric_without_QC_reference": 0,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "numeric_spatial_counts": {
+            "unknown": 0,
+            "inside": 1672,
+            "outside": 0,
+            "boundary": 0
+          },
+          "flag1_spatial_counts": {
+            "unknown": 0,
+            "inside": 1672,
+            "outside": 0,
+            "boundary": 0
+          },
+          "source_date_range": [
+            "2017-09-26",
+            "2017-09-28"
+          ],
+          "numeric_without_time": 0,
+          "vertical_axis_role": "numeric_depth",
+          "numeric_with_nonnegative_vertical_coordinate": 1672,
+          "negative_numeric": 906,
+          "zero_numeric": 0,
+          "scientific_quality_verified": false
+        },
+        {
+          "variable": "sea_water_speed",
+          "units": "m s-1",
+          "scope": "lagoon_transect_ADCP_depth_axis",
+          "numeric": 1670,
+          "missing": 1270,
+          "source_flag_1_numeric": 1670,
+          "numeric_without_QC_reference": 0,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "numeric_spatial_counts": {
+            "unknown": 0,
+            "inside": 1670,
+            "outside": 0,
+            "boundary": 0
+          },
+          "flag1_spatial_counts": {
+            "unknown": 0,
+            "inside": 1670,
+            "outside": 0,
+            "boundary": 0
+          },
+          "source_date_range": [
+            "2017-09-26",
+            "2017-09-28"
+          ],
+          "numeric_without_time": 0,
+          "vertical_axis_role": "numeric_depth",
+          "numeric_with_nonnegative_vertical_coordinate": 1670,
+          "negative_numeric": 0,
+          "zero_numeric": 0,
+          "scientific_quality_verified": false
+        },
+        {
+          "variable": "sea_water_velocity_to_direction",
+          "units": "degree",
+          "scope": "lagoon_transect_ADCP_depth_axis",
+          "numeric": 1670,
+          "missing": 1270,
+          "source_flag_1_numeric": 1670,
+          "numeric_without_QC_reference": 0,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "numeric_spatial_counts": {
+            "unknown": 0,
+            "inside": 1670,
+            "outside": 0,
+            "boundary": 0
+          },
+          "flag1_spatial_counts": {
+            "unknown": 0,
+            "inside": 1670,
+            "outside": 0,
+            "boundary": 0
+          },
+          "source_date_range": [
+            "2017-09-26",
+            "2017-09-28"
+          ],
+          "numeric_without_time": 0,
+          "vertical_axis_role": "numeric_depth",
+          "numeric_with_nonnegative_vertical_coordinate": 1670,
+          "negative_numeric": 0,
+          "zero_numeric": 0,
+          "scientific_quality_verified": false
+        }
+      ]
+    },
+    {
+      "file": "Oceanography/DENS/DMMEM_LAGOON_FEB2017_DENS.nc",
+      "sha256": "e37e8f9c82b163cf22e4678f595e6e5d65b7319c737ef27b1795fdc9d926dd21",
+      "category": "DENS",
+      "fields": [
+        {
+          "variable": "density",
+          "units": "kg m-3",
+          "scope": "derived_CTD_transect_not_independent",
+          "numeric": 1858,
+          "missing": 1082,
+          "source_flag_1_numeric": 1858,
+          "numeric_without_QC_reference": 0,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "numeric_spatial_counts": {
+            "unknown": 0,
+            "inside": 1858,
+            "outside": 0,
+            "boundary": 0
+          },
+          "flag1_spatial_counts": {
+            "unknown": 0,
+            "inside": 1858,
+            "outside": 0,
+            "boundary": 0
+          },
+          "source_date_range": [
+            "2017-02-25",
+            "2017-02-27"
+          ],
+          "numeric_without_time": 0,
+          "vertical_axis_role": "numeric_depth",
+          "numeric_with_nonnegative_vertical_coordinate": 1858,
+          "negative_numeric": 0,
+          "zero_numeric": 0,
+          "scientific_quality_verified": false
+        }
+      ]
+    },
+    {
+      "file": "Oceanography/DENS/DMMEM_LAGOON_JUN2017_DENS.nc",
+      "sha256": "d37122c6d5975141829014fffa1434fb19075297aa846bdbb6c2dfdf36b3ed46",
+      "category": "DENS",
+      "fields": [
+        {
+          "variable": "density",
+          "units": "kg m-3",
+          "scope": "derived_CTD_transect_not_independent",
+          "numeric": 1918,
+          "missing": 1022,
+          "source_flag_1_numeric": 1918,
+          "numeric_without_QC_reference": 0,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "numeric_spatial_counts": {
+            "unknown": 0,
+            "inside": 1918,
+            "outside": 0,
+            "boundary": 0
+          },
+          "flag1_spatial_counts": {
+            "unknown": 0,
+            "inside": 1918,
+            "outside": 0,
+            "boundary": 0
+          },
+          "source_date_range": [
+            "2017-06-14",
+            "2017-06-16"
+          ],
+          "numeric_without_time": 0,
+          "vertical_axis_role": "numeric_depth",
+          "numeric_with_nonnegative_vertical_coordinate": 1918,
+          "negative_numeric": 0,
+          "zero_numeric": 0,
+          "scientific_quality_verified": false
+        }
+      ]
+    },
+    {
+      "file": "Oceanography/DENS/DMMEM_LAGOON_NOV2016_DENS.nc",
+      "sha256": "c0bae8ef173158779e2a1316833837efd3d2781d9f4778824692de2672acb7d5",
+      "category": "DENS",
+      "fields": [
+        {
+          "variable": "density",
+          "units": "kg m-3",
+          "scope": "derived_CTD_transect_not_independent",
+          "numeric": 1773,
+          "missing": 1027,
+          "source_flag_1_numeric": 1773,
+          "numeric_without_QC_reference": 0,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "numeric_spatial_counts": {
+            "unknown": 0,
+            "inside": 1773,
+            "outside": 0,
+            "boundary": 0
+          },
+          "flag1_spatial_counts": {
+            "unknown": 0,
+            "inside": 1773,
+            "outside": 0,
+            "boundary": 0
+          },
+          "source_date_range": [
+            "2016-11-24",
+            "2016-11-26"
+          ],
+          "numeric_without_time": 0,
+          "vertical_axis_role": "numeric_depth",
+          "numeric_with_nonnegative_vertical_coordinate": 1773,
+          "negative_numeric": 0,
+          "zero_numeric": 0,
+          "scientific_quality_verified": false
+        }
+      ]
+    },
+    {
+      "file": "Oceanography/DENS/DMMEM_LAGOON_SEP2017_DENS.nc",
+      "sha256": "5bcc4bb4a60a573557b03f21ee5a811c741d44c4a46f69fe2a8f9157104d45b6",
+      "category": "DENS",
+      "fields": [
+        {
+          "variable": "density",
+          "units": "kg m-3",
+          "scope": "derived_CTD_transect_not_independent",
+          "numeric": 1908,
+          "missing": 1032,
+          "source_flag_1_numeric": 1908,
+          "numeric_without_QC_reference": 0,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "numeric_spatial_counts": {
+            "unknown": 0,
+            "inside": 1908,
+            "outside": 0,
+            "boundary": 0
+          },
+          "flag1_spatial_counts": {
+            "unknown": 0,
+            "inside": 1908,
+            "outside": 0,
+            "boundary": 0
+          },
+          "source_date_range": [
+            "2017-09-26",
+            "2017-09-28"
+          ],
+          "numeric_without_time": 0,
+          "vertical_axis_role": "numeric_depth",
+          "numeric_with_nonnegative_vertical_coordinate": 1908,
+          "negative_numeric": 0,
+          "zero_numeric": 0,
+          "scientific_quality_verified": false
+        }
+      ]
+    },
+    {
+      "file": "Oceanography/PTEMP/DMMEM_LAGOON_FEB2017_PTEMP.nc",
+      "sha256": "e6b9724ae07c66a3577b21646a0138b7fdb12d690c6b78bdec04bef0644d9c02",
+      "category": "PTEMP",
+      "fields": [
+        {
+          "variable": "sea_water_potential_temperature",
+          "units": "degree_Celsius",
+          "scope": "derived_CTD_transect_not_independent",
+          "numeric": 1859,
+          "missing": 1081,
+          "source_flag_1_numeric": 1859,
+          "numeric_without_QC_reference": 0,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "numeric_spatial_counts": {
+            "unknown": 0,
+            "inside": 1859,
+            "outside": 0,
+            "boundary": 0
+          },
+          "flag1_spatial_counts": {
+            "unknown": 0,
+            "inside": 1859,
+            "outside": 0,
+            "boundary": 0
+          },
+          "source_date_range": [
+            "2017-02-25",
+            "2017-02-27"
+          ],
+          "numeric_without_time": 0,
+          "vertical_axis_role": "numeric_depth",
+          "numeric_with_nonnegative_vertical_coordinate": 1859,
+          "negative_numeric": 0,
+          "zero_numeric": 0,
+          "scientific_quality_verified": false
+        }
+      ]
+    },
+    {
+      "file": "Oceanography/PTEMP/DMMEM_LAGOON_JUN2017_PTEMP.nc",
+      "sha256": "1c260b71eab75c11687d49c406a9cd9a24a0eb96e2ab095f7755aa5518878213",
+      "category": "PTEMP",
+      "fields": [
+        {
+          "variable": "sea_water_potential_temperature",
+          "units": "degree_Celsius",
+          "scope": "derived_CTD_transect_not_independent",
+          "numeric": 1918,
+          "missing": 1022,
+          "source_flag_1_numeric": 1918,
+          "numeric_without_QC_reference": 0,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "numeric_spatial_counts": {
+            "unknown": 0,
+            "inside": 1918,
+            "outside": 0,
+            "boundary": 0
+          },
+          "flag1_spatial_counts": {
+            "unknown": 0,
+            "inside": 1918,
+            "outside": 0,
+            "boundary": 0
+          },
+          "source_date_range": [
+            "2017-06-14",
+            "2017-06-16"
+          ],
+          "numeric_without_time": 0,
+          "vertical_axis_role": "numeric_depth",
+          "numeric_with_nonnegative_vertical_coordinate": 1918,
+          "negative_numeric": 0,
+          "zero_numeric": 0,
+          "scientific_quality_verified": false
+        }
+      ]
+    },
+    {
+      "file": "Oceanography/PTEMP/DMMEM_LAGOON_NOV2016_PTEMP.nc",
+      "sha256": "fca3414273199404bfdaa656b84ce0e6d5e138a412ad2bfe2d17bd566287930c",
+      "category": "PTEMP",
+      "fields": [
+        {
+          "variable": "sea_water_potential_temperature",
+          "units": "degree_Celsius",
+          "scope": "derived_CTD_transect_not_independent",
+          "numeric": 1773,
+          "missing": 1027,
+          "source_flag_1_numeric": 1773,
+          "numeric_without_QC_reference": 0,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "numeric_spatial_counts": {
+            "unknown": 0,
+            "inside": 1773,
+            "outside": 0,
+            "boundary": 0
+          },
+          "flag1_spatial_counts": {
+            "unknown": 0,
+            "inside": 1773,
+            "outside": 0,
+            "boundary": 0
+          },
+          "source_date_range": [
+            "2016-11-24",
+            "2016-11-26"
+          ],
+          "numeric_without_time": 0,
+          "vertical_axis_role": "numeric_depth",
+          "numeric_with_nonnegative_vertical_coordinate": 1773,
+          "negative_numeric": 0,
+          "zero_numeric": 0,
+          "scientific_quality_verified": false
+        }
+      ]
+    },
+    {
+      "file": "Oceanography/PTEMP/DMMEM_LAGOON_SEP2017_PTEMP.nc",
+      "sha256": "3be49d9adbd2bc5e0006b6d63d42b0718796bbe7d95f9dd9ccb4ab917197682f",
+      "category": "PTEMP",
+      "fields": [
+        {
+          "variable": "sea_water_potential_temperature",
+          "units": "degree_Celsius",
+          "scope": "derived_CTD_transect_not_independent",
+          "numeric": 1908,
+          "missing": 1032,
+          "source_flag_1_numeric": 1908,
+          "numeric_without_QC_reference": 0,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "numeric_spatial_counts": {
+            "unknown": 0,
+            "inside": 1908,
+            "outside": 0,
+            "boundary": 0
+          },
+          "flag1_spatial_counts": {
+            "unknown": 0,
+            "inside": 1908,
+            "outside": 0,
+            "boundary": 0
+          },
+          "source_date_range": [
+            "2017-09-26",
+            "2017-09-28"
+          ],
+          "numeric_without_time": 0,
+          "vertical_axis_role": "numeric_depth",
+          "numeric_with_nonnegative_vertical_coordinate": 1908,
+          "negative_numeric": 0,
+          "zero_numeric": 0,
+          "scientific_quality_verified": false
+        }
+      ]
+    },
+    {
+      "file": "Oceanography/SL/VENOM_SL.nc",
+      "sha256": "a66edbc85d12dedf626377b4fb21b78229be786cadfacb182e7b9361afd440f9",
+      "category": "SL",
+      "fields": [
+        {
+          "variable": "sea_level_anomaly",
+          "units": "mm",
+          "scope": "harbour_relative_to_processed_median_not_absolute_datum",
+          "numeric": 397573,
+          "missing": 91298,
+          "source_flag_1_numeric": 397573,
+          "numeric_without_QC_reference": 0,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "numeric_spatial_counts": {
+            "unknown": 0,
+            "inside": 397573,
+            "outside": 0,
+            "boundary": 0
+          },
+          "flag1_spatial_counts": {
+            "unknown": 0,
+            "inside": 397573,
+            "outside": 0,
+            "boundary": 0
+          },
+          "source_date_range": [
+            "2024-11-01",
+            "2025-09-30"
+          ],
+          "numeric_without_time": 0,
+          "vertical_axis_role": "unknown_or_not_applicable",
+          "numeric_with_nonnegative_vertical_coordinate": 0,
+          "negative_numeric": 170800,
+          "zero_numeric": 0,
+          "scientific_quality_verified": false,
+          "minute_grid": {
+            "labels": 488871,
+            "one_minute_steps": 488870,
+            "positive": 226773,
+            "negative": 170800,
+            "zero": 0
+          }
+        }
+      ]
+    },
+    {
+      "file": "Particles and Optics/PAR/BELICH_PAR.nc",
+      "sha256": "368fe4ad9de49d25cdbe7493221bb51d87295686f8a5f98bebbcad985a87aa1e",
+      "category": "PAR",
+      "fields": [
+        {
+          "variable": "PAR",
+          "units": "umol m-2 s-1",
+          "scope": "photosynthetic_irradiance_not_secchi",
+          "numeric": 469,
+          "missing": 27,
+          "source_flag_1_numeric": 469,
+          "numeric_without_QC_reference": 0,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "numeric_spatial_counts": {
+            "unknown": 0,
+            "inside": 469,
+            "outside": 0,
+            "boundary": 0
+          },
+          "flag1_spatial_counts": {
+            "unknown": 0,
+            "inside": 469,
+            "outside": 0,
+            "boundary": 0
+          },
+          "source_date_range": [
+            "2022-10-26",
+            "2025-02-18"
+          ],
+          "numeric_without_time": 0,
+          "vertical_axis_role": "numeric_depth",
+          "numeric_with_nonnegative_vertical_coordinate": 469,
+          "negative_numeric": 0,
+          "zero_numeric": 0,
+          "scientific_quality_verified": false,
+          "above_BELICH_instrument_range_screen_only": 0
+        }
+      ]
+    },
+    {
+      "file": "Particles and Optics/PAR/EUROGEL_PAR.nc",
+      "sha256": "ce7806cd7d1132820d453adf633d1d076808be5fe5d3869cc2fc49456dbbbfc4",
+      "category": "PAR",
+      "fields": [
+        {
+          "variable": "PAR",
+          "units": "umol m-2 s-1",
+          "scope": "photosynthetic_irradiance_not_secchi",
+          "numeric": 7731,
+          "missing": 4029,
+          "source_flag_1_numeric": 7731,
+          "numeric_without_QC_reference": 0,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "numeric_spatial_counts": {
+            "unknown": 0,
+            "inside": 7552,
+            "outside": 179,
+            "boundary": 0
+          },
+          "flag1_spatial_counts": {
+            "unknown": 0,
+            "inside": 7552,
+            "outside": 179,
+            "boundary": 0
+          },
+          "source_date_range": [
+            "2003-01-09",
+            "2004-12-16"
+          ],
+          "numeric_without_time": 0,
+          "vertical_axis_role": "numeric_depth",
+          "numeric_with_nonnegative_vertical_coordinate": 7731,
+          "negative_numeric": 0,
+          "zero_numeric": 1,
+          "scientific_quality_verified": false,
+          "above_BELICH_instrument_range_screen_only": null
+        },
+        {
+          "variable": "PAR_at_bottom",
+          "units": "umol m-2 s-1",
+          "scope": "separate_bottom_light_flux",
+          "numeric": 1345,
+          "missing": 335,
+          "source_flag_1_numeric": 1345,
+          "numeric_without_QC_reference": 0,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "numeric_spatial_counts": {
+            "unknown": 0,
+            "inside": 1297,
+            "outside": 48,
+            "boundary": 0
+          },
+          "flag1_spatial_counts": {
+            "unknown": 0,
+            "inside": 1297,
+            "outside": 48,
+            "boundary": 0
+          },
+          "source_date_range": [
+            "2003-01-09",
+            "2004-12-16"
+          ],
+          "numeric_without_time": 0,
+          "vertical_axis_role": "separate_bottom_label_no_numeric_depth",
+          "numeric_with_nonnegative_vertical_coordinate": 0,
+          "negative_numeric": 0,
+          "zero_numeric": 1,
+          "scientific_quality_verified": false,
+          "above_BELICH_instrument_range_screen_only": null
+        }
+      ]
+    },
+    {
+      "file": "Particles and Optics/PAR/IMIDA_CTD_PAR.nc",
+      "sha256": "0f0321296887931120c6c65139d383554b2c1717033efdaace9978ad2fd6442d",
+      "category": "PAR",
+      "fields": [
+        {
+          "variable": "PAR",
+          "units": "umol m-2 s-1",
+          "scope": "photosynthetic_irradiance_not_secchi",
+          "numeric": 2757,
+          "missing": 3249,
+          "source_flag_1_numeric": 2757,
+          "numeric_without_QC_reference": 0,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "numeric_spatial_counts": {
+            "unknown": 0,
+            "inside": 2460,
+            "outside": 297,
+            "boundary": 0
+          },
+          "flag1_spatial_counts": {
+            "unknown": 0,
+            "inside": 2460,
+            "outside": 297,
+            "boundary": 0
+          },
+          "source_date_range": [
+            "2022-03-08",
+            "2023-02-01"
+          ],
+          "numeric_without_time": 0,
+          "vertical_axis_role": "numeric_depth",
+          "numeric_with_nonnegative_vertical_coordinate": 2757,
+          "negative_numeric": 0,
+          "zero_numeric": 0,
+          "scientific_quality_verified": false,
+          "above_BELICH_instrument_range_screen_only": null
+        }
+      ]
+    },
+    {
+      "file": "Particles and Optics/SPM/IEO_COMUHIST_2_SPM.nc",
+      "sha256": "a55bf883a513c5fc56d7c2e5ed3d1a29eee0b1ed20c014354e866cbfb8c627f4",
+      "category": "SPM",
+      "fields": [
+        {
+          "variable": "suspended_particulate_matter",
+          "units": "mg L-1",
+          "scope": "gravimetric_discrete_sample_not_turbidity",
+          "numeric": 96,
+          "missing": 3,
+          "source_flag_1_numeric": 96,
+          "numeric_without_QC_reference": 0,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "numeric_spatial_counts": {
+            "unknown": 0,
+            "inside": 96,
+            "outside": 0,
+            "boundary": 0
+          },
+          "flag1_spatial_counts": {
+            "unknown": 0,
+            "inside": 96,
+            "outside": 0,
+            "boundary": 0
+          },
+          "source_date_range": [
+            "1986-02-15",
+            "1987-02-15"
+          ],
+          "numeric_without_time": 0,
+          "vertical_axis_role": "numeric_depth",
+          "numeric_with_nonnegative_vertical_coordinate": 96,
+          "negative_numeric": 0,
+          "zero_numeric": 0,
+          "scientific_quality_verified": false
+        }
+      ]
+    },
+    {
+      "file": "Particles and Optics/SPM/IEO_COMUHIST_3_SPM.nc",
+      "sha256": "19de8436b615b70c98313bb6641be7dd44e878d92ad9f1167326d8d5212d6888",
+      "category": "SPM",
+      "fields": [
+        {
+          "variable": "suspended_particulate_matter",
+          "units": "mg L-1",
+          "scope": "gravimetric_discrete_sample_not_turbidity",
+          "numeric": 823,
+          "missing": 137,
+          "source_flag_1_numeric": 823,
+          "numeric_without_QC_reference": 0,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "numeric_spatial_counts": {
+            "unknown": 0,
+            "inside": 823,
+            "outside": 0,
+            "boundary": 0
+          },
+          "flag1_spatial_counts": {
+            "unknown": 0,
+            "inside": 823,
+            "outside": 0,
+            "boundary": 0
+          },
+          "source_date_range": [
+            "1990-01-12",
+            "1992-12-23"
+          ],
+          "numeric_without_time": 0,
+          "vertical_axis_role": "relative_surface_bottom_not_measured_depth",
+          "numeric_with_nonnegative_vertical_coordinate": 823,
+          "negative_numeric": 0,
+          "zero_numeric": 0,
+          "scientific_quality_verified": false
+        }
+      ]
+    }
+  ],
+  "currents": {
+    "Oceanography/CURR/DMMEM_ESTACIO_FEB2017_CURR.nc": {
+      "component_pairs": 31511,
+      "east_only": 0,
+      "north_only": 0,
+      "speed_pairs": 31511,
+      "speed_matches": 31511,
+      "speed_without_components": 0,
+      "direction_pairs_nonzero": 31510,
+      "direction_matches": 31510,
+      "direction_outside_0_to_under_360": 0,
+      "zero_vector": 1,
+      "direction_present_for_zero_vector": 1,
+      "basis": "Exact same array indices after identical dimensions, time and spatial axes; direction TO clockwise from true north, circular distance in degrees; zero vector has undefined direction. No speed or direction repaired.",
+      "time_axis_count": 2029,
+      "time_axis_duplicate_count": 0,
+      "time_axis_out_of_order": 0
+    },
+    "Oceanography/CURR/DMMEM_ESTACIO_JUN2017_CURR.nc": {
+      "component_pairs": 64484,
+      "east_only": 0,
+      "north_only": 0,
+      "speed_pairs": 64484,
+      "speed_matches": 64484,
+      "speed_without_components": 0,
+      "direction_pairs_nonzero": 64483,
+      "direction_matches": 64483,
+      "direction_outside_0_to_under_360": 0,
+      "zero_vector": 1,
+      "direction_present_for_zero_vector": 1,
+      "basis": "Exact same array indices after identical dimensions, time and spatial axes; direction TO clockwise from true north, circular distance in degrees; zero vector has undefined direction. No speed or direction repaired.",
+      "time_axis_count": 3766,
+      "time_axis_duplicate_count": 0,
+      "time_axis_out_of_order": 0
+    },
+    "Oceanography/CURR/DMMEM_ESTACIO_SEP2017_CURR.nc": {
+      "component_pairs": 43934,
+      "east_only": 0,
+      "north_only": 0,
+      "speed_pairs": 43934,
+      "speed_matches": 43934,
+      "speed_without_components": 0,
+      "direction_pairs_nonzero": 43934,
+      "direction_matches": 43934,
+      "direction_outside_0_to_under_360": 0,
+      "zero_vector": 0,
+      "direction_present_for_zero_vector": 0,
+      "basis": "Exact same array indices after identical dimensions, time and spatial axes; direction TO clockwise from true north, circular distance in degrees; zero vector has undefined direction. No speed or direction repaired.",
+      "time_axis_count": 2604,
+      "time_axis_duplicate_count": 0,
+      "time_axis_out_of_order": 0
+    },
+    "Oceanography/CURR/DMMEM_LAGOON_FEB2017_CURR.nc": {
+      "component_pairs": 1613,
+      "east_only": 3,
+      "north_only": 1,
+      "speed_pairs": 1613,
+      "speed_matches": 1613,
+      "speed_without_components": 0,
+      "direction_pairs_nonzero": 1613,
+      "direction_matches": 1613,
+      "direction_outside_0_to_under_360": 0,
+      "zero_vector": 0,
+      "direction_present_for_zero_vector": 0,
+      "basis": "Exact same array indices after identical dimensions, time and spatial axes; direction TO clockwise from true north, circular distance in degrees; zero vector has undefined direction. No speed or direction repaired.",
+      "time_axis_count": 42,
+      "time_axis_duplicate_count": 0,
+      "time_axis_out_of_order": 0
+    },
+    "Oceanography/CURR/DMMEM_LAGOON_JUN2017_CURR.nc": {
+      "component_pairs": 1646,
+      "east_only": 5,
+      "north_only": 0,
+      "speed_pairs": 1646,
+      "speed_matches": 1646,
+      "speed_without_components": 0,
+      "direction_pairs_nonzero": 1646,
+      "direction_matches": 1646,
+      "direction_outside_0_to_under_360": 0,
+      "zero_vector": 0,
+      "direction_present_for_zero_vector": 0,
+      "basis": "Exact same array indices after identical dimensions, time and spatial axes; direction TO clockwise from true north, circular distance in degrees; zero vector has undefined direction. No speed or direction repaired.",
+      "time_axis_count": 42,
+      "time_axis_duplicate_count": 0,
+      "time_axis_out_of_order": 0
+    },
+    "Oceanography/CURR/DMMEM_LAGOON_NOV2016_CURR.nc": {
+      "component_pairs": 1563,
+      "east_only": 0,
+      "north_only": 0,
+      "speed_pairs": 1563,
+      "speed_matches": 1563,
+      "speed_without_components": 0,
+      "direction_pairs_nonzero": 1563,
+      "direction_matches": 1563,
+      "direction_outside_0_to_under_360": 0,
+      "zero_vector": 0,
+      "direction_present_for_zero_vector": 0,
+      "basis": "Exact same array indices after identical dimensions, time and spatial axes; direction TO clockwise from true north, circular distance in degrees; zero vector has undefined direction. No speed or direction repaired.",
+      "time_axis_count": 40,
+      "time_axis_duplicate_count": 0,
+      "time_axis_out_of_order": 0
+    },
+    "Oceanography/CURR/DMMEM_LAGOON_SEP2017_CURR.nc": {
+      "component_pairs": 1670,
+      "east_only": 5,
+      "north_only": 2,
+      "speed_pairs": 1670,
+      "speed_matches": 1670,
+      "speed_without_components": 0,
+      "direction_pairs_nonzero": 1670,
+      "direction_matches": 1670,
+      "direction_outside_0_to_under_360": 0,
+      "zero_vector": 0,
+      "direction_present_for_zero_vector": 0,
+      "basis": "Exact same array indices after identical dimensions, time and spatial axes; direction TO clockwise from true north, circular distance in degrees; zero vector has undefined direction. No speed or direction repaired.",
+      "time_axis_count": 42,
+      "time_axis_duplicate_count": 0,
+      "time_axis_out_of_order": 0
+    }
+  },
+  "profile_axis_comparison": {
+    "FEB2017": {
+      "density_potential_temperature_exact_time_axis": true,
+      "density_current_exact_time_axis": false,
+      "potential_temperature_current_exact_time_axis": false,
+      "density_potential_temperature_exact_position_axes": true,
+      "density_current_exact_position_axes": false,
+      "density_potential_temperature_exact_depth_axis": true,
+      "density_current_common_exact_time_labels": 0,
+      "density_current_common_date_labels": 3
+    },
+    "JUN2017": {
+      "density_potential_temperature_exact_time_axis": true,
+      "density_current_exact_time_axis": false,
+      "potential_temperature_current_exact_time_axis": false,
+      "density_potential_temperature_exact_position_axes": true,
+      "density_current_exact_position_axes": false,
+      "density_potential_temperature_exact_depth_axis": true,
+      "density_current_common_exact_time_labels": 2,
+      "density_current_common_date_labels": 3
+    },
+    "NOV2016": {
+      "density_potential_temperature_exact_time_axis": true,
+      "density_current_exact_time_axis": false,
+      "potential_temperature_current_exact_time_axis": false,
+      "density_potential_temperature_exact_position_axes": true,
+      "density_current_exact_position_axes": false,
+      "density_potential_temperature_exact_depth_axis": true,
+      "density_current_common_exact_time_labels": 0,
+      "density_current_common_date_labels": 3
+    },
+    "SEP2017": {
+      "density_potential_temperature_exact_time_axis": true,
+      "density_current_exact_time_axis": false,
+      "potential_temperature_current_exact_time_axis": false,
+      "density_potential_temperature_exact_position_axes": true,
+      "density_current_exact_position_axes": false,
+      "density_potential_temperature_exact_depth_axis": true,
+      "density_current_common_exact_time_labels": 0,
+      "density_current_common_date_labels": 3
+    }
+  },
+  "conductivity_pairing": {
+    "exact_common_keys": 36808,
+    "uncorrected_only": 8,
+    "normalized_only": 7,
+    "normalized_25C_is_source_derived_not_independent": true
+  },
+  "VENOM_air_sea_level_label_comparison": {
+    "common_exact_labels": 488871,
+    "common_numeric_labels": 397573,
+    "sea_level_only_labels": 0,
+    "air_temperature_only_labels": 4244,
+    "exact_same_coordinates": false,
+    "basis": "same exact source label; not datum alignment; no correction for atmospheric pressure"
+  },
+  "private_candidate_summaries": [
+    {
+      "parameter": "pH_total_scale_source_label",
+      "member": "Biogeochemical/pH/DMMEM_BELICH_pH.nc",
+      "monthly_records": 98,
+      "input_samples": 198
+    },
+    {
+      "parameter": "conductivity",
+      "member": "Oceanography/COND/SMLG_COND.nc",
+      "monthly_records": 63,
+      "input_samples": 36816
+    },
+    {
+      "parameter": "conductivity_normalized_25C",
+      "member": "Oceanography/COND/SMLG_COND_25C.nc",
+      "monthly_records": 63,
+      "input_samples": 36815
+    }
+  ],
+  "private_preview_written_locally": true,
+  "full_archive_coverage": {
+    "earlier_unique_members": 119,
+    "new_members": 35,
+    "all_unique_members": 154,
+    "all_indexed_arrays": 188,
+    "all_numeric_nonmissing_cells": 7694403,
+    "all_missing_cells": 2824773,
+    "all_individual_counts_exact_match_index": true,
+    "counts_do_not_imply_approval": true
+  },
+  "production_approved": false,
+  "scope": "Counts and source metadata only; no raw or derived environmental measurement values. Source flags not scientific validation. No current transport or absolute sea level reconstruction; no wave observations identified in this archive."
+}
