@@ -1,5 +1,7 @@
 # Fase 2 – samlet fejlliste og godkendelsesport (30. december 2026)
 
+> Historisk status før den efterfølgende afgrænsede godkendelsesrunde samme dag: se `metadata/conditional-approval-review.md` for de tre manuelt godkendte referenceposter. Ingen produktions- eller miljømålekilder godkendt.
+
 Alle 106 registreringer har nu en teknisk diagnostisk status (23 i prioriteret runde, 25 i anden runde og 58 i sidste runde). Registeret er rekonstrueret; den oprindelige liste over 106 kilder er ikke genfundet. Kataloger, datasæt, underprodukter, portaler og dokumenter er separate registreringer, ikke nødvendigvis uafhængige kilder. De to tidligere kontroller i sidste runde er referencer, ikke nye live-prøver. Samlet status er **0 godkendt til produktionsindsamling, 34 betingede, 35 afventende, 37 link-only**. Den faglige/juridiske godkendelsesport er ikke passeret.
 
 ## 1. Teknisk resultat pr. registerpost
