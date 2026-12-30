@@ -1,0 +1,1913 @@
+{
+  "source_doi": "10.5281/zenodo.25014052",
+  "archive_sha256": {
+    "Biogeochemical.zip": "9e97c5c832c804ee5ad467473910dba8682a9b833a9f28817ba59d3da507d13b",
+    "Hydrology.zip": "05cb84ad282bf8d3ce7396b02308a3cddfe2982cac3de2cacc3b144d605e33f1"
+  },
+  "methods_workbook_sha256": "bdb2bc893baf08b442dca67b0e8e21ecdfc32ebb7bcb52fe2b4ce13acaaf552f",
+  "geometry_sha256": "1acb66a18a4e25c383942badee403da565ed4e39eac4239f7696dbe48aa1e06e",
+  "geometry_water_body": "ES070MSPF010300050",
+  "scope": "Numeric cell counts, not independent samples. Lagoon position WGS84 interpretation provisional if no explicit datum. River source physically distinct; no assumed coordinates for CARM reach. No measurement values retained in public diagnostics.",
+  "summary": {
+    "lagoon_study": {
+      "NO3": {
+        "files": 4,
+        "arrays": 5,
+        "numeric": 1759,
+        "missing": 169,
+        "inside_flag1": 1687,
+        "outside_flag1": 72,
+        "unknown_flag1": 0,
+        "boundary_flag1": 0,
+        "missing_flag_1": 18,
+        "other_flag_conflict": 0,
+        "negative_flag1": 0,
+        "zero_flag1": 11
+      },
+      "NO2": {
+        "files": 4,
+        "arrays": 5,
+        "numeric": 1766,
+        "missing": 162,
+        "inside_flag1": 1694,
+        "outside_flag1": 72,
+        "unknown_flag1": 0,
+        "boundary_flag1": 0,
+        "missing_flag_1": 5,
+        "other_flag_conflict": 0,
+        "negative_flag1": 0,
+        "zero_flag1": 4
+      },
+      "NH4": {
+        "files": 2,
+        "arrays": 3,
+        "numeric": 1649,
+        "missing": 2008,
+        "inside_flag1": 1577,
+        "outside_flag1": 72,
+        "unknown_flag1": 0,
+        "boundary_flag1": 0,
+        "missing_flag_1": 0,
+        "other_flag_conflict": 0,
+        "negative_flag1": 0,
+        "zero_flag1": 0
+      },
+      "PO4": {
+        "files": 4,
+        "arrays": 5,
+        "numeric": 1813,
+        "missing": 2015,
+        "inside_flag1": 1741,
+        "outside_flag1": 72,
+        "unknown_flag1": 0,
+        "boundary_flag1": 0,
+        "missing_flag_1": 1,
+        "other_flag_conflict": 0,
+        "negative_flag1": 0,
+        "zero_flag1": 0
+      },
+      "SiO4": {
+        "files": 4,
+        "arrays": 5,
+        "numeric": 1726,
+        "missing": 167,
+        "inside_flag1": 1654,
+        "outside_flag1": 72,
+        "unknown_flag1": 0,
+        "boundary_flag1": 0,
+        "missing_flag_1": 18,
+        "other_flag_conflict": 0,
+        "negative_flag1": 0,
+        "zero_flag1": 0
+      },
+      "NO3_OX": {
+        "files": 1,
+        "arrays": 1,
+        "numeric": 63,
+        "missing": 3,
+        "inside_flag1": 63,
+        "outside_flag1": 0,
+        "unknown_flag1": 0,
+        "boundary_flag1": 0,
+        "missing_flag_1": 0,
+        "other_flag_conflict": 0,
+        "negative_flag1": 0,
+        "zero_flag1": 0
+      },
+      "NO2_OX": {
+        "files": 1,
+        "arrays": 1,
+        "numeric": 63,
+        "missing": 3,
+        "inside_flag1": 63,
+        "outside_flag1": 0,
+        "unknown_flag1": 0,
+        "boundary_flag1": 0,
+        "missing_flag_1": 0,
+        "other_flag_conflict": 0,
+        "negative_flag1": 0,
+        "zero_flag1": 0
+      },
+      "PO4_OX": {
+        "files": 1,
+        "arrays": 1,
+        "numeric": 63,
+        "missing": 3,
+        "inside_flag1": 63,
+        "outside_flag1": 0,
+        "unknown_flag1": 0,
+        "boundary_flag1": 0,
+        "missing_flag_1": 0,
+        "other_flag_conflict": 0,
+        "negative_flag1": 0,
+        "zero_flag1": 0
+      },
+      "SiO4_OX": {
+        "files": 1,
+        "arrays": 1,
+        "numeric": 51,
+        "missing": 3,
+        "inside_flag1": 51,
+        "outside_flag1": 0,
+        "unknown_flag1": 0,
+        "boundary_flag1": 0,
+        "missing_flag_1": 0,
+        "other_flag_conflict": 0,
+        "negative_flag1": 0,
+        "zero_flag1": 0
+      },
+      "DIN": {
+        "files": 1,
+        "arrays": 1,
+        "numeric": 261,
+        "missing": 71,
+        "inside_flag1": 261,
+        "outside_flag1": 0,
+        "unknown_flag1": 0,
+        "boundary_flag1": 0,
+        "missing_flag_1": 0,
+        "other_flag_conflict": 0,
+        "negative_flag1": 0,
+        "zero_flag1": 0
+      },
+      "NPR": {
+        "files": 1,
+        "arrays": 1,
+        "numeric": 261,
+        "missing": 71,
+        "inside_flag1": 261,
+        "outside_flag1": 0,
+        "unknown_flag1": 0,
+        "boundary_flag1": 0,
+        "missing_flag_1": 0,
+        "other_flag_conflict": 0,
+        "negative_flag1": 0,
+        "zero_flag1": 0
+      }
+    },
+    "albujon_external_input": {
+      "NO3": {
+        "files": 2,
+        "arrays": 2,
+        "numeric": 1185,
+        "missing": 8,
+        "inside_flag1": 0,
+        "outside_flag1": 475,
+        "unknown_flag1": 710,
+        "boundary_flag1": 0,
+        "missing_flag_1": 0,
+        "other_flag_conflict": 0,
+        "negative_flag1": 0,
+        "zero_flag1": 0
+      },
+      "PO4": {
+        "files": 2,
+        "arrays": 2,
+        "numeric": 1076,
+        "missing": 104,
+        "inside_flag1": 0,
+        "outside_flag1": 462,
+        "unknown_flag1": 614,
+        "boundary_flag1": 0,
+        "missing_flag_1": 0,
+        "other_flag_conflict": 0,
+        "negative_flag1": 0,
+        "zero_flag1": 198
+      },
+      "FLOW": {
+        "files": 3,
+        "arrays": 5,
+        "numeric": 91115,
+        "missing": 437,
+        "inside_flag1": 0,
+        "outside_flag1": 90415,
+        "unknown_flag1": 700,
+        "boundary_flag1": 0,
+        "missing_flag_1": 0,
+        "other_flag_conflict": 0,
+        "negative_flag1": 0,
+        "zero_flag1": 2216
+      }
+    }
+  },
+  "files": [
+    {
+      "file": "Biogeochemical/DIN/DMMEM_BELICH_DIN.nc",
+      "sha256": "85c526004afc2d96c32a968dcb0f06611dc387328289bed9c3df0e3417c8e2e2",
+      "category": "DIN",
+      "domain": "lagoon_study",
+      "fields": [
+        {
+          "variable": "din",
+          "units": "umol L-1",
+          "numeric": 261,
+          "missing": 71,
+          "source_flag_1_numeric": 261,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "spatial_cells": {
+            "unknown": 0,
+            "inside": 261,
+            "outside": 0,
+            "boundary": 0
+          },
+          "source_date_range": [
+            "2016-06-15",
+            "2023-10-25"
+          ],
+          "distinct_source_date_labels": 83,
+          "negative_numeric_flag_1": 0,
+          "zero_numeric_flag_1": 0,
+          "lagoon_inside_date_range": [
+            "2016-06-15",
+            "2023-10-25"
+          ],
+          "inside_with_numeric_coordinate_depth": 261,
+          "has_depth_coordinate": true,
+          "has_relative_vertical_position": false,
+          "scope": "source_derived_not_independent_measurement",
+          "scientific_quality_verified": false,
+          "nominal_4m_lab_candidate": {
+            "numeric_cells": 261,
+            "distinct_dates": 83,
+            "range": [
+              "2016-06-15",
+              "2023-10-25"
+            ],
+            "coordinate_pairs": 4,
+            "zero_cells": 0
+          }
+        }
+      ]
+    },
+    {
+      "file": "Biogeochemical/NH4/DMMEM_BELICH_NH4.nc",
+      "sha256": "7d88651ff315350427a6e2d192814ba563d779c530aeeed6bc0e567a049b2a8a",
+      "category": "NH4",
+      "domain": "lagoon_study",
+      "fields": [
+        {
+          "variable": "ammonium",
+          "units": "umol L-1",
+          "numeric": 261,
+          "missing": 71,
+          "source_flag_1_numeric": 261,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "spatial_cells": {
+            "unknown": 0,
+            "inside": 261,
+            "outside": 0,
+            "boundary": 0
+          },
+          "source_date_range": [
+            "2016-06-15",
+            "2023-10-25"
+          ],
+          "distinct_source_date_labels": 83,
+          "negative_numeric_flag_1": 0,
+          "zero_numeric_flag_1": 0,
+          "lagoon_inside_date_range": [
+            "2016-06-15",
+            "2023-10-25"
+          ],
+          "inside_with_numeric_coordinate_depth": 261,
+          "has_depth_coordinate": true,
+          "has_relative_vertical_position": false,
+          "scope": "lab_discrete_samples_file_depth_label",
+          "scientific_quality_verified": false,
+          "nominal_4m_lab_candidate": {
+            "numeric_cells": 261,
+            "distinct_dates": 83,
+            "range": [
+              "2016-06-15",
+              "2023-10-25"
+            ],
+            "coordinate_pairs": 4,
+            "zero_cells": 0
+          }
+        }
+      ]
+    },
+    {
+      "file": "Biogeochemical/NH4/EUROGEL_NH4.nc",
+      "sha256": "6bb77248b7421941789413ad90ab9595661fa12774a67c68123779a308d6bc70",
+      "category": "NH4",
+      "domain": "lagoon_study",
+      "fields": [
+        {
+          "variable": "ammonium",
+          "units": "umol L-1",
+          "numeric": 931,
+          "missing": 1919,
+          "source_flag_1_numeric": 931,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "spatial_cells": {
+            "unknown": 0,
+            "inside": 882,
+            "outside": 49,
+            "boundary": 0
+          },
+          "source_date_range": [
+            "2003-01-09",
+            "2004-10-05"
+          ],
+          "distinct_source_date_labels": 19,
+          "negative_numeric_flag_1": 0,
+          "zero_numeric_flag_1": 0,
+          "lagoon_inside_date_range": [
+            "2003-01-09",
+            "2004-10-05"
+          ],
+          "inside_with_numeric_coordinate_depth": 882,
+          "has_depth_coordinate": true,
+          "has_relative_vertical_position": false,
+          "scope": "source_includes_approximate_rambla_coordinates_and_depth_specific_fields",
+          "scientific_quality_verified": false
+        },
+        {
+          "variable": "ammonium_at_bottom",
+          "units": "umol L-1",
+          "numeric": 457,
+          "missing": 18,
+          "source_flag_1_numeric": 457,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "spatial_cells": {
+            "unknown": 0,
+            "inside": 434,
+            "outside": 23,
+            "boundary": 0
+          },
+          "source_date_range": [
+            "2003-01-09",
+            "2004-10-05"
+          ],
+          "distinct_source_date_labels": 19,
+          "negative_numeric_flag_1": 0,
+          "zero_numeric_flag_1": 0,
+          "lagoon_inside_date_range": [
+            "2003-01-09",
+            "2004-10-05"
+          ],
+          "inside_with_numeric_coordinate_depth": 0,
+          "has_depth_coordinate": false,
+          "has_relative_vertical_position": false,
+          "scope": "source_includes_approximate_rambla_coordinates_and_depth_specific_fields",
+          "scientific_quality_verified": false
+        }
+      ]
+    },
+    {
+      "file": "Biogeochemical/NO2/DECOMAR_NO2.nc",
+      "sha256": "abde45e2375a5e8ec818f9a4e22fd38fbb6562f0e7c5291da15c25b021fd35d2",
+      "category": "NO2",
+      "domain": "lagoon_study",
+      "fields": [
+        {
+          "variable": "nitrite",
+          "units": "umol L-1",
+          "numeric": 87,
+          "missing": 6,
+          "source_flag_1_numeric": 87,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 5,
+            "unknown_flag": 0
+          },
+          "spatial_cells": {
+            "unknown": 0,
+            "inside": 87,
+            "outside": 0,
+            "boundary": 0
+          },
+          "source_date_range": [
+            "2010-02-03",
+            "2011-01-27"
+          ],
+          "distinct_source_date_labels": 3,
+          "negative_numeric_flag_1": 0,
+          "zero_numeric_flag_1": 3,
+          "lagoon_inside_date_range": [
+            "2010-02-03",
+            "2011-01-27"
+          ],
+          "inside_with_numeric_coordinate_depth": 0,
+          "has_depth_coordinate": false,
+          "has_relative_vertical_position": false,
+          "scope": "survey_without_numeric_sample_depth",
+          "scientific_quality_verified": false
+        }
+      ]
+    },
+    {
+      "file": "Biogeochemical/NO2/DMMEM_BELICH_NO2.nc",
+      "sha256": "679c75f1783f49878f8ef416e33f60ff1484fee89dcb144db782cef91408f8bc",
+      "category": "NO2",
+      "domain": "lagoon_study",
+      "fields": [
+        {
+          "variable": "nitrite",
+          "units": "umol L-1",
+          "numeric": 270,
+          "missing": 74,
+          "source_flag_1_numeric": 270,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "spatial_cells": {
+            "unknown": 0,
+            "inside": 270,
+            "outside": 0,
+            "boundary": 0
+          },
+          "source_date_range": [
+            "2016-06-15",
+            "2023-10-25"
+          ],
+          "distinct_source_date_labels": 86,
+          "negative_numeric_flag_1": 0,
+          "zero_numeric_flag_1": 0,
+          "lagoon_inside_date_range": [
+            "2016-06-15",
+            "2023-10-25"
+          ],
+          "inside_with_numeric_coordinate_depth": 270,
+          "has_depth_coordinate": true,
+          "has_relative_vertical_position": false,
+          "scope": "lab_discrete_samples_file_depth_label",
+          "scientific_quality_verified": false,
+          "nominal_4m_lab_candidate": {
+            "numeric_cells": 270,
+            "distinct_dates": 86,
+            "range": [
+              "2016-06-15",
+              "2023-10-25"
+            ],
+            "coordinate_pairs": 4,
+            "zero_cells": 0
+          }
+        }
+      ]
+    },
+    {
+      "file": "Biogeochemical/NO2/EUROGEL_NO2.nc",
+      "sha256": "c9a220578185b659b9ab6da3b909df84310a59ead2167ec0480b5e724a71700a",
+      "category": "NO2",
+      "domain": "lagoon_study",
+      "fields": [
+        {
+          "variable": "nitrite",
+          "units": "umol L-1",
+          "numeric": 895,
+          "missing": 55,
+          "source_flag_1_numeric": 895,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "spatial_cells": {
+            "unknown": 0,
+            "inside": 846,
+            "outside": 49,
+            "boundary": 0
+          },
+          "source_date_range": [
+            "2003-01-09",
+            "2004-10-05"
+          ],
+          "distinct_source_date_labels": 19,
+          "negative_numeric_flag_1": 0,
+          "zero_numeric_flag_1": 0,
+          "lagoon_inside_date_range": [
+            "2003-01-09",
+            "2004-10-05"
+          ],
+          "inside_with_numeric_coordinate_depth": 846,
+          "has_depth_coordinate": true,
+          "has_relative_vertical_position": false,
+          "scope": "source_includes_approximate_rambla_coordinates_and_depth_specific_fields",
+          "scientific_quality_verified": false
+        },
+        {
+          "variable": "nitrite_at_bottom",
+          "units": "umol L-1",
+          "numeric": 457,
+          "missing": 18,
+          "source_flag_1_numeric": 457,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "spatial_cells": {
+            "unknown": 0,
+            "inside": 434,
+            "outside": 23,
+            "boundary": 0
+          },
+          "source_date_range": [
+            "2003-01-09",
+            "2004-10-05"
+          ],
+          "distinct_source_date_labels": 19,
+          "negative_numeric_flag_1": 0,
+          "zero_numeric_flag_1": 0,
+          "lagoon_inside_date_range": [
+            "2003-01-09",
+            "2004-10-05"
+          ],
+          "inside_with_numeric_coordinate_depth": 0,
+          "has_depth_coordinate": false,
+          "has_relative_vertical_position": false,
+          "scope": "source_includes_approximate_rambla_coordinates_and_depth_specific_fields",
+          "scientific_quality_verified": false
+        }
+      ]
+    },
+    {
+      "file": "Biogeochemical/NO2/IEO_COMUHIST_1_NO2.nc",
+      "sha256": "668c6de4eda80553016e3bbd22f9ff109e145141cfa1ae6dac9143695290ab22",
+      "category": "NO2",
+      "domain": "lagoon_study",
+      "fields": [
+        {
+          "variable": "nitrite",
+          "units": "umol L-1",
+          "numeric": 57,
+          "missing": 9,
+          "source_flag_1_numeric": 57,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "spatial_cells": {
+            "unknown": 0,
+            "inside": 57,
+            "outside": 0,
+            "boundary": 0
+          },
+          "source_date_range": [
+            "1981-04-14",
+            "1982-03-15"
+          ],
+          "distinct_source_date_labels": 11,
+          "negative_numeric_flag_1": 0,
+          "zero_numeric_flag_1": 1,
+          "lagoon_inside_date_range": [
+            "1981-04-14",
+            "1982-03-15"
+          ],
+          "inside_with_numeric_coordinate_depth": 0,
+          "has_depth_coordinate": false,
+          "has_relative_vertical_position": true,
+          "scope": "relative_surface_bottom_not_numeric_depth",
+          "scientific_quality_verified": false
+        }
+      ]
+    },
+    {
+      "file": "Biogeochemical/NO2_OX/IEO_COMUHIST_1_NO2_OX.nc",
+      "sha256": "3fda47826acce8f53d90b0815669ae72b053c9e58e0f8e4b8f9b93c5da1fdd7f",
+      "category": "NO2_OX",
+      "domain": "lagoon_study",
+      "fields": [
+        {
+          "variable": "oxidized_nitrite",
+          "units": "umol L-1",
+          "numeric": 63,
+          "missing": 3,
+          "source_flag_1_numeric": 63,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "spatial_cells": {
+            "unknown": 0,
+            "inside": 63,
+            "outside": 0,
+            "boundary": 0
+          },
+          "source_date_range": [
+            "1981-04-14",
+            "1982-03-15"
+          ],
+          "distinct_source_date_labels": 11,
+          "negative_numeric_flag_1": 0,
+          "zero_numeric_flag_1": 0,
+          "lagoon_inside_date_range": [
+            "1981-04-14",
+            "1982-03-15"
+          ],
+          "inside_with_numeric_coordinate_depth": 0,
+          "has_depth_coordinate": false,
+          "has_relative_vertical_position": true,
+          "scope": "post_oxidation_exclude_from_unoxidized_series",
+          "scientific_quality_verified": false
+        }
+      ]
+    },
+    {
+      "file": "Biogeochemical/NO3/DECOMAR_NO3.nc",
+      "sha256": "477f3a2536964980b1d9d25c1c4be80f08356e7dc4b71096c00be732f24f8551",
+      "category": "NO3",
+      "domain": "lagoon_study",
+      "fields": [
+        {
+          "variable": "nitrate",
+          "units": "umol L-1",
+          "numeric": 74,
+          "missing": 19,
+          "source_flag_1_numeric": 74,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 18,
+            "unknown_flag": 0
+          },
+          "spatial_cells": {
+            "unknown": 0,
+            "inside": 74,
+            "outside": 0,
+            "boundary": 0
+          },
+          "source_date_range": [
+            "2010-02-03",
+            "2011-01-27"
+          ],
+          "distinct_source_date_labels": 3,
+          "negative_numeric_flag_1": 0,
+          "zero_numeric_flag_1": 0,
+          "lagoon_inside_date_range": [
+            "2010-02-03",
+            "2011-01-27"
+          ],
+          "inside_with_numeric_coordinate_depth": 0,
+          "has_depth_coordinate": false,
+          "has_relative_vertical_position": false,
+          "scope": "survey_without_numeric_sample_depth",
+          "scientific_quality_verified": false
+        }
+      ]
+    },
+    {
+      "file": "Biogeochemical/NO3/DMMEM_BELICH_NO3.nc",
+      "sha256": "24caa5d36bb3e111061f11773319308180ced61e02200fa30699bbf768859b13",
+      "category": "NO3",
+      "domain": "lagoon_study",
+      "fields": [
+        {
+          "variable": "nitrate",
+          "units": "umol L-1",
+          "numeric": 270,
+          "missing": 74,
+          "source_flag_1_numeric": 270,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "spatial_cells": {
+            "unknown": 0,
+            "inside": 270,
+            "outside": 0,
+            "boundary": 0
+          },
+          "source_date_range": [
+            "2016-06-15",
+            "2023-10-25"
+          ],
+          "distinct_source_date_labels": 86,
+          "negative_numeric_flag_1": 0,
+          "zero_numeric_flag_1": 0,
+          "lagoon_inside_date_range": [
+            "2016-06-15",
+            "2023-10-25"
+          ],
+          "inside_with_numeric_coordinate_depth": 270,
+          "has_depth_coordinate": true,
+          "has_relative_vertical_position": false,
+          "scope": "lab_discrete_samples_file_depth_label",
+          "scientific_quality_verified": false,
+          "nominal_4m_lab_candidate": {
+            "numeric_cells": 270,
+            "distinct_dates": 86,
+            "range": [
+              "2016-06-15",
+              "2023-10-25"
+            ],
+            "coordinate_pairs": 4,
+            "zero_cells": 0
+          }
+        }
+      ]
+    },
+    {
+      "file": "Biogeochemical/NO3/EUROGEL_NO3.nc",
+      "sha256": "9f24b49cc346b575a9ee13389a6b08824937a2978a4a5bf78791a80e93ee07bd",
+      "category": "NO3",
+      "domain": "lagoon_study",
+      "fields": [
+        {
+          "variable": "nitrate",
+          "units": "umol L-1",
+          "numeric": 895,
+          "missing": 55,
+          "source_flag_1_numeric": 895,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "spatial_cells": {
+            "unknown": 0,
+            "inside": 846,
+            "outside": 49,
+            "boundary": 0
+          },
+          "source_date_range": [
+            "2003-01-09",
+            "2004-10-05"
+          ],
+          "distinct_source_date_labels": 19,
+          "negative_numeric_flag_1": 0,
+          "zero_numeric_flag_1": 0,
+          "lagoon_inside_date_range": [
+            "2003-01-09",
+            "2004-10-05"
+          ],
+          "inside_with_numeric_coordinate_depth": 846,
+          "has_depth_coordinate": true,
+          "has_relative_vertical_position": false,
+          "scope": "source_includes_approximate_rambla_coordinates_and_depth_specific_fields",
+          "scientific_quality_verified": false
+        },
+        {
+          "variable": "nitrate_at_bottom",
+          "units": "umol L-1",
+          "numeric": 457,
+          "missing": 18,
+          "source_flag_1_numeric": 457,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "spatial_cells": {
+            "unknown": 0,
+            "inside": 434,
+            "outside": 23,
+            "boundary": 0
+          },
+          "source_date_range": [
+            "2003-01-09",
+            "2004-10-05"
+          ],
+          "distinct_source_date_labels": 19,
+          "negative_numeric_flag_1": 0,
+          "zero_numeric_flag_1": 0,
+          "lagoon_inside_date_range": [
+            "2003-01-09",
+            "2004-10-05"
+          ],
+          "inside_with_numeric_coordinate_depth": 0,
+          "has_depth_coordinate": false,
+          "has_relative_vertical_position": false,
+          "scope": "source_includes_approximate_rambla_coordinates_and_depth_specific_fields",
+          "scientific_quality_verified": false
+        }
+      ]
+    },
+    {
+      "file": "Biogeochemical/NO3/IEO_COMUHIST_1_NO3.nc",
+      "sha256": "fa4d346c7d76ef73f9aecafb5bf67f82a7de7360af12958c4cec97fe581de7ff",
+      "category": "NO3",
+      "domain": "lagoon_study",
+      "fields": [
+        {
+          "variable": "nitrate",
+          "units": "umol L-1",
+          "numeric": 63,
+          "missing": 3,
+          "source_flag_1_numeric": 63,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "spatial_cells": {
+            "unknown": 0,
+            "inside": 63,
+            "outside": 0,
+            "boundary": 0
+          },
+          "source_date_range": [
+            "1981-04-14",
+            "1982-03-15"
+          ],
+          "distinct_source_date_labels": 11,
+          "negative_numeric_flag_1": 0,
+          "zero_numeric_flag_1": 11,
+          "lagoon_inside_date_range": [
+            "1981-04-14",
+            "1982-03-15"
+          ],
+          "inside_with_numeric_coordinate_depth": 0,
+          "has_depth_coordinate": false,
+          "has_relative_vertical_position": true,
+          "scope": "relative_surface_bottom_not_numeric_depth",
+          "scientific_quality_verified": false
+        }
+      ]
+    },
+    {
+      "file": "Biogeochemical/NO3_OX/IEO_COMUHIST_1_NO3_OX.nc",
+      "sha256": "287be369a4640b6f917909bfcd3e85b3fa99c14bf4c3388dd125fae9153120bf",
+      "category": "NO3_OX",
+      "domain": "lagoon_study",
+      "fields": [
+        {
+          "variable": "oxidized_nitrate",
+          "units": "umol L-1",
+          "numeric": 63,
+          "missing": 3,
+          "source_flag_1_numeric": 63,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "spatial_cells": {
+            "unknown": 0,
+            "inside": 63,
+            "outside": 0,
+            "boundary": 0
+          },
+          "source_date_range": [
+            "1981-04-14",
+            "1982-03-15"
+          ],
+          "distinct_source_date_labels": 11,
+          "negative_numeric_flag_1": 0,
+          "zero_numeric_flag_1": 0,
+          "lagoon_inside_date_range": [
+            "1981-04-14",
+            "1982-03-15"
+          ],
+          "inside_with_numeric_coordinate_depth": 0,
+          "has_depth_coordinate": false,
+          "has_relative_vertical_position": true,
+          "scope": "post_oxidation_exclude_from_unoxidized_series",
+          "scientific_quality_verified": false
+        }
+      ]
+    },
+    {
+      "file": "Biogeochemical/NPR/DMMEM_BELICH_NPR.nc",
+      "sha256": "63b1c8402d88bd55dc4eb20bb5c588899f3cfaf9280fdbe0bad563d08b401e73",
+      "category": "NPR",
+      "domain": "lagoon_study",
+      "fields": [
+        {
+          "variable": "NPrelation",
+          "units": "1",
+          "numeric": 261,
+          "missing": 71,
+          "source_flag_1_numeric": 261,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "spatial_cells": {
+            "unknown": 0,
+            "inside": 261,
+            "outside": 0,
+            "boundary": 0
+          },
+          "source_date_range": [
+            "2016-06-15",
+            "2023-10-25"
+          ],
+          "distinct_source_date_labels": 83,
+          "negative_numeric_flag_1": 0,
+          "zero_numeric_flag_1": 0,
+          "lagoon_inside_date_range": [
+            "2016-06-15",
+            "2023-10-25"
+          ],
+          "inside_with_numeric_coordinate_depth": 261,
+          "has_depth_coordinate": true,
+          "has_relative_vertical_position": false,
+          "scope": "source_derived_not_independent_measurement",
+          "scientific_quality_verified": false,
+          "nominal_4m_lab_candidate": {
+            "numeric_cells": 261,
+            "distinct_dates": 83,
+            "range": [
+              "2016-06-15",
+              "2023-10-25"
+            ],
+            "coordinate_pairs": 4,
+            "zero_cells": 0
+          }
+        }
+      ]
+    },
+    {
+      "file": "Biogeochemical/PO4/DECOMAR_PO4.nc",
+      "sha256": "acdab6f1e48a59da8a019767369680c1cabf7669eb948eb050ee79dabdf1c315",
+      "category": "PO4",
+      "domain": "lagoon_study",
+      "fields": [
+        {
+          "variable": "phosphate",
+          "units": "umol L-1",
+          "numeric": 91,
+          "missing": 2,
+          "source_flag_1_numeric": 91,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 1,
+            "unknown_flag": 0
+          },
+          "spatial_cells": {
+            "unknown": 0,
+            "inside": 91,
+            "outside": 0,
+            "boundary": 0
+          },
+          "source_date_range": [
+            "2010-02-03",
+            "2011-01-27"
+          ],
+          "distinct_source_date_labels": 3,
+          "negative_numeric_flag_1": 0,
+          "zero_numeric_flag_1": 0,
+          "lagoon_inside_date_range": [
+            "2010-02-03",
+            "2011-01-27"
+          ],
+          "inside_with_numeric_coordinate_depth": 0,
+          "has_depth_coordinate": false,
+          "has_relative_vertical_position": false,
+          "scope": "survey_without_numeric_sample_depth",
+          "scientific_quality_verified": false
+        }
+      ]
+    },
+    {
+      "file": "Biogeochemical/PO4/DMMEM_BELICH_PO4.nc",
+      "sha256": "ac5d4ff8d86679f5b7e565af11b6e437fa9c42b073ed62b8ef9723bd8f7b68c4",
+      "category": "PO4",
+      "domain": "lagoon_study",
+      "fields": [
+        {
+          "variable": "phosphate",
+          "units": "umol L-1",
+          "numeric": 270,
+          "missing": 74,
+          "source_flag_1_numeric": 270,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "spatial_cells": {
+            "unknown": 0,
+            "inside": 270,
+            "outside": 0,
+            "boundary": 0
+          },
+          "source_date_range": [
+            "2016-06-15",
+            "2023-10-25"
+          ],
+          "distinct_source_date_labels": 86,
+          "negative_numeric_flag_1": 0,
+          "zero_numeric_flag_1": 0,
+          "lagoon_inside_date_range": [
+            "2016-06-15",
+            "2023-10-25"
+          ],
+          "inside_with_numeric_coordinate_depth": 270,
+          "has_depth_coordinate": true,
+          "has_relative_vertical_position": false,
+          "scope": "lab_discrete_samples_file_depth_label",
+          "scientific_quality_verified": false,
+          "nominal_4m_lab_candidate": {
+            "numeric_cells": 270,
+            "distinct_dates": 86,
+            "range": [
+              "2016-06-15",
+              "2023-10-25"
+            ],
+            "coordinate_pairs": 4,
+            "zero_cells": 0
+          }
+        }
+      ]
+    },
+    {
+      "file": "Biogeochemical/PO4/EUROGEL_PO4.nc",
+      "sha256": "66708d2adb72f142d4a9750841938f7781e02c74b327b7db14eb2c92cd80062a",
+      "category": "PO4",
+      "domain": "lagoon_study",
+      "fields": [
+        {
+          "variable": "phosphate",
+          "units": "umol L-1",
+          "numeric": 932,
+          "missing": 1918,
+          "source_flag_1_numeric": 932,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "spatial_cells": {
+            "unknown": 0,
+            "inside": 883,
+            "outside": 49,
+            "boundary": 0
+          },
+          "source_date_range": [
+            "2003-01-09",
+            "2004-10-05"
+          ],
+          "distinct_source_date_labels": 19,
+          "negative_numeric_flag_1": 0,
+          "zero_numeric_flag_1": 0,
+          "lagoon_inside_date_range": [
+            "2003-01-09",
+            "2004-10-05"
+          ],
+          "inside_with_numeric_coordinate_depth": 883,
+          "has_depth_coordinate": true,
+          "has_relative_vertical_position": false,
+          "scope": "source_includes_approximate_rambla_coordinates_and_depth_specific_fields",
+          "scientific_quality_verified": false
+        },
+        {
+          "variable": "phosphate_at_bottom",
+          "units": "umol L-1",
+          "numeric": 457,
+          "missing": 18,
+          "source_flag_1_numeric": 457,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "spatial_cells": {
+            "unknown": 0,
+            "inside": 434,
+            "outside": 23,
+            "boundary": 0
+          },
+          "source_date_range": [
+            "2003-01-09",
+            "2004-10-05"
+          ],
+          "distinct_source_date_labels": 19,
+          "negative_numeric_flag_1": 0,
+          "zero_numeric_flag_1": 0,
+          "lagoon_inside_date_range": [
+            "2003-01-09",
+            "2004-10-05"
+          ],
+          "inside_with_numeric_coordinate_depth": 0,
+          "has_depth_coordinate": false,
+          "has_relative_vertical_position": false,
+          "scope": "source_includes_approximate_rambla_coordinates_and_depth_specific_fields",
+          "scientific_quality_verified": false
+        }
+      ]
+    },
+    {
+      "file": "Biogeochemical/PO4/IEO_COMUHIST_1_PO4.nc",
+      "sha256": "f510b5ed8e06ad086cc2d682fa10aaef9d6dad9a3926972b38ce25910285a7af",
+      "category": "PO4",
+      "domain": "lagoon_study",
+      "fields": [
+        {
+          "variable": "phosphate",
+          "units": "umol L-1",
+          "numeric": 63,
+          "missing": 3,
+          "source_flag_1_numeric": 63,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "spatial_cells": {
+            "unknown": 0,
+            "inside": 63,
+            "outside": 0,
+            "boundary": 0
+          },
+          "source_date_range": [
+            "1981-04-14",
+            "1982-03-15"
+          ],
+          "distinct_source_date_labels": 11,
+          "negative_numeric_flag_1": 0,
+          "zero_numeric_flag_1": 0,
+          "lagoon_inside_date_range": [
+            "1981-04-14",
+            "1982-03-15"
+          ],
+          "inside_with_numeric_coordinate_depth": 0,
+          "has_depth_coordinate": false,
+          "has_relative_vertical_position": true,
+          "scope": "relative_surface_bottom_not_numeric_depth",
+          "scientific_quality_verified": false
+        }
+      ]
+    },
+    {
+      "file": "Biogeochemical/PO4_OX/IEO_COMUHIST_1_PO4_OX.nc",
+      "sha256": "64e5f5bd9bc2a4347b108b1c8655390e21f8124defaa9514359fbe4dc9a34f31",
+      "category": "PO4_OX",
+      "domain": "lagoon_study",
+      "fields": [
+        {
+          "variable": "oxidized_phosphate",
+          "units": "umol L-1",
+          "numeric": 63,
+          "missing": 3,
+          "source_flag_1_numeric": 63,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "spatial_cells": {
+            "unknown": 0,
+            "inside": 63,
+            "outside": 0,
+            "boundary": 0
+          },
+          "source_date_range": [
+            "1981-04-14",
+            "1982-03-15"
+          ],
+          "distinct_source_date_labels": 11,
+          "negative_numeric_flag_1": 0,
+          "zero_numeric_flag_1": 0,
+          "lagoon_inside_date_range": [
+            "1981-04-14",
+            "1982-03-15"
+          ],
+          "inside_with_numeric_coordinate_depth": 0,
+          "has_depth_coordinate": false,
+          "has_relative_vertical_position": true,
+          "scope": "post_oxidation_exclude_from_unoxidized_series",
+          "scientific_quality_verified": false
+        }
+      ]
+    },
+    {
+      "file": "Biogeochemical/SiO4/DECOMAR_SiO4.nc",
+      "sha256": "4e0cd9f90532151e0166540715e3610d3175de568ceeb2603b597f18916976e3",
+      "category": "SiO4",
+      "domain": "lagoon_study",
+      "fields": [
+        {
+          "variable": "silicate",
+          "units": "umol L-1",
+          "numeric": 40,
+          "missing": 18,
+          "source_flag_1_numeric": 40,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 18,
+            "unknown_flag": 0
+          },
+          "spatial_cells": {
+            "unknown": 0,
+            "inside": 40,
+            "outside": 0,
+            "boundary": 0
+          },
+          "source_date_range": [
+            "2010-02-09",
+            "2011-01-27"
+          ],
+          "distinct_source_date_labels": 2,
+          "negative_numeric_flag_1": 0,
+          "zero_numeric_flag_1": 0,
+          "lagoon_inside_date_range": [
+            "2010-02-09",
+            "2011-01-27"
+          ],
+          "inside_with_numeric_coordinate_depth": 0,
+          "has_depth_coordinate": false,
+          "has_relative_vertical_position": false,
+          "scope": "survey_without_numeric_sample_depth",
+          "scientific_quality_verified": false
+        }
+      ]
+    },
+    {
+      "file": "Biogeochemical/SiO4/DMMEM_BELICH_SiO4.nc",
+      "sha256": "6fe44241f0edcdc00e89ec7e7c7c6758b2293ecac71572c6af792b4e4e586573",
+      "category": "SiO4",
+      "domain": "lagoon_study",
+      "fields": [
+        {
+          "variable": "silicate",
+          "units": "umol L-1",
+          "numeric": 270,
+          "missing": 74,
+          "source_flag_1_numeric": 270,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "spatial_cells": {
+            "unknown": 0,
+            "inside": 270,
+            "outside": 0,
+            "boundary": 0
+          },
+          "source_date_range": [
+            "2016-06-15",
+            "2023-10-25"
+          ],
+          "distinct_source_date_labels": 86,
+          "negative_numeric_flag_1": 0,
+          "zero_numeric_flag_1": 0,
+          "lagoon_inside_date_range": [
+            "2016-06-15",
+            "2023-10-25"
+          ],
+          "inside_with_numeric_coordinate_depth": 270,
+          "has_depth_coordinate": true,
+          "has_relative_vertical_position": false,
+          "scope": "lab_discrete_samples_file_depth_label",
+          "scientific_quality_verified": false,
+          "nominal_4m_lab_candidate": {
+            "numeric_cells": 270,
+            "distinct_dates": 86,
+            "range": [
+              "2016-06-15",
+              "2023-10-25"
+            ],
+            "coordinate_pairs": 4,
+            "zero_cells": 0
+          }
+        }
+      ]
+    },
+    {
+      "file": "Biogeochemical/SiO4/EUROGEL_SiO4.nc",
+      "sha256": "1090997012d24451b1f7574fa369dbb6a733cb271048dc4833790c2855172bd7",
+      "category": "SiO4",
+      "domain": "lagoon_study",
+      "fields": [
+        {
+          "variable": "silicate",
+          "units": "umol L-1",
+          "numeric": 895,
+          "missing": 55,
+          "source_flag_1_numeric": 895,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "spatial_cells": {
+            "unknown": 0,
+            "inside": 846,
+            "outside": 49,
+            "boundary": 0
+          },
+          "source_date_range": [
+            "2003-01-09",
+            "2004-10-05"
+          ],
+          "distinct_source_date_labels": 19,
+          "negative_numeric_flag_1": 0,
+          "zero_numeric_flag_1": 0,
+          "lagoon_inside_date_range": [
+            "2003-01-09",
+            "2004-10-05"
+          ],
+          "inside_with_numeric_coordinate_depth": 846,
+          "has_depth_coordinate": true,
+          "has_relative_vertical_position": false,
+          "scope": "source_includes_approximate_rambla_coordinates_and_depth_specific_fields",
+          "scientific_quality_verified": false
+        },
+        {
+          "variable": "silicate_at_bottom",
+          "units": "umol L-1",
+          "numeric": 457,
+          "missing": 18,
+          "source_flag_1_numeric": 457,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "spatial_cells": {
+            "unknown": 0,
+            "inside": 434,
+            "outside": 23,
+            "boundary": 0
+          },
+          "source_date_range": [
+            "2003-01-09",
+            "2004-10-05"
+          ],
+          "distinct_source_date_labels": 19,
+          "negative_numeric_flag_1": 0,
+          "zero_numeric_flag_1": 0,
+          "lagoon_inside_date_range": [
+            "2003-01-09",
+            "2004-10-05"
+          ],
+          "inside_with_numeric_coordinate_depth": 0,
+          "has_depth_coordinate": false,
+          "has_relative_vertical_position": false,
+          "scope": "source_includes_approximate_rambla_coordinates_and_depth_specific_fields",
+          "scientific_quality_verified": false
+        }
+      ]
+    },
+    {
+      "file": "Biogeochemical/SiO4/IEO_COMUHIST_1_SiO4.nc",
+      "sha256": "80461426caa60773cdf4d5da217b05a5a6f6dfc6c1d8471e071b191656953e98",
+      "category": "SiO4",
+      "domain": "lagoon_study",
+      "fields": [
+        {
+          "variable": "silicate",
+          "units": "umol L-1",
+          "numeric": 64,
+          "missing": 2,
+          "source_flag_1_numeric": 64,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "spatial_cells": {
+            "unknown": 0,
+            "inside": 64,
+            "outside": 0,
+            "boundary": 0
+          },
+          "source_date_range": [
+            "1981-04-14",
+            "1982-03-15"
+          ],
+          "distinct_source_date_labels": 11,
+          "negative_numeric_flag_1": 0,
+          "zero_numeric_flag_1": 0,
+          "lagoon_inside_date_range": [
+            "1981-04-14",
+            "1982-03-15"
+          ],
+          "inside_with_numeric_coordinate_depth": 0,
+          "has_depth_coordinate": false,
+          "has_relative_vertical_position": true,
+          "scope": "relative_surface_bottom_not_numeric_depth",
+          "scientific_quality_verified": false
+        }
+      ]
+    },
+    {
+      "file": "Biogeochemical/SiO4_OX/IEO_COMUHIST_1_SiO4_OX.nc",
+      "sha256": "8c41af025f9b37180b737fdb00c9c71681f6d731502d170540efdffa48008a51",
+      "category": "SiO4_OX",
+      "domain": "lagoon_study",
+      "fields": [
+        {
+          "variable": "oxidized_silicate",
+          "units": "umol L-1",
+          "numeric": 51,
+          "missing": 3,
+          "source_flag_1_numeric": 51,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "spatial_cells": {
+            "unknown": 0,
+            "inside": 51,
+            "outside": 0,
+            "boundary": 0
+          },
+          "source_date_range": [
+            "1981-06-16",
+            "1982-03-15"
+          ],
+          "distinct_source_date_labels": 9,
+          "negative_numeric_flag_1": 0,
+          "zero_numeric_flag_1": 0,
+          "lagoon_inside_date_range": [
+            "1981-06-16",
+            "1982-03-15"
+          ],
+          "inside_with_numeric_coordinate_depth": 0,
+          "has_depth_coordinate": false,
+          "has_relative_vertical_position": true,
+          "scope": "post_oxidation_exclude_from_unoxidized_series",
+          "scientific_quality_verified": false
+        }
+      ]
+    },
+    {
+      "file": "Hydrology/FLOW/CARM_Albujon_FLOW.nc",
+      "sha256": "3601ee63265cf2cbe77e360384f0c9c44d06d22baf51c9e1598c3481a2bb672d",
+      "category": "FLOW",
+      "domain": "albujon_external_input",
+      "fields": [
+        {
+          "variable": "water_volume_transport_in_river_channel",
+          "units": "L s-1",
+          "numeric": 700,
+          "missing": 18,
+          "source_flag_1_numeric": 700,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "spatial_cells": {
+            "unknown": 700,
+            "inside": 0,
+            "outside": 0,
+            "boundary": 0
+          },
+          "source_date_range": [
+            "2019-08-30",
+            "2025-12-31"
+          ],
+          "distinct_source_date_labels": 700,
+          "negative_numeric_flag_1": 0,
+          "zero_numeric_flag_1": 7,
+          "lagoon_inside_date_range": null,
+          "inside_with_numeric_coordinate_depth": 0,
+          "has_depth_coordinate": false,
+          "has_relative_vertical_position": false,
+          "scope": "albujon_discharge_not_total_lagoon_input",
+          "scientific_quality_verified": false
+        }
+      ]
+    },
+    {
+      "file": "Hydrology/FLOW/CHS_Albujon_FLOW_DAILY.nc",
+      "sha256": "c8b5f07a07c42dc0f34174c183a89fd238dbfede4560e81e414646e24250effc",
+      "category": "FLOW",
+      "domain": "albujon_external_input",
+      "fields": [
+        {
+          "variable": "water_volume_transport_in_river_channel",
+          "units": "m3 s-1",
+          "numeric": 1847,
+          "missing": 22,
+          "source_flag_1_numeric": 1847,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "spatial_cells": {
+            "unknown": 0,
+            "inside": 0,
+            "outside": 1847,
+            "boundary": 0
+          },
+          "source_date_range": [
+            "2020-11-19",
+            "2025-12-31"
+          ],
+          "distinct_source_date_labels": 1847,
+          "negative_numeric_flag_1": 0,
+          "zero_numeric_flag_1": 64,
+          "lagoon_inside_date_range": null,
+          "inside_with_numeric_coordinate_depth": 0,
+          "has_depth_coordinate": false,
+          "has_relative_vertical_position": false,
+          "scope": "albujon_discharge_not_total_lagoon_input",
+          "scientific_quality_verified": false
+        },
+        {
+          "variable": "accumulated_water_volume_transport",
+          "units": "m3",
+          "numeric": 1847,
+          "missing": 22,
+          "source_flag_1_numeric": 1847,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "spatial_cells": {
+            "unknown": 0,
+            "inside": 0,
+            "outside": 1847,
+            "boundary": 0
+          },
+          "source_date_range": [
+            "2020-11-19",
+            "2025-12-31"
+          ],
+          "distinct_source_date_labels": 1847,
+          "negative_numeric_flag_1": 0,
+          "zero_numeric_flag_1": 64,
+          "lagoon_inside_date_range": null,
+          "inside_with_numeric_coordinate_depth": 0,
+          "has_depth_coordinate": false,
+          "has_relative_vertical_position": false,
+          "scope": "albujon_discharge_not_total_lagoon_input",
+          "scientific_quality_verified": false
+        }
+      ]
+    },
+    {
+      "file": "Hydrology/FLOW/CHS_Albujon_FLOW_HOURLY.nc",
+      "sha256": "73803edea1b2e3561ae412c8bffce14de65068ef8a205acb87781b5b4ac28cdb",
+      "category": "FLOW",
+      "domain": "albujon_external_input",
+      "fields": [
+        {
+          "variable": "water_volume_transport_in_river_channel",
+          "units": "m3 s-1",
+          "numeric": 43350,
+          "missing": 198,
+          "source_flag_1_numeric": 43350,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "spatial_cells": {
+            "unknown": 0,
+            "inside": 0,
+            "outside": 43350,
+            "boundary": 0
+          },
+          "source_date_range": [
+            "2021-01-12",
+            "2025-12-31"
+          ],
+          "distinct_source_date_labels": 1811,
+          "negative_numeric_flag_1": 0,
+          "zero_numeric_flag_1": 1030,
+          "lagoon_inside_date_range": null,
+          "inside_with_numeric_coordinate_depth": 0,
+          "has_depth_coordinate": false,
+          "has_relative_vertical_position": false,
+          "scope": "albujon_discharge_not_total_lagoon_input",
+          "scientific_quality_verified": false
+        },
+        {
+          "variable": "accumulated_water_volume_transport",
+          "units": "m3",
+          "numeric": 43371,
+          "missing": 177,
+          "source_flag_1_numeric": 43371,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "spatial_cells": {
+            "unknown": 0,
+            "inside": 0,
+            "outside": 43371,
+            "boundary": 0
+          },
+          "source_date_range": [
+            "2021-01-12",
+            "2025-12-31"
+          ],
+          "distinct_source_date_labels": 1811,
+          "negative_numeric_flag_1": 0,
+          "zero_numeric_flag_1": 1051,
+          "lagoon_inside_date_range": null,
+          "inside_with_numeric_coordinate_depth": 0,
+          "has_depth_coordinate": false,
+          "has_relative_vertical_position": false,
+          "scope": "albujon_discharge_not_total_lagoon_input",
+          "scientific_quality_verified": false
+        }
+      ]
+    },
+    {
+      "file": "Hydrology/NO3/CARM_Albujon_NO3.nc",
+      "sha256": "56723680f0f6994b44007d116193afc11623ac9f9ce3c066927b4122adcaf7a6",
+      "category": "NO3",
+      "domain": "albujon_external_input",
+      "fields": [
+        {
+          "variable": "nitrate",
+          "units": "umol L-1",
+          "numeric": 710,
+          "missing": 8,
+          "source_flag_1_numeric": 710,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "spatial_cells": {
+            "unknown": 710,
+            "inside": 0,
+            "outside": 0,
+            "boundary": 0
+          },
+          "source_date_range": [
+            "2019-09-20",
+            "2025-12-31"
+          ],
+          "distinct_source_date_labels": 710,
+          "negative_numeric_flag_1": 0,
+          "zero_numeric_flag_1": 0,
+          "lagoon_inside_date_range": null,
+          "inside_with_numeric_coordinate_depth": 0,
+          "has_depth_coordinate": false,
+          "has_relative_vertical_position": false,
+          "scope": "albujon_external_input_not_lagoon_concentration",
+          "scientific_quality_verified": false
+        }
+      ]
+    },
+    {
+      "file": "Hydrology/NO3/CHS_Albujon_NO3.nc",
+      "sha256": "b4e2e963fda20f6a46be6b956db6e4a437cd42d4abf771c4d4d2b53524df3828",
+      "category": "NO3",
+      "domain": "albujon_external_input",
+      "fields": [
+        {
+          "variable": "nitrate",
+          "units": "umol L-1",
+          "numeric": 475,
+          "missing": 0,
+          "source_flag_1_numeric": 475,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "spatial_cells": {
+            "unknown": 0,
+            "inside": 0,
+            "outside": 475,
+            "boundary": 0
+          },
+          "source_date_range": [
+            "2006-01-31",
+            "2025-11-24"
+          ],
+          "distinct_source_date_labels": 475,
+          "negative_numeric_flag_1": 0,
+          "zero_numeric_flag_1": 0,
+          "lagoon_inside_date_range": null,
+          "inside_with_numeric_coordinate_depth": 0,
+          "has_depth_coordinate": false,
+          "has_relative_vertical_position": false,
+          "scope": "albujon_external_input_not_lagoon_concentration",
+          "scientific_quality_verified": false
+        }
+      ]
+    },
+    {
+      "file": "Hydrology/PO4/CARM_Albujon_PO4.nc",
+      "sha256": "7684e8b3d1caf389ba766c32541e7da65aad8adb474f41dbcf0f33239850014b",
+      "category": "PO4",
+      "domain": "albujon_external_input",
+      "fields": [
+        {
+          "variable": "phosphate",
+          "units": "umol L-1",
+          "numeric": 614,
+          "missing": 104,
+          "source_flag_1_numeric": 614,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "spatial_cells": {
+            "unknown": 614,
+            "inside": 0,
+            "outside": 0,
+            "boundary": 0
+          },
+          "source_date_range": [
+            "2021-08-23",
+            "2025-12-31"
+          ],
+          "distinct_source_date_labels": 614,
+          "negative_numeric_flag_1": 0,
+          "zero_numeric_flag_1": 9,
+          "lagoon_inside_date_range": null,
+          "inside_with_numeric_coordinate_depth": 0,
+          "has_depth_coordinate": false,
+          "has_relative_vertical_position": false,
+          "scope": "albujon_external_input_not_lagoon_concentration",
+          "scientific_quality_verified": false,
+          "source_censoring": {
+            "zero_means_potential_below_detection_not_confirmed_zero": true,
+            "pre_change_lod_mg_PO4_L": 0.061,
+            "post_change_lod_mg_PO4_L": 0.2,
+            "change_date": "2024-04-17",
+            "date_groups": {
+              "before_2024_04_17": {
+                "numeric": 364,
+                "source_zero": 2
+              },
+              "on_2024_04_17": {
+                "numeric": 1,
+                "source_zero": 0
+              },
+              "after_2024_04_17": {
+                "numeric": 249,
+                "source_zero": 7
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "file": "Hydrology/PO4/CHS_Albujon_PO4.nc",
+      "sha256": "a30b9c28cf1e00fa6adb408e3f76411339911caf9a01c500eacd6bc8bf9cad0a",
+      "category": "PO4",
+      "domain": "albujon_external_input",
+      "fields": [
+        {
+          "variable": "phosphate",
+          "units": "umol L-1",
+          "numeric": 462,
+          "missing": 0,
+          "source_flag_1_numeric": 462,
+          "flag_consistency": {
+            "numeric_other_flag": 0,
+            "missing_flag_1": 0,
+            "unknown_flag": 0
+          },
+          "spatial_cells": {
+            "unknown": 0,
+            "inside": 0,
+            "outside": 462,
+            "boundary": 0
+          },
+          "source_date_range": [
+            "2006-01-31",
+            "2025-11-24"
+          ],
+          "distinct_source_date_labels": 462,
+          "negative_numeric_flag_1": 0,
+          "zero_numeric_flag_1": 189,
+          "lagoon_inside_date_range": null,
+          "inside_with_numeric_coordinate_depth": 0,
+          "has_depth_coordinate": false,
+          "has_relative_vertical_position": false,
+          "scope": "albujon_external_input_not_lagoon_concentration",
+          "scientific_quality_verified": false
+        }
+      ]
+    }
+  ],
+  "derived_consistency": {
+    "comparison_tolerance": {
+      "relative": 1e-06,
+      "absolute": 1e-06,
+      "not_scientific_validation": true
+    },
+    "DIN": {
+      "paired": 261,
+      "within_screening_tolerance": 261,
+      "outside_screening_tolerance": 0,
+      "all_three_species_exact_keys": 261,
+      "DIN_only_keys": 0,
+      "species_only_keys": 0
+    },
+    "NPR": {
+      "paired": 261,
+      "within_screening_tolerance": 16,
+      "outside_screening_tolerance": 245,
+      "zero_or_negative_phosphate_excluded": 0,
+      "source_NPR_keys": 261,
+      "sensitivity_screen_matched": {
+        "0.001": 110,
+        "0.01": 197,
+        "0.05": 240,
+        "0.1": 249
+      }
+    },
+    "basis": "Exact time, coordinates and 4 m file label; only source cells; no reconstruction of missing values or corrections."
+  },
+  "albujon_date_label_overlap": {
+    "NO3": {
+      "CARM_concentration_vs_CARM_flow": {
+        "common_date_labels": 693,
+        "left_only": 17,
+        "right_only": 7
+      },
+      "CHS_concentration_vs_CHS_daily_flow_end_labels": {
+        "common_date_labels": 288,
+        "left_only": 187,
+        "right_only": 1559
+      },
+      "CARM_vs_CHS_concentration": {
+        "common_date_labels": 171,
+        "left_only": 539,
+        "right_only": 304
+      }
+    },
+    "PO4": {
+      "CARM_concentration_vs_CARM_flow": {
+        "common_date_labels": 614,
+        "left_only": 0,
+        "right_only": 86
+      },
+      "CHS_concentration_vs_CHS_daily_flow_end_labels": {
+        "common_date_labels": 276,
+        "left_only": 186,
+        "right_only": 1571
+      },
+      "CARM_vs_CHS_concentration": {
+        "common_date_labels": 154,
+        "left_only": 460,
+        "right_only": 308
+      }
+    }
+  },
+  "load_policy": "No mass/load calculated: missing sampling hour, campaign-date approximation, end-labelled aggregates, DST uncertainty, diversions and ungauged outlets. Date-label overlap is not co-temporality, and gauge flow is not whole-catchment input.",
+  "private_candidate_summaries": [
+    {
+      "parameter": "NO3",
+      "monthly_records": 232,
+      "input_samples": 270
+    },
+    {
+      "parameter": "NO2",
+      "monthly_records": 232,
+      "input_samples": 270
+    },
+    {
+      "parameter": "NH4",
+      "monthly_records": 223,
+      "input_samples": 261
+    },
+    {
+      "parameter": "PO4",
+      "monthly_records": 232,
+      "input_samples": 270
+    },
+    {
+      "parameter": "SiO4",
+      "monthly_records": 232,
+      "input_samples": 270
+    }
+  ],
+  "private_preview_written_locally": true,
+  "production_approved": false
+}
