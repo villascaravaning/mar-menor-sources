@@ -109,5 +109,20 @@
   "water_quality_upct_new_csv_retrievals": 0,
   "water_quality_belich_new_structured_endpoint_verified": false,
   "water_quality_software_tests_passed": 103,
-  "water_quality_software_tests_optimized_passed": 103
+  "water_quality_software_tests_optimized_passed": 103,
+  "current_monitoring_review": "metadata/current-monitoring-review.md",
+  "carm_ckan_datastore_audit": "metadata/carm-ctd-datastore-audit.json",
+  "carm_ckan_public_packages_verified": 6,
+  "carm_ckan_full_datastore_payloads_parsed": 6,
+  "carm_ckan_upct_exact_row_multiset_matches": 6,
+  "carm_ckan_rows_compared_per_product_set": 2275,
+  "carm_ckan_latest_observation_date": "2024-07-18",
+  "carm_ctd_newer_documented_campaign_date": "2026-12-02",
+  "carm_latest_indexed_report_date": "2026-12-23",
+  "carm_latest_indexed_report_payload_verified": false,
+  "belich_latest_report_in_miteco_index_period_end": "2026-10-13",
+  "belich_live_numeric_api_verified": false,
+  "imida_public_current_numeric_api_verified": false,
+  "current_monitoring_software_tests_passed": 110,
+  "current_monitoring_software_tests_optimized_passed": 110
 }
