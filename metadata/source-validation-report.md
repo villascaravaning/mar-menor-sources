@@ -159,3 +159,9 @@ Detaljer og genkørsel: `metadata/priority-api-test.md`, `metadata/priority-api-
 ## Afsluttende diagnostisk kilderunde (2026-12-30)
 
 58 resterende registreringer, 52 live forsøgt, 10 ekstra afgrænsede probes; 13 afgrænsede API/katalogtests bestået, 2 relaterede metadata, 1 ZIP-struktur, 17 portaler, 10 PDF-signaturer, 9 blokeret, 4 afventende, 2 tidligere prøver genbrugt. Alle 106 registerposter har nu en diagnostisk status – ikke fuld juridisk/faglig validering. 78 softwaretests; ingen nye approvals, produktions-Actions, rådata eller website-publicering. Særskilt CC BY-NC-ND-problem i CSIC-supplement; SIGPAC-alternativ og FEGA katalog verificeret. Se `metadata/remaining-api-test.md` og `metadata/phase2-blocker-review.md`.
+
+## Godkendelsesrunde for de 34 betingede registreringer (2026-12-30)
+
+Tre eksakte faktuelle referenceudsnit (Crossref DOI 10.1016/j.marpolbul.2025.118347, DataCite DOI 10.5281/zenodo.25014052, BOE-A-2022-16019/metadatos) godkendt internt, udelukkende til manuel reference. 31 betingede, 35 afventende, 37 link-only. 0 miljømålekilder og 0 produktionskilder godkendt. CSIC regneark 272 rækker, 57 kolonner, 2021-03-09 til 2022-05-10; 188 rækker inden for, 82 uden for og 2 ugyldige koordinatpar; ikke endelig geografisk eller faglig godkendelse. Ny fail-closed runtime-port kræver en eksplicit produktionskildeliste og verificeret runtime, og manuel reference kan ikke planlægges. Se `metadata/conditional-approval-review.md`, `metadata/conditional-approval-review.json` og `metadata/csic-sgd-workbook-audit.json`. Ingen automatisering, råfiler eller website-publicering.
+
+84 lokale softwaretests bestået både normalt og med python -O; alle 106 registerposter strukturelt valideret.
