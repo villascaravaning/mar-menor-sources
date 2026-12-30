@@ -1,0 +1,91 @@
+{
+  "source_id": "csic-sgd-general",
+  "archive_url": "https://digital.csic.es/bitstream/10261/402365/3/Rodriguez_et_al_2025_dataset.zip",
+  "transport": {
+    "http_status": 200,
+    "bytes": 242707,
+    "sha256": "a22316e2ffc87c03499c96875b330a0c41e9d9f1290ba0cf11f1b75efbbc67ae",
+    "content_type": "application/octet-stream"
+  },
+  "result": {
+    "nonempty_data_rows": 272,
+    "column_count": 57,
+    "date_start": "2021-03-09",
+    "date_end": "2022-05-10",
+    "rows_without_typed_date": 0,
+    "rows_with_valid_coordinate_pair": 270,
+    "rows_with_missing_coordinate_pair": 0,
+    "rows_with_invalid_coordinate_pair": 2,
+    "sample_id_present_rows": 272,
+    "repeated_sample_id_rows": 0,
+    "variable_cell_counts": {
+      "TEMP": {
+        "numeric": 248,
+        "empty": 24
+      },
+      "DO": {
+        "empty": 106,
+        "numeric": 166
+      },
+      "DO_mgL": {
+        "empty": 108,
+        "numeric": 164
+      },
+      "SAL": {
+        "numeric": 248,
+        "empty": 24
+      },
+      "pH": {
+        "empty": 103,
+        "numeric": 169
+      },
+      "COND": {
+        "empty": 105,
+        "numeric": 167
+      },
+      "Turbidity": {
+        "empty": 218,
+        "numeric": 54
+      },
+      "NO3": {
+        "numeric": 190,
+        "empty": 82
+      },
+      "NO2": {
+        "numeric": 190,
+        "empty": 82
+      },
+      "NH4": {
+        "numeric": 188,
+        "empty": 84
+      },
+      "PO4": {
+        "numeric": 190,
+        "empty": 82
+      }
+    },
+    "variable_definition_exact_label_matches": [
+      "COND",
+      "DO",
+      "DO_mgL",
+      "NH4",
+      "NO2",
+      "NO3",
+      "PO4",
+      "SAL",
+      "TEMP",
+      "Turbidity",
+      "pH"
+    ],
+    "geography": {
+      "water_body_id": "ES070MSPF010300050",
+      "row_classifications": {
+        "inside": 188,
+        "outside": 82
+      },
+      "polygon_sha256": "1acb66a18a4e25c383942badee403da565ed4e39eac4239f7696dbe48aa1e06e",
+      "assumption": "Numeric latitude/longitude provisionally interpreted as WGS84; datum not independently established"
+    }
+  },
+  "scope": "No measurement values, sample IDs, coordinates, or worksheet text exported. Preliminary row-level geography and quality counts only; no ingestion approval."
+}
