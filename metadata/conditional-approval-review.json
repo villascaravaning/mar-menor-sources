@@ -1,0 +1,639 @@
+{
+  "review_date": "2026-12-30",
+  "reviewed_registrations": 34,
+  "approved_manual_reference_snapshots": 3,
+  "remaining_conditional": 31,
+  "approved_environmental_measurement_sources": 0,
+  "production_source_ids": [],
+  "automation_enabled": false,
+  "website_published": false,
+  "results": [
+    {
+      "source_id": "upct-l4-temperature",
+      "review_date": "2026-12-30",
+      "rights_references": [
+        "https://datosabiertos.regiondemurcia.es/avisolegal",
+        "https://marmenor.upct.es/charts/",
+        "https://marmenor.upct.es/thredds/catalog/L4/catalog.html"
+      ],
+      "decision": "continue_conditional",
+      "finding": "Official CARM reuse conditions and UPCT derived L4 label documented; six CSVs were read 2026-12-29, not confirmed current or directly measured. Exact weighting, units, sign, missingness and rights for automated use of this product remain unresolved.",
+      "next_action": "Ask UPCT/CARM for unit, aggregation and time coverage definitions, duplicate/conflict handling, newest structured series and authorized automated access. Keep original values and do not infer missing data.",
+      "remaining_blockers": [
+        "AUTOMATION_PERMISSION_UNVERIFIED",
+        "VARIABLE_UNITS_UNVERIFIED",
+        "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED",
+        "STALE_FOR_CURRENT_DASHBOARD",
+        "L4_DERIVED_AGGREGATION_UNVERIFIED",
+        "IDENTICAL_REPEAT_ROWS",
+        "NEWER_STRUCTURED_SERIES_NOT_VERIFIED"
+      ]
+    },
+    {
+      "source_id": "upct-l4-salinity",
+      "review_date": "2026-12-30",
+      "rights_references": [
+        "https://datosabiertos.regiondemurcia.es/avisolegal",
+        "https://marmenor.upct.es/charts/",
+        "https://marmenor.upct.es/thredds/catalog/L4/catalog.html"
+      ],
+      "decision": "continue_conditional",
+      "finding": "Official CARM reuse conditions and UPCT derived L4 label documented; six CSVs were read 2026-12-29, not confirmed current or directly measured. Exact weighting, units, sign, missingness and rights for automated use of this product remain unresolved.",
+      "next_action": "Ask UPCT/CARM for unit, aggregation and time coverage definitions, duplicate/conflict handling, newest structured series and authorized automated access. Keep original values and do not infer missing data.",
+      "remaining_blockers": [
+        "AUTOMATION_PERMISSION_UNVERIFIED",
+        "VARIABLE_UNITS_UNVERIFIED",
+        "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED",
+        "STALE_FOR_CURRENT_DASHBOARD",
+        "L4_DERIVED_AGGREGATION_UNVERIFIED",
+        "IDENTICAL_REPEAT_ROWS",
+        "NEWER_STRUCTURED_SERIES_NOT_VERIFIED"
+      ]
+    },
+    {
+      "source_id": "upct-l4-oxygen",
+      "review_date": "2026-12-30",
+      "rights_references": [
+        "https://datosabiertos.regiondemurcia.es/avisolegal",
+        "https://marmenor.upct.es/charts/",
+        "https://marmenor.upct.es/thredds/catalog/L4/catalog.html"
+      ],
+      "decision": "continue_conditional",
+      "finding": "Official CARM reuse conditions and UPCT derived L4 label documented; six CSVs were read 2026-12-29, not confirmed current or directly measured. Exact weighting, units, sign, missingness and rights for automated use of this product remain unresolved.",
+      "next_action": "Ask UPCT/CARM for unit, aggregation and time coverage definitions, duplicate/conflict handling, newest structured series and authorized automated access. Keep original values and do not infer missing data.",
+      "remaining_blockers": [
+        "AUTOMATION_PERMISSION_UNVERIFIED",
+        "VARIABLE_UNITS_UNVERIFIED",
+        "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED",
+        "STALE_FOR_CURRENT_DASHBOARD",
+        "L4_DERIVED_AGGREGATION_UNVERIFIED",
+        "IDENTICAL_REPEAT_ROWS",
+        "NEWER_STRUCTURED_SERIES_NOT_VERIFIED"
+      ]
+    },
+    {
+      "source_id": "upct-l4-turbidity",
+      "review_date": "2026-12-30",
+      "rights_references": [
+        "https://datosabiertos.regiondemurcia.es/avisolegal",
+        "https://marmenor.upct.es/charts/",
+        "https://marmenor.upct.es/thredds/catalog/L4/catalog.html"
+      ],
+      "decision": "continue_conditional",
+      "finding": "Official CARM reuse conditions and UPCT derived L4 label documented; six CSVs were read 2026-12-29, not confirmed current or directly measured. Exact weighting, units, sign, missingness and rights for automated use of this product remain unresolved.",
+      "next_action": "Ask UPCT/CARM for unit, aggregation and time coverage definitions, duplicate/conflict handling, newest structured series and authorized automated access. Keep original values and do not infer missing data.",
+      "remaining_blockers": [
+        "AUTOMATION_PERMISSION_UNVERIFIED",
+        "VARIABLE_UNITS_UNVERIFIED",
+        "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED",
+        "STALE_FOR_CURRENT_DASHBOARD",
+        "L4_DERIVED_AGGREGATION_UNVERIFIED",
+        "IDENTICAL_REPEAT_ROWS",
+        "NEWER_STRUCTURED_SERIES_NOT_VERIFIED"
+      ]
+    },
+    {
+      "source_id": "upct-l4-transparency",
+      "review_date": "2026-12-30",
+      "rights_references": [
+        "https://datosabiertos.regiondemurcia.es/avisolegal",
+        "https://marmenor.upct.es/charts/",
+        "https://marmenor.upct.es/thredds/catalog/L4/catalog.html"
+      ],
+      "decision": "continue_conditional",
+      "finding": "Official CARM reuse conditions and UPCT derived L4 label documented; six CSVs were read 2026-12-29, not confirmed current or directly measured. Exact weighting, units, sign, missingness and rights for automated use of this product remain unresolved.",
+      "next_action": "Ask UPCT/CARM for unit, aggregation and time coverage definitions, duplicate/conflict handling, newest structured series and authorized automated access. Keep original values and do not infer missing data. Explicitly clarify 361 negative means, sign convention, three date conflicts and ordering; never invert sign by assumption.",
+      "remaining_blockers": [
+        "AUTOMATION_PERMISSION_UNVERIFIED",
+        "VARIABLE_UNITS_UNVERIFIED",
+        "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED",
+        "STALE_FOR_CURRENT_DASHBOARD",
+        "L4_DERIVED_AGGREGATION_UNVERIFIED",
+        "IDENTICAL_REPEAT_ROWS",
+        "SAME_DATE_CONFLICTS",
+        "NEGATIVE_DEPTH_CONVENTION_UNVERIFIED",
+        "UNSORTED_DATES",
+        "NEWER_STRUCTURED_SERIES_NOT_VERIFIED",
+        "SIGN_CONVENTION_UNRESOLVED"
+      ]
+    },
+    {
+      "source_id": "upct-l4-chlorophyll",
+      "review_date": "2026-12-30",
+      "rights_references": [
+        "https://datosabiertos.regiondemurcia.es/avisolegal",
+        "https://marmenor.upct.es/charts/",
+        "https://marmenor.upct.es/thredds/catalog/L4/catalog.html"
+      ],
+      "decision": "continue_conditional",
+      "finding": "Official CARM reuse conditions and UPCT derived L4 label documented; six CSVs were read 2026-12-29, not confirmed current or directly measured. Exact weighting, units, sign, missingness and rights for automated use of this product remain unresolved.",
+      "next_action": "Ask UPCT/CARM for unit, aggregation and time coverage definitions, duplicate/conflict handling, newest structured series and authorized automated access. Keep original values and do not infer missing data.",
+      "remaining_blockers": [
+        "AUTOMATION_PERMISSION_UNVERIFIED",
+        "VARIABLE_UNITS_UNVERIFIED",
+        "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED",
+        "STALE_FOR_CURRENT_DASHBOARD",
+        "L4_DERIVED_AGGREGATION_UNVERIFIED",
+        "IDENTICAL_REPEAT_ROWS",
+        "NEWER_STRUCTURED_SERIES_NOT_VERIFIED"
+      ]
+    },
+    {
+      "source_id": "historical-integrated-24086446",
+      "review_date": "2026-12-30",
+      "rights_references": [
+        "https://developers.zenodo.org/",
+        "https://zenodo.org/records/25014052"
+      ],
+      "decision": "continue_conditional",
+      "finding": "Pinned version 25014052 and all nine files match publisher checksums; scientific/CF and geographic review and upstream rights remain unresolved. 35 files have outside pairs, seven lack exact pairs.",
+      "next_action": "Review individual data products and methods, flag conflicts, independent catchment boundary, instrument shifts, units, upstream source conditions; approve only defined variable/station/period slices.",
+      "remaining_blockers": [
+        "AUTOMATION_PERMISSION_UNVERIFIED",
+        "VARIABLE_UNITS_AND_SEMANTICS_REVIEW_REQUIRED",
+        "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED",
+        "QUALITY_FLAG_CONFLICTS",
+        "SCIENTIFIC_AND_CF_VALIDATION_PENDING",
+        "UPSTREAM_RIGHTS_AND_PUBLIC_SCOPE_UNVERIFIED",
+        "CATCHMENT_BOUNDARY_NOT_INDEPENDENTLY_VERIFIED",
+        "PRODUCT_SPATIAL_SCOPE_REVIEW_REQUIRED"
+      ]
+    },
+    {
+      "source_id": "zenodo-nautilus-11359174",
+      "review_date": "2026-12-30",
+      "rights_references": [
+        "https://developers.zenodo.org/",
+        "https://zenodo.org/records/11359174"
+      ],
+      "decision": "continue_conditional",
+      "finding": "Prior metadata passed; current bounded request timed out. No source-wide outage inferred.",
+      "next_action": "Use authorized exact file links once available; validate profiler station, depth, time, unit and full payload.",
+      "remaining_blockers": [
+        "MACHINE_ENDPOINT_UNKNOWN",
+        "AUTOMATION_PERMISSION_UNVERIFIED",
+        "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED",
+        "VARIABLE_UNITS_UNVERIFIED",
+        "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED"
+      ]
+    },
+    {
+      "source_id": "smartlagoon-swatplus-14929893",
+      "review_date": "2026-12-30",
+      "rights_references": [
+        "https://developers.zenodo.org/",
+        "https://zenodo.org/records/14929893"
+      ],
+      "decision": "continue_conditional",
+      "finding": "Public file inventory advertises 1 files (260145345 bytes), CC BY 4.0, publisher MD5 values; no files downloaded.",
+      "next_action": "260 MB model setup, not observations. Select documented lagoon-related model result instead of downloading or executing packages.",
+      "remaining_blockers": [
+        "MACHINE_ENDPOINT_UNKNOWN",
+        "AUTOMATION_PERMISSION_UNVERIFIED",
+        "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED",
+        "TIME_COVERAGE_UNKNOWN",
+        "VARIABLE_UNITS_UNVERIFIED",
+        "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED"
+      ]
+    },
+    {
+      "source_id": "boe-api",
+      "review_date": "2026-12-30",
+      "rights_references": [
+        "https://www.boe.es/informacion/aviso_legal/index.php",
+        "https://www.boe.es/datosabiertos/api/api.php?lang=es"
+      ],
+      "decision": "approved_manual_reference_snapshot",
+      "finding": "Exactly BOE-A-2022-16019/metadatos (Ley 19/2022), only BOE ID, law number, publication date, provider update date and official link. Manual reference only; not consolidated text or any conclusion about validity, scope or interpretation.",
+      "next_action": "No scheduled collection. If future runner or expanded scope is wanted, revalidate terms, payload and runtime before permitting it.",
+      "remaining_blockers": [],
+      "previous_blockers_resolved_for_exact_scope": [
+        "MACHINE_ENDPOINT_UNKNOWN",
+        "REUSE_SCOPE_INCOMPLETE",
+        "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED",
+        "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED"
+      ]
+    },
+    {
+      "source_id": "ign-siose",
+      "review_date": "2026-12-30",
+      "rights_references": [
+        "https://www.idee.es/web/idee/segun-tema-inspire",
+        "https://centrodedescargas.cnig.es/CentroDescargas/siose"
+      ],
+      "decision": "continue_conditional",
+      "finding": "Related land-use WMS answered; product-specific CNIG attribution/licence and year/geographic slice still required.",
+      "next_action": "Select and validate dated local layer, legend, exact area calculation, geometry and licence; no inference of agricultural production or ownership.",
+      "remaining_blockers": [
+        "MACHINE_ENDPOINT_UNKNOWN",
+        "AUTOMATION_PERMISSION_UNVERIFIED",
+        "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED",
+        "TIME_COVERAGE_UNKNOWN",
+        "VARIABLE_UNITS_UNVERIFIED",
+        "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED"
+      ]
+    },
+    {
+      "source_id": "aemet-opendata",
+      "review_date": "2026-12-30",
+      "rights_references": [
+        "https://opendata.aemet.es/centrodedescargas/info",
+        "https://opendata.aemet.es/"
+      ],
+      "decision": "continue_conditional",
+      "finding": "Documented API key prerequisite and attribution; no key, station set or payload verified.",
+      "next_action": "User obtains key in own account; store securely only when runner testing authorized. Select stations, catchment and methods; never place key in repo/chat.",
+      "remaining_blockers": [
+        "REUSE_SCOPE_INCOMPLETE",
+        "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED",
+        "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED",
+        "API_KEY_AND_STATION_SELECTION_REQUIRED"
+      ]
+    },
+    {
+      "source_id": "open-meteo-historical",
+      "review_date": "2026-12-30",
+      "rights_references": [
+        "https://open-meteo.com/en/terms",
+        "https://open-meteo.com/"
+      ],
+      "decision": "continue_conditional",
+      "finding": "Data CC BY 4.0 distinct from free API terms (non-commercial and limits). Earlier ERA5-Land returned missing precipitation and ERA5 different grid; no replacement allowed.",
+      "next_action": "Choose fixed verified model, grid and interval, label reanalysis distinctly and keep missing cells; check noncommercial purpose, attribution and runner.",
+      "remaining_blockers": [
+        "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED",
+        "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED",
+        "HTTP_502_OBSERVED",
+        "RUNTIME_ACCESS_UNVERIFIED",
+        "ERA5_LAND_PRECIPITATION_SAMPLE_MISSING"
+      ]
+    },
+    {
+      "source_id": "cds-era5",
+      "review_date": "2026-12-30",
+      "rights_references": [
+        "https://cds.climate.copernicus.eu/api/profiles/v1/docs",
+        "https://cds.climate.copernicus.eu/"
+      ],
+      "decision": "continue_conditional",
+      "finding": "CDS product access needs selected account/token and dataset terms acceptance; no authorized full product request.",
+      "next_action": "Select exact region, product, units, grid and dates; obtain authorization and accept terms as account owner. Climate reanalysis not direct lagoon observations.",
+      "remaining_blockers": [
+        "MACHINE_ENDPOINT_UNKNOWN",
+        "AUTOMATION_PERMISSION_UNVERIFIED",
+        "REUSE_SCOPE_INCOMPLETE",
+        "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED",
+        "TIME_COVERAGE_UNKNOWN",
+        "VARIABLE_UNITS_UNVERIFIED",
+        "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED",
+        "CDS_ACCOUNT_AND_LICENCE_ACCEPTANCE_REQUIRED"
+      ]
+    },
+    {
+      "source_id": "cds-agromet",
+      "review_date": "2026-12-30",
+      "rights_references": [
+        "https://cds.climate.copernicus.eu/api/profiles/v1/docs",
+        "https://cds.climate.copernicus.eu/"
+      ],
+      "decision": "continue_conditional",
+      "finding": "CDS product access needs selected account/token and dataset terms acceptance; no authorized full product request.",
+      "next_action": "Select exact region, product, units, grid and dates; obtain authorization and accept terms as account owner. Climate reanalysis not direct lagoon observations.",
+      "remaining_blockers": [
+        "MACHINE_ENDPOINT_UNKNOWN",
+        "AUTOMATION_PERMISSION_UNVERIFIED",
+        "REUSE_SCOPE_INCOMPLETE",
+        "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED",
+        "TIME_COVERAGE_UNKNOWN",
+        "VARIABLE_UNITS_UNVERIFIED",
+        "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED",
+        "CDS_ACCOUNT_AND_LICENCE_ACCEPTANCE_REQUIRED"
+      ]
+    },
+    {
+      "source_id": "copernicus-dataspace",
+      "review_date": "2026-12-30",
+      "rights_references": [
+        "https://documentation.dataspace.copernicus.eu/Quotas.html",
+        "https://dataspace.copernicus.eu/terms-and-conditions"
+      ],
+      "decision": "continue_conditional",
+      "finding": "One Sentinel-2 catalogue product matched a query point; quotas and Sentinel data use distinct from pixel/cloud processing. No downloaded data or mask.",
+      "next_action": "Select scene and product, verify cloud/footprint, valid-water mask, atmospheric correction, attribution, service access and algorithm validation.",
+      "remaining_blockers": [
+        "MACHINE_ENDPOINT_UNKNOWN",
+        "AUTOMATION_PERMISSION_UNVERIFIED",
+        "REUSE_SCOPE_INCOMPLETE",
+        "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED",
+        "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED",
+        "PRODUCT_SPECIFIC_TERMS_AND_MASK_REQUIRED"
+      ]
+    },
+    {
+      "source_id": "gbif-seahorse",
+      "review_date": "2026-12-30",
+      "rights_references": [
+        "https://www.gbif.org/terms"
+      ],
+      "decision": "continue_conditional",
+      "finding": "Dataset-specific licence governs each occurrence. One dataset and bounded occurrence tested previously, not abundance. Seahorse source advertises CC BY-NC 4.0; sensitive locations and method changes remain.",
+      "next_action": "Verify local polygon, per-record dataset licence, noncommercial scope, deduplication and sampling changes; exclude sensitive coordinates and personal data. No fixed locations or population inference.",
+      "remaining_blockers": [
+        "AUTOMATION_PERMISSION_UNVERIFIED",
+        "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED",
+        "VARIABLE_UNITS_UNVERIFIED",
+        "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED",
+        "NONCOMMERCIAL_AND_PERSONAL_DATA_REVIEW",
+        "SAMPLING_METHOD_CHANGE"
+      ]
+    },
+    {
+      "source_id": "gbif-occurrences",
+      "review_date": "2026-12-30",
+      "rights_references": [
+        "https://www.gbif.org/terms"
+      ],
+      "decision": "continue_conditional",
+      "finding": "Dataset-specific licence governs each occurrence. One dataset and bounded occurrence tested previously, not abundance. Seahorse source advertises CC BY-NC 4.0; sensitive locations and method changes remain.",
+      "next_action": "Verify local polygon, per-record dataset licence, noncommercial scope, deduplication and sampling changes; exclude sensitive coordinates and personal data. No fixed locations or population inference.",
+      "remaining_blockers": [
+        "MACHINE_ENDPOINT_UNKNOWN",
+        "REUSE_SCOPE_INCOMPLETE",
+        "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED",
+        "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED"
+      ]
+    },
+    {
+      "source_id": "obis-occurrences",
+      "review_date": "2026-12-30",
+      "rights_references": [
+        "https://manual.obis.org/citing.html"
+      ],
+      "decision": "continue_conditional",
+      "finding": "3710 rectangle candidates, one inside-polygon sample; dataset-specific licensing and citation required, not lagoon observation count.",
+      "next_action": "Filter whole set by verified geography only after dataset rights and privacy review; no species-sensitive coordinates, deduplicate and label occurrence count, not population.",
+      "remaining_blockers": [
+        "MACHINE_ENDPOINT_UNKNOWN",
+        "AUTOMATION_PERMISSION_UNVERIFIED",
+        "REUSE_SCOPE_INCOMPLETE",
+        "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED",
+        "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED"
+      ]
+    },
+    {
+      "source_id": "openalex-works",
+      "review_date": "2026-12-30",
+      "rights_references": [
+        "https://openalex.org/",
+        "https://help.openalex.org/access/pricing/"
+      ],
+      "decision": "continue_conditional",
+      "finding": "CC0 data stated by provider; prior bounded title query passed. Current API access/pricing and exact relevant metadata scope not established.",
+      "next_action": "Pin exact identifiers, verify API plan and rate policy; approve factual bibliographic fields only; no authors/personal data or full text.",
+      "remaining_blockers": [
+        "MACHINE_ENDPOINT_UNKNOWN",
+        "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED",
+        "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED"
+      ]
+    },
+    {
+      "source_id": "crossref-works",
+      "review_date": "2026-12-30",
+      "rights_references": [
+        "https://www.crossref.org/documentation/retrieve-metadata/rest-api/rest-api-metadata-license-information",
+        "https://www.crossref.org/documentation/retrieve-metadata/rest-api/access-and-authentication"
+      ],
+      "decision": "approved_manual_reference_snapshot",
+      "finding": "Exactly DOI 10.1016/j.marpolbul.2025.118347, only DOI, print publication month 2025-11, document type, and DOI link as a manual reference. Other Crossref records and full text excluded.",
+      "next_action": "No scheduled collection. If future runner or expanded scope is wanted, revalidate terms, payload and runtime before permitting it.",
+      "remaining_blockers": [],
+      "previous_blockers_resolved_for_exact_scope": [
+        "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED",
+        "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED"
+      ]
+    },
+    {
+      "source_id": "datacite-metadata",
+      "review_date": "2026-12-30",
+      "rights_references": [
+        "https://support.datacite.org/docs/datacite-data-file-use-policy",
+        "https://support.datacite.org/docs/rest-api",
+        "https://support.datacite.org/docs/rate-limit"
+      ],
+      "decision": "approved_manual_reference_snapshot",
+      "finding": "Exactly the findable public DOI 10.5281/zenodo.25014052, only DOI, Issued day, dataset type and DOI link; not any file content or other records. Manual reference snapshot.",
+      "next_action": "No scheduled collection. If future runner or expanded scope is wanted, revalidate terms, payload and runtime before permitting it.",
+      "remaining_blockers": [],
+      "previous_blockers_resolved_for_exact_scope": [
+        "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED",
+        "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED"
+      ]
+    },
+    {
+      "source_id": "openaire-graph",
+      "review_date": "2026-12-30",
+      "rights_references": [
+        "https://graph.openaire.eu/docs/apis/terms/",
+        "https://graph.openaire.eu/faq"
+      ],
+      "decision": "continue_conditional",
+      "finding": "API terms describe CC BY, attribution and public access; v4 bounded candidates only and evolving schema.",
+      "next_action": "Pin exact DOI and Graph response, verify date precision and metadata field allowlist, acknowledge changes and source; no publication text.",
+      "remaining_blockers": [
+        "MACHINE_ENDPOINT_UNKNOWN",
+        "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED",
+        "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED"
+      ]
+    },
+    {
+      "source_id": "pubmed-eutils",
+      "review_date": "2026-12-30",
+      "rights_references": [
+        "https://www.ncbi.nlm.nih.gov/home/about/policies/"
+      ],
+      "decision": "continue_conditional",
+      "finding": "E-utilities access documented (3 requests/second without key); prior phrase search returned candidate IDs, no exact record/date or reuse/privacy scope verified.",
+      "next_action": "Resolve exact PMID/DOI, keep identifiers/factual dates only, exclude abstracts/authors unless separately approved, follow email/tool and rate policy.",
+      "remaining_blockers": [
+        "MACHINE_ENDPOINT_UNKNOWN",
+        "REUSE_SCOPE_INCOMPLETE",
+        "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED",
+        "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED"
+      ]
+    },
+    {
+      "source_id": "eurostat-data",
+      "review_date": "2026-12-30",
+      "rights_references": [
+        "https://ec.europa.eu/eurostat/help/copyright-notice",
+        "https://ec.europa.eu/eurostat/en/web/user-guides/data-browser/api-data-access/api-introduction"
+      ],
+      "decision": "continue_conditional",
+      "finding": "Official statistical-data reuse permitted with attribution subject to individual exceptions. One ES62 Murcia regional demographic cell, not a lagoon/catchment population; no approved geographically relevant indicator.",
+      "next_action": "Select relevant lagoon-related statistic, appropriate granularity/date/quality flags and exact source attribution; keep region proxy out of lagoon values.",
+      "remaining_blockers": [
+        "MACHINE_ENDPOINT_UNKNOWN",
+        "REUSE_SCOPE_INCOMPLETE",
+        "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED",
+        "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED"
+      ]
+    },
+    {
+      "source_id": "bdns-api",
+      "review_date": "2026-12-30",
+      "rights_references": [
+        "https://www.infosubvenciones.es/bdnstrans/doc/swagger",
+        "https://www.infosubvenciones.es/bdnstrans/GE/es/avisolegal"
+      ],
+      "decision": "continue_conditional",
+      "finding": "First 400 and alternate unverified filter response; no verified grant calls. Source rules and privacy need exact result scope.",
+      "next_action": "Use documented filter or provider clarification; verify public institutional record and avoid personal awards/identifiers; separate calls, awards, payments and contracts.",
+      "remaining_blockers": [
+        "MACHINE_ENDPOINT_UNKNOWN",
+        "REUSE_SCOPE_INCOMPLETE",
+        "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED",
+        "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED",
+        "MANUAL_PROBE_BLOCKED_2026_12_30"
+      ]
+    },
+    {
+      "source_id": "cordis-services",
+      "review_date": "2026-12-30",
+      "rights_references": [
+        "https://www.cordis.europa.eu/about/legal/es",
+        "https://cordis.europa.eu/about/services/en"
+      ],
+      "decision": "continue_conditional",
+      "finding": "EU-owned editorial content generally CC BY 4.0 except specific notices; SMARTLAGOON project portal verified, no structured funding record or payment verified.",
+      "next_action": "Select exact public project metadata via documented export/API; distinguish agreed funding/total costs and actual payments; no personal identifiers or unrelated data.",
+      "remaining_blockers": [
+        "MACHINE_ENDPOINT_UNKNOWN",
+        "REUSE_SCOPE_INCOMPLETE",
+        "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED",
+        "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED"
+      ]
+    },
+    {
+      "source_id": "datos-gob-catalogue",
+      "review_date": "2026-12-30",
+      "rights_references": [
+        "https://datos.gob.es/es/apidata",
+        "https://datos.gob.es/es/preguntas-frecuentes/cuales-son-las-licencias-o-condiciones-de-uso-mas-habituales-para-los"
+      ],
+      "decision": "continue_conditional",
+      "finding": "Documented public catalogue, current attempts yielded HTTP 900 or XML parse failure; catalogue access does not confer dataset rights.",
+      "next_action": "Verify exact schema/endpoint with provider, keep links and individual data licence/provenance; no automated access bypass.",
+      "remaining_blockers": [
+        "MACHINE_ENDPOINT_UNKNOWN",
+        "REUSE_SCOPE_INCOMPLETE",
+        "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED",
+        "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED",
+        "MANUAL_PROBE_BLOCKED_2026_12_30"
+      ]
+    },
+    {
+      "source_id": "csic-sgd-general",
+      "review_date": "2026-12-30",
+      "rights_references": [
+        "https://datos.gob.es/es/catalogo/ea0041268-hydrological-physicochemical-and-microbial-characterization-of-the-mar-menor-lagoon-and-its-groundwater-sources-general-dataset-dataset",
+        "https://digital.csic.es/handle/10261/402365"
+      ],
+      "decision": "continue_conditional",
+      "finding": "Pinned 242707-byte ZIP SHA matches; workbook has 272 nonempty rows, 57 columns, typed Day dates from 2021-03-09 through 2022-05-10. 188 coordinate rows inside current water polygon, 82 outside, 2 invalid. No repeated sample IDs in this sheet. Missingness and variable-definition labels counted, not measurement QC.",
+      "next_action": "Check datum, sample matrix/system, units, methods, flags, possible sentinel values, and rights before approving a water-only product. Outside points may be valid groundwater/tributaries; do not delete, reclassify by position alone, or merge DO and DO_mgL.",
+      "remaining_blockers": [
+        "AUTOMATION_PERMISSION_UNVERIFIED",
+        "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED",
+        "TIME_COVERAGE_UNKNOWN",
+        "VARIABLE_UNITS_UNVERIFIED",
+        "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED"
+      ]
+    },
+    {
+      "source_id": "zenodo-ect-track-6798292",
+      "review_date": "2026-12-30",
+      "rights_references": [
+        "https://developers.zenodo.org/",
+        "https://zenodo.org/records/6798292"
+      ],
+      "decision": "continue_conditional",
+      "finding": "Public file inventory advertises 7 files (51789624 bytes), CC BY 4.0, publisher MD5 values; no files downloaded.",
+      "next_action": "CSV schema/privacy review; do not download executable/software or expose GPS tracks and personal details.",
+      "remaining_blockers": [
+        "MACHINE_ENDPOINT_UNKNOWN",
+        "AUTOMATION_PERMISSION_UNVERIFIED",
+        "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED",
+        "TIME_COVERAGE_UNKNOWN",
+        "VARIABLE_UNITS_UNVERIFIED",
+        "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED"
+      ]
+    },
+    {
+      "source_id": "zenodo-sediment-carbon-23170105",
+      "review_date": "2026-12-30",
+      "rights_references": [
+        "https://developers.zenodo.org/",
+        "https://zenodo.org/records/23170105"
+      ],
+      "decision": "continue_conditional",
+      "finding": "Public file inventory advertises 1 files (63634 bytes), CC BY 4.0, publisher MD5 values; no files downloaded.",
+      "next_action": "Small XLSX candidate: review exact publisher checksum, core geography, age model, chronology, units and rights before a data slice.",
+      "remaining_blockers": [
+        "MACHINE_ENDPOINT_UNKNOWN",
+        "AUTOMATION_PERMISSION_UNVERIFIED",
+        "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED",
+        "TIME_COVERAGE_UNKNOWN",
+        "VARIABLE_UNITS_UNVERIFIED",
+        "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED"
+      ]
+    },
+    {
+      "source_id": "zenodo-sentinel-chl-18769187",
+      "review_date": "2026-12-30",
+      "rights_references": [
+        "https://developers.zenodo.org/",
+        "https://zenodo.org/records/18769187"
+      ],
+      "decision": "continue_conditional",
+      "finding": "Public file inventory advertises 4 files (820327461 bytes), CC BY 4.0, publisher MD5 values; no files downloaded.",
+      "next_action": "Large archive and predicted chlorophyll, no pixel tests; verify preprint, model validation, mask and product licence. Do not label predictions as direct chlorophyll observations.",
+      "remaining_blockers": [
+        "MACHINE_ENDPOINT_UNKNOWN",
+        "AUTOMATION_PERMISSION_UNVERIFIED",
+        "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED"
+      ]
+    },
+    {
+      "source_id": "chs-piezometry-series",
+      "review_date": "2026-12-30",
+      "rights_references": [
+        "https://www.chsegura.es/es/aviso-legal/",
+        "https://www.chsegura.es/es/cuenca/redes-de-control/piezometria/series-piezometria/"
+      ],
+      "decision": "continue_conditional",
+      "finding": "Related ArcGIS station layers responded (36 and 66 records respectively), not verified measurement timeseries. General legal notice does not establish exact layer rights or series semantics.",
+      "next_action": "Ask CHS for official machine-readable series/service terms, station identifiers, datum, depth/units, temporal coverage and quality. Do not infer nitrate or flow observations from station layer counts.",
+      "remaining_blockers": [
+        "MACHINE_ENDPOINT_UNKNOWN",
+        "AUTOMATION_PERMISSION_UNVERIFIED",
+        "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED"
+      ]
+    },
+    {
+      "source_id": "chs-coastal-groundwater",
+      "review_date": "2026-12-30",
+      "rights_references": [
+        "https://www.chsegura.es/es/aviso-legal/",
+        "https://www.chsegura.es/es/cuenca/redes-de-control/piezometria/series-piezometria/"
+      ],
+      "decision": "continue_conditional",
+      "finding": "Related ArcGIS station layers responded (36 and 66 records respectively), not verified measurement timeseries. General legal notice does not establish exact layer rights or series semantics.",
+      "next_action": "Ask CHS for official machine-readable series/service terms, station identifiers, datum, depth/units, temporal coverage and quality. Do not infer nitrate or flow observations from station layer counts.",
+      "remaining_blockers": [
+        "MACHINE_ENDPOINT_UNKNOWN",
+        "AUTOMATION_PERMISSION_UNVERIFIED",
+        "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED"
+      ]
+    }
+  ]
+}
