@@ -210,5 +210,21 @@
   "final_readiness_external_requests_sent": false,
   "final_readiness_display_policy": "integration_preflight_only",
   "final_readiness_software_tests_passed": 150,
-  "final_readiness_software_tests_optimized_passed": 150
+  "final_readiness_software_tests_optimized_passed": 150,
+  "priority_four_audit": "metadata/priority-four-audit.json",
+  "priority_four_review": "metadata/priority-four-review.md",
+  "priority_four_upstream_evidence": "metadata/priority-four-upstream-evidence.json",
+  "priority_four_belich_station_codes_verified": true,
+  "priority_four_belich_prior_monthly_aggregates_exactly_reproduced": 205,
+  "smartlagoon_upstream_doi": "10.5281/zenodo.14959846",
+  "smartlagoon_original_qc_workbook_blob_verified": true,
+  "smartlagoon_source_time_labels_matched": 13965,
+  "smartlagoon_oxygen_strict_numeric_matches": 39712,
+  "smartlagoon_saturation_common_numeric_cells": 37605,
+  "smartlagoon_saturation_strict_numeric_matches": 3,
+  "smartlagoon_harmonized_saturation_quarantined": true,
+  "smartlagoon_original_private_saturation_monthly_records": 61,
+  "priority_four_private_monthly_records": 327,
+  "priority_four_software_tests_passed": 160,
+  "priority_four_software_tests_optimized_passed": 160
 }
