@@ -1,0 +1,58 @@
+{
+  "checked_on": "2026-12-30",
+  "scope": "Metadata, upstream original QC workbook and documentation checked for four priority products; not source-wide or production approval.",
+  "crossref": {
+    "url": "https://api.crossref.org/works/10.1038/s41597-026-09151-6",
+    "http_status": 200,
+    "response_sha256": "2fd1ee28ea4ee93c7601b1a2c412608bd65f772c5fdd8e09208a2d09a6ee41cd",
+    "reference_key": "9151_CR43",
+    "referenced_doi": "10.5281/zenodo.14959846"
+  },
+  "datacite": {
+    "url": "https://api.datacite.org/dois/10.5281/zenodo.14959846",
+    "http_status": 200,
+    "response_sha256": "d906a9af564faa6b228cfdf89ef54afd0a46955e6dad12de39a4abe6b0d758af",
+    "version": "v1.0.1",
+    "resource_type": "Software",
+    "rights_identifier": "cc-by-4.0",
+    "related_repository": "https://github.com/SMARTLAGOON/SMARTLAGOONBuoyData/tree/v1.0.1"
+  },
+  "zenodo": {
+    "url": "https://zenodo.org/api/records/14959846",
+    "observed_http_status": 403,
+    "payload_verified": false,
+    "note": "No further retry of blocked Zenodo route; public project repository independently linked by DataCite."
+  },
+  "github": {
+    "public_documentation_url": "https://github.com/SMARTLAGOON/SMLG_Buoy_Data/blob/v1.0.1/README.md",
+    "readme_blob_sha1": "da6475f30487defc66fa53680ee10aec76994194",
+    "original_name_redirect_http_status": 301,
+    "canonical_contents_http_status": 200,
+    "root_listing_sha256": "50d1c5826fbd10625a4be26ec39d6ac5740281ea1bddcf0970fff840e4fa5db8",
+    "final_directory_listing_sha256": "eb2ddd039b21c04be77b912254561848101ecebb722dc671d9b6ba479ab07e40",
+    "documented_data_licence": "CC BY 4.0",
+    "acknowledgments": "SMARTLAGOON Horizon 2020 grant 101017861, CSIC-IEO, UPV, Sensing Tools, Uppsala University and VIELCA; cite DOI and source authors.",
+    "workbook_download_http_status": 200,
+    "workbook_report": "metadata/priority-four-audit.json",
+    "no_raw_workbook_committed": true
+  },
+  "documentation": [
+    {
+      "url": "https://www.nature.com/articles/s41597-026-09151-6",
+      "scope": "Publisher accepted manuscript and indexed method description; direct article open unavailable in search tool."
+    },
+    {
+      "url": "https://www.smartlagoon.eu/2022/11/24/16853/",
+      "scope": "Original project buoy deployment, central basin October 14 2022."
+    },
+    {
+      "url": "https://www.aanderaa.com/media/pdfs/2024-f1-quick-reference-oxygen-optode-selection-guide.pdf",
+      "scope": "Default manufacturer calibration range screen 0–16 mg/l and 0–120%; expandable by request, actual deployed range not established."
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by/4.0/legalcode.en",
+      "scope": "Licence and attribution/changes; does not establish sensor calibration."
+    }
+  ],
+  "production_approved": false
+}
