@@ -2473,29 +2473,30 @@
       "source_id": "csic-sgd-general",
       "category": "hydrology",
       "approval_status": "conditional",
-      "technical_status": "documentation_identified_payload_not_tested",
+      "technical_status": "publisher_mirror_checksum_verified_workbook_scoped_quality_pending",
       "blockers": [
         "AUTOMATION_PERMISSION_UNVERIFIED",
-        "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED",
-        "TIME_COVERAGE_UNKNOWN",
-        "VARIABLE_UNITS_UNVERIFIED",
-        "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED"
+        "SCIENTIFIC_QUALITY_AND_VARIABLE_METHODS_UNVERIFIED",
+        "COORDINATE_DATUM_UNVERIFIED",
+        "SAMPLING_AND_DEPTH_REPRESENTATIVENESS_REVIEW_REQUIRED",
+        "PUBLIC_DATAPRODUCT_SCOPE_NOT_APPROVED"
       ],
       "actions": [
-        "Check provider-specific access terms, rate limits and authorization; verify in execution environment.",
-        "Retrieve a minimal authorized sample; parse schema and validate data before ingestion."
+        "Confirm horizontal datum, row/campaign-specific methods and QC, detection/sentinel codes, depth metadata and attribution.",
+        "Keep source labels, DO % and DO mg/L separate; 136 strict inner lagoon rows are a candidate only. No latest-dashboard use or production automation."
       ],
       "source_url": "https://datos.gob.es/es/catalogo/ea0041268-hydrological-physicochemical-and-microbial-characterization-of-the-mar-menor-lagoon-and-its-groundwater-sources-general-dataset-dataset",
       "api_url": "https://digital.csic.es/bitstream/10261/402365/3/Rodriguez_et_al_2025_dataset.zip",
-      "metadata_checked_on": null,
-      "payload_checked_on": null,
-      "notes": "Official catalogue identifies 237.02 KB ZIP and CC BY 4.0. Web retrieval could not read ZIP; file-level dates, units and location types to verify. Date string in catalogue is ambiguous; no inferred exact dates. Remaining-source diagnostic 2026-12-30: Bounded response: {\"members\":2,\"uncompressed_bytes\":242337,\"extensions\":{\".xlsx\":1,\"\":1},\"scope\":\"ZIP structure and CRC only; publisher checksum, actual data content and QC not verified\"}. Alternative/initial: blocked (HTTP 900) http_error. Alternative/initial: blocked response_validation_failed. No ingestion approval; GitHub Actions runtime not verified. Conditional-source review 2026-12-30: Pinned 242707-byte ZIP SHA matches; workbook has 272 nonempty rows, 57 columns, typed Day dates from 2021-03-09 through 2022-05-10. 188 coordinate rows inside current water polygon, 82 outside, 2 invalid. No repeated sample IDs in this sheet. Missingness and variable-definition labels counted, not measurement QC. Next: Check datum, sample matrix/system, units, methods, flags, possible sentinel values, and rights before approving a water-only product. Outside points may be valid groundwater/tillows; do not delete, reclassify by position alone, or merge DO and DO_mgL.",
+      "metadata_checked_on": "2026-12-30",
+      "payload_checked_on": "2026-12-30",
+      "notes": "Official catalogue identifies 237.02 KB ZIP and CC BY 4.0. Web retrieval could not read ZIP; file-level dates, units and location types to verify. Date string in catalogue is ambiguous; no inferred exact dates. Remaining-source diagnostic 2026-12-30: Bounded response: {\"members\":2,\"uncompressed_bytes\":242337,\"extensions\":{\".xlsx\":1,\"\":1},\"scope\":\"ZIP structure and CRC only; publisher checksum, actual data content and QC not verified\"}. Alternative/initial: blocked (HTTP 900) http_error. Alternative/initial: blocked response_validation_failed. No ingestion approval; GitHub Actions runtime not verified. Conditional-source review 2026-12-30: Pinned 242707-byte ZIP SHA matches; workbook has 272 nonempty rows, 57 columns, typed Day dates from 2021-03-09 through 2022-05-10. 188 coordinate rows inside current water polygon, 82 outside, 2 invalid. No repeated sample IDs in this sheet. Missingness and variable-definition labels counted, not measurement QC. Next: Check datum, sample matrix/system, units, methods, flags, possible sentinel values, and rights before approving a water-only product. Outside points may be valid groundwater/tributaries; do not delete, reclassify by position alone, or merge DO and DO_mgL. 2026-12-30 scoped candidate: exact XLSX and README bytes match Zenodo 17045205 publisher MD5 (CC BY 4.0); scope uses all three Lagoon labels and provisional MITECO polygon. 136 rows, of which 112 have numeric nonnegative depth; source units verified for 11 variables and dates verified per variable. Neither the 136 nor 112 are approved for publication; datum, calibration/detection/QC and per-study coverage remain open. No raw payload exported.",
       "remaining_api_probe_manifest": "metadata/remaining-api-test-results.json",
       "remaining_api_probe_status": "archive_structure_pass",
       "remaining_api_probe_checked_on": "2026-12-30",
       "conditional_review_manifest": "metadata/conditional-approval-review.json",
       "conditional_review_status": "continue_conditional",
-      "conditional_review_checked_on": "2026-12-30"
+      "conditional_review_checked_on": "2026-12-30",
+      "environmental_candidate_audit": "metadata/environmental-candidate-audit.json"
     },
     {
       "source_id": "zenodo-ect-track-6798292",
@@ -2562,9 +2563,9 @@
       "source_id": "zenodo-sediment-carbon-23170105",
       "category": "historical_science",
       "approval_status": "conditional",
-      "technical_status": "documentation_identified_payload_not_tested",
+      "technical_status": "metadata_and_file_endpoint_verified_payload_http_406",
       "blockers": [
-        "MACHINE_ENDPOINT_UNKNOWN",
+        "PAYLOAD_DOWNLOAD_HTTP_406",
         "AUTOMATION_PERMISSION_UNVERIFIED",
         "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED",
         "TIME_COVERAGE_UNKNOWN",
@@ -2572,20 +2573,20 @@
         "GEOGRAPHIC_SCOPE_NOT_FULLY_VALIDATED"
       ],
       "actions": [
-        "Identify exact documented file/API endpoint, or leave as link-only.",
-        "Check provider-specific access terms, rate limits and authorization; verify in execution environment.",
-        "Retrieve a minimal authorized sample; parse schema and validate data before ingestion."
+        "Download original XLSX from publisher record page manually and supply for size/MD5 validation.",
+        "Inspect sediment versus endmember, chronology/age model, sampling dates, location and units. Do not retry access failures automatically."
       ],
       "source_url": "https://portalinvestigacion.upct.es/documentos/6ac91d28050abc2326aaa7b9",
-      "api_url": null,
-      "metadata_checked_on": null,
+      "api_url": "https://zenodo.org/api/records/23170105/files/Dataset_CN_Alorda-Montiel.xlsx/content",
+      "metadata_checked_on": "2026-12-30",
       "payload_checked_on": null,
-      "notes": "UPCT research catalogue documents CC BY 4.0 and version DOI 10.5281/zenodo.23170105. Record files and units not inspected. Secondary manual probe 2026-12-29: Matched record ID 23170105, DOI 10.5281/zenodo.23170105, public metadata and file access, 1 advertised files, metadata rights cc-by-4.0; no file contents or full rights scope verified. GitHub Actions runtime and full approval remain unverified. Conditional-source review 2026-12-30: Public file inventory advertises 1 files (63634 bytes), CC BY 4.0, publisher MD5 values; no files downloaded. Next: Small XLSX candidate: review exact publisher checksum, core geography, age model, chronology, units and rights before a data slice.",
+      "notes": "UPCT research catalogue documents CC BY 4.0 and version DOI 10.5281/zenodo.23170105. Record files and units not inspected. Secondary manual probe 2026-12-29: Matched record ID 23170105, DOI 10.5281/zenodo.23170105, public metadata and file access, 1 advertised files, metadata rights cc-by-4.0; no file contents or full rights scope verified. GitHub Actions runtime and full approval remain unverified. Conditional-source review 2026-12-30: Public file inventory advertises 1 files (63634 bytes), CC BY 4.0, publisher MD5 values; no files downloaded. Next: Small XLSX candidate: review exact publisher checksum, core geography, age model, chronology, units and rights before a data slice. 2026-12-30: public exact version DOI 10.5281/zenodo.23170105, CC BY 4.0, publisher content endpoint, 63634 bytes and MD5 3f1b305cecf210ada2759caf8307d378 verified in metadata. Two file requests with distinct relevant Accept headers returned HTTP 406. No XLSX opened; obtain original manual XLSX and verify checksum before content/age/unit/geography review.",
       "secondary_api_probe_manifest": "metadata/secondary-api-test-results.json",
       "secondary_api_probe_status": "bounded_api_pass",
       "conditional_review_manifest": "metadata/conditional-approval-review.json",
       "conditional_review_status": "continue_conditional",
-      "conditional_review_checked_on": "2026-12-30"
+      "conditional_review_checked_on": "2026-12-30",
+      "environmental_candidate_audit": "metadata/environmental-candidate-audit.json"
     },
     {
       "source_id": "csic-sgd-microbial-supplement",
