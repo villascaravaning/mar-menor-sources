@@ -1,5 +1,5 @@
 # Data rights
-No external datasets are approved for ingestion yet. Public access is not permission to redistribute. Check the exact dataset-specific license, attribution, automated access terms, and modification rights before publishing. No blanket license is granted for third-party content.
+No environmental measurement datasets or scheduled production sources are approved. Three exact manual reference metadata snapshots are internally approved within their explicit allowed fields only (BOE, Crossref and DataCite; see conditional review). Public access is not permission to redistribute. Check the exact dataset-specific license, attribution, automated access terms, and modification rights before publishing. No blanket license is granted for third-party content.
 
 ## Source-specific approvals
 - Keep the data licence distinct from the service/API access agreement, third-party content, and privacy/sensitive-location requirements. Record restrictions and exact product DOI/version. CC BY requires attribution and indication of changes; CC BY-SA carries share-alike requirements for adapted licensed material; CC BY-NC requires noncommercial scope confirmed. Apply the relevant licence rather than assuming a portal's general terms apply to each resource.
