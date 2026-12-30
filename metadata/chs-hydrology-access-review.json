@@ -1,0 +1,37 @@
+{
+  "checked_on": "2026-12-30",
+  "scope": "Bounded manual public HTTPS and indexed documentation checks. No station time-series payload received, no access workarounds.",
+  "map_service": "https://www.chsegura.es/server/rest/services/VISOR_CHSIC3/VISOR_PUBLICO_ETRS89_v5_vectorial_dinamico/MapServer",
+  "surface_quality": {
+    "layer": 2,
+    "filter": "PMSPCOD='ALB1'",
+    "fields": ["PMSPCOD", "PMSPNOM", "CAUCE", "VisorSeries"],
+    "http_status": 200,
+    "records": 1,
+    "response_sha256": "9330158267f640519b9e2bbe9ad967e056d270c66ebdb8a357bafe0fde59629d",
+    "portal": "https://www.chsegura.es/es/cuenca/redes-de-control/calidad-en-aguas-superficiales/acceso-a-los-datos/?punto=ALB1",
+    "portal_status": 200,
+    "public_form_read_endpoints": [
+      {"path": "/services/AguasSuperficialesDSV2/getPuntosControl", "http_status":404},
+      {"path": "/services/AguasSuperficialesDSV2/getFisicoQuimicosByPunto", "params":{"entidad":"punto","punto":"ALB1","grupo":"Físico-Químicos","listaCodigo":"NO3","fechaInicio":"01/11/2026","fechaFin":"30/11/2026"},"http_status":404}
+    ],
+    "numeric_payload_verified":false
+  },
+  "piezometry": {
+    "layer":1,
+    "filter":"CodMasa='070.052'",
+    "fields":["CodMasa","MSBT_Nombre","Series_cota","Series_prof"],
+    "http_status":200,
+    "response_sha256":"6676e3581a2eb264d9633ed86d5baab820f74501389c0dd913c4709b72528b1a",
+    "records":36,
+    "elevation_links":36,
+    "depth_links":36,
+    "example_portal":"https://www.chsegura.es/es/cuenca/redes-de-control/piezometria/series-piezometria/index.html?entidad=cota&idMasa=070.052&listaCodigo=PA12196",
+    "portal_status":200,
+    "endpoint":"/services/VisorPiezometriaDS/getPiezometria",
+    "params":{"entidad":"cota","listaCodigo":"PA12196","fechaInicio":"01/11/2026","fechaFin":"30/11/2026"},
+    "http_status_data_request":404,
+    "numeric_payload_verified":false
+  },
+  "production_approved": false
+}
