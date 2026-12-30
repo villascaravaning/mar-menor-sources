@@ -1,0 +1,57 @@
+{
+  "reviewed_on": "2026-12-30",
+  "production_approved": false,
+  "upct": {
+    "catalogue_status": 200,
+    "bounded_payload_manifest": "metadata/upct-model-slice-audit.json",
+    "initial_unencoded_constraint_http_status": 400,
+    "encoded_constraint_followup_http_status": 200,
+    "scope": "Two filename-selected model metadata/time samples and one coarse RHO grid/zeta slice; no raw values retained in repository. No observational, full-domain or production approval."
+  },
+  "emodnet": {
+    "capabilities_url": "https://ows.emodnet-bathymetry.eu/wms?service=WMS&version=1.3.0&request=GetCapabilities",
+    "capabilities_sha256": "ab190eaf0d9d15bd6fa1994e25b82a700d6b49769e1cdf3db693b2a411f2657d",
+    "http_status": 200,
+    "layer": "emodnet:mean",
+    "queryable": true,
+    "crs": "CRS:84",
+    "request": "GetFeatureInfo WMS 1.3.0, LAYERS and QUERY_LAYERS emodnet:mean, centered bbox half-width/height 0.005 degrees, 101 x 101, I=J=50, FORMAT=image/png, INFO_FORMAT=application/json, FEATURE_COUNT=1",
+    "probes": [
+      {
+        "point_definition": "MITECO water polygon representative PointOnSurface",
+        "http_status": 200,
+        "features": 1,
+        "returned_zero_depth_code": true,
+        "response_sha256": "d8d2bf56cdd31fc63135599fffe17fd77a735fe3058dcbac60a2f0df51a7fb31"
+      },
+      {
+        "point_definition": "first UPCT coarse wet-inside RHO sample",
+        "http_status": 200,
+        "features": 1,
+        "returned_zero_depth_code": true,
+        "response_sha256": "8631d06417efb2a9fd04ffcebcf61f0ab40e208e855005eea58a71276bb2b5de"
+      },
+      {
+        "point_definition": "last UPCT coarse wet-inside RHO sample",
+        "http_status": 200,
+        "features": 1,
+        "returned_zero_depth_code": true,
+        "response_sha256": "fd1dc823d41afd252835e7cf4810c5facaea6572e89d8e8803626067eb76c332"
+      }
+    ],
+    "valid_bathymetry_verified": false,
+    "scope": "Zero code only; source-specific mask, depth datum and valid coverage not established. No depth estimate or geometry published."
+  },
+  "portuscopia": {
+    "source_url": "https://portuscopia.puertos.es/",
+    "documentation_url": "https://www.puertos.es/servicios/oceanografia/faqs",
+    "observation_model_distinction_documented": true,
+    "relevant_station_and_numeric_payload_verified": false,
+    "reuse_and_automation_scope_verified": false
+  },
+  "waves": {
+    "historical_archive_wave_series_found": false,
+    "new_numeric_wave_payload_verified": false,
+    "scope": "No verified wave series in this phase; not a claim that providers lack wave products."
+  }
+}
