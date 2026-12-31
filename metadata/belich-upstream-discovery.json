@@ -1,0 +1,166 @@
+{
+  "reviewed_on": "2026-12-31",
+  "scope": "Bounded public metadata discovery, not validation of observations or terms. No measurement payload from original DMMEM/BELICH obtained. No claim of comprehensive absence.",
+  "probes": [
+    {
+      "name": "belich-home",
+      "url": "https://belich.ieo.csic.es/",
+      "error": "TimeoutError"
+    },
+    {
+      "name": "belich-network",
+      "url": "https://belich.ieo.csic.es/1116-2/",
+      "error": "TimeoutError"
+    },
+    {
+      "name": "iepnb",
+      "url": "https://iepnb.gob.es/catalogo/en/dataset/05209396-3c93-582b-9937-74d4f3ea4656",
+      "final_url": "https://iepnb.gob.es/catalogo/en/dataset/05209396-3c93-582b-9937-74d4f3ea4656",
+      "status": 200,
+      "bytes": 65936,
+      "sha256": "c0a05650ac6932abed8f3692b6fcf42e3d5308fff80b2b657b1950f0bb277882"
+    },
+    {
+      "name": "ieo-mar-menor",
+      "url": "https://www.ieo.es/es_ES/web/ieo/mar-menor",
+      "error": "TimeoutError"
+    },
+    {
+      "name": "nodc-capabilities",
+      "url": "https://nodc.ieo.es/geonetwork/srv/eng/csw?service=CSW&version=2.0.2&request=GetCapabilities",
+      "final_url": "https://nodc.ieo.es/geonetwork/srv/eng/csw?service=CSW&version=2.0.2&request=GetCapabilities",
+      "status": 200,
+      "bytes": 14275,
+      "sha256": "b3ea17cbebcf596c8edc014ec397fd01776f7430a63ef5b2daa85c56a44c1ee1",
+      "content_type": "application/xml;charset=UTF-8"
+    },
+    {
+      "name": "iepnb-package",
+      "url": "https://iepnb.gob.es/catalogo/en/api/3/action/package_show?id=05209396-3c93-582b-9937-74d4f3ea4656",
+      "status": 500
+    },
+    {
+      "name": "datacite-mar-menor",
+      "url": "https://api.datacite.org/dois?query=titles.title%3A%22Mar+Menor%22&page%5Bsize%5D=100",
+      "final_url": "https://api.datacite.org/dois?query=titles.title%3A%22Mar+Menor%22&page%5Bsize%5D=100",
+      "status": 200,
+      "bytes": 603696,
+      "sha256": "eee1cff55ad8ec5fdc0137c9a76f135ed00a20fa9dbfccd2d9f2ccefe5ca925b",
+      "content_type": "application/json; charset=utf-8",
+      "total": 143,
+      "returned": 100
+    },
+    {
+      "name": "datacite-belich",
+      "url": "https://api.datacite.org/dois?query=BELICH+OR+DMMEM&page%5Bsize%5D=100",
+      "error": "TimeoutError"
+    },
+    {
+      "name": "nodc-mar-menor",
+      "url": "https://nodc.ieo.es/geonetwork/srv/eng/csw?request=GetRecords&service=CSW&version=2.0.2&namespace=xmlns%28csw%3Dhttp%3A%2F%2Fwww.opengis.net%2Fcat%2Fcsw%2F2.0.2%29&constraint=AnyText+LIKE+%27%25Mar+Menor%25%27&constraintLanguage=CQL_TEXT&constraint_language_version=1.1.0&typeNames=csw%3ARecord&resultType=results&elementSetName=summary&maxRecords=50",
+      "final_url": "https://nodc.ieo.es/geonetwork/srv/eng/csw?request=GetRecords&service=CSW&version=2.0.2&namespace=xmlns%28csw%3Dhttp%3A%2F%2Fwww.opengis.net%2Fcat%2Fcsw%2F2.0.2%29&constraint=AnyText+LIKE+%27%25Mar+Menor%25%27&constraintLanguage=CQL_TEXT&constraint_language_version=1.1.0&typeNames=csw%3ARecord&resultType=results&elementSetName=summary&maxRecords=50",
+      "status": 200,
+      "bytes": 107448,
+      "sha256": "51949a2e56b6532b94394cd377cd163af511d40f5dabff81b1fc43f7cfe68b3e",
+      "content_type": "application/xml;charset=UTF-8",
+      "numberOfRecordsMatched": 2336,
+      "numberOfRecordsReturned": 50,
+      "nextRecord": 51
+    },
+    {
+      "name": "nodc-belich",
+      "url": "https://nodc.ieo.es/geonetwork/srv/eng/csw?request=GetRecords&service=CSW&version=2.0.2&namespace=xmlns%28csw%3Dhttp%3A%2F%2Fwww.opengis.net%2Fcat%2Fcsw%2F2.0.2%29&constraint=AnyText+LIKE+%27%25BELICH%25%27&constraintLanguage=CQL_TEXT&constraint_language_version=1.1.0&typeNames=csw%3ARecord&resultType=results&elementSetName=summary&maxRecords=50",
+      "final_url": "https://nodc.ieo.es/geonetwork/srv/eng/csw?request=GetRecords&service=CSW&version=2.0.2&namespace=xmlns%28csw%3Dhttp%3A%2F%2Fwww.opengis.net%2Fcat%2Fcsw%2F2.0.2%29&constraint=AnyText+LIKE+%27%25BELICH%25%27&constraintLanguage=CQL_TEXT&constraint_language_version=1.1.0&typeNames=csw%3ARecord&resultType=results&elementSetName=summary&maxRecords=50",
+      "status": 200,
+      "bytes": 491,
+      "sha256": "09c8651b0d04fb650b8fdce0b3e7eae50234da9aa10072f2eb7e4d0ad49b790e",
+      "content_type": "application/xml;charset=UTF-8",
+      "numberOfRecordsMatched": 0,
+      "numberOfRecordsReturned": 0,
+      "nextRecord": 0
+    },
+    {
+      "name": "nodc-dmmem",
+      "url": "https://nodc.ieo.es/geonetwork/srv/eng/csw?request=GetRecords&service=CSW&version=2.0.2&namespace=xmlns%28csw%3Dhttp%3A%2F%2Fwww.opengis.net%2Fcat%2Fcsw%2F2.0.2%29&constraint=AnyText+LIKE+%27%25DMMEM%25%27&constraintLanguage=CQL_TEXT&constraint_language_version=1.1.0&typeNames=csw%3ARecord&resultType=results&elementSetName=summary&maxRecords=50",
+      "final_url": "https://nodc.ieo.es/geonetwork/srv/eng/csw?request=GetRecords&service=CSW&version=2.0.2&namespace=xmlns%28csw%3Dhttp%3A%2F%2Fwww.opengis.net%2Fcat%2Fcsw%2F2.0.2%29&constraint=AnyText+LIKE+%27%25DMMEM%25%27&constraintLanguage=CQL_TEXT&constraint_language_version=1.1.0&typeNames=csw%3ARecord&resultType=results&elementSetName=summary&maxRecords=50",
+      "status": 200,
+      "bytes": 491,
+      "sha256": "6c95fe2bda038789dbd428d0bd37f05416eb9a88cb830d515578dd59415d500d",
+      "content_type": "application/xml;charset=UTF-8",
+      "numberOfRecordsMatched": 0,
+      "numberOfRecordsReturned": 0,
+      "nextRecord": 0
+    },
+    {
+      "name": "datacite-mar-menor-page2",
+      "url": "https://api.datacite.org/dois?page%5Bnumber%5D=2&page%5Bsize%5D=100&query=titles.title%3A%22Mar+Menor%22",
+      "status": 200,
+      "bytes": 182716,
+      "sha256": "eebb84d96167e4d086fb77b0bbb762c7901d1fd10cbbdc6dc63ab0233bafeff4",
+      "content_type": "application/json; charset=utf-8",
+      "total": 143,
+      "returned": 43
+    },
+    {
+      "name": "nodc-title-mar-menor",
+      "url": "https://nodc.ieo.es/geonetwork/srv/eng/csw?request=GetRecords&service=CSW&version=2.0.2&namespace=xmlns%28csw%3Dhttp%3A%2F%2Fwww.opengis.net%2Fcat%2Fcsw%2F2.0.2%29&constraint=Title+LIKE+%27%25Mar+Menor%25%27&constraintLanguage=CQL_TEXT&constraint_language_version=1.1.0&typeNames=csw%3ARecord&resultType=results&elementSetName=summary&maxRecords=50",
+      "status": 200,
+      "bytes": 91768,
+      "sha256": "022bd9af2c5b658a9b750dd367a414a35c923dd27b5bd8446cf9eb2413d6505b",
+      "content_type": "application/xml;charset=UTF-8",
+      "numberOfRecordsMatched": 96,
+      "numberOfRecordsReturned": 50,
+      "nextRecord": 51
+    },
+    {
+      "name": "nodc-title-marmenor",
+      "url": "https://nodc.ieo.es/geonetwork/srv/eng/csw?request=GetRecords&service=CSW&version=2.0.2&namespace=xmlns%28csw%3Dhttp%3A%2F%2Fwww.opengis.net%2Fcat%2Fcsw%2F2.0.2%29&constraint=Title+LIKE+%27%25MarMenor%25%27&constraintLanguage=CQL_TEXT&constraint_language_version=1.1.0&typeNames=csw%3ARecord&resultType=results&elementSetName=summary&maxRecords=50",
+      "status": 200,
+      "bytes": 491,
+      "sha256": "bb14f19f8a4402a684310179406bd583ebae0f68861a245d264073379d8fa7c9",
+      "content_type": "application/xml;charset=UTF-8",
+      "numberOfRecordsMatched": 0,
+      "numberOfRecordsReturned": 0,
+      "nextRecord": 0
+    },
+    {
+      "name": "nodc-spatial",
+      "url": "https://nodc.ieo.es/geonetwork/srv/eng/csw?request=GetRecords&service=CSW&version=2.0.2&namespace=xmlns%28csw%3Dhttp%3A%2F%2Fwww.opengis.net%2Fcat%2Fcsw%2F2.0.2%29&constraint=BBOX%28BoundingBox%2C-0.91%2C37.58%2C-0.65%2C37.86%29&constraintLanguage=CQL_TEXT&constraint_language_version=1.1.0&typeNames=csw%3ARecord&resultType=results&elementSetName=summary&maxRecords=50",
+      "status": 200,
+      "bytes": 92560,
+      "sha256": "f6ea30444457f39c631e5635c7e34bcf3723d27d96819a28da8cb9913963daa7",
+      "content_type": "application/xml;charset=UTF-8",
+      "numberOfRecordsMatched": 531,
+      "numberOfRecordsReturned": 50,
+      "nextRecord": 51
+    },
+    {
+      "name": "nodc-title-mar-menor-page2",
+      "url": "https://nodc.ieo.es/geonetwork/srv/eng/csw?request=GetRecords&service=CSW&version=2.0.2&namespace=xmlns%28csw%3Dhttp%3A%2F%2Fwww.opengis.net%2Fcat%2Fcsw%2F2.0.2%29&constraint=Title+LIKE+%27%25Mar+Menor%25%27&constraintLanguage=CQL_TEXT&constraint_language_version=1.1.0&typeNames=csw%3ARecord&resultType=results&elementSetName=summary&maxRecords=50&startPosition=51",
+      "status": 200,
+      "bytes": 112775,
+      "sha256": "bee87fa6dacad25605e818559f5803ea001f6314d17d6e7b1654dafe6cfc4d85",
+      "numberOfRecordsMatched": 96,
+      "numberOfRecordsReturned": 46,
+      "nextRecord": 0
+    }
+  ],
+  "nodc_title_review": {
+    "records_reported": 96,
+    "first_page_unique": 50,
+    "second_page_unique": 46,
+    "distinct_records": 96,
+    "cross_page_duplicate_ids": 0,
+    "literal_title_matches": [],
+    "note": "Server returned token-related and unrelated records; title search is not exact phrase filtering. BBOX results are broad metadata extents; only first page reviewed. No identified original measurement payload."
+  },
+  "datacite_title_review": {
+    "distinct_dois": 143,
+    "dataset_records_reviewed": 32,
+    "explicit_dmmem_belich_dataset_title_hits": [],
+    "note": "Integrated versions and other independently registered datasets are not DMMEM/BELICH original tables."
+  },
+  "original_payload_obtained": false,
+  "public_data_approved": false,
+  "external_requests_sent": false
+}
