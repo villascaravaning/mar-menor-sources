@@ -1,0 +1,408 @@
+{
+  "source_doi": "10.5281/zenodo.25014052",
+  "upstream_doi": "10.5281/zenodo.14959846",
+  "inventory": "metadata/smlg-v2-upstream-inventory.json",
+  "source_files_hash_verified": 9,
+  "total_bytes": 55949905,
+  "article_reported_end_date": "2024-06-15",
+  "upstream_exports": [
+    {
+      "directory": "BuoyDataBeforeMay7",
+      "name": "MarMenorIP_Output5min.dat",
+      "physical_rows": 63794,
+      "blank_rows": 0,
+      "malformed_rows": 2,
+      "extra_duplicate_rows": 71,
+      "ambiguous_time_labels": 71,
+      "rows_excluded_for_duplicate_labels": 142,
+      "unique_usable_time_labels": 63650,
+      "first_unique_source_label": "2022-09-28T13:00:00",
+      "last_unique_source_label": "2023-05-07T20:10:00",
+      "contains_thermistor_columns": true,
+      "contains_conductivity_temperature_columns": false,
+      "sea_bird_6m_conductivity_temperature_pressure_columns": false,
+      "sea_bird_salinity_column_found": false,
+      "source_sensor_depth_header_conflict": false,
+      "time_zone_documented_in_timestamp_header": false,
+      "products": {
+        "SAL_V2": {
+          "exact_common_time_labels": 0,
+          "v2_numeric_cells_on_common_labels": 0,
+          "v2_numeric_cells_outside_common_labels": 7959,
+          "solar_or_clock_conversion_applied": false,
+          "value_comparison": "not_possible_missing_comparable_sensor_columns"
+        },
+        "CND_TEMP_SW_V2": {
+          "exact_common_time_labels": 4923,
+          "v2_numeric_cells_on_common_labels": 14745,
+          "v2_numeric_cells_outside_common_labels": 29844,
+          "solar_or_clock_conversion_applied": false,
+          "value_comparison": "not_possible_missing_comparable_sensor_columns"
+        },
+        "THM_TEMP_SW_V2": {
+          "exact_common_time_labels": 4923,
+          "v2_numeric_cells_on_common_labels": 27578,
+          "v2_numeric_cells_outside_common_labels": 46172,
+          "solar_or_clock_conversion_applied": false,
+          "value_comparison": "diagnostic_different_sampling_intervals_not_equivalent",
+          "numerical_screen": {
+            "numeric_netcdf": 27578,
+            "numeric_upstream": 27803,
+            "common_numeric": 27578,
+            "netcdf_only_numeric": 0,
+            "upstream_only_numeric": 225,
+            "missing_masks_exact": false,
+            "exact_numeric_matches": 0,
+            "strict_matches": 0
+          }
+        }
+      }
+    },
+    {
+      "directory": "BuoyDataBeforeMay7",
+      "name": "MarMenorIP_Output60min.dat",
+      "physical_rows": 5321,
+      "blank_rows": 0,
+      "malformed_rows": 1,
+      "extra_duplicate_rows": 10,
+      "ambiguous_time_labels": 10,
+      "rows_excluded_for_duplicate_labels": 20,
+      "unique_usable_time_labels": 5300,
+      "first_unique_source_label": "2022-09-28T13:00:00",
+      "last_unique_source_label": "2023-05-07T20:00:00",
+      "contains_thermistor_columns": true,
+      "contains_conductivity_temperature_columns": true,
+      "sea_bird_6m_conductivity_temperature_pressure_columns": false,
+      "sea_bird_salinity_column_found": false,
+      "source_sensor_depth_header_conflict": false,
+      "time_zone_documented_in_timestamp_header": false,
+      "products": {
+        "SAL_V2": {
+          "exact_common_time_labels": 0,
+          "v2_numeric_cells_on_common_labels": 0,
+          "v2_numeric_cells_outside_common_labels": 7959,
+          "solar_or_clock_conversion_applied": false,
+          "value_comparison": "not_possible_missing_comparable_sensor_columns"
+        },
+        "CND_TEMP_SW_V2": {
+          "exact_common_time_labels": 0,
+          "v2_numeric_cells_on_common_labels": 0,
+          "v2_numeric_cells_outside_common_labels": 44589,
+          "solar_or_clock_conversion_applied": false,
+          "value_comparison": "not_possible_no_exact_common_labels"
+        },
+        "THM_TEMP_SW_V2": {
+          "exact_common_time_labels": 0,
+          "v2_numeric_cells_on_common_labels": 0,
+          "v2_numeric_cells_outside_common_labels": 73750,
+          "solar_or_clock_conversion_applied": false,
+          "value_comparison": "not_possible_no_exact_common_labels"
+        }
+      }
+    },
+    {
+      "directory": "BuoyDataAfterMay25",
+      "name": "MarMenorIP_Output5min.dat",
+      "physical_rows": 86569,
+      "blank_rows": 0,
+      "malformed_rows": 0,
+      "extra_duplicate_rows": 0,
+      "ambiguous_time_labels": 0,
+      "rows_excluded_for_duplicate_labels": 0,
+      "unique_usable_time_labels": 86569,
+      "first_unique_source_label": "2023-05-16T15:10:00",
+      "last_unique_source_label": "2024-06-12T15:42:00",
+      "contains_thermistor_columns": true,
+      "contains_conductivity_temperature_columns": false,
+      "sea_bird_6m_conductivity_temperature_pressure_columns": false,
+      "sea_bird_salinity_column_found": false,
+      "source_sensor_depth_header_conflict": false,
+      "time_zone_documented_in_timestamp_header": false,
+      "products": {
+        "SAL_V2": {
+          "exact_common_time_labels": 6108,
+          "v2_numeric_cells_on_common_labels": 5823,
+          "v2_numeric_cells_outside_common_labels": 2136,
+          "solar_or_clock_conversion_applied": false,
+          "value_comparison": "not_possible_missing_comparable_sensor_columns"
+        },
+        "CND_TEMP_SW_V2": {
+          "exact_common_time_labels": 6258,
+          "v2_numeric_cells_on_common_labels": 17430,
+          "v2_numeric_cells_outside_common_labels": 27159,
+          "solar_or_clock_conversion_applied": false,
+          "value_comparison": "not_possible_missing_comparable_sensor_columns"
+        },
+        "THM_TEMP_SW_V2": {
+          "exact_common_time_labels": 6258,
+          "v2_numeric_cells_on_common_labels": 29367,
+          "v2_numeric_cells_outside_common_labels": 44383,
+          "solar_or_clock_conversion_applied": false,
+          "value_comparison": "diagnostic_different_sampling_intervals_not_equivalent",
+          "numerical_screen": {
+            "numeric_netcdf": 29367,
+            "numeric_upstream": 32729,
+            "common_numeric": 29367,
+            "netcdf_only_numeric": 0,
+            "upstream_only_numeric": 3362,
+            "missing_masks_exact": false,
+            "exact_numeric_matches": 0,
+            "strict_matches": 0
+          }
+        }
+      }
+    },
+    {
+      "directory": "BuoyDataAfterMay25",
+      "name": "MarMenorIP_Output60min.dat",
+      "physical_rows": 9068,
+      "blank_rows": 0,
+      "malformed_rows": 0,
+      "extra_duplicate_rows": 0,
+      "ambiguous_time_labels": 0,
+      "rows_excluded_for_duplicate_labels": 0,
+      "unique_usable_time_labels": 9068,
+      "first_unique_source_label": "2023-05-16T16:00:00",
+      "last_unique_source_label": "2024-06-12T15:01:00",
+      "contains_thermistor_columns": true,
+      "contains_conductivity_temperature_columns": true,
+      "sea_bird_6m_conductivity_temperature_pressure_columns": true,
+      "sea_bird_salinity_column_found": false,
+      "source_sensor_depth_header_conflict": false,
+      "time_zone_documented_in_timestamp_header": false,
+      "products": {
+        "SAL_V2": {
+          "exact_common_time_labels": 0,
+          "v2_numeric_cells_on_common_labels": 0,
+          "v2_numeric_cells_outside_common_labels": 7959,
+          "solar_or_clock_conversion_applied": false,
+          "value_comparison": "not_possible_missing_comparable_sensor_columns"
+        },
+        "CND_TEMP_SW_V2": {
+          "exact_common_time_labels": 0,
+          "v2_numeric_cells_on_common_labels": 0,
+          "v2_numeric_cells_outside_common_labels": 44589,
+          "solar_or_clock_conversion_applied": false,
+          "value_comparison": "not_possible_no_exact_common_labels"
+        },
+        "THM_TEMP_SW_V2": {
+          "exact_common_time_labels": 0,
+          "v2_numeric_cells_on_common_labels": 0,
+          "v2_numeric_cells_outside_common_labels": 73750,
+          "solar_or_clock_conversion_applied": false,
+          "value_comparison": "not_possible_no_exact_common_labels"
+        }
+      }
+    },
+    {
+      "directory": "final",
+      "name": "2022-2023_60min.xlsx",
+      "physical_rows": 5312,
+      "blank_rows": 1,
+      "malformed_rows": 0,
+      "extra_duplicate_rows": 0,
+      "ambiguous_time_labels": 0,
+      "rows_excluded_for_duplicate_labels": 0,
+      "unique_usable_time_labels": 5311,
+      "first_unique_source_label": "2022-09-29T10:00:00",
+      "last_unique_source_label": "2023-05-08T17:00:00",
+      "contains_thermistor_columns": true,
+      "contains_conductivity_temperature_columns": true,
+      "sea_bird_6m_conductivity_temperature_pressure_columns": true,
+      "sea_bird_salinity_column_found": false,
+      "source_sensor_depth_header_conflict": true,
+      "time_zone_documented_in_timestamp_header": false,
+      "products": {
+        "SAL_V2": {
+          "exact_common_time_labels": 0,
+          "v2_numeric_cells_on_common_labels": 0,
+          "v2_numeric_cells_outside_common_labels": 7959,
+          "solar_or_clock_conversion_applied": false,
+          "value_comparison": "not_possible_missing_comparable_sensor_columns"
+        },
+        "CND_TEMP_SW_V2": {
+          "exact_common_time_labels": 0,
+          "v2_numeric_cells_on_common_labels": 0,
+          "v2_numeric_cells_outside_common_labels": 44589,
+          "solar_or_clock_conversion_applied": false,
+          "value_comparison": "not_possible_no_exact_common_labels"
+        },
+        "THM_TEMP_SW_V2": {
+          "exact_common_time_labels": 0,
+          "v2_numeric_cells_on_common_labels": 0,
+          "v2_numeric_cells_outside_common_labels": 73750,
+          "solar_or_clock_conversion_applied": false,
+          "value_comparison": "not_possible_no_exact_common_labels"
+        }
+      }
+    },
+    {
+      "directory": "final",
+      "name": "2023-2024_60min.xlsx",
+      "physical_rows": 9137,
+      "blank_rows": 1,
+      "malformed_rows": 0,
+      "extra_duplicate_rows": 0,
+      "ambiguous_time_labels": 0,
+      "rows_excluded_for_duplicate_labels": 0,
+      "unique_usable_time_labels": 9136,
+      "first_unique_source_label": "2023-05-16T16:00:00",
+      "last_unique_source_label": "2024-06-15T11:01:00",
+      "contains_thermistor_columns": true,
+      "contains_conductivity_temperature_columns": true,
+      "sea_bird_6m_conductivity_temperature_pressure_columns": true,
+      "sea_bird_salinity_column_found": false,
+      "source_sensor_depth_header_conflict": true,
+      "time_zone_documented_in_timestamp_header": false,
+      "products": {
+        "SAL_V2": {
+          "exact_common_time_labels": 0,
+          "v2_numeric_cells_on_common_labels": 0,
+          "v2_numeric_cells_outside_common_labels": 7959,
+          "solar_or_clock_conversion_applied": false,
+          "value_comparison": "not_possible_missing_comparable_sensor_columns"
+        },
+        "CND_TEMP_SW_V2": {
+          "exact_common_time_labels": 0,
+          "v2_numeric_cells_on_common_labels": 0,
+          "v2_numeric_cells_outside_common_labels": 44589,
+          "solar_or_clock_conversion_applied": false,
+          "value_comparison": "not_possible_no_exact_common_labels"
+        },
+        "THM_TEMP_SW_V2": {
+          "exact_common_time_labels": 0,
+          "v2_numeric_cells_on_common_labels": 0,
+          "v2_numeric_cells_outside_common_labels": 73750,
+          "solar_or_clock_conversion_applied": false,
+          "value_comparison": "not_possible_no_exact_common_labels"
+        }
+      }
+    },
+    {
+      "directory": "final",
+      "name": "MarMenor_60min.xlsx",
+      "physical_rows": 13966,
+      "blank_rows": 1,
+      "malformed_rows": 0,
+      "extra_duplicate_rows": 0,
+      "ambiguous_time_labels": 0,
+      "rows_excluded_for_duplicate_labels": 0,
+      "unique_usable_time_labels": 13965,
+      "first_unique_source_label": "2022-10-14T08:00:00",
+      "last_unique_source_label": "2024-06-15T11:01:00",
+      "contains_thermistor_columns": true,
+      "contains_conductivity_temperature_columns": true,
+      "sea_bird_6m_conductivity_temperature_pressure_columns": true,
+      "sea_bird_salinity_column_found": false,
+      "source_sensor_depth_header_conflict": true,
+      "time_zone_documented_in_timestamp_header": false,
+      "products": {
+        "SAL_V2": {
+          "exact_common_time_labels": 0,
+          "v2_numeric_cells_on_common_labels": 0,
+          "v2_numeric_cells_outside_common_labels": 7959,
+          "solar_or_clock_conversion_applied": false,
+          "value_comparison": "not_possible_missing_comparable_sensor_columns"
+        },
+        "CND_TEMP_SW_V2": {
+          "exact_common_time_labels": 0,
+          "v2_numeric_cells_on_common_labels": 0,
+          "v2_numeric_cells_outside_common_labels": 44589,
+          "solar_or_clock_conversion_applied": false,
+          "value_comparison": "not_possible_no_exact_common_labels"
+        },
+        "THM_TEMP_SW_V2": {
+          "exact_common_time_labels": 0,
+          "v2_numeric_cells_on_common_labels": 0,
+          "v2_numeric_cells_outside_common_labels": 73750,
+          "solar_or_clock_conversion_applied": false,
+          "value_comparison": "not_possible_no_exact_common_labels"
+        }
+      }
+    }
+  ],
+  "column_documentation": {
+    "5minMeaning.csv": {
+      "file": "5minMeaning.csv",
+      "thermistor_depth_description_available": true,
+      "conductivity_temperature_6m_description_calls_6_5m": false
+    },
+    "60minMeaning.csv": {
+      "file": "60minMeaning.csv",
+      "thermistor_depth_description_available": true,
+      "conductivity_temperature_6m_description_calls_6_5m": true
+    }
+  },
+  "products": {
+    "SAL_V2": {
+      "member": "Oceanography/SAL/SMLG_SAL_V2.nc",
+      "sha256": "e13ff5d052131d0450ced569e40bbccec3a54600213ae09ca58aad3463e6787d",
+      "unit": "1",
+      "depth_labels_m": [
+        6
+      ],
+      "source_time_count": 8352,
+      "numeric_cells": 7959,
+      "first_numeric_label": "2023-05-26T00:30:00",
+      "last_numeric_label": "2024-05-07T23:30:00",
+      "time_labels_after_article_end_date": 0,
+      "numeric_cells_after_article_end_date": 0,
+      "source_time_comment": "Source timestamps are reported in UTC+1.",
+      "previous_qc_workbook_common_labels": 0,
+      "decision": "unresolved_original_export_and_processing_required",
+      "union_of_exact_labels_across_seven_sources": 6108,
+      "v2_numeric_cells_on_union_of_exact_labels": 5823,
+      "v2_numeric_cells_without_any_exact_source_label": 2136
+    },
+    "CND_TEMP_SW_V2": {
+      "member": "Oceanography/TEMP_SW/SMLG_CND_TEMP_SW_V2.nc",
+      "sha256": "2efb5d56ed7733b8d0a00f4d682d1c27a2e946732a036ed3fd5ccceda623e4af",
+      "unit": "degree_Celsius",
+      "depth_labels_m": [
+        1,
+        3,
+        6
+      ],
+      "source_time_count": 15756,
+      "numeric_cells": 44589,
+      "first_numeric_label": "2022-10-14T12:10:00",
+      "last_numeric_label": "2024-07-31T23:10:00",
+      "time_labels_after_article_end_date": 1104,
+      "numeric_cells_after_article_end_date": 3252,
+      "source_time_comment": "Source timestamps are reported in UTC+1.",
+      "previous_qc_workbook_common_labels": 0,
+      "decision": "unresolved_original_export_and_processing_required",
+      "union_of_exact_labels_across_seven_sources": 11181,
+      "v2_numeric_cells_on_union_of_exact_labels": 32175,
+      "v2_numeric_cells_without_any_exact_source_label": 12414
+    },
+    "THM_TEMP_SW_V2": {
+      "member": "Oceanography/TEMP_SW/SMLG_THM_TEMP_SW_V2.nc",
+      "sha256": "c5590e832584364ea5c11330d6403269bc1ed1e90a81fd028c789f6572af0546",
+      "unit": "degree_Celsius",
+      "depth_labels_m": [
+        0.5,
+        1.5,
+        2,
+        2.5,
+        4,
+        5
+      ],
+      "source_time_count": 15756,
+      "numeric_cells": 73750,
+      "first_numeric_label": "2022-10-14T12:10:00",
+      "last_numeric_label": "2024-07-31T23:10:00",
+      "time_labels_after_article_end_date": 1104,
+      "numeric_cells_after_article_end_date": 3290,
+      "source_time_comment": "Source timestamps are reported in UTC+1.",
+      "previous_qc_workbook_common_labels": 0,
+      "decision": "unresolved_original_export_and_processing_required",
+      "union_of_exact_labels_across_seven_sources": 11181,
+      "v2_numeric_cells_on_union_of_exact_labels": 56945,
+      "v2_numeric_cells_without_any_exact_source_label": 16805
+    }
+  },
+  "note": "Label-only comparisons; timezone and sampling interval equivalence unproven. A numerical mismatch with five-minute raw values is not proof of corrupted V2 values. No time shifts, quality reconstruction, aggregation or derived salinity. No measurement values retained in report.",
+  "production_approved": false,
+  "public_measurement_products_approved": 0
+}
