@@ -1,0 +1,2394 @@
+{
+  "reviewed_on": "2026-12-31",
+  "doi": "10.5281/zenodo.25014052",
+  "scope": "Pinned internal diagnostics and 2022–27 water-polygon screening only. No raw or derived measurement values; not actual historical shoreline or sampling-depth validation.",
+  "geometry": {
+    "water_body_id": "ES070MSPF010300050",
+    "version": "2023-09-25",
+    "archive_sha256": "1acb66a18a4e25c383942badee403da565ed4e39eac4239f7696dbe48aa1e06e",
+    "scale": "1:25000",
+    "calculation_crs": "EPSG:25830"
+  },
+  "summary": {
+    "members": 12,
+    "measurement_arrays": 23,
+    "profile_bottom_member_pairs": 11,
+    "station_member_pairs": 66,
+    "station_member_pairs_with_coordinate_disagreement": 0,
+    "station_member_pairs_with_bottom_depth_disagreement": 0,
+    "finite_cells": 61966,
+    "missing_cells": 30319,
+    "finite_inside": 60216,
+    "finite_outside": 1750,
+    "finite_boundary": 0,
+    "outside_finite_by_station_code": {
+      "E16": 1670,
+      "RAMBLA": 80
+    },
+    "missing_flagged_good": 0,
+    "finite_flagged_missing": 0,
+    "negative_finite_cells": 6,
+    "zero_finite_cells": 402,
+    "finite_profile_cells_deeper_than_declared_bottom": 0,
+    "nominal_bottom_profile_common_numeric": 1192,
+    "nominal_bottom_profile_strict_matches": 1192,
+    "finite_bottom_with_any_profile": 10602,
+    "finite_bottom_without_profile": 0,
+    "independently_matched_members": 0
+  },
+  "members": [
+    {
+      "member": "Biogeochemical/CHL/EUROGEL_CHL.nc",
+      "sha256": "f7d032c108ba3225844a9fa5f91800f05267f612a61ceaae0e5dd70bd6b5257b",
+      "station_count": 6,
+      "inside_station_count": 6,
+      "outside_station_count": 0,
+      "boundary_station_count": 0,
+      "noninside_station_screen": {},
+      "time_labels": 88,
+      "source_midnight_time_labels": 88,
+      "largest_gap_days_between_axis_labels": 33.0,
+      "arrays": [
+        {
+          "name": "chlorophyll",
+          "kind": "discrete_sample_depth_unspecified",
+          "dimensions": [
+            "time",
+            "station_name"
+          ],
+          "shape": [
+            88,
+            6
+          ],
+          "unit": "mg m-3",
+          "finite_cells": 501,
+          "missing_cells": 27,
+          "missing_flagged_good": 0,
+          "conflicts_equal_declared_fill": 0,
+          "conflicts_equal_declared_missing": 0,
+          "finite_flagged_missing": 0,
+          "screenable_flag1_finite_cells": 501,
+          "finite_date_span": [
+            "2003-01-09",
+            "2004-12-16"
+          ],
+          "distinct_finite_date_labels": 88,
+          "by_polygon": {
+            "inside": {
+              "finite": 501,
+              "missing": 27
+            },
+            "outside": {
+              "finite": 0,
+              "missing": 0
+            },
+            "boundary": {
+              "finite": 0,
+              "missing": 0
+            }
+          },
+          "noninside_finite_counts_by_station_code": {},
+          "negative_finite_cells": 0,
+          "negative_finite_inside": 0,
+          "zero_finite_cells": 29,
+          "independent_original_match": false,
+          "production_approved": false
+        }
+      ]
+    },
+    {
+      "member": "Biogeochemical/NH4/EUROGEL_NH4.nc",
+      "sha256": "6bb77248b7421941789413ad90ab9595661fa12774a67c68123779a308d6bc70",
+      "station_count": 25,
+      "inside_station_count": 23,
+      "outside_station_count": 2,
+      "boundary_station_count": 0,
+      "noninside_station_screen": {
+        "E16": {
+          "class": "outside",
+          "distance_to_polygon_m_rounded": 29.29
+        },
+        "RAMBLA": {
+          "class": "outside",
+          "distance_to_polygon_m_rounded": 74.98
+        }
+      },
+      "time_labels": 19,
+      "source_midnight_time_labels": 19,
+      "largest_gap_days_between_axis_labels": 153.0,
+      "arrays": [
+        {
+          "name": "ammonium",
+          "kind": "nominal_depth_profile",
+          "dimensions": [
+            "time",
+            "station_name",
+            "depth"
+          ],
+          "shape": [
+            19,
+            25,
+            6
+          ],
+          "unit": "umol L-1",
+          "finite_cells": 931,
+          "missing_cells": 1919,
+          "missing_flagged_good": 0,
+          "conflicts_equal_declared_fill": 0,
+          "conflicts_equal_declared_missing": 0,
+          "finite_flagged_missing": 0,
+          "screenable_flag1_finite_cells": 931,
+          "finite_date_span": [
+            "2003-01-09",
+            "2004-10-05"
+          ],
+          "distinct_finite_date_labels": 19,
+          "by_polygon": {
+            "inside": {
+              "finite": 882,
+              "missing": 1740
+            },
+            "outside": {
+              "finite": 49,
+              "missing": 179
+            },
+            "boundary": {
+              "finite": 0,
+              "missing": 0
+            }
+          },
+          "noninside_finite_counts_by_station_code": {
+            "E16": 38,
+            "RAMBLA": 11
+          },
+          "negative_finite_cells": 0,
+          "negative_finite_inside": 0,
+          "zero_finite_cells": 0,
+          "independent_original_match": false,
+          "production_approved": false,
+          "finite_cells_deeper_than_declared_station_bottom": 0,
+          "profile_depth_axis_m": [
+            0.0,
+            1.0,
+            2.0,
+            3.0,
+            4.0,
+            5.0
+          ]
+        },
+        {
+          "name": "ammonium_at_bottom",
+          "kind": "bottom_field",
+          "dimensions": [
+            "time",
+            "station_name"
+          ],
+          "shape": [
+            19,
+            25
+          ],
+          "unit": "umol L-1",
+          "finite_cells": 457,
+          "missing_cells": 18,
+          "missing_flagged_good": 0,
+          "conflicts_equal_declared_fill": 0,
+          "conflicts_equal_declared_missing": 0,
+          "finite_flagged_missing": 0,
+          "screenable_flag1_finite_cells": 457,
+          "finite_date_span": [
+            "2003-01-09",
+            "2004-10-05"
+          ],
+          "distinct_finite_date_labels": 19,
+          "by_polygon": {
+            "inside": {
+              "finite": 434,
+              "missing": 3
+            },
+            "outside": {
+              "finite": 23,
+              "missing": 15
+            },
+            "boundary": {
+              "finite": 0,
+              "missing": 0
+            }
+          },
+          "noninside_finite_counts_by_station_code": {
+            "E16": 18,
+            "RAMBLA": 5
+          },
+          "negative_finite_cells": 0,
+          "negative_finite_inside": 0,
+          "zero_finite_cells": 0,
+          "independent_original_match": false,
+          "production_approved": false
+        }
+      ],
+      "bottom_overlap_screen": {
+        "stations_with_exact_nominal_bottom_on_profile_axis": 3,
+        "finite_bottom_with_any_finite_profile": 457,
+        "finite_bottom_without_finite_profile": 0,
+        "missing_bottom_with_finite_profile": 4,
+        "same_nominal_time_station_depth_common_finite": 42,
+        "same_nominal_time_station_depth_strict_numeric_match": 42,
+        "bottom_matches_deepest_finite_profile_numeric_only": 44,
+        "bottom_matches_deepest_profile_with_different_nominal_depth": 2
+      }
+    },
+    {
+      "member": "Biogeochemical/NO2/EUROGEL_NO2.nc",
+      "sha256": "c9a220578185b659b9ab6da3b909df84310a59ead2167ec0480b5e724a71700a",
+      "station_count": 25,
+      "inside_station_count": 23,
+      "outside_station_count": 2,
+      "boundary_station_count": 0,
+      "noninside_station_screen": {
+        "E16": {
+          "class": "outside",
+          "distance_to_polygon_m_rounded": 29.29
+        },
+        "RAMBLA": {
+          "class": "outside",
+          "distance_to_polygon_m_rounded": 74.98
+        }
+      },
+      "time_labels": 19,
+      "source_midnight_time_labels": 19,
+      "largest_gap_days_between_axis_labels": 153.0,
+      "arrays": [
+        {
+          "name": "nitrite",
+          "kind": "nominal_depth_profile",
+          "dimensions": [
+            "time",
+            "station_name",
+            "depth"
+          ],
+          "shape": [
+            19,
+            25,
+            2
+          ],
+          "unit": "umol L-1",
+          "finite_cells": 895,
+          "missing_cells": 55,
+          "missing_flagged_good": 0,
+          "conflicts_equal_declared_fill": 0,
+          "conflicts_equal_declared_missing": 0,
+          "finite_flagged_missing": 0,
+          "screenable_flag1_finite_cells": 895,
+          "finite_date_span": [
+            "2003-01-09",
+            "2004-10-05"
+          ],
+          "distinct_finite_date_labels": 19,
+          "by_polygon": {
+            "inside": {
+              "finite": 846,
+              "missing": 28
+            },
+            "outside": {
+              "finite": 49,
+              "missing": 27
+            },
+            "boundary": {
+              "finite": 0,
+              "missing": 0
+            }
+          },
+          "noninside_finite_counts_by_station_code": {
+            "E16": 38,
+            "RAMBLA": 11
+          },
+          "negative_finite_cells": 0,
+          "negative_finite_inside": 0,
+          "zero_finite_cells": 0,
+          "independent_original_match": false,
+          "production_approved": false,
+          "finite_cells_deeper_than_declared_station_bottom": 0,
+          "profile_depth_axis_m": [
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "name": "nitrite_at_bottom",
+          "kind": "bottom_field",
+          "dimensions": [
+            "time",
+            "station_name"
+          ],
+          "shape": [
+            19,
+            25
+          ],
+          "unit": "umol L-1",
+          "finite_cells": 457,
+          "missing_cells": 18,
+          "missing_flagged_good": 0,
+          "conflicts_equal_declared_fill": 0,
+          "conflicts_equal_declared_missing": 0,
+          "finite_flagged_missing": 0,
+          "screenable_flag1_finite_cells": 457,
+          "finite_date_span": [
+            "2003-01-09",
+            "2004-10-05"
+          ],
+          "distinct_finite_date_labels": 19,
+          "by_polygon": {
+            "inside": {
+              "finite": 434,
+              "missing": 3
+            },
+            "outside": {
+              "finite": 23,
+              "missing": 15
+            },
+            "boundary": {
+              "finite": 0,
+              "missing": 0
+            }
+          },
+          "noninside_finite_counts_by_station_code": {
+            "E16": 18,
+            "RAMBLA": 5
+          },
+          "negative_finite_cells": 0,
+          "negative_finite_inside": 0,
+          "zero_finite_cells": 0,
+          "independent_original_match": false,
+          "production_approved": false
+        }
+      ],
+      "bottom_overlap_screen": {
+        "stations_with_exact_nominal_bottom_on_profile_axis": 1,
+        "finite_bottom_with_any_finite_profile": 457,
+        "finite_bottom_without_finite_profile": 0,
+        "missing_bottom_with_finite_profile": 4,
+        "same_nominal_time_station_depth_common_finite": 5,
+        "same_nominal_time_station_depth_strict_numeric_match": 5,
+        "bottom_matches_deepest_finite_profile_numeric_only": 36,
+        "bottom_matches_deepest_profile_with_different_nominal_depth": 31
+      }
+    },
+    {
+      "member": "Biogeochemical/NO3/EUROGEL_NO3.nc",
+      "sha256": "9f24b49cc346b575a9ee13389a6b08824937a2978a4a5bf78791a80e93ee07bd",
+      "station_count": 25,
+      "inside_station_count": 23,
+      "outside_station_count": 2,
+      "boundary_station_count": 0,
+      "noninside_station_screen": {
+        "E16": {
+          "class": "outside",
+          "distance_to_polygon_m_rounded": 29.29
+        },
+        "RAMBLA": {
+          "class": "outside",
+          "distance_to_polygon_m_rounded": 74.98
+        }
+      },
+      "time_labels": 19,
+      "source_midnight_time_labels": 19,
+      "largest_gap_days_between_axis_labels": 153.0,
+      "arrays": [
+        {
+          "name": "nitrate",
+          "kind": "nominal_depth_profile",
+          "dimensions": [
+            "time",
+            "station_name",
+            "depth"
+          ],
+          "shape": [
+            19,
+            25,
+            2
+          ],
+          "unit": "umol L-1",
+          "finite_cells": 895,
+          "missing_cells": 55,
+          "missing_flagged_good": 0,
+          "conflicts_equal_declared_fill": 0,
+          "conflicts_equal_declared_missing": 0,
+          "finite_flagged_missing": 0,
+          "screenable_flag1_finite_cells": 895,
+          "finite_date_span": [
+            "2003-01-09",
+            "2004-10-05"
+          ],
+          "distinct_finite_date_labels": 19,
+          "by_polygon": {
+            "inside": {
+              "finite": 846,
+              "missing": 28
+            },
+            "outside": {
+              "finite": 49,
+              "missing": 27
+            },
+            "boundary": {
+              "finite": 0,
+              "missing": 0
+            }
+          },
+          "noninside_finite_counts_by_station_code": {
+            "E16": 38,
+            "RAMBLA": 11
+          },
+          "negative_finite_cells": 0,
+          "negative_finite_inside": 0,
+          "zero_finite_cells": 0,
+          "independent_original_match": false,
+          "production_approved": false,
+          "finite_cells_deeper_than_declared_station_bottom": 0,
+          "profile_depth_axis_m": [
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "name": "nitrate_at_bottom",
+          "kind": "bottom_field",
+          "dimensions": [
+            "time",
+            "station_name"
+          ],
+          "shape": [
+            19,
+            25
+          ],
+          "unit": "umol L-1",
+          "finite_cells": 457,
+          "missing_cells": 18,
+          "missing_flagged_good": 0,
+          "conflicts_equal_declared_fill": 0,
+          "conflicts_equal_declared_missing": 0,
+          "finite_flagged_missing": 0,
+          "screenable_flag1_finite_cells": 457,
+          "finite_date_span": [
+            "2003-01-09",
+            "2004-10-05"
+          ],
+          "distinct_finite_date_labels": 19,
+          "by_polygon": {
+            "inside": {
+              "finite": 434,
+              "missing": 3
+            },
+            "outside": {
+              "finite": 23,
+              "missing": 15
+            },
+            "boundary": {
+              "finite": 0,
+              "missing": 0
+            }
+          },
+          "noninside_finite_counts_by_station_code": {
+            "E16": 18,
+            "RAMBLA": 5
+          },
+          "negative_finite_cells": 0,
+          "negative_finite_inside": 0,
+          "zero_finite_cells": 0,
+          "independent_original_match": false,
+          "production_approved": false
+        }
+      ],
+      "bottom_overlap_screen": {
+        "stations_with_exact_nominal_bottom_on_profile_axis": 1,
+        "finite_bottom_with_any_finite_profile": 457,
+        "finite_bottom_without_finite_profile": 0,
+        "missing_bottom_with_finite_profile": 4,
+        "same_nominal_time_station_depth_common_finite": 5,
+        "same_nominal_time_station_depth_strict_numeric_match": 5,
+        "bottom_matches_deepest_finite_profile_numeric_only": 6,
+        "bottom_matches_deepest_profile_with_different_nominal_depth": 1
+      }
+    },
+    {
+      "member": "Biogeochemical/OXY/EUROGEL_OXY.nc",
+      "sha256": "8394000768dc29613ed090239e0da96cdcba20270e3a7c5e9a657728355f8163",
+      "station_count": 24,
+      "inside_station_count": 23,
+      "outside_station_count": 1,
+      "boundary_station_count": 0,
+      "noninside_station_screen": {
+        "E16": {
+          "class": "outside",
+          "distance_to_polygon_m_rounded": 29.29
+        }
+      },
+      "time_labels": 65,
+      "source_midnight_time_labels": 65,
+      "largest_gap_days_between_axis_labels": 96.0,
+      "arrays": [
+        {
+          "name": "oxygen",
+          "kind": "nominal_depth_profile",
+          "dimensions": [
+            "time",
+            "station_name",
+            "depth"
+          ],
+          "shape": [
+            65,
+            24,
+            7
+          ],
+          "unit": "mg L-1",
+          "finite_cells": 7333,
+          "missing_cells": 3587,
+          "missing_flagged_good": 0,
+          "conflicts_equal_declared_fill": 0,
+          "conflicts_equal_declared_missing": 0,
+          "finite_flagged_missing": 0,
+          "screenable_flag1_finite_cells": 7333,
+          "finite_date_span": [
+            "2003-01-09",
+            "2004-10-26"
+          ],
+          "distinct_finite_date_labels": 65,
+          "by_polygon": {
+            "inside": {
+              "finite": 7167,
+              "missing": 3298
+            },
+            "outside": {
+              "finite": 166,
+              "missing": 289
+            },
+            "boundary": {
+              "finite": 0,
+              "missing": 0
+            }
+          },
+          "noninside_finite_counts_by_station_code": {
+            "E16": 166
+          },
+          "negative_finite_cells": 0,
+          "negative_finite_inside": 0,
+          "zero_finite_cells": 0,
+          "independent_original_match": false,
+          "production_approved": false,
+          "finite_cells_deeper_than_declared_station_bottom": 0,
+          "profile_depth_axis_m": [
+            0.0,
+            1.0,
+            2.0,
+            3.0,
+            4.0,
+            5.0,
+            6.0
+          ]
+        },
+        {
+          "name": "oxygen_at_bottom",
+          "kind": "bottom_field",
+          "dimensions": [
+            "time",
+            "station_name"
+          ],
+          "shape": [
+            65,
+            24
+          ],
+          "unit": "mg/l",
+          "finite_cells": 1328,
+          "missing_cells": 232,
+          "missing_flagged_good": 0,
+          "conflicts_equal_declared_fill": 0,
+          "conflicts_equal_declared_missing": 0,
+          "finite_flagged_missing": 0,
+          "screenable_flag1_finite_cells": 1328,
+          "finite_date_span": [
+            "2003-01-09",
+            "2004-10-26"
+          ],
+          "distinct_finite_date_labels": 65,
+          "by_polygon": {
+            "inside": {
+              "finite": 1281,
+              "missing": 214
+            },
+            "outside": {
+              "finite": 47,
+              "missing": 18
+            },
+            "boundary": {
+              "finite": 0,
+              "missing": 0
+            }
+          },
+          "noninside_finite_counts_by_station_code": {
+            "E16": 47
+          },
+          "negative_finite_cells": 0,
+          "negative_finite_inside": 0,
+          "zero_finite_cells": 0,
+          "independent_original_match": false,
+          "production_approved": false
+        }
+      ],
+      "bottom_overlap_screen": {
+        "stations_with_exact_nominal_bottom_on_profile_axis": 3,
+        "finite_bottom_with_any_finite_profile": 1328,
+        "finite_bottom_without_finite_profile": 0,
+        "missing_bottom_with_finite_profile": 4,
+        "same_nominal_time_station_depth_common_finite": 174,
+        "same_nominal_time_station_depth_strict_numeric_match": 174,
+        "bottom_matches_deepest_finite_profile_numeric_only": 474,
+        "bottom_matches_deepest_profile_with_different_nominal_depth": 300
+      }
+    },
+    {
+      "member": "Biogeochemical/OXY_SAT/EUROGEL_OXY_SAT.nc",
+      "sha256": "199ec30fd098e1bcc233b9d794662fd91d260ee6a078b1d02c290a169c8f9aec",
+      "station_count": 24,
+      "inside_station_count": 23,
+      "outside_station_count": 1,
+      "boundary_station_count": 0,
+      "noninside_station_screen": {
+        "E16": {
+          "class": "outside",
+          "distance_to_polygon_m_rounded": 29.29
+        }
+      },
+      "time_labels": 52,
+      "source_midnight_time_labels": 52,
+      "largest_gap_days_between_axis_labels": 105.0,
+      "arrays": [
+        {
+          "name": "oxygen_saturation",
+          "kind": "nominal_depth_profile",
+          "dimensions": [
+            "time",
+            "station_name",
+            "depth"
+          ],
+          "shape": [
+            52,
+            24,
+            7
+          ],
+          "unit": "%",
+          "finite_cells": 5781,
+          "missing_cells": 2955,
+          "missing_flagged_good": 0,
+          "conflicts_equal_declared_fill": 0,
+          "conflicts_equal_declared_missing": 0,
+          "finite_flagged_missing": 0,
+          "screenable_flag1_finite_cells": 5781,
+          "finite_date_span": [
+            "2003-01-09",
+            "2004-08-03"
+          ],
+          "distinct_finite_date_labels": 52,
+          "by_polygon": {
+            "inside": {
+              "finite": 5643,
+              "missing": 2729
+            },
+            "outside": {
+              "finite": 138,
+              "missing": 226
+            },
+            "boundary": {
+              "finite": 0,
+              "missing": 0
+            }
+          },
+          "noninside_finite_counts_by_station_code": {
+            "E16": 138
+          },
+          "negative_finite_cells": 0,
+          "negative_finite_inside": 0,
+          "zero_finite_cells": 0,
+          "independent_original_match": false,
+          "production_approved": false,
+          "finite_cells_deeper_than_declared_station_bottom": 0,
+          "profile_depth_axis_m": [
+            0.0,
+            1.0,
+            2.0,
+            3.0,
+            4.0,
+            5.0,
+            6.0
+          ]
+        },
+        {
+          "name": "oxygen_saturation_at_bottom",
+          "kind": "bottom_field",
+          "dimensions": [
+            "time",
+            "station_name"
+          ],
+          "shape": [
+            52,
+            24
+          ],
+          "unit": "%",
+          "finite_cells": 1045,
+          "missing_cells": 203,
+          "missing_flagged_good": 0,
+          "conflicts_equal_declared_fill": 0,
+          "conflicts_equal_declared_missing": 0,
+          "finite_flagged_missing": 0,
+          "screenable_flag1_finite_cells": 1045,
+          "finite_date_span": [
+            "2003-01-09",
+            "2004-08-03"
+          ],
+          "distinct_finite_date_labels": 52,
+          "by_polygon": {
+            "inside": {
+              "finite": 1008,
+              "missing": 188
+            },
+            "outside": {
+              "finite": 37,
+              "missing": 15
+            },
+            "boundary": {
+              "finite": 0,
+              "missing": 0
+            }
+          },
+          "noninside_finite_counts_by_station_code": {
+            "E16": 37
+          },
+          "negative_finite_cells": 0,
+          "negative_finite_inside": 0,
+          "zero_finite_cells": 0,
+          "independent_original_match": false,
+          "production_approved": false
+        }
+      ],
+      "bottom_overlap_screen": {
+        "stations_with_exact_nominal_bottom_on_profile_axis": 3,
+        "finite_bottom_with_any_finite_profile": 1045,
+        "finite_bottom_without_finite_profile": 0,
+        "missing_bottom_with_finite_profile": 2,
+        "same_nominal_time_station_depth_common_finite": 137,
+        "same_nominal_time_station_depth_strict_numeric_match": 137,
+        "bottom_matches_deepest_finite_profile_numeric_only": 432,
+        "bottom_matches_deepest_profile_with_different_nominal_depth": 295
+      }
+    },
+    {
+      "member": "Biogeochemical/PO4/EUROGEL_PO4.nc",
+      "sha256": "66708d2adb72f142d4a9750841938f7781e02c74b327b7db14eb2c92cd80062a",
+      "station_count": 25,
+      "inside_station_count": 23,
+      "outside_station_count": 2,
+      "boundary_station_count": 0,
+      "noninside_station_screen": {
+        "E16": {
+          "class": "outside",
+          "distance_to_polygon_m_rounded": 29.29
+        },
+        "RAMBLA": {
+          "class": "outside",
+          "distance_to_polygon_m_rounded": 74.98
+        }
+      },
+      "time_labels": 19,
+      "source_midnight_time_labels": 19,
+      "largest_gap_days_between_axis_labels": 153.0,
+      "arrays": [
+        {
+          "name": "phosphate",
+          "kind": "nominal_depth_profile",
+          "dimensions": [
+            "time",
+            "station_name",
+            "depth"
+          ],
+          "shape": [
+            19,
+            25,
+            6
+          ],
+          "unit": "umol L-1",
+          "finite_cells": 932,
+          "missing_cells": 1918,
+          "missing_flagged_good": 0,
+          "conflicts_equal_declared_fill": 0,
+          "conflicts_equal_declared_missing": 0,
+          "finite_flagged_missing": 0,
+          "screenable_flag1_finite_cells": 932,
+          "finite_date_span": [
+            "2003-01-09",
+            "2004-10-05"
+          ],
+          "distinct_finite_date_labels": 19,
+          "by_polygon": {
+            "inside": {
+              "finite": 883,
+              "missing": 1739
+            },
+            "outside": {
+              "finite": 49,
+              "missing": 179
+            },
+            "boundary": {
+              "finite": 0,
+              "missing": 0
+            }
+          },
+          "noninside_finite_counts_by_station_code": {
+            "E16": 38,
+            "RAMBLA": 11
+          },
+          "negative_finite_cells": 0,
+          "negative_finite_inside": 0,
+          "zero_finite_cells": 0,
+          "independent_original_match": false,
+          "production_approved": false,
+          "finite_cells_deeper_than_declared_station_bottom": 0,
+          "profile_depth_axis_m": [
+            0.0,
+            1.0,
+            2.0,
+            3.0,
+            4.0,
+            5.0
+          ]
+        },
+        {
+          "name": "phosphate_at_bottom",
+          "kind": "bottom_field",
+          "dimensions": [
+            "time",
+            "station_name"
+          ],
+          "shape": [
+            19,
+            25
+          ],
+          "unit": "umol L-1",
+          "finite_cells": 457,
+          "missing_cells": 18,
+          "missing_flagged_good": 0,
+          "conflicts_equal_declared_fill": 0,
+          "conflicts_equal_declared_missing": 0,
+          "finite_flagged_missing": 0,
+          "screenable_flag1_finite_cells": 457,
+          "finite_date_span": [
+            "2003-01-09",
+            "2004-10-05"
+          ],
+          "distinct_finite_date_labels": 19,
+          "by_polygon": {
+            "inside": {
+              "finite": 434,
+              "missing": 3
+            },
+            "outside": {
+              "finite": 23,
+              "missing": 15
+            },
+            "boundary": {
+              "finite": 0,
+              "missing": 0
+            }
+          },
+          "noninside_finite_counts_by_station_code": {
+            "E16": 18,
+            "RAMBLA": 5
+          },
+          "negative_finite_cells": 0,
+          "negative_finite_inside": 0,
+          "zero_finite_cells": 0,
+          "independent_original_match": false,
+          "production_approved": false
+        }
+      ],
+      "bottom_overlap_screen": {
+        "stations_with_exact_nominal_bottom_on_profile_axis": 3,
+        "finite_bottom_with_any_finite_profile": 457,
+        "finite_bottom_without_finite_profile": 0,
+        "missing_bottom_with_finite_profile": 4,
+        "same_nominal_time_station_depth_common_finite": 42,
+        "same_nominal_time_station_depth_strict_numeric_match": 42,
+        "bottom_matches_deepest_finite_profile_numeric_only": 77,
+        "bottom_matches_deepest_profile_with_different_nominal_depth": 35
+      }
+    },
+    {
+      "member": "Biogeochemical/SiO4/EUROGEL_SiO4.nc",
+      "sha256": "1090997012d24451b1f7574fa369dbb6a733cb271048dc4833790c2855172bd7",
+      "station_count": 25,
+      "inside_station_count": 23,
+      "outside_station_count": 2,
+      "boundary_station_count": 0,
+      "noninside_station_screen": {
+        "E16": {
+          "class": "outside",
+          "distance_to_polygon_m_rounded": 29.29
+        },
+        "RAMBLA": {
+          "class": "outside",
+          "distance_to_polygon_m_rounded": 74.98
+        }
+      },
+      "time_labels": 19,
+      "source_midnight_time_labels": 19,
+      "largest_gap_days_between_axis_labels": 153.0,
+      "arrays": [
+        {
+          "name": "silicate",
+          "kind": "nominal_depth_profile",
+          "dimensions": [
+            "time",
+            "station_name",
+            "depth"
+          ],
+          "shape": [
+            19,
+            25,
+            2
+          ],
+          "unit": "umol L-1",
+          "finite_cells": 895,
+          "missing_cells": 55,
+          "missing_flagged_good": 0,
+          "conflicts_equal_declared_fill": 0,
+          "conflicts_equal_declared_missing": 0,
+          "finite_flagged_missing": 0,
+          "screenable_flag1_finite_cells": 895,
+          "finite_date_span": [
+            "2003-01-09",
+            "2004-10-05"
+          ],
+          "distinct_finite_date_labels": 19,
+          "by_polygon": {
+            "inside": {
+              "finite": 846,
+              "missing": 28
+            },
+            "outside": {
+              "finite": 49,
+              "missing": 27
+            },
+            "boundary": {
+              "finite": 0,
+              "missing": 0
+            }
+          },
+          "noninside_finite_counts_by_station_code": {
+            "E16": 38,
+            "RAMBLA": 11
+          },
+          "negative_finite_cells": 0,
+          "negative_finite_inside": 0,
+          "zero_finite_cells": 0,
+          "independent_original_match": false,
+          "production_approved": false,
+          "finite_cells_deeper_than_declared_station_bottom": 0,
+          "profile_depth_axis_m": [
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "name": "silicate_at_bottom",
+          "kind": "bottom_field",
+          "dimensions": [
+            "time",
+            "station_name"
+          ],
+          "shape": [
+            19,
+            25
+          ],
+          "unit": "umol L-1",
+          "finite_cells": 457,
+          "missing_cells": 18,
+          "missing_flagged_good": 0,
+          "conflicts_equal_declared_fill": 0,
+          "conflicts_equal_declared_missing": 0,
+          "finite_flagged_missing": 0,
+          "screenable_flag1_finite_cells": 457,
+          "finite_date_span": [
+            "2003-01-09",
+            "2004-10-05"
+          ],
+          "distinct_finite_date_labels": 19,
+          "by_polygon": {
+            "inside": {
+              "finite": 434,
+              "missing": 3
+            },
+            "outside": {
+              "finite": 23,
+              "missing": 15
+            },
+            "boundary": {
+              "finite": 0,
+              "missing": 0
+            }
+          },
+          "noninside_finite_counts_by_station_code": {
+            "E16": 18,
+            "RAMBLA": 5
+          },
+          "negative_finite_cells": 0,
+          "negative_finite_inside": 0,
+          "zero_finite_cells": 0,
+          "independent_original_match": false,
+          "production_approved": false
+        }
+      ],
+      "bottom_overlap_screen": {
+        "stations_with_exact_nominal_bottom_on_profile_axis": 1,
+        "finite_bottom_with_any_finite_profile": 457,
+        "finite_bottom_without_finite_profile": 0,
+        "missing_bottom_with_finite_profile": 4,
+        "same_nominal_time_station_depth_common_finite": 5,
+        "same_nominal_time_station_depth_strict_numeric_match": 5,
+        "bottom_matches_deepest_finite_profile_numeric_only": 7,
+        "bottom_matches_deepest_profile_with_different_nominal_depth": 2
+      }
+    },
+    {
+      "member": "Oceanography/SAL/EUROGEL_SAL.nc",
+      "sha256": "7e4f60604316b484ef2a8eafae6d6bb273bd7fbe0da3aa03020a75f030c3e991",
+      "station_count": 24,
+      "inside_station_count": 23,
+      "outside_station_count": 1,
+      "boundary_station_count": 0,
+      "noninside_station_screen": {
+        "E16": {
+          "class": "outside",
+          "distance_to_polygon_m_rounded": 29.29
+        }
+      },
+      "time_labels": 82,
+      "source_midnight_time_labels": 82,
+      "largest_gap_days_between_axis_labels": 33.0,
+      "arrays": [
+        {
+          "name": "seawater_salinity",
+          "kind": "nominal_depth_profile",
+          "dimensions": [
+            "time",
+            "station_name",
+            "depth"
+          ],
+          "shape": [
+            82,
+            24,
+            7
+          ],
+          "unit": "1",
+          "finite_cells": 8760,
+          "missing_cells": 5016,
+          "missing_flagged_good": 0,
+          "conflicts_equal_declared_fill": 0,
+          "conflicts_equal_declared_missing": 0,
+          "finite_flagged_missing": 0,
+          "screenable_flag1_finite_cells": 8760,
+          "finite_date_span": [
+            "2003-01-09",
+            "2004-12-16"
+          ],
+          "distinct_finite_date_labels": 82,
+          "by_polygon": {
+            "inside": {
+              "finite": 8550,
+              "missing": 4652
+            },
+            "outside": {
+              "finite": 210,
+              "missing": 364
+            },
+            "boundary": {
+              "finite": 0,
+              "missing": 0
+            }
+          },
+          "noninside_finite_counts_by_station_code": {
+            "E16": 210
+          },
+          "negative_finite_cells": 0,
+          "negative_finite_inside": 0,
+          "zero_finite_cells": 0,
+          "independent_original_match": false,
+          "production_approved": false,
+          "finite_cells_deeper_than_declared_station_bottom": 0,
+          "profile_depth_axis_m": [
+            0.0,
+            1.0,
+            2.0,
+            3.0,
+            4.0,
+            5.0,
+            6.0
+          ]
+        },
+        {
+          "name": "seawater_salinity_at_bottom",
+          "kind": "bottom_field",
+          "dimensions": [
+            "time",
+            "station_name"
+          ],
+          "shape": [
+            82,
+            24
+          ],
+          "unit": "1",
+          "finite_cells": 1589,
+          "missing_cells": 379,
+          "missing_flagged_good": 0,
+          "conflicts_equal_declared_fill": 0,
+          "conflicts_equal_declared_missing": 0,
+          "finite_flagged_missing": 0,
+          "screenable_flag1_finite_cells": 1589,
+          "finite_date_span": [
+            "2003-01-09",
+            "2004-12-16"
+          ],
+          "distinct_finite_date_labels": 78,
+          "by_polygon": {
+            "inside": {
+              "finite": 1530,
+              "missing": 356
+            },
+            "outside": {
+              "finite": 59,
+              "missing": 23
+            },
+            "boundary": {
+              "finite": 0,
+              "missing": 0
+            }
+          },
+          "noninside_finite_counts_by_station_code": {
+            "E16": 59
+          },
+          "negative_finite_cells": 0,
+          "negative_finite_inside": 0,
+          "zero_finite_cells": 0,
+          "independent_original_match": false,
+          "production_approved": false
+        }
+      ],
+      "bottom_overlap_screen": {
+        "stations_with_exact_nominal_bottom_on_profile_axis": 3,
+        "finite_bottom_with_any_finite_profile": 1589,
+        "finite_bottom_without_finite_profile": 0,
+        "missing_bottom_with_finite_profile": 105,
+        "same_nominal_time_station_depth_common_finite": 209,
+        "same_nominal_time_station_depth_strict_numeric_match": 209,
+        "bottom_matches_deepest_finite_profile_numeric_only": 647,
+        "bottom_matches_deepest_profile_with_different_nominal_depth": 438
+      }
+    },
+    {
+      "member": "Oceanography/TEMP_SW/EUROGEL_TEMP_SW.nc",
+      "sha256": "8f395eda894282e9d8566b232bd99dd8337431fa00ebe4ab563a04478c5e37f8",
+      "station_count": 24,
+      "inside_station_count": 23,
+      "outside_station_count": 1,
+      "boundary_station_count": 0,
+      "noninside_station_screen": {
+        "E16": {
+          "class": "outside",
+          "distance_to_polygon_m_rounded": 29.29
+        }
+      },
+      "time_labels": 82,
+      "source_midnight_time_labels": 82,
+      "largest_gap_days_between_axis_labels": 33.0,
+      "arrays": [
+        {
+          "name": "seawater_temperature",
+          "kind": "nominal_depth_profile",
+          "dimensions": [
+            "time",
+            "station_name",
+            "depth"
+          ],
+          "shape": [
+            82,
+            24,
+            7
+          ],
+          "unit": "degree_Celsius",
+          "finite_cells": 8927,
+          "missing_cells": 4849,
+          "missing_flagged_good": 0,
+          "conflicts_equal_declared_fill": 0,
+          "conflicts_equal_declared_missing": 0,
+          "finite_flagged_missing": 0,
+          "screenable_flag1_finite_cells": 8927,
+          "finite_date_span": [
+            "2003-01-09",
+            "2004-12-16"
+          ],
+          "distinct_finite_date_labels": 82,
+          "by_polygon": {
+            "inside": {
+              "finite": 8711,
+              "missing": 4491
+            },
+            "outside": {
+              "finite": 216,
+              "missing": 358
+            },
+            "boundary": {
+              "finite": 0,
+              "missing": 0
+            }
+          },
+          "noninside_finite_counts_by_station_code": {
+            "E16": 216
+          },
+          "negative_finite_cells": 0,
+          "negative_finite_inside": 0,
+          "zero_finite_cells": 0,
+          "independent_original_match": false,
+          "production_approved": false,
+          "finite_cells_deeper_than_declared_station_bottom": 0,
+          "profile_depth_axis_m": [
+            0.0,
+            1.0,
+            2.0,
+            3.0,
+            4.0,
+            5.0,
+            6.0
+          ]
+        },
+        {
+          "name": "seawater_temperature_at_bottom",
+          "kind": "bottom_field",
+          "dimensions": [
+            "time",
+            "station_name"
+          ],
+          "shape": [
+            82,
+            24
+          ],
+          "unit": "degree_Celsius",
+          "finite_cells": 1601,
+          "missing_cells": 367,
+          "missing_flagged_good": 0,
+          "conflicts_equal_declared_fill": 0,
+          "conflicts_equal_declared_missing": 0,
+          "finite_flagged_missing": 0,
+          "screenable_flag1_finite_cells": 1601,
+          "finite_date_span": [
+            "2003-01-09",
+            "2004-12-16"
+          ],
+          "distinct_finite_date_labels": 78,
+          "by_polygon": {
+            "inside": {
+              "finite": 1542,
+              "missing": 344
+            },
+            "outside": {
+              "finite": 59,
+              "missing": 23
+            },
+            "boundary": {
+              "finite": 0,
+              "missing": 0
+            }
+          },
+          "noninside_finite_counts_by_station_code": {
+            "E16": 59
+          },
+          "negative_finite_cells": 0,
+          "negative_finite_inside": 0,
+          "zero_finite_cells": 0,
+          "independent_original_match": false,
+          "production_approved": false
+        }
+      ],
+      "bottom_overlap_screen": {
+        "stations_with_exact_nominal_bottom_on_profile_axis": 3,
+        "finite_bottom_with_any_finite_profile": 1601,
+        "finite_bottom_without_finite_profile": 0,
+        "missing_bottom_with_finite_profile": 100,
+        "same_nominal_time_station_depth_common_finite": 209,
+        "same_nominal_time_station_depth_strict_numeric_match": 209,
+        "bottom_matches_deepest_finite_profile_numeric_only": 635,
+        "bottom_matches_deepest_profile_with_different_nominal_depth": 426
+      }
+    },
+    {
+      "member": "Particles and Optics/PAR/EUROGEL_PAR.nc",
+      "sha256": "ce7806cd7d1132820d453adf633d1d076808be5fe5d3869cc2fc49456dbbbfc4",
+      "station_count": 24,
+      "inside_station_count": 23,
+      "outside_station_count": 1,
+      "boundary_station_count": 0,
+      "noninside_station_screen": {
+        "E16": {
+          "class": "outside",
+          "distance_to_polygon_m_rounded": 29.29
+        }
+      },
+      "time_labels": 70,
+      "source_midnight_time_labels": 70,
+      "largest_gap_days_between_axis_labels": 105.0,
+      "arrays": [
+        {
+          "name": "PAR",
+          "kind": "nominal_depth_profile",
+          "dimensions": [
+            "time",
+            "station_name",
+            "depth"
+          ],
+          "shape": [
+            70,
+            24,
+            7
+          ],
+          "unit": "umol m-2 s-1",
+          "finite_cells": 7731,
+          "missing_cells": 4029,
+          "missing_flagged_good": 0,
+          "conflicts_equal_declared_fill": 0,
+          "conflicts_equal_declared_missing": 0,
+          "finite_flagged_missing": 0,
+          "screenable_flag1_finite_cells": 7731,
+          "finite_date_span": [
+            "2003-01-09",
+            "2004-12-16"
+          ],
+          "distinct_finite_date_labels": 70,
+          "by_polygon": {
+            "inside": {
+              "finite": 7552,
+              "missing": 3718
+            },
+            "outside": {
+              "finite": 179,
+              "missing": 311
+            },
+            "boundary": {
+              "finite": 0,
+              "missing": 0
+            }
+          },
+          "noninside_finite_counts_by_station_code": {
+            "E16": 179
+          },
+          "negative_finite_cells": 0,
+          "negative_finite_inside": 0,
+          "zero_finite_cells": 1,
+          "independent_original_match": false,
+          "production_approved": false,
+          "finite_cells_deeper_than_declared_station_bottom": 0,
+          "profile_depth_axis_m": [
+            0.0,
+            1.0,
+            2.0,
+            3.0,
+            4.0,
+            5.0,
+            6.0
+          ]
+        },
+        {
+          "name": "PAR_at_bottom",
+          "kind": "bottom_field",
+          "dimensions": [
+            "time",
+            "station_name"
+          ],
+          "shape": [
+            70,
+            24
+          ],
+          "unit": "umol m-2 s-1",
+          "finite_cells": 1345,
+          "missing_cells": 335,
+          "missing_flagged_good": 0,
+          "conflicts_equal_declared_fill": 0,
+          "conflicts_equal_declared_missing": 0,
+          "finite_flagged_missing": 0,
+          "screenable_flag1_finite_cells": 1345,
+          "finite_date_span": [
+            "2003-01-09",
+            "2004-12-16"
+          ],
+          "distinct_finite_date_labels": 70,
+          "by_polygon": {
+            "inside": {
+              "finite": 1297,
+              "missing": 313
+            },
+            "outside": {
+              "finite": 48,
+              "missing": 22
+            },
+            "boundary": {
+              "finite": 0,
+              "missing": 0
+            }
+          },
+          "noninside_finite_counts_by_station_code": {
+            "E16": 48
+          },
+          "negative_finite_cells": 0,
+          "negative_finite_inside": 0,
+          "zero_finite_cells": 1,
+          "independent_original_match": false,
+          "production_approved": false
+        }
+      ],
+      "bottom_overlap_screen": {
+        "stations_with_exact_nominal_bottom_on_profile_axis": 3,
+        "finite_bottom_with_any_finite_profile": 1345,
+        "finite_bottom_without_finite_profile": 0,
+        "missing_bottom_with_finite_profile": 68,
+        "same_nominal_time_station_depth_common_finite": 179,
+        "same_nominal_time_station_depth_strict_numeric_match": 179,
+        "bottom_matches_deepest_finite_profile_numeric_only": 459,
+        "bottom_matches_deepest_profile_with_different_nominal_depth": 280
+      }
+    },
+    {
+      "member": "Particles and Optics/TURB/EUROGEL_TURB.nc",
+      "sha256": "99735c7c13f1ad4451ebddc2bbd5555f606c273bb367a02e287ae2b958ad1b08",
+      "station_count": 24,
+      "inside_station_count": 23,
+      "outside_station_count": 1,
+      "boundary_station_count": 0,
+      "noninside_station_screen": {
+        "E16": {
+          "class": "outside",
+          "distance_to_polygon_m_rounded": 29.29
+        }
+      },
+      "time_labels": 70,
+      "source_midnight_time_labels": 70,
+      "largest_gap_days_between_axis_labels": 105.0,
+      "arrays": [
+        {
+          "name": "turbidity",
+          "kind": "nominal_depth_profile",
+          "dimensions": [
+            "time",
+            "station_name",
+            "depth"
+          ],
+          "shape": [
+            70,
+            24,
+            7
+          ],
+          "unit": "1",
+          "finite_cells": 7783,
+          "missing_cells": 3977,
+          "missing_flagged_good": 0,
+          "conflicts_equal_declared_fill": 0,
+          "conflicts_equal_declared_missing": 0,
+          "finite_flagged_missing": 0,
+          "screenable_flag1_finite_cells": 7783,
+          "finite_date_span": [
+            "2003-01-09",
+            "2004-12-16"
+          ],
+          "distinct_finite_date_labels": 70,
+          "by_polygon": {
+            "inside": {
+              "finite": 7603,
+              "missing": 3667
+            },
+            "outside": {
+              "finite": 180,
+              "missing": 310
+            },
+            "boundary": {
+              "finite": 0,
+              "missing": 0
+            }
+          },
+          "noninside_finite_counts_by_station_code": {
+            "E16": 180
+          },
+          "negative_finite_cells": 5,
+          "negative_finite_inside": 3,
+          "zero_finite_cells": 317,
+          "independent_original_match": false,
+          "production_approved": false,
+          "finite_cells_deeper_than_declared_station_bottom": 0,
+          "profile_depth_axis_m": [
+            0.0,
+            1.0,
+            2.0,
+            3.0,
+            4.0,
+            5.0,
+            6.0
+          ]
+        },
+        {
+          "name": "turbidity_at_bottom",
+          "kind": "bottom_field",
+          "dimensions": [
+            "time",
+            "station_name"
+          ],
+          "shape": [
+            70,
+            24
+          ],
+          "unit": "1",
+          "finite_cells": 1409,
+          "missing_cells": 271,
+          "missing_flagged_good": 0,
+          "conflicts_equal_declared_fill": 0,
+          "conflicts_equal_declared_missing": 0,
+          "finite_flagged_missing": 0,
+          "screenable_flag1_finite_cells": 1409,
+          "finite_date_span": [
+            "2003-01-09",
+            "2004-12-16"
+          ],
+          "distinct_finite_date_labels": 70,
+          "by_polygon": {
+            "inside": {
+              "finite": 1358,
+              "missing": 252
+            },
+            "outside": {
+              "finite": 51,
+              "missing": 19
+            },
+            "boundary": {
+              "finite": 0,
+              "missing": 0
+            }
+          },
+          "noninside_finite_counts_by_station_code": {
+            "E16": 51
+          },
+          "negative_finite_cells": 1,
+          "negative_finite_inside": 1,
+          "zero_finite_cells": 54,
+          "independent_original_match": false,
+          "production_approved": false
+        }
+      ],
+      "bottom_overlap_screen": {
+        "stations_with_exact_nominal_bottom_on_profile_axis": 3,
+        "finite_bottom_with_any_finite_profile": 1409,
+        "finite_bottom_without_finite_profile": 0,
+        "missing_bottom_with_finite_profile": 4,
+        "same_nominal_time_station_depth_common_finite": 185,
+        "same_nominal_time_station_depth_strict_numeric_match": 185,
+        "bottom_matches_deepest_finite_profile_numeric_only": 512,
+        "bottom_matches_deepest_profile_with_different_nominal_depth": 327
+      }
+    }
+  ],
+  "pair_screens": [
+    {
+      "a": "EUROGEL_CHL",
+      "b": "EUROGEL_NH4",
+      "common_station_codes": 6,
+      "same_code_coordinate_agreements": 6,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_bottom_depth_metadata_codes": 0,
+      "bottom_depth_metadata_disagreements": 0,
+      "exact_shared_time_labels": 17
+    },
+    {
+      "a": "EUROGEL_CHL",
+      "b": "EUROGEL_NO2",
+      "common_station_codes": 6,
+      "same_code_coordinate_agreements": 6,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_bottom_depth_metadata_codes": 0,
+      "bottom_depth_metadata_disagreements": 0,
+      "exact_shared_time_labels": 17
+    },
+    {
+      "a": "EUROGEL_CHL",
+      "b": "EUROGEL_NO3",
+      "common_station_codes": 6,
+      "same_code_coordinate_agreements": 6,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_bottom_depth_metadata_codes": 0,
+      "bottom_depth_metadata_disagreements": 0,
+      "exact_shared_time_labels": 17
+    },
+    {
+      "a": "EUROGEL_CHL",
+      "b": "EUROGEL_OXY",
+      "common_station_codes": 6,
+      "same_code_coordinate_agreements": 6,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_bottom_depth_metadata_codes": 0,
+      "bottom_depth_metadata_disagreements": 0,
+      "exact_shared_time_labels": 62
+    },
+    {
+      "a": "EUROGEL_CHL",
+      "b": "EUROGEL_OXY_SAT",
+      "common_station_codes": 6,
+      "same_code_coordinate_agreements": 6,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_bottom_depth_metadata_codes": 0,
+      "bottom_depth_metadata_disagreements": 0,
+      "exact_shared_time_labels": 49
+    },
+    {
+      "a": "EUROGEL_CHL",
+      "b": "EUROGEL_PAR",
+      "common_station_codes": 6,
+      "same_code_coordinate_agreements": 6,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_bottom_depth_metadata_codes": 0,
+      "bottom_depth_metadata_disagreements": 0,
+      "exact_shared_time_labels": 67
+    },
+    {
+      "a": "EUROGEL_CHL",
+      "b": "EUROGEL_PO4",
+      "common_station_codes": 6,
+      "same_code_coordinate_agreements": 6,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_bottom_depth_metadata_codes": 0,
+      "bottom_depth_metadata_disagreements": 0,
+      "exact_shared_time_labels": 17
+    },
+    {
+      "a": "EUROGEL_CHL",
+      "b": "EUROGEL_SAL",
+      "common_station_codes": 6,
+      "same_code_coordinate_agreements": 6,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_bottom_depth_metadata_codes": 0,
+      "bottom_depth_metadata_disagreements": 0,
+      "exact_shared_time_labels": 79
+    },
+    {
+      "a": "EUROGEL_CHL",
+      "b": "EUROGEL_SiO4",
+      "common_station_codes": 6,
+      "same_code_coordinate_agreements": 6,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_bottom_depth_metadata_codes": 0,
+      "bottom_depth_metadata_disagreements": 0,
+      "exact_shared_time_labels": 17
+    },
+    {
+      "a": "EUROGEL_CHL",
+      "b": "EUROGEL_TEMP_SW",
+      "common_station_codes": 6,
+      "same_code_coordinate_agreements": 6,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_bottom_depth_metadata_codes": 0,
+      "bottom_depth_metadata_disagreements": 0,
+      "exact_shared_time_labels": 79
+    },
+    {
+      "a": "EUROGEL_CHL",
+      "b": "EUROGEL_TURB",
+      "common_station_codes": 6,
+      "same_code_coordinate_agreements": 6,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_bottom_depth_metadata_codes": 0,
+      "bottom_depth_metadata_disagreements": 0,
+      "exact_shared_time_labels": 67
+    },
+    {
+      "a": "EUROGEL_NH4",
+      "b": "EUROGEL_NO2",
+      "common_station_codes": 25,
+      "same_code_coordinate_agreements": 25,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_bottom_depth_metadata_codes": 25,
+      "bottom_depth_metadata_disagreements": 0,
+      "exact_shared_time_labels": 19
+    },
+    {
+      "a": "EUROGEL_NH4",
+      "b": "EUROGEL_NO3",
+      "common_station_codes": 25,
+      "same_code_coordinate_agreements": 25,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_bottom_depth_metadata_codes": 25,
+      "bottom_depth_metadata_disagreements": 0,
+      "exact_shared_time_labels": 19
+    },
+    {
+      "a": "EUROGEL_NH4",
+      "b": "EUROGEL_OXY",
+      "common_station_codes": 24,
+      "same_code_coordinate_agreements": 24,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_bottom_depth_metadata_codes": 24,
+      "bottom_depth_metadata_disagreements": 0,
+      "exact_shared_time_labels": 13
+    },
+    {
+      "a": "EUROGEL_NH4",
+      "b": "EUROGEL_OXY_SAT",
+      "common_station_codes": 24,
+      "same_code_coordinate_agreements": 24,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_bottom_depth_metadata_codes": 24,
+      "bottom_depth_metadata_disagreements": 0,
+      "exact_shared_time_labels": 11
+    },
+    {
+      "a": "EUROGEL_NH4",
+      "b": "EUROGEL_PAR",
+      "common_station_codes": 24,
+      "same_code_coordinate_agreements": 24,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_bottom_depth_metadata_codes": 24,
+      "bottom_depth_metadata_disagreements": 0,
+      "exact_shared_time_labels": 13
+    },
+    {
+      "a": "EUROGEL_NH4",
+      "b": "EUROGEL_PO4",
+      "common_station_codes": 25,
+      "same_code_coordinate_agreements": 25,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_bottom_depth_metadata_codes": 25,
+      "bottom_depth_metadata_disagreements": 0,
+      "exact_shared_time_labels": 19
+    },
+    {
+      "a": "EUROGEL_NH4",
+      "b": "EUROGEL_SAL",
+      "common_station_codes": 24,
+      "same_code_coordinate_agreements": 24,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_bottom_depth_metadata_codes": 24,
+      "bottom_depth_metadata_disagreements": 0,
+      "exact_shared_time_labels": 16
+    },
+    {
+      "a": "EUROGEL_NH4",
+      "b": "EUROGEL_SiO4",
+      "common_station_codes": 25,
+      "same_code_coordinate_agreements": 25,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_bottom_depth_metadata_codes": 25,
+      "bottom_depth_metadata_disagreements": 0,
+      "exact_shared_time_labels": 19
+    },
+    {
+      "a": "EUROGEL_NH4",
+      "b": "EUROGEL_TEMP_SW",
+      "common_station_codes": 24,
+      "same_code_coordinate_agreements": 24,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_bottom_depth_metadata_codes": 24,
+      "bottom_depth_metadata_disagreements": 0,
+      "exact_shared_time_labels": 16
+    },
+    {
+      "a": "EUROGEL_NH4",
+      "b": "EUROGEL_TURB",
+      "common_station_codes": 24,
+      "same_code_coordinate_agreements": 24,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_bottom_depth_metadata_codes": 24,
+      "bottom_depth_metadata_disagreements": 0,
+      "exact_shared_time_labels": 13
+    },
+    {
+      "a": "EUROGEL_NO2",
+      "b": "EUROGEL_NO3",
+      "common_station_codes": 25,
+      "same_code_coordinate_agreements": 25,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_bottom_depth_metadata_codes": 25,
+      "bottom_depth_metadata_disagreements": 0,
+      "exact_shared_time_labels": 19
+    },
+    {
+      "a": "EUROGEL_NO2",
+      "b": "EUROGEL_OXY",
+      "common_station_codes": 24,
+      "same_code_coordinate_agreements": 24,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_bottom_depth_metadata_codes": 24,
+      "bottom_depth_metadata_disagreements": 0,
+      "exact_shared_time_labels": 13
+    },
+    {
+      "a": "EUROGEL_NO2",
+      "b": "EUROGEL_OXY_SAT",
+      "common_station_codes": 24,
+      "same_code_coordinate_agreements": 24,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_bottom_depth_metadata_codes": 24,
+      "bottom_depth_metadata_disagreements": 0,
+      "exact_shared_time_labels": 11
+    },
+    {
+      "a": "EUROGEL_NO2",
+      "b": "EUROGEL_PAR",
+      "common_station_codes": 24,
+      "same_code_coordinate_agreements": 24,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_bottom_depth_metadata_codes": 24,
+      "bottom_depth_metadata_disagreements": 0,
+      "exact_shared_time_labels": 13
+    },
+    {
+      "a": "EUROGEL_NO2",
+      "b": "EUROGEL_PO4",
+      "common_station_codes": 25,
+      "same_code_coordinate_agreements": 25,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_bottom_depth_metadata_codes": 25,
+      "bottom_depth_metadata_disagreements": 0,
+      "exact_shared_time_labels": 19
+    },
+    {
+      "a": "EUROGEL_NO2",
+      "b": "EUROGEL_SAL",
+      "common_station_codes": 24,
+      "same_code_coordinate_agreements": 24,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_bottom_depth_metadata_codes": 24,
+      "bottom_depth_metadata_disagreements": 0,
+      "exact_shared_time_labels": 16
+    },
+    {
+      "a": "EUROGEL_NO2",
+      "b": "EUROGEL_SiO4",
+      "common_station_codes": 25,
+      "same_code_coordinate_agreements": 25,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_bottom_depth_metadata_codes": 25,
+      "bottom_depth_metadata_disagreements": 0,
+      "exact_shared_time_labels": 19
+    },
+    {
+      "a": "EUROGEL_NO2",
+      "b": "EUROGEL_TEMP_SW",
+      "common_station_codes": 24,
+      "same_code_coordinate_agreements": 24,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_bottom_depth_metadata_codes": 24,
+      "bottom_depth_metadata_disagreements": 0,
+      "exact_shared_time_labels": 16
+    },
+    {
+      "a": "EUROGEL_NO2",
+      "b": "EUROGEL_TURB",
+      "common_station_codes": 24,
+      "same_code_coordinate_agreements": 24,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_bottom_depth_metadata_codes": 24,
+      "bottom_depth_metadata_disagreements": 0,
+      "exact_shared_time_labels": 13
+    },
+    {
+      "a": "EUROGEL_NO3",
+      "b": "EUROGEL_OXY",
+      "common_station_codes": 24,
+      "same_code_coordinate_agreements": 24,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_bottom_depth_metadata_codes": 24,
+      "bottom_depth_metadata_disagreements": 0,
+      "exact_shared_time_labels": 13
+    },
+    {
+      "a": "EUROGEL_NO3",
+      "b": "EUROGEL_OXY_SAT",
+      "common_station_codes": 24,
+      "same_code_coordinate_agreements": 24,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_bottom_depth_metadata_codes": 24,
+      "bottom_depth_metadata_disagreements": 0,
+      "exact_shared_time_labels": 11
+    },
+    {
+      "a": "EUROGEL_NO3",
+      "b": "EUROGEL_PAR",
+      "common_station_codes": 24,
+      "same_code_coordinate_agreements": 24,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_bottom_depth_metadata_codes": 24,
+      "bottom_depth_metadata_disagreements": 0,
+      "exact_shared_time_labels": 13
+    },
+    {
+      "a": "EUROGEL_NO3",
+      "b": "EUROGEL_PO4",
+      "common_station_codes": 25,
+      "same_code_coordinate_agreements": 25,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_bottom_depth_metadata_codes": 25,
+      "bottom_depth_metadata_disagreements": 0,
+      "exact_shared_time_labels": 19
+    },
+    {
+      "a": "EUROGEL_NO3",
+      "b": "EUROGEL_SAL",
+      "common_station_codes": 24,
+      "same_code_coordinate_agreements": 24,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_bottom_depth_metadata_codes": 24,
+      "bottom_depth_metadata_disagreements": 0,
+      "exact_shared_time_labels": 16
+    },
+    {
+      "a": "EUROGEL_NO3",
+      "b": "EUROGEL_SiO4",
+      "common_station_codes": 25,
+      "same_code_coordinate_agreements": 25,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_bottom_depth_metadata_codes": 25,
+      "bottom_depth_metadata_disagreements": 0,
+      "exact_shared_time_labels": 19
+    },
+    {
+      "a": "EUROGEL_NO3",
+      "b": "EUROGEL_TEMP_SW",
+      "common_station_codes": 24,
+      "same_code_coordinate_agreements": 24,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_bottom_depth_metadata_codes": 24,
+      "bottom_depth_metadata_disagreements": 0,
+      "exact_shared_time_labels": 16
+    },
+    {
+      "a": "EUROGEL_NO3",
+      "b": "EUROGEL_TURB",
+      "common_station_codes": 24,
+      "same_code_coordinate_agreements": 24,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_bottom_depth_metadata_codes": 24,
+      "bottom_depth_metadata_disagreements": 0,
+      "exact_shared_time_labels": 13
+    },
+    {
+      "a": "EUROGEL_OXY",
+      "b": "EUROGEL_OXY_SAT",
+      "common_station_codes": 24,
+      "same_code_coordinate_agreements": 24,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_bottom_depth_metadata_codes": 24,
+      "bottom_depth_metadata_disagreements": 0,
+      "exact_shared_time_labels": 52
+    },
+    {
+      "a": "EUROGEL_OXY",
+      "b": "EUROGEL_PAR",
+      "common_station_codes": 24,
+      "same_code_coordinate_agreements": 24,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_bottom_depth_metadata_codes": 24,
+      "bottom_depth_metadata_disagreements": 0,
+      "exact_shared_time_labels": 64
+    },
+    {
+      "a": "EUROGEL_OXY",
+      "b": "EUROGEL_PO4",
+      "common_station_codes": 24,
+      "same_code_coordinate_agreements": 24,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_bottom_depth_metadata_codes": 24,
+      "bottom_depth_metadata_disagreements": 0,
+      "exact_shared_time_labels": 13
+    },
+    {
+      "a": "EUROGEL_OXY",
+      "b": "EUROGEL_SAL",
+      "common_station_codes": 24,
+      "same_code_coordinate_agreements": 24,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_bottom_depth_metadata_codes": 24,
+      "bottom_depth_metadata_disagreements": 0,
+      "exact_shared_time_labels": 65
+    },
+    {
+      "a": "EUROGEL_OXY",
+      "b": "EUROGEL_SiO4",
+      "common_station_codes": 24,
+      "same_code_coordinate_agreements": 24,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_bottom_depth_metadata_codes": 24,
+      "bottom_depth_metadata_disagreements": 0,
+      "exact_shared_time_labels": 13
+    },
+    {
+      "a": "EUROGEL_OXY",
+      "b": "EUROGEL_TEMP_SW",
+      "common_station_codes": 24,
+      "same_code_coordinate_agreements": 24,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_bottom_depth_metadata_codes": 24,
+      "bottom_depth_metadata_disagreements": 0,
+      "exact_shared_time_labels": 65
+    },
+    {
+      "a": "EUROGEL_OXY",
+      "b": "EUROGEL_TURB",
+      "common_station_codes": 24,
+      "same_code_coordinate_agreements": 24,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_bottom_depth_metadata_codes": 24,
+      "bottom_depth_metadata_disagreements": 0,
+      "exact_shared_time_labels": 64
+    },
+    {
+      "a": "EUROGEL_OXY_SAT",
+      "b": "EUROGEL_PAR",
+      "common_station_codes": 24,
+      "same_code_coordinate_agreements": 24,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_bottom_depth_metadata_codes": 24,
+      "bottom_depth_metadata_disagreements": 0,
+      "exact_shared_time_labels": 52
+    },
+    {
+      "a": "EUROGEL_OXY_SAT",
+      "b": "EUROGEL_PO4",
+      "common_station_codes": 24,
+      "same_code_coordinate_agreements": 24,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_bottom_depth_metadata_codes": 24,
+      "bottom_depth_metadata_disagreements": 0,
+      "exact_shared_time_labels": 11
+    },
+    {
+      "a": "EUROGEL_OXY_SAT",
+      "b": "EUROGEL_SAL",
+      "common_station_codes": 24,
+      "same_code_coordinate_agreements": 24,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_bottom_depth_metadata_codes": 24,
+      "bottom_depth_metadata_disagreements": 0,
+      "exact_shared_time_labels": 52
+    },
+    {
+      "a": "EUROGEL_OXY_SAT",
+      "b": "EUROGEL_SiO4",
+      "common_station_codes": 24,
+      "same_code_coordinate_agreements": 24,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_bottom_depth_metadata_codes": 24,
+      "bottom_depth_metadata_disagreements": 0,
+      "exact_shared_time_labels": 11
+    },
+    {
+      "a": "EUROGEL_OXY_SAT",
+      "b": "EUROGEL_TEMP_SW",
+      "common_station_codes": 24,
+      "same_code_coordinate_agreements": 24,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_bottom_depth_metadata_codes": 24,
+      "bottom_depth_metadata_disagreements": 0,
+      "exact_shared_time_labels": 52
+    },
+    {
+      "a": "EUROGEL_OXY_SAT",
+      "b": "EUROGEL_TURB",
+      "common_station_codes": 24,
+      "same_code_coordinate_agreements": 24,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_bottom_depth_metadata_codes": 24,
+      "bottom_depth_metadata_disagreements": 0,
+      "exact_shared_time_labels": 52
+    },
+    {
+      "a": "EUROGEL_PAR",
+      "b": "EUROGEL_PO4",
+      "common_station_codes": 24,
+      "same_code_coordinate_agreements": 24,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_bottom_depth_metadata_codes": 24,
+      "bottom_depth_metadata_disagreements": 0,
+      "exact_shared_time_labels": 13
+    },
+    {
+      "a": "EUROGEL_PAR",
+      "b": "EUROGEL_SAL",
+      "common_station_codes": 24,
+      "same_code_coordinate_agreements": 24,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_bottom_depth_metadata_codes": 24,
+      "bottom_depth_metadata_disagreements": 0,
+      "exact_shared_time_labels": 70
+    },
+    {
+      "a": "EUROGEL_PAR",
+      "b": "EUROGEL_SiO4",
+      "common_station_codes": 24,
+      "same_code_coordinate_agreements": 24,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_bottom_depth_metadata_codes": 24,
+      "bottom_depth_metadata_disagreements": 0,
+      "exact_shared_time_labels": 13
+    },
+    {
+      "a": "EUROGEL_PAR",
+      "b": "EUROGEL_TEMP_SW",
+      "common_station_codes": 24,
+      "same_code_coordinate_agreements": 24,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_bottom_depth_metadata_codes": 24,
+      "bottom_depth_metadata_disagreements": 0,
+      "exact_shared_time_labels": 70
+    },
+    {
+      "a": "EUROGEL_PAR",
+      "b": "EUROGEL_TURB",
+      "common_station_codes": 24,
+      "same_code_coordinate_agreements": 24,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_bottom_depth_metadata_codes": 24,
+      "bottom_depth_metadata_disagreements": 0,
+      "exact_shared_time_labels": 70
+    },
+    {
+      "a": "EUROGEL_PO4",
+      "b": "EUROGEL_SAL",
+      "common_station_codes": 24,
+      "same_code_coordinate_agreements": 24,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_bottom_depth_metadata_codes": 24,
+      "bottom_depth_metadata_disagreements": 0,
+      "exact_shared_time_labels": 16
+    },
+    {
+      "a": "EUROGEL_PO4",
+      "b": "EUROGEL_SiO4",
+      "common_station_codes": 25,
+      "same_code_coordinate_agreements": 25,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_bottom_depth_metadata_codes": 25,
+      "bottom_depth_metadata_disagreements": 0,
+      "exact_shared_time_labels": 19
+    },
+    {
+      "a": "EUROGEL_PO4",
+      "b": "EUROGEL_TEMP_SW",
+      "common_station_codes": 24,
+      "same_code_coordinate_agreements": 24,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_bottom_depth_metadata_codes": 24,
+      "bottom_depth_metadata_disagreements": 0,
+      "exact_shared_time_labels": 16
+    },
+    {
+      "a": "EUROGEL_PO4",
+      "b": "EUROGEL_TURB",
+      "common_station_codes": 24,
+      "same_code_coordinate_agreements": 24,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_bottom_depth_metadata_codes": 24,
+      "bottom_depth_metadata_disagreements": 0,
+      "exact_shared_time_labels": 13
+    },
+    {
+      "a": "EUROGEL_SAL",
+      "b": "EUROGEL_SiO4",
+      "common_station_codes": 24,
+      "same_code_coordinate_agreements": 24,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_bottom_depth_metadata_codes": 24,
+      "bottom_depth_metadata_disagreements": 0,
+      "exact_shared_time_labels": 16
+    },
+    {
+      "a": "EUROGEL_SAL",
+      "b": "EUROGEL_TEMP_SW",
+      "common_station_codes": 24,
+      "same_code_coordinate_agreements": 24,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_bottom_depth_metadata_codes": 24,
+      "bottom_depth_metadata_disagreements": 0,
+      "exact_shared_time_labels": 82
+    },
+    {
+      "a": "EUROGEL_SAL",
+      "b": "EUROGEL_TURB",
+      "common_station_codes": 24,
+      "same_code_coordinate_agreements": 24,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_bottom_depth_metadata_codes": 24,
+      "bottom_depth_metadata_disagreements": 0,
+      "exact_shared_time_labels": 70
+    },
+    {
+      "a": "EUROGEL_SiO4",
+      "b": "EUROGEL_TEMP_SW",
+      "common_station_codes": 24,
+      "same_code_coordinate_agreements": 24,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_bottom_depth_metadata_codes": 24,
+      "bottom_depth_metadata_disagreements": 0,
+      "exact_shared_time_labels": 16
+    },
+    {
+      "a": "EUROGEL_SiO4",
+      "b": "EUROGEL_TURB",
+      "common_station_codes": 24,
+      "same_code_coordinate_agreements": 24,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_bottom_depth_metadata_codes": 24,
+      "bottom_depth_metadata_disagreements": 0,
+      "exact_shared_time_labels": 13
+    },
+    {
+      "a": "EUROGEL_TEMP_SW",
+      "b": "EUROGEL_TURB",
+      "common_station_codes": 24,
+      "same_code_coordinate_agreements": 24,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_bottom_depth_metadata_codes": 24,
+      "bottom_depth_metadata_disagreements": 0,
+      "exact_shared_time_labels": 70
+    }
+  ],
+  "original_payload_obtained": false,
+  "production_approved": false
+}
