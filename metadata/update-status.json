@@ -310,5 +310,20 @@
   "comuhist_original_payload_obtained": false,
   "comuhist_external_requests_sent": false,
   "comuhist_software_tests_passed": 207,
-  "comuhist_software_tests_optimized_passed": 207
+  "comuhist_software_tests_optimized_passed": 207,
+  "hobo_sst_upstream_audit": "metadata/hobo-sst-upstream-audit.json",
+  "hobo_sst_upstream_discovery": "metadata/hobo-sst-upstream-discovery.json",
+  "hobo_sst_upstream_review": "metadata/hobo-sst-upstream-review.md",
+  "hobo_sst_members_checked": 3,
+  "hobo_sst_finite_cells_screened": 18468,
+  "hobo_sst_missing_cells_screened": 795,
+  "hobo_sst_date_pairs": 3189,
+  "hobo_sst_date_pair_rmse_degC": 1.21826,
+  "hobo_sst_independent_original_matches": 0,
+  "hobo_sst_calibration_reproduced": false,
+  "hobo_sst_cmems_public_metadata_verified": true,
+  "hobo_sst_cmems_authorized_payload_verified": false,
+  "hobo_sst_external_requests_sent": false,
+  "hobo_sst_software_tests_passed": 218,
+  "hobo_sst_software_tests_optimized_passed": 218
 }
