@@ -263,5 +263,22 @@
   "belich_original_measurement_payload_obtained": false,
   "belich_external_requests_sent": false,
   "belich_software_tests_passed": 183,
-  "belich_software_tests_optimized_passed": 183
+  "belich_software_tests_optimized_passed": 183,
+  "decomar_upstream_audit": "metadata/decomar-upstream-audit.json",
+  "decomar_upstream_discovery": "metadata/decomar-upstream-discovery.json",
+  "decomar_upstream_review": "metadata/decomar-upstream-review.md",
+  "decomar_members_checked": 8,
+  "decomar_finite_cells_screened": 998,
+  "decomar_missing_cells_screened": 238,
+  "decomar_missing_flagged_good": 42,
+  "decomar_flag1_conflicts_exact_fill": 42,
+  "decomar_conflict_distinct_station_time_keys": 34,
+  "decomar_coordinate_pairs_screened": 28,
+  "decomar_coordinate_pairs_with_disagreement": 12,
+  "decomar_parameter_cells_after_2011": 36,
+  "decomar_independent_original_matches": 0,
+  "decomar_original_payload_obtained": false,
+  "decomar_external_requests_sent": false,
+  "decomar_software_tests_passed": 190,
+  "decomar_software_tests_optimized_passed": 190
 }
