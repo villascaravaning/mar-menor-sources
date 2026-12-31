@@ -280,5 +280,20 @@
   "decomar_original_payload_obtained": false,
   "decomar_external_requests_sent": false,
   "decomar_software_tests_passed": 190,
-  "decomar_software_tests_optimized_passed": 190
+  "decomar_software_tests_optimized_passed": 190,
+  "eurogel_upstream_audit": "metadata/eurogel-upstream-audit.json",
+  "eurogel_upstream_discovery": "metadata/eurogel-upstream-discovery.json",
+  "eurogel_upstream_review": "metadata/eurogel-upstream-review.md",
+  "eurogel_members_checked": 12,
+  "eurogel_arrays_checked": 23,
+  "eurogel_finite_cells_screened": 61966,
+  "eurogel_missing_cells_screened": 30319,
+  "eurogel_outside_finite_cells": 1750,
+  "eurogel_missing_flagged_good": 0,
+  "eurogel_nominal_bottom_profile_strict_matches": 1192,
+  "eurogel_independent_original_matches": 0,
+  "eurogel_original_payload_obtained": false,
+  "eurogel_external_requests_sent": false,
+  "eurogel_software_tests_passed": 198,
+  "eurogel_software_tests_optimized_passed": 198
 }
