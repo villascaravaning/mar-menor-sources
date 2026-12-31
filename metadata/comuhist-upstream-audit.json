@@ -1,0 +1,4756 @@
+{
+  "reviewed_on": "2026-12-31",
+  "doi": "10.5281/zenodo.25014052",
+  "scope": "Aggregate pinned internal checks only; nominal historical categories are not physical depths. No observations, inferred alignment or approval.",
+  "polygon": {
+    "water_body_id": "ES070MSPF010300050",
+    "version": "2023-09-25",
+    "archive_sha256": "1acb66a18a4e25c383942badee403da565ed4e39eac4239f7696dbe48aa1e06e",
+    "scale": "1:25000",
+    "calculation_crs": "EPSG:25830"
+  },
+  "summary": {
+    "members": 23,
+    "finite_cells": 5980,
+    "missing_cells": 609,
+    "missing_flagged_good": 0,
+    "finite_flagged_missing": 0,
+    "negative_finite_cells": 0,
+    "zero_finite_cells": 19,
+    "finite_measurement_missing_depth": 0,
+    "finite_depth_missing_measurement": 0,
+    "finite_cells_by_polygon": {
+      "inside": 5980,
+      "outside": 0,
+      "boundary": 0
+    },
+    "member_pairs": 253,
+    "pairs_with_same_code_coordinate_disagreement": 0,
+    "group2_depth_pairs": 21,
+    "group2_common_finite_depth_keys": 2331,
+    "group2_strict_depth_matches": 2319,
+    "group2_distinct_depth_disagreement_keys": 2,
+    "independent_original_matches": 0
+  },
+  "groups": {
+    "1": {
+      "members": 11,
+      "finite_cells": 674,
+      "missing_cells": 34,
+      "finite_date_span": [
+        "1981-04-14",
+        "1982-03-15"
+      ],
+      "finite_cells_by_year": {
+        "1981": 479,
+        "1982": 195
+      }
+    },
+    "2": {
+      "members": 7,
+      "finite_cells": 798,
+      "missing_cells": 3,
+      "finite_date_span": [
+        "1986-02-15",
+        "1987-02-15"
+      ],
+      "finite_cells_by_year": {
+        "1986": 672,
+        "1987": 126
+      }
+    },
+    "3": {
+      "members": 5,
+      "finite_cells": 4508,
+      "missing_cells": 572,
+      "finite_date_span": [
+        "1988-02-03",
+        "1992-12-23"
+      ],
+      "finite_cells_by_year": {
+        "1988": 181,
+        "1989": 23,
+        "1990": 621,
+        "1991": 1696,
+        "1992": 1987
+      }
+    }
+  },
+  "members": [
+    {
+      "member": "Biogeochemical/CHL/IEO_COMUHIST_1_CHL.nc",
+      "sha256": "8414c158a9af5be36eb0c75cb518259858076333cb530f0e9fa0a9c4c5662912",
+      "group": 1,
+      "parameter": "chlorophyll",
+      "units": "mg m-3",
+      "source_project_label": "OSTRAS",
+      "shape": [
+        10,
+        3,
+        2
+      ],
+      "station_codes": [
+        "A",
+        "B",
+        "C"
+      ],
+      "station_polygon_classes": {
+        "A": "inside",
+        "B": "inside",
+        "C": "inside"
+      },
+      "vertical_kind": "source_placeholder_surface_bottom_not_measured_0_5.25",
+      "finite_cells": 58,
+      "missing_cells": 2,
+      "missing_flagged_good": 0,
+      "conflicts_equal_declared_fill": 0,
+      "conflicts_equal_declared_missing": 0,
+      "finite_flagged_missing": 0,
+      "screenable_flag1_finite_cells": 58,
+      "by_polygon": {
+        "inside": {
+          "finite": 58,
+          "missing": 2
+        },
+        "outside": {
+          "finite": 0,
+          "missing": 0
+        },
+        "boundary": {
+          "finite": 0,
+          "missing": 0
+        }
+      },
+      "finite_date_span": [
+        "1981-05-13",
+        "1982-03-15"
+      ],
+      "distinct_finite_dates": 10,
+      "time_labels": 10,
+      "source_midnight_time_labels": 10,
+      "largest_label_gap_days": 65.0,
+      "finite_by_year": {
+        "1981": 40,
+        "1982": 18
+      },
+      "finite_by_vertical_category": {
+        "surface": 29,
+        "bottom": 29
+      },
+      "negative_finite_cells": 0,
+      "zero_finite_cells": 0,
+      "independent_original_match": false,
+      "production_approved": false
+    },
+    {
+      "member": "Biogeochemical/CHL/IEO_COMUHIST_2_CHL.nc",
+      "sha256": "9e0c8ddacf328dcf9d76973c496c692cb9e3db5c0e9c160cad25fbf242979510",
+      "group": 2,
+      "parameter": "chlorophyll",
+      "units": "mg m-3",
+      "source_project_label": "OSTRAS",
+      "shape": [
+        13,
+        3,
+        3
+      ],
+      "station_codes": [
+        "A",
+        "B",
+        "C"
+      ],
+      "station_polygon_classes": {
+        "A": "inside",
+        "B": "inside",
+        "C": "inside"
+      },
+      "vertical_kind": "source_reported_sample_depth_by_date_station_level",
+      "missing_depth_cells": 0,
+      "negative_depth_cells": 0,
+      "nonzero_finite_surface_depths": 0,
+      "nonincreasing_finite_adjacent_depth_pairs": 0,
+      "finite_cells": 117,
+      "missing_cells": 0,
+      "missing_flagged_good": 0,
+      "conflicts_equal_declared_fill": 0,
+      "conflicts_equal_declared_missing": 0,
+      "finite_flagged_missing": 0,
+      "screenable_flag1_finite_cells": 117,
+      "by_polygon": {
+        "inside": {
+          "finite": 117,
+          "missing": 0
+        },
+        "outside": {
+          "finite": 0,
+          "missing": 0
+        },
+        "boundary": {
+          "finite": 0,
+          "missing": 0
+        }
+      },
+      "finite_date_span": [
+        "1986-02-15",
+        "1987-02-15"
+      ],
+      "distinct_finite_dates": 13,
+      "time_labels": 13,
+      "source_midnight_time_labels": 13,
+      "largest_label_gap_days": 31.0,
+      "finite_by_year": {
+        "1986": 99,
+        "1987": 18
+      },
+      "finite_by_vertical_category": {
+        "surface": 39,
+        "mid-water": 39,
+        "bottom": 39
+      },
+      "negative_finite_cells": 0,
+      "zero_finite_cells": 0,
+      "independent_original_match": false,
+      "production_approved": false,
+      "finite_measurement_missing_depth": 0,
+      "finite_depth_missing_measurement": 0
+    },
+    {
+      "member": "Biogeochemical/CHL/IEO_COMUHIST_3_CHL.nc",
+      "sha256": "34cde8594e8322b9147edd935e4e240da31f2225c765e7ebc44c0963fefa579e",
+      "group": 3,
+      "parameter": "chlorophyll",
+      "units": "mg m-3",
+      "source_project_label": "OSTRAS",
+      "shape": [
+        130,
+        4,
+        2
+      ],
+      "station_codes": [
+        "E1",
+        "E2",
+        "E3",
+        "E4"
+      ],
+      "station_polygon_classes": {
+        "E1": "inside",
+        "E2": "inside",
+        "E3": "inside",
+        "E4": "inside"
+      },
+      "vertical_kind": "source_placeholder_surface_bottom_not_measured_0_5.25",
+      "finite_cells": 857,
+      "missing_cells": 183,
+      "missing_flagged_good": 0,
+      "conflicts_equal_declared_fill": 0,
+      "conflicts_equal_declared_missing": 0,
+      "finite_flagged_missing": 0,
+      "screenable_flag1_finite_cells": 857,
+      "by_polygon": {
+        "inside": {
+          "finite": 857,
+          "missing": 183
+        },
+        "outside": {
+          "finite": 0,
+          "missing": 0
+        },
+        "boundary": {
+          "finite": 0,
+          "missing": 0
+        }
+      },
+      "finite_date_span": [
+        "1988-02-03",
+        "1992-12-23"
+      ],
+      "distinct_finite_dates": 130,
+      "time_labels": 130,
+      "source_midnight_time_labels": 130,
+      "largest_label_gap_days": 336.0,
+      "finite_by_year": {
+        "1988": 56,
+        "1989": 7,
+        "1990": 85,
+        "1991": 318,
+        "1992": 391
+      },
+      "finite_by_vertical_category": {
+        "surface": 510,
+        "bottom": 347
+      },
+      "negative_finite_cells": 0,
+      "zero_finite_cells": 7,
+      "independent_original_match": false,
+      "production_approved": false
+    },
+    {
+      "member": "Biogeochemical/NO2/IEO_COMUHIST_1_NO2.nc",
+      "sha256": "668c6de4eda80553016e3bbd22f9ff109e145141cfa1ae6dac9143695290ab22",
+      "group": 1,
+      "parameter": "nitrite",
+      "units": "umol L-1",
+      "source_project_label": "OSTRAS",
+      "shape": [
+        11,
+        3,
+        2
+      ],
+      "station_codes": [
+        "A",
+        "B",
+        "C"
+      ],
+      "station_polygon_classes": {
+        "A": "inside",
+        "B": "inside",
+        "C": "inside"
+      },
+      "vertical_kind": "categorical_surface_bottom_no_physical_depth",
+      "finite_cells": 57,
+      "missing_cells": 9,
+      "missing_flagged_good": 0,
+      "conflicts_equal_declared_fill": 0,
+      "conflicts_equal_declared_missing": 0,
+      "finite_flagged_missing": 0,
+      "screenable_flag1_finite_cells": 57,
+      "by_polygon": {
+        "inside": {
+          "finite": 57,
+          "missing": 9
+        },
+        "outside": {
+          "finite": 0,
+          "missing": 0
+        },
+        "boundary": {
+          "finite": 0,
+          "missing": 0
+        }
+      },
+      "finite_date_span": [
+        "1981-04-14",
+        "1982-03-15"
+      ],
+      "distinct_finite_dates": 11,
+      "time_labels": 11,
+      "source_midnight_time_labels": 11,
+      "largest_label_gap_days": 65.0,
+      "finite_by_year": {
+        "1981": 40,
+        "1982": 17
+      },
+      "finite_by_vertical_category": {
+        "surface": 27,
+        "bottom": 30
+      },
+      "negative_finite_cells": 0,
+      "zero_finite_cells": 1,
+      "independent_original_match": false,
+      "production_approved": false
+    },
+    {
+      "member": "Biogeochemical/NO2_OX/IEO_COMUHIST_1_NO2_OX.nc",
+      "sha256": "3fda47826acce8f53d90b0815669ae72b053c9e58e0f8e4b8f9b93c5da1fdd7f",
+      "group": 1,
+      "parameter": "oxidized_nitrite",
+      "units": "umol L-1",
+      "source_project_label": "OSTRAS",
+      "shape": [
+        11,
+        3,
+        2
+      ],
+      "station_codes": [
+        "A",
+        "B",
+        "C"
+      ],
+      "station_polygon_classes": {
+        "A": "inside",
+        "B": "inside",
+        "C": "inside"
+      },
+      "vertical_kind": "categorical_surface_bottom_no_physical_depth",
+      "finite_cells": 63,
+      "missing_cells": 3,
+      "missing_flagged_good": 0,
+      "conflicts_equal_declared_fill": 0,
+      "conflicts_equal_declared_missing": 0,
+      "finite_flagged_missing": 0,
+      "screenable_flag1_finite_cells": 63,
+      "by_polygon": {
+        "inside": {
+          "finite": 63,
+          "missing": 3
+        },
+        "outside": {
+          "finite": 0,
+          "missing": 0
+        },
+        "boundary": {
+          "finite": 0,
+          "missing": 0
+        }
+      },
+      "finite_date_span": [
+        "1981-04-14",
+        "1982-03-15"
+      ],
+      "distinct_finite_dates": 11,
+      "time_labels": 11,
+      "source_midnight_time_labels": 11,
+      "largest_label_gap_days": 65.0,
+      "finite_by_year": {
+        "1981": 45,
+        "1982": 18
+      },
+      "finite_by_vertical_category": {
+        "surface": 32,
+        "bottom": 31
+      },
+      "negative_finite_cells": 0,
+      "zero_finite_cells": 0,
+      "independent_original_match": false,
+      "production_approved": false
+    },
+    {
+      "member": "Biogeochemical/NO3/IEO_COMUHIST_1_NO3.nc",
+      "sha256": "fa4d346c7d76ef73f9aecafb5bf67f82a7de7360af12958c4cec97fe581de7ff",
+      "group": 1,
+      "parameter": "nitrate",
+      "units": "umol L-1",
+      "source_project_label": "OSTRAS",
+      "shape": [
+        11,
+        3,
+        2
+      ],
+      "station_codes": [
+        "A",
+        "B",
+        "C"
+      ],
+      "station_polygon_classes": {
+        "A": "inside",
+        "B": "inside",
+        "C": "inside"
+      },
+      "vertical_kind": "categorical_surface_bottom_no_physical_depth",
+      "finite_cells": 63,
+      "missing_cells": 3,
+      "missing_flagged_good": 0,
+      "conflicts_equal_declared_fill": 0,
+      "conflicts_equal_declared_missing": 0,
+      "finite_flagged_missing": 0,
+      "screenable_flag1_finite_cells": 63,
+      "by_polygon": {
+        "inside": {
+          "finite": 63,
+          "missing": 3
+        },
+        "outside": {
+          "finite": 0,
+          "missing": 0
+        },
+        "boundary": {
+          "finite": 0,
+          "missing": 0
+        }
+      },
+      "finite_date_span": [
+        "1981-04-14",
+        "1982-03-15"
+      ],
+      "distinct_finite_dates": 11,
+      "time_labels": 11,
+      "source_midnight_time_labels": 11,
+      "largest_label_gap_days": 65.0,
+      "finite_by_year": {
+        "1981": 46,
+        "1982": 17
+      },
+      "finite_by_vertical_category": {
+        "surface": 31,
+        "bottom": 32
+      },
+      "negative_finite_cells": 0,
+      "zero_finite_cells": 11,
+      "independent_original_match": false,
+      "production_approved": false
+    },
+    {
+      "member": "Biogeochemical/NO3_OX/IEO_COMUHIST_1_NO3_OX.nc",
+      "sha256": "287be369a4640b6f917909bfcd3e85b3fa99c14bf4c3388dd125fae9153120bf",
+      "group": 1,
+      "parameter": "oxidized_nitrate",
+      "units": "umol L-1",
+      "source_project_label": "OSTRAS",
+      "shape": [
+        11,
+        3,
+        2
+      ],
+      "station_codes": [
+        "A",
+        "B",
+        "C"
+      ],
+      "station_polygon_classes": {
+        "A": "inside",
+        "B": "inside",
+        "C": "inside"
+      },
+      "vertical_kind": "categorical_surface_bottom_no_physical_depth",
+      "finite_cells": 63,
+      "missing_cells": 3,
+      "missing_flagged_good": 0,
+      "conflicts_equal_declared_fill": 0,
+      "conflicts_equal_declared_missing": 0,
+      "finite_flagged_missing": 0,
+      "screenable_flag1_finite_cells": 63,
+      "by_polygon": {
+        "inside": {
+          "finite": 63,
+          "missing": 3
+        },
+        "outside": {
+          "finite": 0,
+          "missing": 0
+        },
+        "boundary": {
+          "finite": 0,
+          "missing": 0
+        }
+      },
+      "finite_date_span": [
+        "1981-04-14",
+        "1982-03-15"
+      ],
+      "distinct_finite_dates": 11,
+      "time_labels": 11,
+      "source_midnight_time_labels": 11,
+      "largest_label_gap_days": 65.0,
+      "finite_by_year": {
+        "1981": 45,
+        "1982": 18
+      },
+      "finite_by_vertical_category": {
+        "surface": 32,
+        "bottom": 31
+      },
+      "negative_finite_cells": 0,
+      "zero_finite_cells": 0,
+      "independent_original_match": false,
+      "production_approved": false
+    },
+    {
+      "member": "Biogeochemical/OXY/IEO_COMUHIST_2_OXY.nc",
+      "sha256": "3d8da2e4a25efe238471a7137faa4f07551659965fe8091fd0a924eea1c645e3",
+      "group": 2,
+      "parameter": "oxygen",
+      "units": "mg L-1",
+      "source_project_label": "OSTRAS",
+      "shape": [
+        13,
+        3,
+        3
+      ],
+      "station_codes": [
+        "A",
+        "B",
+        "C"
+      ],
+      "station_polygon_classes": {
+        "A": "inside",
+        "B": "inside",
+        "C": "inside"
+      },
+      "vertical_kind": "source_reported_sample_depth_by_date_station_level",
+      "missing_depth_cells": 0,
+      "negative_depth_cells": 0,
+      "nonzero_finite_surface_depths": 0,
+      "nonincreasing_finite_adjacent_depth_pairs": 0,
+      "finite_cells": 117,
+      "missing_cells": 0,
+      "missing_flagged_good": 0,
+      "conflicts_equal_declared_fill": 0,
+      "conflicts_equal_declared_missing": 0,
+      "finite_flagged_missing": 0,
+      "screenable_flag1_finite_cells": 117,
+      "by_polygon": {
+        "inside": {
+          "finite": 117,
+          "missing": 0
+        },
+        "outside": {
+          "finite": 0,
+          "missing": 0
+        },
+        "boundary": {
+          "finite": 0,
+          "missing": 0
+        }
+      },
+      "finite_date_span": [
+        "1986-02-15",
+        "1987-02-15"
+      ],
+      "distinct_finite_dates": 13,
+      "time_labels": 13,
+      "source_midnight_time_labels": 13,
+      "largest_label_gap_days": 31.0,
+      "finite_by_year": {
+        "1986": 99,
+        "1987": 18
+      },
+      "finite_by_vertical_category": {
+        "surface": 39,
+        "mid-water": 39,
+        "bottom": 39
+      },
+      "negative_finite_cells": 0,
+      "zero_finite_cells": 0,
+      "independent_original_match": false,
+      "production_approved": false,
+      "finite_measurement_missing_depth": 0,
+      "finite_depth_missing_measurement": 0
+    },
+    {
+      "member": "Biogeochemical/OXY/IEO_COMUHIST_3_OXY.nc",
+      "sha256": "4be7f62fcfbf2ea86ab66b53251a1332763f053d8e9699e8b94e5b4c2dedf1f5",
+      "group": 3,
+      "parameter": "oxygen",
+      "units": "mg L-1",
+      "source_project_label": "OSTRAS",
+      "shape": [
+        137,
+        4,
+        2
+      ],
+      "station_codes": [
+        "E1",
+        "E2",
+        "E3",
+        "E4"
+      ],
+      "station_polygon_classes": {
+        "E1": "inside",
+        "E2": "inside",
+        "E3": "inside",
+        "E4": "inside"
+      },
+      "vertical_kind": "source_placeholder_surface_bottom_not_measured_0_5.25",
+      "finite_cells": 971,
+      "missing_cells": 125,
+      "missing_flagged_good": 0,
+      "conflicts_equal_declared_fill": 0,
+      "conflicts_equal_declared_missing": 0,
+      "finite_flagged_missing": 0,
+      "screenable_flag1_finite_cells": 971,
+      "by_polygon": {
+        "inside": {
+          "finite": 971,
+          "missing": 125
+        },
+        "outside": {
+          "finite": 0,
+          "missing": 0
+        },
+        "boundary": {
+          "finite": 0,
+          "missing": 0
+        }
+      },
+      "finite_date_span": [
+        "1988-02-03",
+        "1992-12-23"
+      ],
+      "distinct_finite_dates": 137,
+      "time_labels": 137,
+      "source_midnight_time_labels": 137,
+      "largest_label_gap_days": 336.0,
+      "finite_by_year": {
+        "1988": 62,
+        "1989": 8,
+        "1990": 151,
+        "1991": 351,
+        "1992": 399
+      },
+      "finite_by_vertical_category": {
+        "surface": 544,
+        "bottom": 427
+      },
+      "negative_finite_cells": 0,
+      "zero_finite_cells": 0,
+      "independent_original_match": false,
+      "production_approved": false
+    },
+    {
+      "member": "Biogeochemical/OXY_SAT/IEO_COMUHIST_2_OXY_SAT.nc",
+      "sha256": "a490989416193f41d5be3bda36ebf506a49af000f5c59ad323dcaa5c572759b9",
+      "group": 2,
+      "parameter": "oxygen_saturation",
+      "units": "%",
+      "source_project_label": "OSTRAS",
+      "shape": [
+        13,
+        3,
+        3
+      ],
+      "station_codes": [
+        "A",
+        "B",
+        "C"
+      ],
+      "station_polygon_classes": {
+        "A": "inside",
+        "B": "inside",
+        "C": "inside"
+      },
+      "vertical_kind": "source_reported_sample_depth_by_date_station_level",
+      "missing_depth_cells": 0,
+      "negative_depth_cells": 0,
+      "nonzero_finite_surface_depths": 0,
+      "nonincreasing_finite_adjacent_depth_pairs": 0,
+      "finite_cells": 117,
+      "missing_cells": 0,
+      "missing_flagged_good": 0,
+      "conflicts_equal_declared_fill": 0,
+      "conflicts_equal_declared_missing": 0,
+      "finite_flagged_missing": 0,
+      "screenable_flag1_finite_cells": 117,
+      "by_polygon": {
+        "inside": {
+          "finite": 117,
+          "missing": 0
+        },
+        "outside": {
+          "finite": 0,
+          "missing": 0
+        },
+        "boundary": {
+          "finite": 0,
+          "missing": 0
+        }
+      },
+      "finite_date_span": [
+        "1986-02-15",
+        "1987-02-15"
+      ],
+      "distinct_finite_dates": 13,
+      "time_labels": 13,
+      "source_midnight_time_labels": 13,
+      "largest_label_gap_days": 31.0,
+      "finite_by_year": {
+        "1986": 99,
+        "1987": 18
+      },
+      "finite_by_vertical_category": {
+        "surface": 39,
+        "mid-water": 39,
+        "bottom": 39
+      },
+      "negative_finite_cells": 0,
+      "zero_finite_cells": 0,
+      "independent_original_match": false,
+      "production_approved": false,
+      "finite_measurement_missing_depth": 0,
+      "finite_depth_missing_measurement": 0,
+      "finite_above_100_percent": 76
+    },
+    {
+      "member": "Biogeochemical/PO4/IEO_COMUHIST_1_PO4.nc",
+      "sha256": "f510b5ed8e06ad086cc2d682fa10aaef9d6dad9a3926972b38ce25910285a7af",
+      "group": 1,
+      "parameter": "phosphate",
+      "units": "umol L-1",
+      "source_project_label": "OSTRAS",
+      "shape": [
+        11,
+        3,
+        2
+      ],
+      "station_codes": [
+        "A",
+        "B",
+        "C"
+      ],
+      "station_polygon_classes": {
+        "A": "inside",
+        "B": "inside",
+        "C": "inside"
+      },
+      "vertical_kind": "categorical_surface_bottom_no_physical_depth",
+      "finite_cells": 63,
+      "missing_cells": 3,
+      "missing_flagged_good": 0,
+      "conflicts_equal_declared_fill": 0,
+      "conflicts_equal_declared_missing": 0,
+      "finite_flagged_missing": 0,
+      "screenable_flag1_finite_cells": 63,
+      "by_polygon": {
+        "inside": {
+          "finite": 63,
+          "missing": 3
+        },
+        "outside": {
+          "finite": 0,
+          "missing": 0
+        },
+        "boundary": {
+          "finite": 0,
+          "missing": 0
+        }
+      },
+      "finite_date_span": [
+        "1981-04-14",
+        "1982-03-15"
+      ],
+      "distinct_finite_dates": 11,
+      "time_labels": 11,
+      "source_midnight_time_labels": 11,
+      "largest_label_gap_days": 65.0,
+      "finite_by_year": {
+        "1981": 45,
+        "1982": 18
+      },
+      "finite_by_vertical_category": {
+        "surface": 31,
+        "bottom": 32
+      },
+      "negative_finite_cells": 0,
+      "zero_finite_cells": 0,
+      "independent_original_match": false,
+      "production_approved": false
+    },
+    {
+      "member": "Biogeochemical/PO4_OX/IEO_COMUHIST_1_PO4_OX.nc",
+      "sha256": "64e5f5bd9bc2a4347b108b1c8655390e21f8124defaa9514359fbe4dc9a34f31",
+      "group": 1,
+      "parameter": "oxidized_phosphate",
+      "units": "umol L-1",
+      "source_project_label": "OSTRAS",
+      "shape": [
+        11,
+        3,
+        2
+      ],
+      "station_codes": [
+        "A",
+        "B",
+        "C"
+      ],
+      "station_polygon_classes": {
+        "A": "inside",
+        "B": "inside",
+        "C": "inside"
+      },
+      "vertical_kind": "categorical_surface_bottom_no_physical_depth",
+      "finite_cells": 63,
+      "missing_cells": 3,
+      "missing_flagged_good": 0,
+      "conflicts_equal_declared_fill": 0,
+      "conflicts_equal_declared_missing": 0,
+      "finite_flagged_missing": 0,
+      "screenable_flag1_finite_cells": 63,
+      "by_polygon": {
+        "inside": {
+          "finite": 63,
+          "missing": 3
+        },
+        "outside": {
+          "finite": 0,
+          "missing": 0
+        },
+        "boundary": {
+          "finite": 0,
+          "missing": 0
+        }
+      },
+      "finite_date_span": [
+        "1981-04-14",
+        "1982-03-15"
+      ],
+      "distinct_finite_dates": 11,
+      "time_labels": 11,
+      "source_midnight_time_labels": 11,
+      "largest_label_gap_days": 65.0,
+      "finite_by_year": {
+        "1981": 45,
+        "1982": 18
+      },
+      "finite_by_vertical_category": {
+        "surface": 32,
+        "bottom": 31
+      },
+      "negative_finite_cells": 0,
+      "zero_finite_cells": 0,
+      "independent_original_match": false,
+      "production_approved": false
+    },
+    {
+      "member": "Biogeochemical/SiO4/IEO_COMUHIST_1_SiO4.nc",
+      "sha256": "80461426caa60773cdf4d5da217b05a5a6f6dfc6c1d8471e071b191656953e98",
+      "group": 1,
+      "parameter": "silicate",
+      "units": "umol L-1",
+      "source_project_label": "OSTRAS",
+      "shape": [
+        11,
+        3,
+        2
+      ],
+      "station_codes": [
+        "A",
+        "B",
+        "C"
+      ],
+      "station_polygon_classes": {
+        "A": "inside",
+        "B": "inside",
+        "C": "inside"
+      },
+      "vertical_kind": "categorical_surface_bottom_no_physical_depth",
+      "finite_cells": 64,
+      "missing_cells": 2,
+      "missing_flagged_good": 0,
+      "conflicts_equal_declared_fill": 0,
+      "conflicts_equal_declared_missing": 0,
+      "finite_flagged_missing": 0,
+      "screenable_flag1_finite_cells": 64,
+      "by_polygon": {
+        "inside": {
+          "finite": 64,
+          "missing": 2
+        },
+        "outside": {
+          "finite": 0,
+          "missing": 0
+        },
+        "boundary": {
+          "finite": 0,
+          "missing": 0
+        }
+      },
+      "finite_date_span": [
+        "1981-04-14",
+        "1982-03-15"
+      ],
+      "distinct_finite_dates": 11,
+      "time_labels": 11,
+      "source_midnight_time_labels": 11,
+      "largest_label_gap_days": 65.0,
+      "finite_by_year": {
+        "1981": 46,
+        "1982": 18
+      },
+      "finite_by_vertical_category": {
+        "surface": 32,
+        "bottom": 32
+      },
+      "negative_finite_cells": 0,
+      "zero_finite_cells": 0,
+      "independent_original_match": false,
+      "production_approved": false
+    },
+    {
+      "member": "Biogeochemical/SiO4_OX/IEO_COMUHIST_1_SiO4_OX.nc",
+      "sha256": "8c41af025f9b37180b737fdb00c9c71681f6d731502d170540efdffa48008a51",
+      "group": 1,
+      "parameter": "oxidized_silicate",
+      "units": "umol L-1",
+      "source_project_label": "OSTRAS",
+      "shape": [
+        9,
+        3,
+        2
+      ],
+      "station_codes": [
+        "A",
+        "B",
+        "C"
+      ],
+      "station_polygon_classes": {
+        "A": "inside",
+        "B": "inside",
+        "C": "inside"
+      },
+      "vertical_kind": "categorical_surface_bottom_no_physical_depth",
+      "finite_cells": 51,
+      "missing_cells": 3,
+      "missing_flagged_good": 0,
+      "conflicts_equal_declared_fill": 0,
+      "conflicts_equal_declared_missing": 0,
+      "finite_flagged_missing": 0,
+      "screenable_flag1_finite_cells": 51,
+      "by_polygon": {
+        "inside": {
+          "finite": 51,
+          "missing": 3
+        },
+        "outside": {
+          "finite": 0,
+          "missing": 0
+        },
+        "boundary": {
+          "finite": 0,
+          "missing": 0
+        }
+      },
+      "finite_date_span": [
+        "1981-06-16",
+        "1982-03-15"
+      ],
+      "distinct_finite_dates": 9,
+      "time_labels": 9,
+      "source_midnight_time_labels": 9,
+      "largest_label_gap_days": 65.0,
+      "finite_by_year": {
+        "1981": 33,
+        "1982": 18
+      },
+      "finite_by_vertical_category": {
+        "surface": 26,
+        "bottom": 25
+      },
+      "negative_finite_cells": 0,
+      "zero_finite_cells": 0,
+      "independent_original_match": false,
+      "production_approved": false
+    },
+    {
+      "member": "Biogeochemical/pH/IEO_COMUHIST_3_pH.nc",
+      "sha256": "42199397f15bb50ab5df4b268853be6e4409d8f63a8f3ebdb4c3c0c840dbb47b",
+      "group": 3,
+      "parameter": "pH",
+      "units": "1",
+      "source_project_label": "OSTRAS",
+      "shape": [
+        109,
+        4,
+        2
+      ],
+      "station_codes": [
+        "E1",
+        "E2",
+        "E3",
+        "E4"
+      ],
+      "station_polygon_classes": {
+        "E1": "inside",
+        "E2": "inside",
+        "E3": "inside",
+        "E4": "inside"
+      },
+      "vertical_kind": "source_placeholder_surface_bottom_not_measured_0_5.25",
+      "finite_cells": 870,
+      "missing_cells": 2,
+      "missing_flagged_good": 0,
+      "conflicts_equal_declared_fill": 0,
+      "conflicts_equal_declared_missing": 0,
+      "finite_flagged_missing": 0,
+      "screenable_flag1_finite_cells": 870,
+      "by_polygon": {
+        "inside": {
+          "finite": 870,
+          "missing": 2
+        },
+        "outside": {
+          "finite": 0,
+          "missing": 0
+        },
+        "boundary": {
+          "finite": 0,
+          "missing": 0
+        }
+      },
+      "finite_date_span": [
+        "1990-06-14",
+        "1992-12-23"
+      ],
+      "distinct_finite_dates": 109,
+      "time_labels": 109,
+      "source_midnight_time_labels": 109,
+      "largest_label_gap_days": 21.0,
+      "finite_by_year": {
+        "1990": 120,
+        "1991": 352,
+        "1992": 398
+      },
+      "finite_by_vertical_category": {
+        "surface": 435,
+        "bottom": 435
+      },
+      "negative_finite_cells": 0,
+      "zero_finite_cells": 0,
+      "independent_original_match": false,
+      "production_approved": false
+    },
+    {
+      "member": "Oceanography/SAL/IEO_COMUHIST_1_SAL.nc",
+      "sha256": "ffd0d1120534ae79fe98de0def68ea3d545a8a79885862f4851fea02dfb7b987",
+      "group": 1,
+      "parameter": "seawater_salinity",
+      "units": "1",
+      "source_project_label": "OSTRAS",
+      "shape": [
+        11,
+        3,
+        2
+      ],
+      "station_codes": [
+        "A",
+        "B",
+        "C"
+      ],
+      "station_polygon_classes": {
+        "A": "inside",
+        "B": "inside",
+        "C": "inside"
+      },
+      "vertical_kind": "source_placeholder_surface_bottom_not_measured_0_5.25",
+      "finite_cells": 64,
+      "missing_cells": 2,
+      "missing_flagged_good": 0,
+      "conflicts_equal_declared_fill": 0,
+      "conflicts_equal_declared_missing": 0,
+      "finite_flagged_missing": 0,
+      "screenable_flag1_finite_cells": 64,
+      "by_polygon": {
+        "inside": {
+          "finite": 64,
+          "missing": 2
+        },
+        "outside": {
+          "finite": 0,
+          "missing": 0
+        },
+        "boundary": {
+          "finite": 0,
+          "missing": 0
+        }
+      },
+      "finite_date_span": [
+        "1981-04-14",
+        "1982-03-15"
+      ],
+      "distinct_finite_dates": 11,
+      "time_labels": 11,
+      "source_midnight_time_labels": 11,
+      "largest_label_gap_days": 65.0,
+      "finite_by_year": {
+        "1981": 46,
+        "1982": 18
+      },
+      "finite_by_vertical_category": {
+        "surface": 32,
+        "bottom": 32
+      },
+      "negative_finite_cells": 0,
+      "zero_finite_cells": 0,
+      "independent_original_match": false,
+      "production_approved": false
+    },
+    {
+      "member": "Oceanography/SAL/IEO_COMUHIST_2_SAL.nc",
+      "sha256": "d24e669ee6fd5e4af94dd1bfda070c73ea6494dbd82fa49026d229a85ed36d6a",
+      "group": 2,
+      "parameter": "seawater_salinity",
+      "units": "1",
+      "source_project_label": "OSTRAS",
+      "shape": [
+        13,
+        3,
+        3
+      ],
+      "station_codes": [
+        "A",
+        "B",
+        "C"
+      ],
+      "station_polygon_classes": {
+        "A": "inside",
+        "B": "inside",
+        "C": "inside"
+      },
+      "vertical_kind": "source_reported_sample_depth_by_date_station_level",
+      "missing_depth_cells": 0,
+      "negative_depth_cells": 0,
+      "nonzero_finite_surface_depths": 0,
+      "nonincreasing_finite_adjacent_depth_pairs": 0,
+      "finite_cells": 117,
+      "missing_cells": 0,
+      "missing_flagged_good": 0,
+      "conflicts_equal_declared_fill": 0,
+      "conflicts_equal_declared_missing": 0,
+      "finite_flagged_missing": 0,
+      "screenable_flag1_finite_cells": 117,
+      "by_polygon": {
+        "inside": {
+          "finite": 117,
+          "missing": 0
+        },
+        "outside": {
+          "finite": 0,
+          "missing": 0
+        },
+        "boundary": {
+          "finite": 0,
+          "missing": 0
+        }
+      },
+      "finite_date_span": [
+        "1986-02-15",
+        "1987-02-15"
+      ],
+      "distinct_finite_dates": 13,
+      "time_labels": 13,
+      "source_midnight_time_labels": 13,
+      "largest_label_gap_days": 31.0,
+      "finite_by_year": {
+        "1986": 99,
+        "1987": 18
+      },
+      "finite_by_vertical_category": {
+        "surface": 39,
+        "mid-water": 39,
+        "bottom": 39
+      },
+      "negative_finite_cells": 0,
+      "zero_finite_cells": 0,
+      "independent_original_match": false,
+      "production_approved": false,
+      "finite_measurement_missing_depth": 0,
+      "finite_depth_missing_measurement": 0
+    },
+    {
+      "member": "Oceanography/TEMP_SW/IEO_COMUHIST_1_TEMP_SW.nc",
+      "sha256": "fdb4c65066c66d41af0b408cf3795439877831ab129fef5ed8c679ab8cc1948b",
+      "group": 1,
+      "parameter": "seawater_temperature",
+      "units": "degree_Celsius",
+      "source_project_label": "OSTRAS",
+      "shape": [
+        11,
+        3,
+        2
+      ],
+      "station_codes": [
+        "A",
+        "B",
+        "C"
+      ],
+      "station_polygon_classes": {
+        "A": "inside",
+        "B": "inside",
+        "C": "inside"
+      },
+      "vertical_kind": "source_placeholder_surface_bottom_not_measured_0_5.25",
+      "finite_cells": 65,
+      "missing_cells": 1,
+      "missing_flagged_good": 0,
+      "conflicts_equal_declared_fill": 0,
+      "conflicts_equal_declared_missing": 0,
+      "finite_flagged_missing": 0,
+      "screenable_flag1_finite_cells": 65,
+      "by_polygon": {
+        "inside": {
+          "finite": 65,
+          "missing": 1
+        },
+        "outside": {
+          "finite": 0,
+          "missing": 0
+        },
+        "boundary": {
+          "finite": 0,
+          "missing": 0
+        }
+      },
+      "finite_date_span": [
+        "1981-04-14",
+        "1982-03-15"
+      ],
+      "distinct_finite_dates": 11,
+      "time_labels": 11,
+      "source_midnight_time_labels": 11,
+      "largest_label_gap_days": 65.0,
+      "finite_by_year": {
+        "1981": 48,
+        "1982": 17
+      },
+      "finite_by_vertical_category": {
+        "surface": 33,
+        "bottom": 32
+      },
+      "negative_finite_cells": 0,
+      "zero_finite_cells": 0,
+      "independent_original_match": false,
+      "production_approved": false
+    },
+    {
+      "member": "Oceanography/TEMP_SW/IEO_COMUHIST_2_TEMP_SW.nc",
+      "sha256": "c714f0ee459bac37b8b43d6922a03aea0ae33a65631a7c833afa48583e66a03c",
+      "group": 2,
+      "parameter": "seawater_temperature",
+      "units": "degree_Celsius",
+      "source_project_label": "OSTRAS",
+      "shape": [
+        13,
+        3,
+        3
+      ],
+      "station_codes": [
+        "A",
+        "B",
+        "C"
+      ],
+      "station_polygon_classes": {
+        "A": "inside",
+        "B": "inside",
+        "C": "inside"
+      },
+      "vertical_kind": "source_reported_sample_depth_by_date_station_level",
+      "missing_depth_cells": 0,
+      "negative_depth_cells": 0,
+      "nonzero_finite_surface_depths": 0,
+      "nonincreasing_finite_adjacent_depth_pairs": 0,
+      "finite_cells": 117,
+      "missing_cells": 0,
+      "missing_flagged_good": 0,
+      "conflicts_equal_declared_fill": 0,
+      "conflicts_equal_declared_missing": 0,
+      "finite_flagged_missing": 0,
+      "screenable_flag1_finite_cells": 117,
+      "by_polygon": {
+        "inside": {
+          "finite": 117,
+          "missing": 0
+        },
+        "outside": {
+          "finite": 0,
+          "missing": 0
+        },
+        "boundary": {
+          "finite": 0,
+          "missing": 0
+        }
+      },
+      "finite_date_span": [
+        "1986-02-15",
+        "1987-02-15"
+      ],
+      "distinct_finite_dates": 13,
+      "time_labels": 13,
+      "source_midnight_time_labels": 13,
+      "largest_label_gap_days": 31.0,
+      "finite_by_year": {
+        "1986": 99,
+        "1987": 18
+      },
+      "finite_by_vertical_category": {
+        "surface": 39,
+        "mid-water": 39,
+        "bottom": 39
+      },
+      "negative_finite_cells": 0,
+      "zero_finite_cells": 0,
+      "independent_original_match": false,
+      "production_approved": false,
+      "finite_measurement_missing_depth": 0,
+      "finite_depth_missing_measurement": 0
+    },
+    {
+      "member": "Oceanography/TEMP_SW/IEO_COMUHIST_3_TEMP_SW.nc",
+      "sha256": "94d4458118470e93090849e6404bf146dedffd279ca037a79db2f6574f809ec4",
+      "group": 3,
+      "parameter": "seawater_temperature",
+      "units": "degree_Celsius",
+      "source_project_label": "OSTRAS",
+      "shape": [
+        139,
+        4,
+        2
+      ],
+      "station_codes": [
+        "E1",
+        "E2",
+        "E3",
+        "E4"
+      ],
+      "station_polygon_classes": {
+        "E1": "inside",
+        "E2": "inside",
+        "E3": "inside",
+        "E4": "inside"
+      },
+      "vertical_kind": "source_placeholder_surface_bottom_not_measured_0_5.25",
+      "finite_cells": 987,
+      "missing_cells": 125,
+      "missing_flagged_good": 0,
+      "conflicts_equal_declared_fill": 0,
+      "conflicts_equal_declared_missing": 0,
+      "finite_flagged_missing": 0,
+      "screenable_flag1_finite_cells": 987,
+      "by_polygon": {
+        "inside": {
+          "finite": 987,
+          "missing": 125
+        },
+        "outside": {
+          "finite": 0,
+          "missing": 0
+        },
+        "boundary": {
+          "finite": 0,
+          "missing": 0
+        }
+      },
+      "finite_date_span": [
+        "1988-02-03",
+        "1992-12-23"
+      ],
+      "distinct_finite_dates": 139,
+      "time_labels": 139,
+      "source_midnight_time_labels": 139,
+      "largest_label_gap_days": 336.0,
+      "finite_by_year": {
+        "1988": 63,
+        "1989": 8,
+        "1990": 164,
+        "1991": 352,
+        "1992": 400
+      },
+      "finite_by_vertical_category": {
+        "surface": 551,
+        "bottom": 436
+      },
+      "negative_finite_cells": 0,
+      "zero_finite_cells": 0,
+      "independent_original_match": false,
+      "production_approved": false
+    },
+    {
+      "member": "Particles and Optics/KD/IEO_COMUHIST_2_KD.nc",
+      "sha256": "44371afb55ab30e6b9f886df2c5c5a9e477153fcb3d4f52d5103202d2573283b",
+      "group": 2,
+      "parameter": "diffuse_attenuation_coefficient",
+      "units": "m-1",
+      "source_project_label": "OSTRAS",
+      "shape": [
+        13,
+        3,
+        3
+      ],
+      "station_codes": [
+        "A",
+        "B",
+        "C"
+      ],
+      "station_polygon_classes": {
+        "A": "inside",
+        "B": "inside",
+        "C": "inside"
+      },
+      "vertical_kind": "source_reported_sample_depth_by_date_station_level",
+      "missing_depth_cells": 0,
+      "negative_depth_cells": 0,
+      "nonzero_finite_surface_depths": 0,
+      "nonincreasing_finite_adjacent_depth_pairs": 0,
+      "finite_cells": 117,
+      "missing_cells": 0,
+      "missing_flagged_good": 0,
+      "conflicts_equal_declared_fill": 0,
+      "conflicts_equal_declared_missing": 0,
+      "finite_flagged_missing": 0,
+      "screenable_flag1_finite_cells": 117,
+      "by_polygon": {
+        "inside": {
+          "finite": 117,
+          "missing": 0
+        },
+        "outside": {
+          "finite": 0,
+          "missing": 0
+        },
+        "boundary": {
+          "finite": 0,
+          "missing": 0
+        }
+      },
+      "finite_date_span": [
+        "1986-02-15",
+        "1987-02-15"
+      ],
+      "distinct_finite_dates": 13,
+      "time_labels": 13,
+      "source_midnight_time_labels": 13,
+      "largest_label_gap_days": 31.0,
+      "finite_by_year": {
+        "1986": 99,
+        "1987": 18
+      },
+      "finite_by_vertical_category": {
+        "surface": 39,
+        "mid-water": 39,
+        "bottom": 39
+      },
+      "negative_finite_cells": 0,
+      "zero_finite_cells": 0,
+      "independent_original_match": false,
+      "production_approved": false,
+      "finite_measurement_missing_depth": 0,
+      "finite_depth_missing_measurement": 0,
+      "complete_level_triplets": 39,
+      "all_three_levels_strictly_equal": 39
+    },
+    {
+      "member": "Particles and Optics/SPM/IEO_COMUHIST_2_SPM.nc",
+      "sha256": "a55bf883a513c5fc56d7c2e5ed3d1a29eee0b1ed20c014354e866cbfb8c627f4",
+      "group": 2,
+      "parameter": "suspended_particulate_matter",
+      "units": "mg L-1",
+      "source_project_label": "OSTRAS",
+      "shape": [
+        11,
+        3,
+        3
+      ],
+      "station_codes": [
+        "A",
+        "B",
+        "C"
+      ],
+      "station_polygon_classes": {
+        "A": "inside",
+        "B": "inside",
+        "C": "inside"
+      },
+      "vertical_kind": "source_reported_sample_depth_by_date_station_level",
+      "missing_depth_cells": 3,
+      "negative_depth_cells": 0,
+      "nonzero_finite_surface_depths": 1,
+      "nonincreasing_finite_adjacent_depth_pairs": 0,
+      "finite_cells": 96,
+      "missing_cells": 3,
+      "missing_flagged_good": 0,
+      "conflicts_equal_declared_fill": 0,
+      "conflicts_equal_declared_missing": 0,
+      "finite_flagged_missing": 0,
+      "screenable_flag1_finite_cells": 96,
+      "by_polygon": {
+        "inside": {
+          "finite": 96,
+          "missing": 3
+        },
+        "outside": {
+          "finite": 0,
+          "missing": 0
+        },
+        "boundary": {
+          "finite": 0,
+          "missing": 0
+        }
+      },
+      "finite_date_span": [
+        "1986-02-15",
+        "1987-02-15"
+      ],
+      "distinct_finite_dates": 11,
+      "time_labels": 11,
+      "source_midnight_time_labels": 11,
+      "largest_label_gap_days": 61.0,
+      "finite_by_year": {
+        "1986": 78,
+        "1987": 18
+      },
+      "finite_by_vertical_category": {
+        "surface": 33,
+        "mid-water": 33,
+        "bottom": 30
+      },
+      "negative_finite_cells": 0,
+      "zero_finite_cells": 0,
+      "independent_original_match": false,
+      "production_approved": false,
+      "finite_measurement_missing_depth": 0,
+      "finite_depth_missing_measurement": 0
+    },
+    {
+      "member": "Particles and Optics/SPM/IEO_COMUHIST_3_SPM.nc",
+      "sha256": "19de8436b615b70c98313bb6641be7dd44e878d92ad9f1167326d8d5212d6888",
+      "group": 3,
+      "parameter": "suspended_particulate_matter",
+      "units": "mg L-1",
+      "source_project_label": "OSTRAS",
+      "shape": [
+        120,
+        4,
+        2
+      ],
+      "station_codes": [
+        "E1",
+        "E2",
+        "E3",
+        "E4"
+      ],
+      "station_polygon_classes": {
+        "E1": "inside",
+        "E2": "inside",
+        "E3": "inside",
+        "E4": "inside"
+      },
+      "vertical_kind": "source_placeholder_surface_bottom_not_measured_0_5.25",
+      "finite_cells": 823,
+      "missing_cells": 137,
+      "missing_flagged_good": 0,
+      "conflicts_equal_declared_fill": 0,
+      "conflicts_equal_declared_missing": 0,
+      "finite_flagged_missing": 0,
+      "screenable_flag1_finite_cells": 823,
+      "by_polygon": {
+        "inside": {
+          "finite": 823,
+          "missing": 137
+        },
+        "outside": {
+          "finite": 0,
+          "missing": 0
+        },
+        "boundary": {
+          "finite": 0,
+          "missing": 0
+        }
+      },
+      "finite_date_span": [
+        "1990-01-12",
+        "1992-12-23"
+      ],
+      "distinct_finite_dates": 119,
+      "time_labels": 120,
+      "source_midnight_time_labels": 120,
+      "largest_label_gap_days": 21.0,
+      "finite_by_year": {
+        "1990": 101,
+        "1991": 323,
+        "1992": 399
+      },
+      "finite_by_vertical_category": {
+        "surface": 475,
+        "bottom": 348
+      },
+      "negative_finite_cells": 0,
+      "zero_finite_cells": 0,
+      "independent_original_match": false,
+      "production_approved": false
+    }
+  ],
+  "station_time_pair_screens": [
+    {
+      "first": "IEO_COMUHIST_1_CHL",
+      "second": "IEO_COMUHIST_1_NO2",
+      "same_group": true,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 10
+    },
+    {
+      "first": "IEO_COMUHIST_1_CHL",
+      "second": "IEO_COMUHIST_1_NO2_OX",
+      "same_group": true,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 10
+    },
+    {
+      "first": "IEO_COMUHIST_1_CHL",
+      "second": "IEO_COMUHIST_1_NO3",
+      "same_group": true,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 10
+    },
+    {
+      "first": "IEO_COMUHIST_1_CHL",
+      "second": "IEO_COMUHIST_1_NO3_OX",
+      "same_group": true,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 10
+    },
+    {
+      "first": "IEO_COMUHIST_1_CHL",
+      "second": "IEO_COMUHIST_1_PO4",
+      "same_group": true,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 10
+    },
+    {
+      "first": "IEO_COMUHIST_1_CHL",
+      "second": "IEO_COMUHIST_1_PO4_OX",
+      "same_group": true,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 10
+    },
+    {
+      "first": "IEO_COMUHIST_1_CHL",
+      "second": "IEO_COMUHIST_1_SAL",
+      "same_group": true,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 10
+    },
+    {
+      "first": "IEO_COMUHIST_1_CHL",
+      "second": "IEO_COMUHIST_1_SiO4",
+      "same_group": true,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 10
+    },
+    {
+      "first": "IEO_COMUHIST_1_CHL",
+      "second": "IEO_COMUHIST_1_SiO4_OX",
+      "same_group": true,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 9
+    },
+    {
+      "first": "IEO_COMUHIST_1_CHL",
+      "second": "IEO_COMUHIST_1_TEMP_SW",
+      "same_group": true,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 10
+    },
+    {
+      "first": "IEO_COMUHIST_1_CHL",
+      "second": "IEO_COMUHIST_2_CHL",
+      "same_group": false,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_CHL",
+      "second": "IEO_COMUHIST_2_KD",
+      "same_group": false,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_CHL",
+      "second": "IEO_COMUHIST_2_OXY",
+      "same_group": false,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_CHL",
+      "second": "IEO_COMUHIST_2_OXY_SAT",
+      "same_group": false,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_CHL",
+      "second": "IEO_COMUHIST_2_SAL",
+      "same_group": false,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_CHL",
+      "second": "IEO_COMUHIST_2_SPM",
+      "same_group": false,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_CHL",
+      "second": "IEO_COMUHIST_2_TEMP_SW",
+      "same_group": false,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_CHL",
+      "second": "IEO_COMUHIST_3_CHL",
+      "same_group": false,
+      "common_station_codes": 0,
+      "same_code_coordinate_agreements": 0,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_CHL",
+      "second": "IEO_COMUHIST_3_OXY",
+      "same_group": false,
+      "common_station_codes": 0,
+      "same_code_coordinate_agreements": 0,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_CHL",
+      "second": "IEO_COMUHIST_3_SPM",
+      "same_group": false,
+      "common_station_codes": 0,
+      "same_code_coordinate_agreements": 0,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_CHL",
+      "second": "IEO_COMUHIST_3_TEMP_SW",
+      "same_group": false,
+      "common_station_codes": 0,
+      "same_code_coordinate_agreements": 0,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_CHL",
+      "second": "IEO_COMUHIST_3_pH",
+      "same_group": false,
+      "common_station_codes": 0,
+      "same_code_coordinate_agreements": 0,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_NO2",
+      "second": "IEO_COMUHIST_1_NO2_OX",
+      "same_group": true,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 11
+    },
+    {
+      "first": "IEO_COMUHIST_1_NO2",
+      "second": "IEO_COMUHIST_1_NO3",
+      "same_group": true,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 11
+    },
+    {
+      "first": "IEO_COMUHIST_1_NO2",
+      "second": "IEO_COMUHIST_1_NO3_OX",
+      "same_group": true,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 11
+    },
+    {
+      "first": "IEO_COMUHIST_1_NO2",
+      "second": "IEO_COMUHIST_1_PO4",
+      "same_group": true,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 11
+    },
+    {
+      "first": "IEO_COMUHIST_1_NO2",
+      "second": "IEO_COMUHIST_1_PO4_OX",
+      "same_group": true,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 11
+    },
+    {
+      "first": "IEO_COMUHIST_1_NO2",
+      "second": "IEO_COMUHIST_1_SAL",
+      "same_group": true,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 11
+    },
+    {
+      "first": "IEO_COMUHIST_1_NO2",
+      "second": "IEO_COMUHIST_1_SiO4",
+      "same_group": true,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 11
+    },
+    {
+      "first": "IEO_COMUHIST_1_NO2",
+      "second": "IEO_COMUHIST_1_SiO4_OX",
+      "same_group": true,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 9
+    },
+    {
+      "first": "IEO_COMUHIST_1_NO2",
+      "second": "IEO_COMUHIST_1_TEMP_SW",
+      "same_group": true,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 11
+    },
+    {
+      "first": "IEO_COMUHIST_1_NO2",
+      "second": "IEO_COMUHIST_2_CHL",
+      "same_group": false,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_NO2",
+      "second": "IEO_COMUHIST_2_KD",
+      "same_group": false,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_NO2",
+      "second": "IEO_COMUHIST_2_OXY",
+      "same_group": false,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_NO2",
+      "second": "IEO_COMUHIST_2_OXY_SAT",
+      "same_group": false,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_NO2",
+      "second": "IEO_COMUHIST_2_SAL",
+      "same_group": false,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_NO2",
+      "second": "IEO_COMUHIST_2_SPM",
+      "same_group": false,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_NO2",
+      "second": "IEO_COMUHIST_2_TEMP_SW",
+      "same_group": false,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_NO2",
+      "second": "IEO_COMUHIST_3_CHL",
+      "same_group": false,
+      "common_station_codes": 0,
+      "same_code_coordinate_agreements": 0,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_NO2",
+      "second": "IEO_COMUHIST_3_OXY",
+      "same_group": false,
+      "common_station_codes": 0,
+      "same_code_coordinate_agreements": 0,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_NO2",
+      "second": "IEO_COMUHIST_3_SPM",
+      "same_group": false,
+      "common_station_codes": 0,
+      "same_code_coordinate_agreements": 0,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_NO2",
+      "second": "IEO_COMUHIST_3_TEMP_SW",
+      "same_group": false,
+      "common_station_codes": 0,
+      "same_code_coordinate_agreements": 0,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_NO2",
+      "second": "IEO_COMUHIST_3_pH",
+      "same_group": false,
+      "common_station_codes": 0,
+      "same_code_coordinate_agreements": 0,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_NO2_OX",
+      "second": "IEO_COMUHIST_1_NO3",
+      "same_group": true,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 11
+    },
+    {
+      "first": "IEO_COMUHIST_1_NO2_OX",
+      "second": "IEO_COMUHIST_1_NO3_OX",
+      "same_group": true,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 11
+    },
+    {
+      "first": "IEO_COMUHIST_1_NO2_OX",
+      "second": "IEO_COMUHIST_1_PO4",
+      "same_group": true,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 11
+    },
+    {
+      "first": "IEO_COMUHIST_1_NO2_OX",
+      "second": "IEO_COMUHIST_1_PO4_OX",
+      "same_group": true,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 11
+    },
+    {
+      "first": "IEO_COMUHIST_1_NO2_OX",
+      "second": "IEO_COMUHIST_1_SAL",
+      "same_group": true,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 11
+    },
+    {
+      "first": "IEO_COMUHIST_1_NO2_OX",
+      "second": "IEO_COMUHIST_1_SiO4",
+      "same_group": true,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 11
+    },
+    {
+      "first": "IEO_COMUHIST_1_NO2_OX",
+      "second": "IEO_COMUHIST_1_SiO4_OX",
+      "same_group": true,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 9
+    },
+    {
+      "first": "IEO_COMUHIST_1_NO2_OX",
+      "second": "IEO_COMUHIST_1_TEMP_SW",
+      "same_group": true,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 11
+    },
+    {
+      "first": "IEO_COMUHIST_1_NO2_OX",
+      "second": "IEO_COMUHIST_2_CHL",
+      "same_group": false,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_NO2_OX",
+      "second": "IEO_COMUHIST_2_KD",
+      "same_group": false,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_NO2_OX",
+      "second": "IEO_COMUHIST_2_OXY",
+      "same_group": false,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_NO2_OX",
+      "second": "IEO_COMUHIST_2_OXY_SAT",
+      "same_group": false,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_NO2_OX",
+      "second": "IEO_COMUHIST_2_SAL",
+      "same_group": false,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_NO2_OX",
+      "second": "IEO_COMUHIST_2_SPM",
+      "same_group": false,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_NO2_OX",
+      "second": "IEO_COMUHIST_2_TEMP_SW",
+      "same_group": false,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_NO2_OX",
+      "second": "IEO_COMUHIST_3_CHL",
+      "same_group": false,
+      "common_station_codes": 0,
+      "same_code_coordinate_agreements": 0,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_NO2_OX",
+      "second": "IEO_COMUHIST_3_OXY",
+      "same_group": false,
+      "common_station_codes": 0,
+      "same_code_coordinate_agreements": 0,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_NO2_OX",
+      "second": "IEO_COMUHIST_3_SPM",
+      "same_group": false,
+      "common_station_codes": 0,
+      "same_code_coordinate_agreements": 0,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_NO2_OX",
+      "second": "IEO_COMUHIST_3_TEMP_SW",
+      "same_group": false,
+      "common_station_codes": 0,
+      "same_code_coordinate_agreements": 0,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_NO2_OX",
+      "second": "IEO_COMUHIST_3_pH",
+      "same_group": false,
+      "common_station_codes": 0,
+      "same_code_coordinate_agreements": 0,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_NO3",
+      "second": "IEO_COMUHIST_1_NO3_OX",
+      "same_group": true,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 11
+    },
+    {
+      "first": "IEO_COMUHIST_1_NO3",
+      "second": "IEO_COMUHIST_1_PO4",
+      "same_group": true,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 11
+    },
+    {
+      "first": "IEO_COMUHIST_1_NO3",
+      "second": "IEO_COMUHIST_1_PO4_OX",
+      "same_group": true,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 11
+    },
+    {
+      "first": "IEO_COMUHIST_1_NO3",
+      "second": "IEO_COMUHIST_1_SAL",
+      "same_group": true,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 11
+    },
+    {
+      "first": "IEO_COMUHIST_1_NO3",
+      "second": "IEO_COMUHIST_1_SiO4",
+      "same_group": true,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 11
+    },
+    {
+      "first": "IEO_COMUHIST_1_NO3",
+      "second": "IEO_COMUHIST_1_SiO4_OX",
+      "same_group": true,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 9
+    },
+    {
+      "first": "IEO_COMUHIST_1_NO3",
+      "second": "IEO_COMUHIST_1_TEMP_SW",
+      "same_group": true,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 11
+    },
+    {
+      "first": "IEO_COMUHIST_1_NO3",
+      "second": "IEO_COMUHIST_2_CHL",
+      "same_group": false,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_NO3",
+      "second": "IEO_COMUHIST_2_KD",
+      "same_group": false,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_NO3",
+      "second": "IEO_COMUHIST_2_OXY",
+      "same_group": false,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_NO3",
+      "second": "IEO_COMUHIST_2_OXY_SAT",
+      "same_group": false,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_NO3",
+      "second": "IEO_COMUHIST_2_SAL",
+      "same_group": false,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_NO3",
+      "second": "IEO_COMUHIST_2_SPM",
+      "same_group": false,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_NO3",
+      "second": "IEO_COMUHIST_2_TEMP_SW",
+      "same_group": false,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_NO3",
+      "second": "IEO_COMUHIST_3_CHL",
+      "same_group": false,
+      "common_station_codes": 0,
+      "same_code_coordinate_agreements": 0,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_NO3",
+      "second": "IEO_COMUHIST_3_OXY",
+      "same_group": false,
+      "common_station_codes": 0,
+      "same_code_coordinate_agreements": 0,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_NO3",
+      "second": "IEO_COMUHIST_3_SPM",
+      "same_group": false,
+      "common_station_codes": 0,
+      "same_code_coordinate_agreements": 0,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_NO3",
+      "second": "IEO_COMUHIST_3_TEMP_SW",
+      "same_group": false,
+      "common_station_codes": 0,
+      "same_code_coordinate_agreements": 0,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_NO3",
+      "second": "IEO_COMUHIST_3_pH",
+      "same_group": false,
+      "common_station_codes": 0,
+      "same_code_coordinate_agreements": 0,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_NO3_OX",
+      "second": "IEO_COMUHIST_1_PO4",
+      "same_group": true,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 11
+    },
+    {
+      "first": "IEO_COMUHIST_1_NO3_OX",
+      "second": "IEO_COMUHIST_1_PO4_OX",
+      "same_group": true,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 11
+    },
+    {
+      "first": "IEO_COMUHIST_1_NO3_OX",
+      "second": "IEO_COMUHIST_1_SAL",
+      "same_group": true,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 11
+    },
+    {
+      "first": "IEO_COMUHIST_1_NO3_OX",
+      "second": "IEO_COMUHIST_1_SiO4",
+      "same_group": true,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 11
+    },
+    {
+      "first": "IEO_COMUHIST_1_NO3_OX",
+      "second": "IEO_COMUHIST_1_SiO4_OX",
+      "same_group": true,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 9
+    },
+    {
+      "first": "IEO_COMUHIST_1_NO3_OX",
+      "second": "IEO_COMUHIST_1_TEMP_SW",
+      "same_group": true,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 11
+    },
+    {
+      "first": "IEO_COMUHIST_1_NO3_OX",
+      "second": "IEO_COMUHIST_2_CHL",
+      "same_group": false,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_NO3_OX",
+      "second": "IEO_COMUHIST_2_KD",
+      "same_group": false,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_NO3_OX",
+      "second": "IEO_COMUHIST_2_OXY",
+      "same_group": false,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_NO3_OX",
+      "second": "IEO_COMUHIST_2_OXY_SAT",
+      "same_group": false,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_NO3_OX",
+      "second": "IEO_COMUHIST_2_SAL",
+      "same_group": false,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_NO3_OX",
+      "second": "IEO_COMUHIST_2_SPM",
+      "same_group": false,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_NO3_OX",
+      "second": "IEO_COMUHIST_2_TEMP_SW",
+      "same_group": false,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_NO3_OX",
+      "second": "IEO_COMUHIST_3_CHL",
+      "same_group": false,
+      "common_station_codes": 0,
+      "same_code_coordinate_agreements": 0,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_NO3_OX",
+      "second": "IEO_COMUHIST_3_OXY",
+      "same_group": false,
+      "common_station_codes": 0,
+      "same_code_coordinate_agreements": 0,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_NO3_OX",
+      "second": "IEO_COMUHIST_3_SPM",
+      "same_group": false,
+      "common_station_codes": 0,
+      "same_code_coordinate_agreements": 0,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_NO3_OX",
+      "second": "IEO_COMUHIST_3_TEMP_SW",
+      "same_group": false,
+      "common_station_codes": 0,
+      "same_code_coordinate_agreements": 0,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_NO3_OX",
+      "second": "IEO_COMUHIST_3_pH",
+      "same_group": false,
+      "common_station_codes": 0,
+      "same_code_coordinate_agreements": 0,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_PO4",
+      "second": "IEO_COMUHIST_1_PO4_OX",
+      "same_group": true,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 11
+    },
+    {
+      "first": "IEO_COMUHIST_1_PO4",
+      "second": "IEO_COMUHIST_1_SAL",
+      "same_group": true,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 11
+    },
+    {
+      "first": "IEO_COMUHIST_1_PO4",
+      "second": "IEO_COMUHIST_1_SiO4",
+      "same_group": true,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 11
+    },
+    {
+      "first": "IEO_COMUHIST_1_PO4",
+      "second": "IEO_COMUHIST_1_SiO4_OX",
+      "same_group": true,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 9
+    },
+    {
+      "first": "IEO_COMUHIST_1_PO4",
+      "second": "IEO_COMUHIST_1_TEMP_SW",
+      "same_group": true,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 11
+    },
+    {
+      "first": "IEO_COMUHIST_1_PO4",
+      "second": "IEO_COMUHIST_2_CHL",
+      "same_group": false,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_PO4",
+      "second": "IEO_COMUHIST_2_KD",
+      "same_group": false,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_PO4",
+      "second": "IEO_COMUHIST_2_OXY",
+      "same_group": false,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_PO4",
+      "second": "IEO_COMUHIST_2_OXY_SAT",
+      "same_group": false,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_PO4",
+      "second": "IEO_COMUHIST_2_SAL",
+      "same_group": false,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_PO4",
+      "second": "IEO_COMUHIST_2_SPM",
+      "same_group": false,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_PO4",
+      "second": "IEO_COMUHIST_2_TEMP_SW",
+      "same_group": false,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_PO4",
+      "second": "IEO_COMUHIST_3_CHL",
+      "same_group": false,
+      "common_station_codes": 0,
+      "same_code_coordinate_agreements": 0,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_PO4",
+      "second": "IEO_COMUHIST_3_OXY",
+      "same_group": false,
+      "common_station_codes": 0,
+      "same_code_coordinate_agreements": 0,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_PO4",
+      "second": "IEO_COMUHIST_3_SPM",
+      "same_group": false,
+      "common_station_codes": 0,
+      "same_code_coordinate_agreements": 0,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_PO4",
+      "second": "IEO_COMUHIST_3_TEMP_SW",
+      "same_group": false,
+      "common_station_codes": 0,
+      "same_code_coordinate_agreements": 0,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_PO4",
+      "second": "IEO_COMUHIST_3_pH",
+      "same_group": false,
+      "common_station_codes": 0,
+      "same_code_coordinate_agreements": 0,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_PO4_OX",
+      "second": "IEO_COMUHIST_1_SAL",
+      "same_group": true,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 11
+    },
+    {
+      "first": "IEO_COMUHIST_1_PO4_OX",
+      "second": "IEO_COMUHIST_1_SiO4",
+      "same_group": true,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 11
+    },
+    {
+      "first": "IEO_COMUHIST_1_PO4_OX",
+      "second": "IEO_COMUHIST_1_SiO4_OX",
+      "same_group": true,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 9
+    },
+    {
+      "first": "IEO_COMUHIST_1_PO4_OX",
+      "second": "IEO_COMUHIST_1_TEMP_SW",
+      "same_group": true,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 11
+    },
+    {
+      "first": "IEO_COMUHIST_1_PO4_OX",
+      "second": "IEO_COMUHIST_2_CHL",
+      "same_group": false,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_PO4_OX",
+      "second": "IEO_COMUHIST_2_KD",
+      "same_group": false,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_PO4_OX",
+      "second": "IEO_COMUHIST_2_OXY",
+      "same_group": false,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_PO4_OX",
+      "second": "IEO_COMUHIST_2_OXY_SAT",
+      "same_group": false,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_PO4_OX",
+      "second": "IEO_COMUHIST_2_SAL",
+      "same_group": false,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_PO4_OX",
+      "second": "IEO_COMUHIST_2_SPM",
+      "same_group": false,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_PO4_OX",
+      "second": "IEO_COMUHIST_2_TEMP_SW",
+      "same_group": false,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_PO4_OX",
+      "second": "IEO_COMUHIST_3_CHL",
+      "same_group": false,
+      "common_station_codes": 0,
+      "same_code_coordinate_agreements": 0,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_PO4_OX",
+      "second": "IEO_COMUHIST_3_OXY",
+      "same_group": false,
+      "common_station_codes": 0,
+      "same_code_coordinate_agreements": 0,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_PO4_OX",
+      "second": "IEO_COMUHIST_3_SPM",
+      "same_group": false,
+      "common_station_codes": 0,
+      "same_code_coordinate_agreements": 0,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_PO4_OX",
+      "second": "IEO_COMUHIST_3_TEMP_SW",
+      "same_group": false,
+      "common_station_codes": 0,
+      "same_code_coordinate_agreements": 0,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_PO4_OX",
+      "second": "IEO_COMUHIST_3_pH",
+      "same_group": false,
+      "common_station_codes": 0,
+      "same_code_coordinate_agreements": 0,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_SAL",
+      "second": "IEO_COMUHIST_1_SiO4",
+      "same_group": true,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 11
+    },
+    {
+      "first": "IEO_COMUHIST_1_SAL",
+      "second": "IEO_COMUHIST_1_SiO4_OX",
+      "same_group": true,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 9
+    },
+    {
+      "first": "IEO_COMUHIST_1_SAL",
+      "second": "IEO_COMUHIST_1_TEMP_SW",
+      "same_group": true,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 11
+    },
+    {
+      "first": "IEO_COMUHIST_1_SAL",
+      "second": "IEO_COMUHIST_2_CHL",
+      "same_group": false,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_SAL",
+      "second": "IEO_COMUHIST_2_KD",
+      "same_group": false,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_SAL",
+      "second": "IEO_COMUHIST_2_OXY",
+      "same_group": false,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_SAL",
+      "second": "IEO_COMUHIST_2_OXY_SAT",
+      "same_group": false,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_SAL",
+      "second": "IEO_COMUHIST_2_SAL",
+      "same_group": false,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_SAL",
+      "second": "IEO_COMUHIST_2_SPM",
+      "same_group": false,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_SAL",
+      "second": "IEO_COMUHIST_2_TEMP_SW",
+      "same_group": false,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_SAL",
+      "second": "IEO_COMUHIST_3_CHL",
+      "same_group": false,
+      "common_station_codes": 0,
+      "same_code_coordinate_agreements": 0,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_SAL",
+      "second": "IEO_COMUHIST_3_OXY",
+      "same_group": false,
+      "common_station_codes": 0,
+      "same_code_coordinate_agreements": 0,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_SAL",
+      "second": "IEO_COMUHIST_3_SPM",
+      "same_group": false,
+      "common_station_codes": 0,
+      "same_code_coordinate_agreements": 0,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_SAL",
+      "second": "IEO_COMUHIST_3_TEMP_SW",
+      "same_group": false,
+      "common_station_codes": 0,
+      "same_code_coordinate_agreements": 0,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_SAL",
+      "second": "IEO_COMUHIST_3_pH",
+      "same_group": false,
+      "common_station_codes": 0,
+      "same_code_coordinate_agreements": 0,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_SiO4",
+      "second": "IEO_COMUHIST_1_SiO4_OX",
+      "same_group": true,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 9
+    },
+    {
+      "first": "IEO_COMUHIST_1_SiO4",
+      "second": "IEO_COMUHIST_1_TEMP_SW",
+      "same_group": true,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 11
+    },
+    {
+      "first": "IEO_COMUHIST_1_SiO4",
+      "second": "IEO_COMUHIST_2_CHL",
+      "same_group": false,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_SiO4",
+      "second": "IEO_COMUHIST_2_KD",
+      "same_group": false,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_SiO4",
+      "second": "IEO_COMUHIST_2_OXY",
+      "same_group": false,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_SiO4",
+      "second": "IEO_COMUHIST_2_OXY_SAT",
+      "same_group": false,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_SiO4",
+      "second": "IEO_COMUHIST_2_SAL",
+      "same_group": false,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_SiO4",
+      "second": "IEO_COMUHIST_2_SPM",
+      "same_group": false,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_SiO4",
+      "second": "IEO_COMUHIST_2_TEMP_SW",
+      "same_group": false,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_SiO4",
+      "second": "IEO_COMUHIST_3_CHL",
+      "same_group": false,
+      "common_station_codes": 0,
+      "same_code_coordinate_agreements": 0,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_SiO4",
+      "second": "IEO_COMUHIST_3_OXY",
+      "same_group": false,
+      "common_station_codes": 0,
+      "same_code_coordinate_agreements": 0,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_SiO4",
+      "second": "IEO_COMUHIST_3_SPM",
+      "same_group": false,
+      "common_station_codes": 0,
+      "same_code_coordinate_agreements": 0,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_SiO4",
+      "second": "IEO_COMUHIST_3_TEMP_SW",
+      "same_group": false,
+      "common_station_codes": 0,
+      "same_code_coordinate_agreements": 0,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_SiO4",
+      "second": "IEO_COMUHIST_3_pH",
+      "same_group": false,
+      "common_station_codes": 0,
+      "same_code_coordinate_agreements": 0,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_SiO4_OX",
+      "second": "IEO_COMUHIST_1_TEMP_SW",
+      "same_group": true,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 9
+    },
+    {
+      "first": "IEO_COMUHIST_1_SiO4_OX",
+      "second": "IEO_COMUHIST_2_CHL",
+      "same_group": false,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_SiO4_OX",
+      "second": "IEO_COMUHIST_2_KD",
+      "same_group": false,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_SiO4_OX",
+      "second": "IEO_COMUHIST_2_OXY",
+      "same_group": false,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_SiO4_OX",
+      "second": "IEO_COMUHIST_2_OXY_SAT",
+      "same_group": false,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_SiO4_OX",
+      "second": "IEO_COMUHIST_2_SAL",
+      "same_group": false,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_SiO4_OX",
+      "second": "IEO_COMUHIST_2_SPM",
+      "same_group": false,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_SiO4_OX",
+      "second": "IEO_COMUHIST_2_TEMP_SW",
+      "same_group": false,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_SiO4_OX",
+      "second": "IEO_COMUHIST_3_CHL",
+      "same_group": false,
+      "common_station_codes": 0,
+      "same_code_coordinate_agreements": 0,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_SiO4_OX",
+      "second": "IEO_COMUHIST_3_OXY",
+      "same_group": false,
+      "common_station_codes": 0,
+      "same_code_coordinate_agreements": 0,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_SiO4_OX",
+      "second": "IEO_COMUHIST_3_SPM",
+      "same_group": false,
+      "common_station_codes": 0,
+      "same_code_coordinate_agreements": 0,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_SiO4_OX",
+      "second": "IEO_COMUHIST_3_TEMP_SW",
+      "same_group": false,
+      "common_station_codes": 0,
+      "same_code_coordinate_agreements": 0,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_SiO4_OX",
+      "second": "IEO_COMUHIST_3_pH",
+      "same_group": false,
+      "common_station_codes": 0,
+      "same_code_coordinate_agreements": 0,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_TEMP_SW",
+      "second": "IEO_COMUHIST_2_CHL",
+      "same_group": false,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_TEMP_SW",
+      "second": "IEO_COMUHIST_2_KD",
+      "same_group": false,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_TEMP_SW",
+      "second": "IEO_COMUHIST_2_OXY",
+      "same_group": false,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_TEMP_SW",
+      "second": "IEO_COMUHIST_2_OXY_SAT",
+      "same_group": false,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_TEMP_SW",
+      "second": "IEO_COMUHIST_2_SAL",
+      "same_group": false,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_TEMP_SW",
+      "second": "IEO_COMUHIST_2_SPM",
+      "same_group": false,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_TEMP_SW",
+      "second": "IEO_COMUHIST_2_TEMP_SW",
+      "same_group": false,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_TEMP_SW",
+      "second": "IEO_COMUHIST_3_CHL",
+      "same_group": false,
+      "common_station_codes": 0,
+      "same_code_coordinate_agreements": 0,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_TEMP_SW",
+      "second": "IEO_COMUHIST_3_OXY",
+      "same_group": false,
+      "common_station_codes": 0,
+      "same_code_coordinate_agreements": 0,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_TEMP_SW",
+      "second": "IEO_COMUHIST_3_SPM",
+      "same_group": false,
+      "common_station_codes": 0,
+      "same_code_coordinate_agreements": 0,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_TEMP_SW",
+      "second": "IEO_COMUHIST_3_TEMP_SW",
+      "same_group": false,
+      "common_station_codes": 0,
+      "same_code_coordinate_agreements": 0,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_1_TEMP_SW",
+      "second": "IEO_COMUHIST_3_pH",
+      "same_group": false,
+      "common_station_codes": 0,
+      "same_code_coordinate_agreements": 0,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_2_CHL",
+      "second": "IEO_COMUHIST_2_KD",
+      "same_group": true,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 13
+    },
+    {
+      "first": "IEO_COMUHIST_2_CHL",
+      "second": "IEO_COMUHIST_2_OXY",
+      "same_group": true,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 13
+    },
+    {
+      "first": "IEO_COMUHIST_2_CHL",
+      "second": "IEO_COMUHIST_2_OXY_SAT",
+      "same_group": true,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 13
+    },
+    {
+      "first": "IEO_COMUHIST_2_CHL",
+      "second": "IEO_COMUHIST_2_SAL",
+      "same_group": true,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 13
+    },
+    {
+      "first": "IEO_COMUHIST_2_CHL",
+      "second": "IEO_COMUHIST_2_SPM",
+      "same_group": true,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 11
+    },
+    {
+      "first": "IEO_COMUHIST_2_CHL",
+      "second": "IEO_COMUHIST_2_TEMP_SW",
+      "same_group": true,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 13
+    },
+    {
+      "first": "IEO_COMUHIST_2_CHL",
+      "second": "IEO_COMUHIST_3_CHL",
+      "same_group": false,
+      "common_station_codes": 0,
+      "same_code_coordinate_agreements": 0,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_2_CHL",
+      "second": "IEO_COMUHIST_3_OXY",
+      "same_group": false,
+      "common_station_codes": 0,
+      "same_code_coordinate_agreements": 0,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_2_CHL",
+      "second": "IEO_COMUHIST_3_SPM",
+      "same_group": false,
+      "common_station_codes": 0,
+      "same_code_coordinate_agreements": 0,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_2_CHL",
+      "second": "IEO_COMUHIST_3_TEMP_SW",
+      "same_group": false,
+      "common_station_codes": 0,
+      "same_code_coordinate_agreements": 0,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_2_CHL",
+      "second": "IEO_COMUHIST_3_pH",
+      "same_group": false,
+      "common_station_codes": 0,
+      "same_code_coordinate_agreements": 0,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_2_KD",
+      "second": "IEO_COMUHIST_2_OXY",
+      "same_group": true,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 13
+    },
+    {
+      "first": "IEO_COMUHIST_2_KD",
+      "second": "IEO_COMUHIST_2_OXY_SAT",
+      "same_group": true,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 13
+    },
+    {
+      "first": "IEO_COMUHIST_2_KD",
+      "second": "IEO_COMUHIST_2_SAL",
+      "same_group": true,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 13
+    },
+    {
+      "first": "IEO_COMUHIST_2_KD",
+      "second": "IEO_COMUHIST_2_SPM",
+      "same_group": true,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 11
+    },
+    {
+      "first": "IEO_COMUHIST_2_KD",
+      "second": "IEO_COMUHIST_2_TEMP_SW",
+      "same_group": true,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 13
+    },
+    {
+      "first": "IEO_COMUHIST_2_KD",
+      "second": "IEO_COMUHIST_3_CHL",
+      "same_group": false,
+      "common_station_codes": 0,
+      "same_code_coordinate_agreements": 0,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_2_KD",
+      "second": "IEO_COMUHIST_3_OXY",
+      "same_group": false,
+      "common_station_codes": 0,
+      "same_code_coordinate_agreements": 0,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_2_KD",
+      "second": "IEO_COMUHIST_3_SPM",
+      "same_group": false,
+      "common_station_codes": 0,
+      "same_code_coordinate_agreements": 0,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_2_KD",
+      "second": "IEO_COMUHIST_3_TEMP_SW",
+      "same_group": false,
+      "common_station_codes": 0,
+      "same_code_coordinate_agreements": 0,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_2_KD",
+      "second": "IEO_COMUHIST_3_pH",
+      "same_group": false,
+      "common_station_codes": 0,
+      "same_code_coordinate_agreements": 0,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_2_OXY",
+      "second": "IEO_COMUHIST_2_OXY_SAT",
+      "same_group": true,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 13
+    },
+    {
+      "first": "IEO_COMUHIST_2_OXY",
+      "second": "IEO_COMUHIST_2_SAL",
+      "same_group": true,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 13
+    },
+    {
+      "first": "IEO_COMUHIST_2_OXY",
+      "second": "IEO_COMUHIST_2_SPM",
+      "same_group": true,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 11
+    },
+    {
+      "first": "IEO_COMUHIST_2_OXY",
+      "second": "IEO_COMUHIST_2_TEMP_SW",
+      "same_group": true,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 13
+    },
+    {
+      "first": "IEO_COMUHIST_2_OXY",
+      "second": "IEO_COMUHIST_3_CHL",
+      "same_group": false,
+      "common_station_codes": 0,
+      "same_code_coordinate_agreements": 0,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_2_OXY",
+      "second": "IEO_COMUHIST_3_OXY",
+      "same_group": false,
+      "common_station_codes": 0,
+      "same_code_coordinate_agreements": 0,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_2_OXY",
+      "second": "IEO_COMUHIST_3_SPM",
+      "same_group": false,
+      "common_station_codes": 0,
+      "same_code_coordinate_agreements": 0,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_2_OXY",
+      "second": "IEO_COMUHIST_3_TEMP_SW",
+      "same_group": false,
+      "common_station_codes": 0,
+      "same_code_coordinate_agreements": 0,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_2_OXY",
+      "second": "IEO_COMUHIST_3_pH",
+      "same_group": false,
+      "common_station_codes": 0,
+      "same_code_coordinate_agreements": 0,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_2_OXY_SAT",
+      "second": "IEO_COMUHIST_2_SAL",
+      "same_group": true,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 13
+    },
+    {
+      "first": "IEO_COMUHIST_2_OXY_SAT",
+      "second": "IEO_COMUHIST_2_SPM",
+      "same_group": true,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 11
+    },
+    {
+      "first": "IEO_COMUHIST_2_OXY_SAT",
+      "second": "IEO_COMUHIST_2_TEMP_SW",
+      "same_group": true,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 13
+    },
+    {
+      "first": "IEO_COMUHIST_2_OXY_SAT",
+      "second": "IEO_COMUHIST_3_CHL",
+      "same_group": false,
+      "common_station_codes": 0,
+      "same_code_coordinate_agreements": 0,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_2_OXY_SAT",
+      "second": "IEO_COMUHIST_3_OXY",
+      "same_group": false,
+      "common_station_codes": 0,
+      "same_code_coordinate_agreements": 0,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_2_OXY_SAT",
+      "second": "IEO_COMUHIST_3_SPM",
+      "same_group": false,
+      "common_station_codes": 0,
+      "same_code_coordinate_agreements": 0,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_2_OXY_SAT",
+      "second": "IEO_COMUHIST_3_TEMP_SW",
+      "same_group": false,
+      "common_station_codes": 0,
+      "same_code_coordinate_agreements": 0,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_2_OXY_SAT",
+      "second": "IEO_COMUHIST_3_pH",
+      "same_group": false,
+      "common_station_codes": 0,
+      "same_code_coordinate_agreements": 0,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_2_SAL",
+      "second": "IEO_COMUHIST_2_SPM",
+      "same_group": true,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 11
+    },
+    {
+      "first": "IEO_COMUHIST_2_SAL",
+      "second": "IEO_COMUHIST_2_TEMP_SW",
+      "same_group": true,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 13
+    },
+    {
+      "first": "IEO_COMUHIST_2_SAL",
+      "second": "IEO_COMUHIST_3_CHL",
+      "same_group": false,
+      "common_station_codes": 0,
+      "same_code_coordinate_agreements": 0,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_2_SAL",
+      "second": "IEO_COMUHIST_3_OXY",
+      "same_group": false,
+      "common_station_codes": 0,
+      "same_code_coordinate_agreements": 0,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_2_SAL",
+      "second": "IEO_COMUHIST_3_SPM",
+      "same_group": false,
+      "common_station_codes": 0,
+      "same_code_coordinate_agreements": 0,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_2_SAL",
+      "second": "IEO_COMUHIST_3_TEMP_SW",
+      "same_group": false,
+      "common_station_codes": 0,
+      "same_code_coordinate_agreements": 0,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_2_SAL",
+      "second": "IEO_COMUHIST_3_pH",
+      "same_group": false,
+      "common_station_codes": 0,
+      "same_code_coordinate_agreements": 0,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_2_SPM",
+      "second": "IEO_COMUHIST_2_TEMP_SW",
+      "same_group": true,
+      "common_station_codes": 3,
+      "same_code_coordinate_agreements": 3,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 11
+    },
+    {
+      "first": "IEO_COMUHIST_2_SPM",
+      "second": "IEO_COMUHIST_3_CHL",
+      "same_group": false,
+      "common_station_codes": 0,
+      "same_code_coordinate_agreements": 0,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_2_SPM",
+      "second": "IEO_COMUHIST_3_OXY",
+      "same_group": false,
+      "common_station_codes": 0,
+      "same_code_coordinate_agreements": 0,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_2_SPM",
+      "second": "IEO_COMUHIST_3_SPM",
+      "same_group": false,
+      "common_station_codes": 0,
+      "same_code_coordinate_agreements": 0,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_2_SPM",
+      "second": "IEO_COMUHIST_3_TEMP_SW",
+      "same_group": false,
+      "common_station_codes": 0,
+      "same_code_coordinate_agreements": 0,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_2_SPM",
+      "second": "IEO_COMUHIST_3_pH",
+      "same_group": false,
+      "common_station_codes": 0,
+      "same_code_coordinate_agreements": 0,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_2_TEMP_SW",
+      "second": "IEO_COMUHIST_3_CHL",
+      "same_group": false,
+      "common_station_codes": 0,
+      "same_code_coordinate_agreements": 0,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_2_TEMP_SW",
+      "second": "IEO_COMUHIST_3_OXY",
+      "same_group": false,
+      "common_station_codes": 0,
+      "same_code_coordinate_agreements": 0,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_2_TEMP_SW",
+      "second": "IEO_COMUHIST_3_SPM",
+      "same_group": false,
+      "common_station_codes": 0,
+      "same_code_coordinate_agreements": 0,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_2_TEMP_SW",
+      "second": "IEO_COMUHIST_3_TEMP_SW",
+      "same_group": false,
+      "common_station_codes": 0,
+      "same_code_coordinate_agreements": 0,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_2_TEMP_SW",
+      "second": "IEO_COMUHIST_3_pH",
+      "same_group": false,
+      "common_station_codes": 0,
+      "same_code_coordinate_agreements": 0,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 0
+    },
+    {
+      "first": "IEO_COMUHIST_3_CHL",
+      "second": "IEO_COMUHIST_3_OXY",
+      "same_group": true,
+      "common_station_codes": 4,
+      "same_code_coordinate_agreements": 4,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 128
+    },
+    {
+      "first": "IEO_COMUHIST_3_CHL",
+      "second": "IEO_COMUHIST_3_SPM",
+      "same_group": true,
+      "common_station_codes": 4,
+      "same_code_coordinate_agreements": 4,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 112
+    },
+    {
+      "first": "IEO_COMUHIST_3_CHL",
+      "second": "IEO_COMUHIST_3_TEMP_SW",
+      "same_group": true,
+      "common_station_codes": 4,
+      "same_code_coordinate_agreements": 4,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 128
+    },
+    {
+      "first": "IEO_COMUHIST_3_CHL",
+      "second": "IEO_COMUHIST_3_pH",
+      "same_group": true,
+      "common_station_codes": 4,
+      "same_code_coordinate_agreements": 4,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 105
+    },
+    {
+      "first": "IEO_COMUHIST_3_OXY",
+      "second": "IEO_COMUHIST_3_SPM",
+      "same_group": true,
+      "common_station_codes": 4,
+      "same_code_coordinate_agreements": 4,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 119
+    },
+    {
+      "first": "IEO_COMUHIST_3_OXY",
+      "second": "IEO_COMUHIST_3_TEMP_SW",
+      "same_group": true,
+      "common_station_codes": 4,
+      "same_code_coordinate_agreements": 4,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 136
+    },
+    {
+      "first": "IEO_COMUHIST_3_OXY",
+      "second": "IEO_COMUHIST_3_pH",
+      "same_group": true,
+      "common_station_codes": 4,
+      "same_code_coordinate_agreements": 4,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 108
+    },
+    {
+      "first": "IEO_COMUHIST_3_SPM",
+      "second": "IEO_COMUHIST_3_TEMP_SW",
+      "same_group": true,
+      "common_station_codes": 4,
+      "same_code_coordinate_agreements": 4,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 120
+    },
+    {
+      "first": "IEO_COMUHIST_3_SPM",
+      "second": "IEO_COMUHIST_3_pH",
+      "same_group": true,
+      "common_station_codes": 4,
+      "same_code_coordinate_agreements": 4,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 109
+    },
+    {
+      "first": "IEO_COMUHIST_3_TEMP_SW",
+      "second": "IEO_COMUHIST_3_pH",
+      "same_group": true,
+      "common_station_codes": 4,
+      "same_code_coordinate_agreements": 4,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_time_labels": 109
+    }
+  ],
+  "group2_depth_pair_screens": [
+    {
+      "first": "IEO_COMUHIST_2_CHL",
+      "second": "IEO_COMUHIST_2_KD",
+      "shared_keys": 117,
+      "common_finite": 117,
+      "strict_matches": 117,
+      "first_finite_second_missing": 0,
+      "second_finite_first_missing": 0,
+      "first_finite_keys_absent_second": 0,
+      "second_finite_keys_absent_first": 0
+    },
+    {
+      "first": "IEO_COMUHIST_2_CHL",
+      "second": "IEO_COMUHIST_2_OXY",
+      "shared_keys": 117,
+      "common_finite": 117,
+      "strict_matches": 117,
+      "first_finite_second_missing": 0,
+      "second_finite_first_missing": 0,
+      "first_finite_keys_absent_second": 0,
+      "second_finite_keys_absent_first": 0
+    },
+    {
+      "first": "IEO_COMUHIST_2_CHL",
+      "second": "IEO_COMUHIST_2_OXY_SAT",
+      "shared_keys": 117,
+      "common_finite": 117,
+      "strict_matches": 117,
+      "first_finite_second_missing": 0,
+      "second_finite_first_missing": 0,
+      "first_finite_keys_absent_second": 0,
+      "second_finite_keys_absent_first": 0
+    },
+    {
+      "first": "IEO_COMUHIST_2_CHL",
+      "second": "IEO_COMUHIST_2_SAL",
+      "shared_keys": 117,
+      "common_finite": 117,
+      "strict_matches": 117,
+      "first_finite_second_missing": 0,
+      "second_finite_first_missing": 0,
+      "first_finite_keys_absent_second": 0,
+      "second_finite_keys_absent_first": 0
+    },
+    {
+      "first": "IEO_COMUHIST_2_CHL",
+      "second": "IEO_COMUHIST_2_SPM",
+      "shared_keys": 99,
+      "common_finite": 96,
+      "strict_matches": 94,
+      "first_finite_second_missing": 3,
+      "second_finite_first_missing": 0,
+      "first_finite_keys_absent_second": 18,
+      "second_finite_keys_absent_first": 0
+    },
+    {
+      "first": "IEO_COMUHIST_2_CHL",
+      "second": "IEO_COMUHIST_2_TEMP_SW",
+      "shared_keys": 117,
+      "common_finite": 117,
+      "strict_matches": 117,
+      "first_finite_second_missing": 0,
+      "second_finite_first_missing": 0,
+      "first_finite_keys_absent_second": 0,
+      "second_finite_keys_absent_first": 0
+    },
+    {
+      "first": "IEO_COMUHIST_2_KD",
+      "second": "IEO_COMUHIST_2_OXY",
+      "shared_keys": 117,
+      "common_finite": 117,
+      "strict_matches": 117,
+      "first_finite_second_missing": 0,
+      "second_finite_first_missing": 0,
+      "first_finite_keys_absent_second": 0,
+      "second_finite_keys_absent_first": 0
+    },
+    {
+      "first": "IEO_COMUHIST_2_KD",
+      "second": "IEO_COMUHIST_2_OXY_SAT",
+      "shared_keys": 117,
+      "common_finite": 117,
+      "strict_matches": 117,
+      "first_finite_second_missing": 0,
+      "second_finite_first_missing": 0,
+      "first_finite_keys_absent_second": 0,
+      "second_finite_keys_absent_first": 0
+    },
+    {
+      "first": "IEO_COMUHIST_2_KD",
+      "second": "IEO_COMUHIST_2_SAL",
+      "shared_keys": 117,
+      "common_finite": 117,
+      "strict_matches": 117,
+      "first_finite_second_missing": 0,
+      "second_finite_first_missing": 0,
+      "first_finite_keys_absent_second": 0,
+      "second_finite_keys_absent_first": 0
+    },
+    {
+      "first": "IEO_COMUHIST_2_KD",
+      "second": "IEO_COMUHIST_2_SPM",
+      "shared_keys": 99,
+      "common_finite": 96,
+      "strict_matches": 94,
+      "first_finite_second_missing": 3,
+      "second_finite_first_missing": 0,
+      "first_finite_keys_absent_second": 18,
+      "second_finite_keys_absent_first": 0
+    },
+    {
+      "first": "IEO_COMUHIST_2_KD",
+      "second": "IEO_COMUHIST_2_TEMP_SW",
+      "shared_keys": 117,
+      "common_finite": 117,
+      "strict_matches": 117,
+      "first_finite_second_missing": 0,
+      "second_finite_first_missing": 0,
+      "first_finite_keys_absent_second": 0,
+      "second_finite_keys_absent_first": 0
+    },
+    {
+      "first": "IEO_COMUHIST_2_OXY",
+      "second": "IEO_COMUHIST_2_OXY_SAT",
+      "shared_keys": 117,
+      "common_finite": 117,
+      "strict_matches": 117,
+      "first_finite_second_missing": 0,
+      "second_finite_first_missing": 0,
+      "first_finite_keys_absent_second": 0,
+      "second_finite_keys_absent_first": 0
+    },
+    {
+      "first": "IEO_COMUHIST_2_OXY",
+      "second": "IEO_COMUHIST_2_SAL",
+      "shared_keys": 117,
+      "common_finite": 117,
+      "strict_matches": 117,
+      "first_finite_second_missing": 0,
+      "second_finite_first_missing": 0,
+      "first_finite_keys_absent_second": 0,
+      "second_finite_keys_absent_first": 0
+    },
+    {
+      "first": "IEO_COMUHIST_2_OXY",
+      "second": "IEO_COMUHIST_2_SPM",
+      "shared_keys": 99,
+      "common_finite": 96,
+      "strict_matches": 94,
+      "first_finite_second_missing": 3,
+      "second_finite_first_missing": 0,
+      "first_finite_keys_absent_second": 18,
+      "second_finite_keys_absent_first": 0
+    },
+    {
+      "first": "IEO_COMUHIST_2_OXY",
+      "second": "IEO_COMUHIST_2_TEMP_SW",
+      "shared_keys": 117,
+      "common_finite": 117,
+      "strict_matches": 117,
+      "first_finite_second_missing": 0,
+      "second_finite_first_missing": 0,
+      "first_finite_keys_absent_second": 0,
+      "second_finite_keys_absent_first": 0
+    },
+    {
+      "first": "IEO_COMUHIST_2_OXY_SAT",
+      "second": "IEO_COMUHIST_2_SAL",
+      "shared_keys": 117,
+      "common_finite": 117,
+      "strict_matches": 117,
+      "first_finite_second_missing": 0,
+      "second_finite_first_missing": 0,
+      "first_finite_keys_absent_second": 0,
+      "second_finite_keys_absent_first": 0
+    },
+    {
+      "first": "IEO_COMUHIST_2_OXY_SAT",
+      "second": "IEO_COMUHIST_2_SPM",
+      "shared_keys": 99,
+      "common_finite": 96,
+      "strict_matches": 94,
+      "first_finite_second_missing": 3,
+      "second_finite_first_missing": 0,
+      "first_finite_keys_absent_second": 18,
+      "second_finite_keys_absent_first": 0
+    },
+    {
+      "first": "IEO_COMUHIST_2_OXY_SAT",
+      "second": "IEO_COMUHIST_2_TEMP_SW",
+      "shared_keys": 117,
+      "common_finite": 117,
+      "strict_matches": 117,
+      "first_finite_second_missing": 0,
+      "second_finite_first_missing": 0,
+      "first_finite_keys_absent_second": 0,
+      "second_finite_keys_absent_first": 0
+    },
+    {
+      "first": "IEO_COMUHIST_2_SAL",
+      "second": "IEO_COMUHIST_2_SPM",
+      "shared_keys": 99,
+      "common_finite": 96,
+      "strict_matches": 94,
+      "first_finite_second_missing": 3,
+      "second_finite_first_missing": 0,
+      "first_finite_keys_absent_second": 18,
+      "second_finite_keys_absent_first": 0
+    },
+    {
+      "first": "IEO_COMUHIST_2_SAL",
+      "second": "IEO_COMUHIST_2_TEMP_SW",
+      "shared_keys": 117,
+      "common_finite": 117,
+      "strict_matches": 117,
+      "first_finite_second_missing": 0,
+      "second_finite_first_missing": 0,
+      "first_finite_keys_absent_second": 0,
+      "second_finite_keys_absent_first": 0
+    },
+    {
+      "first": "IEO_COMUHIST_2_SPM",
+      "second": "IEO_COMUHIST_2_TEMP_SW",
+      "shared_keys": 99,
+      "common_finite": 96,
+      "strict_matches": 94,
+      "first_finite_second_missing": 0,
+      "second_finite_first_missing": 3,
+      "first_finite_keys_absent_second": 0,
+      "second_finite_keys_absent_first": 18
+    }
+  ],
+  "analytical_fraction_screens": [
+    {
+      "parameter": "NO2",
+      "shared_keys": 66,
+      "common_finite": 56,
+      "strict_matches": 0,
+      "first_finite_second_missing": 1,
+      "second_finite_first_missing": 7,
+      "first_finite_keys_absent_second": 0,
+      "second_finite_keys_absent_first": 0,
+      "post_oxidation_below_unoxidized": 6
+    },
+    {
+      "parameter": "NO3",
+      "shared_keys": 66,
+      "common_finite": 62,
+      "strict_matches": 0,
+      "first_finite_second_missing": 1,
+      "second_finite_first_missing": 1,
+      "first_finite_keys_absent_second": 0,
+      "second_finite_keys_absent_first": 0,
+      "post_oxidation_below_unoxidized": 0
+    },
+    {
+      "parameter": "PO4",
+      "shared_keys": 66,
+      "common_finite": 62,
+      "strict_matches": 0,
+      "first_finite_second_missing": 1,
+      "second_finite_first_missing": 1,
+      "first_finite_keys_absent_second": 0,
+      "second_finite_keys_absent_first": 0,
+      "post_oxidation_below_unoxidized": 0
+    },
+    {
+      "parameter": "SiO4",
+      "shared_keys": 54,
+      "common_finite": 51,
+      "strict_matches": 0,
+      "first_finite_second_missing": 1,
+      "second_finite_first_missing": 0,
+      "first_finite_keys_absent_second": 12,
+      "second_finite_keys_absent_first": 0,
+      "post_oxidation_below_unoxidized": 4
+    }
+  ],
+  "modern_coordinate_comparison": {
+    "reference": "Oceanography/TEMP_SW/DMMEM_BELICH_TEMP_SW.nc",
+    "sha256": "43eda236cb2330b26b1fd6c10a11d2f99ebe6305afa2c39eae7730a760481701",
+    "groups": [
+      {
+        "group": 1,
+        "common_station_codes": 3,
+        "same_code_coordinate_agreements": 0,
+        "same_code_coordinate_disagreements": 3,
+        "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+        "unique_other_code_targets": 0,
+        "same_code_distance_m": {
+          "A": 912.72,
+          "B": 1064.84,
+          "C": 1050.9
+        }
+      },
+      {
+        "group": 2,
+        "common_station_codes": 3,
+        "same_code_coordinate_agreements": 0,
+        "same_code_coordinate_disagreements": 3,
+        "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+        "unique_other_code_targets": 0,
+        "same_code_distance_m": {
+          "A": 912.72,
+          "B": 1064.84,
+          "C": 1050.9
+        }
+      },
+      {
+        "group": 3,
+        "common_station_codes": 0,
+        "same_code_coordinate_agreements": 0,
+        "same_code_coordinate_disagreements": 0,
+        "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+        "unique_other_code_targets": 0,
+        "same_code_distance_m": {}
+      }
+    ]
+  },
+  "original_payload_obtained": false,
+  "production_approved": false
+}
