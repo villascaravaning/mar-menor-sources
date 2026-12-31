@@ -1,0 +1,391 @@
+{
+  "reviewed_on": "2026-12-31",
+  "scope": "Public metadata and published methodology only; not independent original observation payloads. No unauthorized data access, no curve digitization, no new calibration.",
+  "probes": [
+    {
+      "name": "nodc-hobo",
+      "url": "https://nodc.ieo.es/geonetwork/srv/eng/csw?request=GetRecords&service=CSW&version=2.0.2&namespace=xmlns%28csw%3Dhttp%3A%2F%2Fwww.opengis.net%2Fcat%2Fcsw%2F2.0.2%29&constraint=AnyText+LIKE+%27%25HOBO%25%27&constraintLanguage=CQL_TEXT&constraint_language_version=1.1.0&typeNames=csw%3ARecord&resultType=results&elementSetName=summary&maxRecords=50",
+      "status": 200,
+      "final_url": "https://nodc.ieo.es/geonetwork/srv/eng/csw?request=GetRecords&service=CSW&version=2.0.2&namespace=xmlns%28csw%3Dhttp%3A%2F%2Fwww.opengis.net%2Fcat%2Fcsw%2F2.0.2%29&constraint=AnyText+LIKE+%27%25HOBO%25%27&constraintLanguage=CQL_TEXT&constraint_language_version=1.1.0&typeNames=csw%3ARecord&resultType=results&elementSetName=summary&maxRecords=50",
+      "bytes": 17812,
+      "sha256": "7776a0c1bea430b6b0dbc63d67901debab2b85171234ffd1a726e0d6aa61f8e2",
+      "content_type": "application/xml;charset=UTF-8",
+      "search_results": {
+        "numberOfRecordsMatched": "6",
+        "numberOfRecordsReturned": "6",
+        "elementSet": "summary",
+        "nextRecord": "0"
+      },
+      "records": [
+        {
+          "title": "Station Is. Porros",
+          "id": "18914ead-30a7-43b6-9dcf-389b4d89f795"
+        },
+        {
+          "title": "Station Is. Aire",
+          "id": "95ace8e1-5c01-49ca-9d29-dc71769833a9"
+        },
+        {
+          "title": "Station Sa Foradada",
+          "id": "5cfdb4dd-1f8b-4536-b052-1d0a7ab8065d"
+        },
+        {
+          "title": "Station Is. Porros",
+          "id": "c0aca42b-9c8f-420f-ac08-440d4f0ee504"
+        },
+        {
+          "title": "Station Is. Aire",
+          "id": "c92eb055-9338-40f5-a991-6393003185a7"
+        },
+        {
+          "title": "Station Sa Foradada",
+          "id": "39a4d9f9-5da2-45b6-a9e3-76a3c83450b6"
+        }
+      ]
+    },
+    {
+      "name": "nodc-ieo-hobo",
+      "url": "https://nodc.ieo.es/geonetwork/srv/eng/csw?request=GetRecords&service=CSW&version=2.0.2&namespace=xmlns%28csw%3Dhttp%3A%2F%2Fwww.opengis.net%2Fcat%2Fcsw%2F2.0.2%29&constraint=AnyText+LIKE+%27%25IEO_HOBO%25%27&constraintLanguage=CQL_TEXT&constraint_language_version=1.1.0&typeNames=csw%3ARecord&resultType=results&elementSetName=summary&maxRecords=50",
+      "status": 200,
+      "final_url": "https://nodc.ieo.es/geonetwork/srv/eng/csw?request=GetRecords&service=CSW&version=2.0.2&namespace=xmlns%28csw%3Dhttp%3A%2F%2Fwww.opengis.net%2Fcat%2Fcsw%2F2.0.2%29&constraint=AnyText+LIKE+%27%25IEO_HOBO%25%27&constraintLanguage=CQL_TEXT&constraint_language_version=1.1.0&typeNames=csw%3ARecord&resultType=results&elementSetName=summary&maxRecords=50",
+      "bytes": 491,
+      "sha256": "1d942b7ff96344324ea4c6d429147dcfebf51ce774f133fc0a119a1933530189",
+      "content_type": "application/xml;charset=UTF-8",
+      "search_results": {
+        "numberOfRecordsMatched": "0",
+        "numberOfRecordsReturned": "0",
+        "elementSet": "summary",
+        "nextRecord": "0"
+      },
+      "records": []
+    },
+    {
+      "name": "nodc-lo-pagan",
+      "url": "https://nodc.ieo.es/geonetwork/srv/eng/csw?request=GetRecords&service=CSW&version=2.0.2&namespace=xmlns%28csw%3Dhttp%3A%2F%2Fwww.opengis.net%2Fcat%2Fcsw%2F2.0.2%29&constraint=AnyText+LIKE+%27%25Lo+Pag%C3%A1n%25%27&constraintLanguage=CQL_TEXT&constraint_language_version=1.1.0&typeNames=csw%3ARecord&resultType=results&elementSetName=summary&maxRecords=50",
+      "status": 200,
+      "final_url": "https://nodc.ieo.es/geonetwork/srv/eng/csw?request=GetRecords&service=CSW&version=2.0.2&namespace=xmlns%28csw%3Dhttp%3A%2F%2Fwww.opengis.net%2Fcat%2Fcsw%2F2.0.2%29&constraint=AnyText+LIKE+%27%25Lo+Pag%C3%A1n%25%27&constraintLanguage=CQL_TEXT&constraint_language_version=1.1.0&typeNames=csw%3ARecord&resultType=results&elementSetName=summary&maxRecords=50",
+      "bytes": 133596,
+      "sha256": "a84f32ced73ac865c610ddd0bbbde53087d2ccd5294798550e1d94b14c99174c",
+      "content_type": "application/xml;charset=UTF-8",
+      "search_results": {
+        "numberOfRecordsMatched": "271",
+        "numberOfRecordsReturned": "50",
+        "elementSet": "summary",
+        "nextRecord": "51"
+      },
+      "returned_titles_count": 50,
+      "exact_target_titles_matched": 0
+    },
+    {
+      "name": "datacite-hobo",
+      "url": "https://api.datacite.org/dois?query=HOBO+AND+%22Mar+Menor%22&page%5Bsize%5D=100",
+      "status": 200,
+      "final_url": "https://api.datacite.org/dois?query=HOBO+AND+%22Mar+Menor%22&page%5Bsize%5D=100",
+      "bytes": 158,
+      "sha256": "003cd00f1df128f72b8e8bc73833aaf9e7550a164f2df50a3d3069294a1c7520",
+      "content_type": "application/json; charset=utf-8",
+      "total": 0,
+      "records": []
+    },
+    {
+      "name": "datacite-copernicus",
+      "url": "https://api.datacite.org/dois/10.48670/moi-00173",
+      "status": 200,
+      "final_url": "https://api.datacite.org/dois/10.48670/moi-00173",
+      "bytes": 4850,
+      "sha256": "65d83f63d8c2fad349a820440788eceb3f0d8c0e0652af1956f3388df033332e",
+      "content_type": "application/json; charset=utf-8",
+      "title": [
+        {
+          "lang": "en",
+          "title": "Mediterranean Sea - High Resolution L4 Sea Surface Temperature Reprocessed"
+        }
+      ],
+      "url_of_record": "https://resources.marine.copernicus.eu/product-detail/SST_MED_SST_L4_REP_OBSERVATIONS_010_021/INFORMATION",
+      "rights": [],
+      "dates": [
+        {
+          "date": "2015",
+          "dateType": "Issued"
+        }
+      ],
+      "version": null
+    },
+    {
+      "name": "stac-root",
+      "url": "https://stac.marine.copernicus.eu/metadata/catalog.stac.json",
+      "status": 200,
+      "final_url": "https://stac.marine.copernicus.eu/metadata/catalog.stac.json",
+      "bytes": 72613,
+      "sha256": "c75bff3e65ddd03e8be54614a0c17c700797d5c7fcb01401c1d0a591980e74cf",
+      "content_type": "application/json",
+      "stac_version": "1.0.0",
+      "links_matching_product": [
+        {
+          "rel": "child",
+          "href": "SST_MED_SST_L4_REP_OBSERVATIONS_010_021/product.stac.json",
+          "title": "SST_MED_SST_L4_REP_OBSERVATIONS_010_021",
+          "type": "application/json"
+        }
+      ]
+    },
+    {
+      "name": "ieo-2023-report",
+      "url": "https://www.ieo.es/documents/10640/7712843/informe%2BIEO_agosto_2023.pdf/1e8e6e86-268a-4197-8cea-25b51f86cab3",
+      "status": 404
+    },
+    {
+      "name": "ieo-2025-report",
+      "url": "https://www.miteco.gob.es/content/dam/miteco/es/ministerio/planes-estrategias/mar-menor/Informe_IEO_JUL25_Olas%20de%20calor%20marinas.pdf",
+      "status": 200,
+      "final_url": "https://www.miteco.gob.es/content/dam/miteco/es/ministerio/planes-estrategias/mar-menor/Informe_IEO_JUL25_Olas%20de%20calor%20marinas.pdf",
+      "bytes": 942878,
+      "sha256": "c58ec93734c6c0a2583f63bf3db1e907d1bd8b40d31f6b183543359921fbe70a",
+      "content_type": "application/pdf",
+      "note": "Official report links product DOI and states HOBO at 1.5 m. No exact data files."
+    },
+    {
+      "name": "alicante-thesis",
+      "url": "https://observatorio-cientifico.ua.es/documentos/6734fc30030ea917ad914d70",
+      "status": 200,
+      "final_url": "https://observatorio-cientifico.ua.es/documentos/6734fc30030ea917ad914d70",
+      "bytes": 67724,
+      "sha256": "dc9abe0c29fee0e45cf3c817484b33b8661bb4a1d7cece0b8f855c5b51018001",
+      "content_type": "text/html;charset=UTF-8"
+    },
+    {
+      "name": "murcia-thesis",
+      "url": "https://portalinvestigacion.um.es/documentos/69308b466431ec5ce798bd3d?lang=es",
+      "status": 200,
+      "final_url": "https://portalinvestigacion.um.es/documentos/69308b466431ec5ce798bd3d?lang=es",
+      "bytes": 68781,
+      "sha256": "d91fef692b44bab42152093471fe58a3b54e98f33533fb884fd3e582269e1c40",
+      "content_type": "text/html;charset=UTF-8"
+    },
+    {
+      "name": "stac-product",
+      "url": "https://stac.marine.copernicus.eu/metadata/SST_MED_SST_L4_REP_OBSERVATIONS_010_021/product.stac.json",
+      "status": 200,
+      "bytes": 9207,
+      "sha256": "2c3ca826ebb9006f92ac55ed04c3e8618d750e3aa1d41fb43035884ad54814f5",
+      "content_type": "application/json",
+      "final_url": "https://stac.marine.copernicus.eu/metadata/SST_MED_SST_L4_REP_OBSERVATIONS_010_021/product.stac.json",
+      "id": "SST_MED_SST_L4_REP_OBSERVATIONS_010_021",
+      "license": "proprietary",
+      "description": "Mediterranean Sea - High Resolution L4 Sea Surface Temperature Reprocessed",
+      "extent": {
+        "spatial": {
+          "bbox": [
+            [
+              -18.125,
+              30.125,
+              36.32500076293945,
+              46.025001525878906
+            ]
+          ]
+        },
+        "temporal": {
+          "interval": [
+            [
+              "1981-08-25T00:00:00Z",
+              "2026-12-01T00:00:00Z"
+            ]
+          ]
+        }
+      },
+      "items": [
+        {
+          "rel": "item",
+          "href": "cmems_SST_MED_SST_L4_REP_OBSERVATIONS_010_021_202411/dataset.stac.json",
+          "title": "All data",
+          "type": "application/json"
+        },
+        {
+          "rel": "license",
+          "href": "https://marine.copernicus.eu/user-corner/service-commitments-and-licence",
+          "title": "Copernicus Marine Service Commitments and Licence",
+          "type": "text/html"
+        }
+      ],
+      "citation_doi": "10.48670/moi-00173",
+      "note": "Product license label proprietary with linked service licence; public STAC metadata only. Not a data access permission."
+    },
+    {
+      "name": "stac-dataset-0",
+      "url": "https://stac.marine.copernicus.eu/metadata/SST_MED_SST_L4_REP_OBSERVATIONS_010_021/cmems_SST_MED_SST_L4_REP_OBSERVATIONS_010_021_202411/dataset.stac.json",
+      "status": 200,
+      "bytes": 16546,
+      "sha256": "b035a4342a7cc56ecb10d12b3a689a613cfd40bcedde1d3fb74b178be8bceb61",
+      "content_type": "application/json",
+      "final_url": "https://stac.marine.copernicus.eu/metadata/SST_MED_SST_L4_REP_OBSERVATIONS_010_021/cmems_SST_MED_SST_L4_REP_OBSERVATIONS_010_021_202411/dataset.stac.json",
+      "id": "cmems_SST_MED_SST_L4_REP_OBSERVATIONS_010_021_202411",
+      "properties": {
+        "datetime": null,
+        "start_datetime": "1982-01-01T00:00:00Z",
+        "end_datetime": "2026-12-01T00:00:00Z",
+        "title": "Mediterranean Sea SST Analysis L4, Reprocessed using ESA CCI SST v.3.0 and PFV53 data, 0.05 deg. daily (cmems_SST_MED_SST_L4_REP_OBSERVATIONS_010_021)"
+      },
+      "assets": {
+        "native": {
+          "type": "application/x-netcdf",
+          "roles": [
+            "data"
+          ]
+        },
+        "wmts": {
+          "type": "application/xml",
+          "roles": [
+            "visual"
+          ]
+        },
+        "timeChunked": {
+          "type": "application/vnd+zarr",
+          "roles": [
+            "data"
+          ]
+        },
+        "geoChunked": {
+          "type": "application/vnd+zarr",
+          "roles": [
+            "data"
+          ]
+        }
+      },
+      "version_metadata": {
+        "product_version": "3.0",
+        "admp_released_date": "2024-11-26T13:00:00.000Z",
+        "admp_sample_period": "day",
+        "processing_level": "L4",
+        "spatial_resolution": "0.05 degree",
+        "originalLicense": "free registration at Copernicus Marine Service (http://marine.copernicus.eu/web/56-user-registration-form.php)",
+        "source": "[1982-present] ESA CCI SST v.3.0 L3C product (SST at 0.2m); [1982-2014] Pathfinder-PFV5.3 L3C product (SST skin)"
+      },
+      "variable_names": [
+        "analysed_sst",
+        "analysis_error",
+        "mask",
+        "sea_ice_fraction"
+      ],
+      "note": "Current 202411 catalog item postdates the 2023 calibration report and September 2024 thesis defense. No exact historic source-version match to pinned Zenodo; no data assets requested."
+    },
+    {
+      "name": "rua-discovery",
+      "url": "https://rua.ua.es/server/api/discover/search/objects?query=%22Jim%C3%A9nez+Casero%22+%22colapso%22&size=20",
+      "status": 200,
+      "bytes": 44050,
+      "sha256": "b8c6dc119fb99538689888406a290c641d44e2a4d222902cb6f36355b9114cc6",
+      "content_type": "application/hal+json;charset=UTF-8",
+      "final_url": "https://rua.ua.es/server/api/discover/search/objects?query=%22Jim%C3%A9nez+Casero%22+%22colapso%22&size=20",
+      "count": 2,
+      "target_item": {
+        "name": "Contribución al conocimiento de los mecanismos de colapso de las praderas de angiospermas marinas mediterráneas, Posidonia oceanica y Cymodocea nodosa, bajo los efectos de aportes de nutrientes antrópicos: implicaciones para la gestión de ecosistemas marinos costeros",
+        "handle": "10045/159296",
+        "rights": [
+          {
+            "value": "info:eu-repo/semantics/openAccess",
+            "language": null,
+            "authority": null,
+            "confidence": -1,
+            "place": 0
+          }
+        ],
+        "license": "CC BY-NC-ND 4.0, according to public repository item metadata"
+      }
+    },
+    {
+      "name": "digitum-discovery",
+      "url": "https://digitum.um.es/server/api/discover/search/objects?query=%22Variaciones+espacio-temporales+de+las+praderas%22&size=20",
+      "status": 403
+    },
+    {
+      "name": "rua-thesis-bundles",
+      "url": "https://rua.ua.es/server/api/core/items/3768861d-d3e3-47dd-afa6-c14bb8b2ecaf/bundles",
+      "status": 200,
+      "bytes": 4058,
+      "sha256": "51450a0fe0af5e887dd58195da01d4074f4852cd5b397f3eda469cd4cc388c44",
+      "content_type": "application/hal+json;charset=UTF-8",
+      "final_url": "https://rua.ua.es/server/api/core/items/3768861d-d3e3-47dd-afa6-c14bb8b2ecaf/bundles",
+      "names": [
+        "ORIGINAL",
+        "LICENSE",
+        "TEXT",
+        "THUMBNAIL"
+      ]
+    },
+    {
+      "name": "rua-thesis-bitstreams",
+      "url": "https://rua.ua.es/server/api/core/bundles/23c650c9-5f6b-4a61-9485-b109741dfa57/bitstreams",
+      "status": 200,
+      "bytes": 1887,
+      "sha256": "84f127b07edc5f2b67bbf63aae1a635fbed8e33980a9a7ad466670fe4a0370f8",
+      "content_type": "application/hal+json;charset=UTF-8",
+      "final_url": "https://rua.ua.es/server/api/core/bundles/23c650c9-5f6b-4a61-9485-b109741dfa57/bitstreams",
+      "files": [
+        {
+          "name": "tesis_judit_jimenez_casero.pdf",
+          "sizeBytes": 13781914,
+          "id": "306a9333-f0b1-47fa-baaa-6fc10713627b"
+        }
+      ]
+    },
+    {
+      "name": "rua-thesis-pdf",
+      "url": "https://rua.ua.es/server/api/core/bitstreams/306a9333-f0b1-47fa-baaa-6fc10713627b/content",
+      "status": 200,
+      "bytes": 13781914,
+      "sha256": "78eab388e614c1a70ee181f948e00b58bd50a3f0528a0765c9af3aaaf1cf137b",
+      "content_type": "application/pdf;charset=UTF-8",
+      "final_url": "https://rua.ua.es/server/api/core/bitstreams/306a9333-f0b1-47fa-baaa-6fc10713627b/content",
+      "pdf_pages": 271,
+      "note": "Privately read chapter 1 printed p.72–73: daily satellite minus logger differences, annual day-of-year error pattern, subtract correction; reference logger described at 1.5 m and central basin. No numerical correction vector or raw files identified."
+    },
+    {
+      "name": "murcia-thesis-handle",
+      "url": "https://hdl.handle.net/10201/177372",
+      "status": 403
+    },
+    {
+      "name": "miteco-2023-report",
+      "url": "https://www.miteco.gob.es/content/dam/miteco/es/ministerio/planes-estrategias/mar-menor/informe%20IEO_agosto_2023.pdf",
+      "status": 200,
+      "bytes": 4270394,
+      "sha256": "d2b9d5b0c80c37ee183ac6525b347c460ddacb5ba57edb557f1c1437bd0fec25",
+      "content_type": "application/pdf",
+      "note": "Official public mirror; ANNEX II printed p.48 describes calibration by day of year, using port Lo Pagán 1–1.5m HOBO and SMLG. Figure not digitized."
+    }
+  ],
+  "pinned_documentation_rechecked": [
+    {
+      "name": "measurement_and_analytical_methods.xlsx",
+      "sha256": "bdb2bc893baf08b442dca67b0e8e21ecdfc32ebb7bcb52fe2b4ce13acaaf552f",
+      "matches_pinned_manifest": true
+    },
+    {
+      "name": "sampling_and_monitoring_locations.pdf",
+      "sha256": "17c01465388faafe7624c728fde66b7ee757f18c8abe92ce7cf674e0dea70e33",
+      "matches_pinned_manifest": true
+    }
+  ],
+  "integrated_reference_numbers_37_38": [
+    {
+      "number": 37,
+      "repository": "https://hdl.handle.net/10045/159296"
+    },
+    {
+      "number": 38,
+      "repository": "https://hdl.handle.net/10201/177372"
+    }
+  ],
+  "provider_documentation": {
+    "product": "https://data.marine.copernicus.eu/product/SST_MED_SST_L4_REP_OBSERVATIONS_010_021/description",
+    "services": "https://data.marine.copernicus.eu/product/SST_MED_SST_L4_REP_OBSERVATIONS_010_021/services",
+    "access": "https://help.marine.copernicus.eu/en/articles/4854800-how-to-open-and-visualize-copernicus-marine-data-using-python",
+    "license": "https://marine.copernicus.eu/user-corner/service-commitments-and-licence",
+    "citation": "https://help.marine.copernicus.eu/en/articles/4444611-citing-copernicus-marine-products-and-services",
+    "logger_manual": "https://www.onsetcomp.com/sites/default/files/resources-documents/10366-I%20U22-001%20Manual.pdf"
+  },
+  "authenticated_satellite_payload_requested": false,
+  "original_logger_payload_obtained": false,
+  "reproduced_calibration": false,
+  "external_requests_sent": false
+}
