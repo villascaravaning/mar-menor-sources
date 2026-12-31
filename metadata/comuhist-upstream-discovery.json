@@ -1,0 +1,224 @@
+{
+  "reviewed_on": "2026-12-31",
+  "scope": "Bounded public catalogue and bibliographic review; zero matches is query-specific. Original measurement files not obtained; no reuse permission inferred.",
+  "probes": [
+    {
+      "name": "nodc-comuhist",
+      "url": "https://nodc.ieo.es/geonetwork/srv/eng/csw?request=GetRecords&service=CSW&version=2.0.2&namespace=xmlns%28csw%3Dhttp%3A%2F%2Fwww.opengis.net%2Fcat%2Fcsw%2F2.0.2%29&constraint=AnyText+LIKE+%27%25COMUHIST%25%27&constraintLanguage=CQL_TEXT&constraint_language_version=1.1.0&typeNames=csw%3ARecord&resultType=results&elementSetName=summary&maxRecords=50",
+      "status": 200,
+      "final_url": "https://nodc.ieo.es/geonetwork/srv/eng/csw?request=GetRecords&service=CSW&version=2.0.2&namespace=xmlns%28csw%3Dhttp%3A%2F%2Fwww.opengis.net%2Fcat%2Fcsw%2F2.0.2%29&constraint=AnyText+LIKE+%27%25COMUHIST%25%27&constraintLanguage=CQL_TEXT&constraint_language_version=1.1.0&typeNames=csw%3ARecord&resultType=results&elementSetName=summary&maxRecords=50",
+      "bytes": 491,
+      "sha256": "df3fd065bd3aabea0ec76f31d8c496b92fdee42ebfa5eed1382b79db574035de",
+      "content_type": "application/xml;charset=UTF-8",
+      "search_results": {
+        "numberOfRecordsMatched": "0",
+        "numberOfRecordsReturned": "0",
+        "elementSet": "summary",
+        "nextRecord": "0"
+      }
+    },
+    {
+      "name": "nodc-ostras",
+      "url": "https://nodc.ieo.es/geonetwork/srv/eng/csw?request=GetRecords&service=CSW&version=2.0.2&namespace=xmlns%28csw%3Dhttp%3A%2F%2Fwww.opengis.net%2Fcat%2Fcsw%2F2.0.2%29&constraint=AnyText+LIKE+%27%25OSTRAS%25%27&constraintLanguage=CQL_TEXT&constraint_language_version=1.1.0&typeNames=csw%3ARecord&resultType=results&elementSetName=summary&maxRecords=50",
+      "status": 200,
+      "final_url": "https://nodc.ieo.es/geonetwork/srv/eng/csw?request=GetRecords&service=CSW&version=2.0.2&namespace=xmlns%28csw%3Dhttp%3A%2F%2Fwww.opengis.net%2Fcat%2Fcsw%2F2.0.2%29&constraint=AnyText+LIKE+%27%25OSTRAS%25%27&constraintLanguage=CQL_TEXT&constraint_language_version=1.1.0&typeNames=csw%3ARecord&resultType=results&elementSetName=summary&maxRecords=50",
+      "bytes": 491,
+      "sha256": "240a281c758cf2f2b2f9b3e2f01a4568e8be67a4062d6961a81c1b439972f523",
+      "content_type": "application/xml;charset=UTF-8",
+      "search_results": {
+        "numberOfRecordsMatched": "0",
+        "numberOfRecordsReturned": "0",
+        "elementSet": "summary",
+        "nextRecord": "0"
+      }
+    },
+    {
+      "name": "nodc-mar-menor",
+      "url": "https://nodc.ieo.es/geonetwork/srv/eng/csw?request=GetRecords&service=CSW&version=2.0.2&namespace=xmlns%28csw%3Dhttp%3A%2F%2Fwww.opengis.net%2Fcat%2Fcsw%2F2.0.2%29&constraint=AnyText+LIKE+%27%25Mar+Menor%25%27&constraintLanguage=CQL_TEXT&constraint_language_version=1.1.0&typeNames=csw%3ARecord&resultType=results&elementSetName=summary&maxRecords=50",
+      "status": 200,
+      "final_url": "https://nodc.ieo.es/geonetwork/srv/eng/csw?request=GetRecords&service=CSW&version=2.0.2&namespace=xmlns%28csw%3Dhttp%3A%2F%2Fwww.opengis.net%2Fcat%2Fcsw%2F2.0.2%29&constraint=AnyText+LIKE+%27%25Mar+Menor%25%27&constraintLanguage=CQL_TEXT&constraint_language_version=1.1.0&typeNames=csw%3ARecord&resultType=results&elementSetName=summary&maxRecords=50",
+      "bytes": 93245,
+      "sha256": "0edf10e8fd0eada3c928844933a66348292204f9fe07576a6e82c52503d8d746",
+      "content_type": "application/xml;charset=UTF-8",
+      "search_results": {
+        "numberOfRecordsMatched": "2336",
+        "numberOfRecordsReturned": "50",
+        "elementSet": "summary",
+        "nextRecord": "51"
+      },
+      "returned_title_count": 50,
+      "matching_target_title_count": 0
+    },
+    {
+      "name": "datacite-comuhist",
+      "url": "https://api.datacite.org/dois?query=COMUHIST+OR+%28OSTRAS+AND+%22Mar+Menor%22%29&page%5Bsize%5D=100",
+      "status": 200,
+      "final_url": "https://api.datacite.org/dois?query=COMUHIST+OR+%28OSTRAS+AND+%22Mar+Menor%22%29&page%5Bsize%5D=100",
+      "bytes": 178,
+      "sha256": "dd912669dc1837a6e317c76af7588ef1fce65216df48a4f7bc815f9e9f216fc8",
+      "content_type": "application/json; charset=utf-8",
+      "total": 0,
+      "records": []
+    },
+    {
+      "name": "crossref-cano",
+      "url": "https://api.crossref.org/works/10.1093/mollus/63.2.187",
+      "status": 200,
+      "final_url": "https://api.crossref.org/works/10.1093/mollus/63.2.187",
+      "bytes": 2176,
+      "sha256": "8fb283f8ef91bd57b2afc2020c4fc118d120cc46bb5b8e4472114187fc370311",
+      "content_type": "application/json",
+      "title": [
+        "INFLUENCE OF ENVIRONMENTAL PARAMETERS ON REPRODUCTION OF THE EUROPEAN FLAT OYSTER (<i>OSTREA EDULIS</i> L.) IN A COASTAL LAGOON (MAR MENOR, SOUTHEASTERN SPAIN)"
+      ],
+      "reference_count": 0,
+      "doi": "10.1093/mollus/63.2.187",
+      "published": {
+        "date-parts": [
+          [
+            1997
+          ]
+        ]
+      },
+      "license": []
+    },
+    {
+      "name": "dialnet-mas",
+      "url": "https://dialnet.unirioja.es/servlet/tesis?codigo=37628&info=link&orden=0",
+      "status": 404
+    },
+    {
+      "name": "uamm-repo-search",
+      "url": "https://repositorio.uam.es/server/api/discover/search/objects?query=%22El+Mar+Menor%22+%22Mas+Hern%C3%A1ndez%22&size=20",
+      "status": 200,
+      "final_url": "https://repositorio.uam.es/server/api/discover/search/objects?query=%22El+Mar+Menor%22+%22Mas+Hern%C3%A1ndez%22&size=20",
+      "bytes": 31221,
+      "sha256": "59a964fa2d0a37e936fb591ede86c21f79c6d80c4a8186450517064a8f078b46",
+      "content_type": "application/hal+json;charset=UTF-8",
+      "returned_item_count": 2,
+      "target_item": {
+        "title": "El Mar Menor, reelaciones, diferencias y afinidades entre la laguna costera y el Mar Mediterráneo adyacente",
+        "handle": "10486/671291",
+        "rights_access": "restricted access"
+      }
+    },
+    {
+      "name": "cano-doi",
+      "url": "https://doi.org/10.1093/mollus/63.2.187",
+      "status": 403
+    },
+    {
+      "name": "nodc-title-mar-menor",
+      "url": "https://nodc.ieo.es/geonetwork/srv/eng/csw?request=GetRecords&service=CSW&version=2.0.2&namespace=xmlns%28csw%3Dhttp%3A%2F%2Fwww.opengis.net%2Fcat%2Fcsw%2F2.0.2%29&constraint=Title+LIKE+%27%25Mar+Menor%25%27&constraintLanguage=CQL_TEXT&constraint_language_version=1.1.0&typeNames=csw%3ARecord&resultType=results&elementSetName=summary&maxRecords=100",
+      "status": 200,
+      "bytes": 204027,
+      "sha256": "124c88a6335bb67cd883732e64006c5eb0b25ddba5877c4aaed22e7fcd76a180",
+      "content_type": "application/xml;charset=UTF-8",
+      "final_url": "https://nodc.ieo.es/geonetwork/srv/eng/csw?request=GetRecords&service=CSW&version=2.0.2&namespace=xmlns%28csw%3Dhttp%3A%2F%2Fwww.opengis.net%2Fcat%2Fcsw%2F2.0.2%29&constraint=Title+LIKE+%27%25Mar+Menor%25%27&constraintLanguage=CQL_TEXT&constraint_language_version=1.1.0&typeNames=csw%3ARecord&resultType=results&elementSetName=summary&maxRecords=100",
+      "search_results": {
+        "numberOfRecordsMatched": "96",
+        "numberOfRecordsReturned": "96",
+        "elementSet": "summary",
+        "nextRecord": "0"
+      },
+      "returned_title_count": 96,
+      "matching_target_title_count": 0
+    },
+    {
+      "name": "nodc-ostrea",
+      "url": "https://nodc.ieo.es/geonetwork/srv/eng/csw?request=GetRecords&service=CSW&version=2.0.2&namespace=xmlns%28csw%3Dhttp%3A%2F%2Fwww.opengis.net%2Fcat%2Fcsw%2F2.0.2%29&constraint=AnyText+LIKE+%27%25Ostrea+edulis%25%27&constraintLanguage=CQL_TEXT&constraint_language_version=1.1.0&typeNames=csw%3ARecord&resultType=results&elementSetName=summary&maxRecords=100",
+      "status": 200,
+      "bytes": 491,
+      "sha256": "7aca86083c0f2f91aa6f48e58df1f1df0c79ac185f6196ac0256801e40ec891a",
+      "content_type": "application/xml;charset=UTF-8",
+      "final_url": "https://nodc.ieo.es/geonetwork/srv/eng/csw?request=GetRecords&service=CSW&version=2.0.2&namespace=xmlns%28csw%3Dhttp%3A%2F%2Fwww.opengis.net%2Fcat%2Fcsw%2F2.0.2%29&constraint=AnyText+LIKE+%27%25Ostrea+edulis%25%27&constraintLanguage=CQL_TEXT&constraint_language_version=1.1.0&typeNames=csw%3ARecord&resultType=results&elementSetName=summary&maxRecords=100",
+      "search_results": {
+        "numberOfRecordsMatched": "0",
+        "numberOfRecordsReturned": "0",
+        "elementSet": "summary",
+        "nextRecord": "0"
+      }
+    },
+    {
+      "name": "nodc-comu-title",
+      "url": "https://nodc.ieo.es/geonetwork/srv/eng/csw?request=GetRecords&service=CSW&version=2.0.2&namespace=xmlns%28csw%3Dhttp%3A%2F%2Fwww.opengis.net%2Fcat%2Fcsw%2F2.0.2%29&constraint=Title+LIKE+%27%25COMU%25%27&constraintLanguage=CQL_TEXT&constraint_language_version=1.1.0&typeNames=csw%3ARecord&resultType=results&elementSetName=summary&maxRecords=100",
+      "status": 200,
+      "bytes": 42803,
+      "sha256": "81dccd8e7b6d5b89af1385131afb2abb74b09d8a34ad3e81657e204ad9b5f931",
+      "content_type": "application/xml;charset=UTF-8",
+      "final_url": "https://nodc.ieo.es/geonetwork/srv/eng/csw?request=GetRecords&service=CSW&version=2.0.2&namespace=xmlns%28csw%3Dhttp%3A%2F%2Fwww.opengis.net%2Fcat%2Fcsw%2F2.0.2%29&constraint=Title+LIKE+%27%25COMU%25%27&constraintLanguage=CQL_TEXT&constraint_language_version=1.1.0&typeNames=csw%3ARecord&resultType=results&elementSetName=summary&maxRecords=100",
+      "search_results": {
+        "numberOfRecordsMatched": "35",
+        "numberOfRecordsReturned": "35",
+        "elementSet": "summary",
+        "nextRecord": "0"
+      },
+      "returned_title_count": 35,
+      "matching_target_title_count": 0
+    },
+    {
+      "name": "uam-bundles",
+      "url": "https://repositorio.uam.es/server/api/core/items/9ab3042a-9d71-446b-a17f-138c89bc6534/bundles",
+      "status": 200,
+      "bytes": 3230,
+      "sha256": "d954b59b6ba6b21cf876c4791ceb2d1ce151ddeb6f0cefd600110ccad83b8187",
+      "content_type": "application/hal+json;charset=UTF-8",
+      "final_url": "https://repositorio.uam.es/server/api/core/items/9ab3042a-9d71-446b-a17f-138c89bc6534/bundles",
+      "bundle_names": [
+        "THUMBNAIL",
+        "TEXT",
+        "LICENSE"
+      ],
+      "note": "Earlier direct request returned 403; retry returned public bundle metadata only. Item metadata says restricted access; no file/derived text requested."
+    },
+    {
+      "name": "rosique-pdf",
+      "url": "https://archive.org/download/biostor-133415/biostor-133415.pdf",
+      "status": 200,
+      "bytes": 5111486,
+      "sha256": "90452cb584005e582088763bbbdedeab2eaa900ac2d72380b72ff5efcd003e98",
+      "content_type": "application/pdf",
+      "public_record": "https://www.biodiversitylibrary.org/part/98446",
+      "record_license": "CC BY-NC-SA 3.0 (BHL digitization; not original data license)",
+      "pdf_pages": 14,
+      "note": "Read privately; discusses environmental sampling at one oyster study station in 1990 (methods on article p.12 and figure 2). Not a station-level export; no chart extraction or PDF redistribution."
+    }
+  ],
+  "pinned_documentation_rechecked": [
+    {
+      "name": "measurement_and_analytical_methods.xlsx",
+      "sha256": "bdb2bc893baf08b442dca67b0e8e21ecdfc32ebb7bcb52fe2b4ce13acaaf552f",
+      "matches_pinned_manifest": true
+    },
+    {
+      "name": "sampling_and_monitoring_locations.pdf",
+      "sha256": "17c01465388faafe7624c728fde66b7ee757f18c8abe92ce7cf674e0dea70e33",
+      "matches_pinned_manifest": true
+    }
+  ],
+  "integrated_article_references_34_36": [
+    {
+      "key": "9151_CR34",
+      "author": "MJ Rosique",
+      "year": "1995",
+      "unstructured": "Rosique, M. J., Cano-Pérez, J. & Rocamora-Perea, J. Variación estacional de la composición bioquímica y del índice de condición de la ostra plana (Ostrea edulis L.) del Mar Menor (Murcia, SE España). Iberus 13, 9–22 (1995).",
+      "journal-title": "Iberus"
+    },
+    {
+      "key": "9151_CR35",
+      "unstructured": "Cano, J. Cultivo de la ostra plana (Ostrea edulis L.) en la región de Murcia. (Universidad de Granada, 1997)."
+    },
+    {
+      "key": "9151_CR36",
+      "DOI": "10.1093/mollus/63.2.187",
+      "author": "J Cano",
+      "year": "1997",
+      "unstructured": "Cano, J., Rosique, M. J. & Rocamora, J. Influence of environmental parameters on reproduction of the European flat oyster (Ostrea edulis L.) in a coastal lagoon (Mar Menor, Southeastern Spain). J. Molluscan Stud. 63, 187–196 (1997).",
+      "journal-title": "J. Molluscan Stud."
+    }
+  ],
+  "historical_report": "https://www.ieo.es/documents/10640/7708614/2_Informe%2BMar%2BMenor%2Bjulio%2B2020_VERSION%2BFINAL.pdf/61c3f4df-9a1a-457c-b86e-dfdfe6beeadf",
+  "original_measurement_payload_obtained": false,
+  "original_member_matches": 0,
+  "external_requests_sent": false
+}
