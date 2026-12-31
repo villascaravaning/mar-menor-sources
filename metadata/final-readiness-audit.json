@@ -34,6 +34,11 @@
       "DMMEM_BELICH_ORIGINAL_PAYLOAD_UNVERIFIED": 1,
       "BELICH_STATION_COORDINATE_GROUPS_UNRESOLVED": 1,
       "BELICH_NPR_FORMULA_PRECISION_UNRESOLVED": 1,
+      "DECOMAR_ORIGINAL_PAYLOAD_UNVERIFIED": 1,
+      "DECOMAR_DECLARED_FILL_FLAG_CONFLICTS": 1,
+      "DECOMAR_STATION_CODE_COORDINATE_ALIGNMENT_UNRESOLVED": 1,
+      "DECOMAR_2015_CAMPAIGN_ATTRIBUTION_UNRESOLVED": 1,
+      "DECOMAR_TIME_DEPTH_METHOD_UNVERIFIED": 1,
       "MACHINE_ENDPOINT_UNKNOWN": 42,
       "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED": 54,
       "REUSE_SCOPE_INCOMPLETE": 46,
@@ -296,7 +301,12 @@
           "SMARTLAGOON_V2_SENSOR_DEPTH_DOCUMENTATION_CONFLICT",
           "DMMEM_BELICH_ORIGINAL_PAYLOAD_UNVERIFIED",
           "BELICH_STATION_COORDINATE_GROUPS_UNRESOLVED",
-          "BELICH_NPR_FORMULA_PRECISION_UNRESOLVED"
+          "BELICH_NPR_FORMULA_PRECISION_UNRESOLVED",
+          "DECOMAR_ORIGINAL_PAYLOAD_UNVERIFIED",
+          "DECOMAR_DECLARED_FILL_FLAG_CONFLICTS",
+          "DECOMAR_STATION_CODE_COORDINATE_ALIGNMENT_UNRESOLVED",
+          "DECOMAR_2015_CAMPAIGN_ATTRIBUTION_UNRESOLVED",
+          "DECOMAR_TIME_DEPTH_METHOD_UNVERIFIED"
         ],
         "diagnostic_actions": [
           "Verify exact BELICH upstream/product reuse scope, source station mapping, sampling representativeness and metadata; confirm salinity accuracy at hypersaline levels.",
@@ -308,7 +318,8 @@
           "Quarantine harmonized SMLG_OXY_SAT and prior private summaries; use independently verified original SMARTLAGOON QC workbook only after separate scoped approval. Notify publisher only on owner instruction. Check other harmonized products against original source axes and values.",
           "Quarantine both harmonized conductivity products and their earlier derived summaries. Original QC workbook only after separate scoped approval; do not reorder or shift. Obtain exact V2 source files and processing documentation.",
           "Request exact three SMARTLAGOON V2 source files and checksum, post-15-June 2024 export, source-time-zone and sampling interval, duplicate handling, calibrated SeaBird salinity and sensor/depth mapping from responsible publisher; direct raw 5-minute comparison is not equivalent to hourly V2. No external message sent.",
-          "Request exact original IEO-CSIC/NODC export/version/checksum, sampling and instrument metadata, DIN/NPR unrounded inputs and permitted automated/public use. Do not merge coordinate groups or repair NPR."
+          "Request exact original IEO-CSIC/NODC export/version/checksum, sampling and instrument metadata, DIN/NPR unrounded inputs and permitted automated/public use. Do not merge coordinate groups or repair NPR.",
+          "Request exact original DECOMAR COMU/IEO-CSIC export and station code coordinate history, source flag/fill explanation, true timestamps/depth, 2011/2015 campaign attribution, analytical methods and permitted automated/public display. No repair or inferred station mapping."
         ],
         "next_action": "First resolve exact member-level use/attribution, station/depth methods and QC; private candidates below remain isolated. Confirm catchment and local time separately.",
         "allowed_mode": "review_only_no_values"
