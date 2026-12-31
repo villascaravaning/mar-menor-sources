@@ -31,6 +31,9 @@
       "UPSTREAM_CONDUCTIVITY_TIME_DEPTH_MISALIGNMENT_CONFIRMED": 1,
       "SMARTLAGOON_V2_ORIGINAL_TIMEBASE_UNRESOLVED": 1,
       "SMARTLAGOON_V2_SENSOR_DEPTH_DOCUMENTATION_CONFLICT": 1,
+      "DMMEM_BELICH_ORIGINAL_PAYLOAD_UNVERIFIED": 1,
+      "BELICH_STATION_COORDINATE_GROUPS_UNRESOLVED": 1,
+      "BELICH_NPR_FORMULA_PRECISION_UNRESOLVED": 1,
       "MACHINE_ENDPOINT_UNKNOWN": 42,
       "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED": 54,
       "REUSE_SCOPE_INCOMPLETE": 46,
@@ -290,7 +293,10 @@
           "UPSTREAM_SATURATION_TIME_DEPTH_MISALIGNMENT_CONFIRMED",
           "UPSTREAM_CONDUCTIVITY_TIME_DEPTH_MISALIGNMENT_CONFIRMED",
           "SMARTLAGOON_V2_ORIGINAL_TIMEBASE_UNRESOLVED",
-          "SMARTLAGOON_V2_SENSOR_DEPTH_DOCUMENTATION_CONFLICT"
+          "SMARTLAGOON_V2_SENSOR_DEPTH_DOCUMENTATION_CONFLICT",
+          "DMMEM_BELICH_ORIGINAL_PAYLOAD_UNVERIFIED",
+          "BELICH_STATION_COORDINATE_GROUPS_UNRESOLVED",
+          "BELICH_NPR_FORMULA_PRECISION_UNRESOLVED"
         ],
         "diagnostic_actions": [
           "Verify exact BELICH upstream/product reuse scope, source station mapping, sampling representativeness and metadata; confirm salinity accuracy at hypersaline levels.",
@@ -301,7 +307,8 @@
           "Confirm pH QC and scale, redox reference, conductivity normalization, CTD derived profiles, current height/axis and directional semantics, VENOM datum and processing; assess explicitly scoped private candidates before approval.",
           "Quarantine harmonized SMLG_OXY_SAT and prior private summaries; use independently verified original SMARTLAGOON QC workbook only after separate scoped approval. Notify publisher only on owner instruction. Check other harmonized products against original source axes and values.",
           "Quarantine both harmonized conductivity products and their earlier derived summaries. Original QC workbook only after separate scoped approval; do not reorder or shift. Obtain exact V2 source files and processing documentation.",
-          "Request exact three SMARTLAGOON V2 source files and checksum, post-15-June 2024 export, source-time-zone and sampling interval, duplicate handling, calibrated SeaBird salinity and sensor/depth mapping from responsible publisher; direct raw 5-minute comparison is not equivalent to hourly V2. No external message sent."
+          "Request exact three SMARTLAGOON V2 source files and checksum, post-15-June 2024 export, source-time-zone and sampling interval, duplicate handling, calibrated SeaBird salinity and sensor/depth mapping from responsible publisher; direct raw 5-minute comparison is not equivalent to hourly V2. No external message sent.",
+          "Request exact original IEO-CSIC/NODC export/version/checksum, sampling and instrument metadata, DIN/NPR unrounded inputs and permitted automated/public use. Do not merge coordinate groups or repair NPR."
         ],
         "next_action": "First resolve exact member-level use/attribution, station/depth methods and QC; private candidates below remain isolated. Confirm catchment and local time separately.",
         "allowed_mode": "review_only_no_values"
@@ -438,7 +445,8 @@
           "MANUAL_PROBE_BLOCKED_2026_12_30"
         ],
         "diagnostic_actions": [
-          "Keep as link; if publication of copied data desired, review rights and obtain a distinct dataset record."
+          "Keep as link; if publication of copied data desired, review rights and obtain a distinct dataset record.",
+          "Request exact publisher export/metadata, machine-readable access and reuse terms; reports stay link-only."
         ],
         "next_action": "Pin the exact member/version, verify variable methods, source licence, coordinates, flags, time, depth and independently scoped quality.",
         "allowed_mode": "link_only"
@@ -462,7 +470,8 @@
           "MANUAL_PROBE_BLOCKED_2026_12_30"
         ],
         "diagnostic_actions": [
-          "Keep as link; if publication of copied data desired, review rights and obtain a distinct dataset record."
+          "Keep as link; if publication of copied data desired, review rights and obtain a distinct dataset record.",
+          "Request exact publisher export/metadata, machine-readable access and reuse terms; reports stay link-only."
         ],
         "next_action": "Pin the exact member/version, verify variable methods, source licence, coordinates, flags, time, depth and independently scoped quality.",
         "allowed_mode": "link_only"
