@@ -214,6 +214,14 @@ def candidate_audit(root, private):
             item=next(p for p in output if p["product_id"]=="oxygen_saturation")
             item["display_mode"]="quarantined_original_required"
             item["gate"]="Earlier Zenodo-derived private candidate is superseded; exact time/depth mismatch with upstream QC workbook confirmed. Never display. See metadata/priority-four-audit.json."
+    smlg=root/"metadata/smlg-upstream-audit.json"
+    if smlg.exists():
+        a=json.loads(smlg.read_text())
+        for variable,product in (("COND","conductivity"),("COND_25C","conductivity_normalized_25C")):
+            require(a["members"][variable]["decision"].startswith("quarantine"),"conductivity quarantine evidence changed")
+            item=next(p for p in output if p["product_id"]==product)
+            item["display_mode"]="quarantined_original_required"
+            item["gate"]="Earlier Zenodo-derived private candidate has confirmed time/depth mismatch; never display. Original QC workbook candidate remains private. See metadata/smlg-upstream-audit.json."
     return {"scope":"Private artifact structure, member SHA linkage, totals and label coverage only; no recalculation or scientific approval. No values/coordinates/station IDs exported.",
             "products":output,"product_count":len(output),"records":sum(p["records"] for p in output),
             "input_cells":sum(p["input_cells"] for p in output),
@@ -244,7 +252,7 @@ def main():
     p=argparse.ArgumentParser();p.add_argument("--private-dir",type=Path,required=True);p.add_argument("--output",type=Path,required=True)
     args=p.parse_args();root=Path(__file__).resolve().parents[2]
     queue=source_queue(root);candidates=candidate_audit(root,args.private_dir)
-    report={"reviewed_on":"2026-12-30","source_review":queue,"candidate_review":candidates,"display_policy":display_policy(root,queue)}
+    report={"reviewed_on":"2026-12-31","source_review":queue,"candidate_review":candidates,"display_policy":display_policy(root,queue)}
     args.output.write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     print(f"PASS: {queue['source_count']} source scopes, {candidates['product_count']} private candidates, {candidates['records']} private summary records; no approval")
 if __name__=="__main__":main()
