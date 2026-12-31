@@ -1,0 +1,100 @@
+{
+  "reviewed_on": "2026-12-31",
+  "scope": "Bounded public metadata tests; availability is not permission or independent source verification.",
+  "probes": [
+    {
+      "name": "nodc-decomar",
+      "url": "https://nodc.ieo.es/geonetwork/srv/eng/csw?request=GetRecords&service=CSW&version=2.0.2&namespace=xmlns%28csw%3Dhttp%3A%2F%2Fwww.opengis.net%2Fcat%2Fcsw%2F2.0.2%29&constraint=AnyText+LIKE+%27%25DECOMAR%25%27&constraintLanguage=CQL_TEXT&constraint_language_version=1.1.0&typeNames=csw%3ARecord&resultType=results&elementSetName=summary&maxRecords=50",
+      "status": 200,
+      "final_url": "https://nodc.ieo.es/geonetwork/srv/eng/csw?request=GetRecords&service=CSW&version=2.0.2&namespace=xmlns%28csw%3Dhttp%3A%2F%2Fwww.opengis.net%2Fcat%2Fcsw%2F2.0.2%29&constraint=AnyText+LIKE+%27%25DECOMAR%25%27&constraintLanguage=CQL_TEXT&constraint_language_version=1.1.0&typeNames=csw%3ARecord&resultType=results&elementSetName=summary&maxRecords=50",
+      "bytes": 490,
+      "sha256": "f30052d6844572b9f1daf0bf2bd3a0d1bdabedbb92f0255e298d347cb9daf6e2",
+      "content_type": "application/xml;charset=UTF-8",
+      "search_results": {
+        "numberOfRecordsMatched": "0",
+        "numberOfRecordsReturned": "0",
+        "elementSet": "summary",
+        "nextRecord": "0"
+      },
+      "records": []
+    },
+    {
+      "name": "nodc-grant",
+      "url": "https://nodc.ieo.es/geonetwork/srv/eng/csw?request=GetRecords&service=CSW&version=2.0.2&namespace=xmlns%28csw%3Dhttp%3A%2F%2Fwww.opengis.net%2Fcat%2Fcsw%2F2.0.2%29&constraint=AnyText+LIKE+%27%25CTM2008-01832%25%27&constraintLanguage=CQL_TEXT&constraint_language_version=1.1.0&typeNames=csw%3ARecord&resultType=results&elementSetName=summary&maxRecords=50",
+      "status": 200,
+      "final_url": "https://nodc.ieo.es/geonetwork/srv/eng/csw?request=GetRecords&service=CSW&version=2.0.2&namespace=xmlns%28csw%3Dhttp%3A%2F%2Fwww.opengis.net%2Fcat%2Fcsw%2F2.0.2%29&constraint=AnyText+LIKE+%27%25CTM2008-01832%25%27&constraintLanguage=CQL_TEXT&constraint_language_version=1.1.0&typeNames=csw%3ARecord&resultType=results&elementSetName=summary&maxRecords=50",
+      "bytes": 491,
+      "sha256": "eb0b51fec70b509f4d2881d98fb205b0673f1b74132e65cd3376187c756ccbdf",
+      "content_type": "application/xml;charset=UTF-8",
+      "search_results": {
+        "numberOfRecordsMatched": "0",
+        "numberOfRecordsReturned": "0",
+        "elementSet": "summary",
+        "nextRecord": "0"
+      },
+      "records": []
+    },
+    {
+      "name": "datacite-decomar",
+      "url": "https://api.datacite.org/dois?query=DECOMAR+OR+%22CTM2008-01832%22&page%5Bsize%5D=100",
+      "status": 200,
+      "final_url": "https://api.datacite.org/dois?query=DECOMAR+OR+%22CTM2008-01832%22&page%5Bsize%5D=100",
+      "bytes": 164,
+      "sha256": "50cc3c3ab6686516c4d3314bf6bcf3d6ff94f67ae5b82bbd909e24ca3ce824c6",
+      "content_type": "application/json; charset=utf-8",
+      "total": 0,
+      "records": []
+    },
+    {
+      "name": "crossref-integrated",
+      "url": "https://api.crossref.org/works/10.1038/s41597-026-09151-6",
+      "status": 200,
+      "final_url": "https://api.crossref.org/works/10.1038/s41597-026-09151-6",
+      "bytes": 21959,
+      "sha256": "2fd1ee28ea4ee93c7601b1a2c412608bd65f772c5fdd8e09208a2d09a6ee41cd",
+      "content_type": "application/json",
+      "title": [
+        "An integrated dataset of hydrological, meteorological, oceanographic and water-column biogeochemical observations in the Mar Menor coastal lagoon, south-eastern Spain"
+      ],
+      "reference_count": 45,
+      "reference_41": {
+        "key": "9151_CR41",
+        "DOI": "10.1016/j.scitotenv.2013.06.075",
+        "year": "2013",
+        "volume": "463–464",
+        "journal-title": "Sci. Total Environ."
+      }
+    },
+    {
+      "name": "recolecta-grant",
+      "url": "https://buscador.recolecta.fecyt.es/buscador-recolecta-proyecto-detalle?projectcode=CTM2008-01832",
+      "status": 403
+    },
+    {
+      "name": "digitum-thesis",
+      "url": "https://hdl.handle.net/10201/49583",
+      "status": 403
+    },
+    {
+      "name": "tdx-thesis",
+      "url": "https://hdl.handle.net/10803/396120",
+      "status": 200,
+      "final_url": "https://www.tdx.cat/handle/10803/396120",
+      "bytes": 46656,
+      "sha256": "2159e9b7ede0b97846b7ede2a3cbe7b1c3c9841e40dcda655d93c409ca599aa2",
+      "content_type": "text/html;charset=utf-8"
+    }
+  ],
+  "published_lineage": {
+    "project_reference": "CTM2008-01832",
+    "integrated_article_doi": "10.1038/s41597-026-09151-6",
+    "reference_41_doi": "10.1016/j.scitotenv.2013.06.075",
+    "official_ieo_report_url": "https://www.ieo.es/documents/10640/38594/NP_290920_marmenor.pdf/fe56f8d6-6392-48a4-905c-24e1e15e103b#page=37",
+    "official_ieo_project_release_url": "https://www.ieo.es/documents/10640/38594/NP_010416_contaminantesmarmenor.pdf/eac8dac7-6bfe-4783-ba0e-a0605b2c2c29#page=2",
+    "thesis_metadata_url": "https://www.tdx.cat/handle/10803/396120",
+    "thesis_landing_license_note": "Open-access label but explicit rights notice limiting reproduction, public communication and other uses; no measurement table distribution identified. Link only."
+  },
+  "original_payload_obtained": false,
+  "public_data_approved": false,
+  "external_requests_sent": false
+}
