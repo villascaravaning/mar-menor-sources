@@ -236,5 +236,16 @@
   "smlg_original_conductivity_private_monthly_records": 112,
   "smlg_earlier_conductivity_private_monthly_records_quarantined": 126,
   "smlg_software_tests_passed": 169,
-  "smlg_software_tests_optimized_passed": 169
+  "smlg_software_tests_optimized_passed": 169,
+  "smlg_v2_audit": "metadata/smlg-v2-audit.json",
+  "smlg_v2_review": "metadata/smlg-v2-review.md",
+  "smlg_v2_upstream_inventory": "metadata/smlg-v2-upstream-inventory.json",
+  "smlg_v2_original_files_sha_verified": 9,
+  "smlg_v2_original_bytes_verified": 55949905,
+  "smlg_v2_numeric_cells_screened": 126298,
+  "smlg_v2_temperature_numeric_cells_after_article_end_date": 6542,
+  "smlg_v2_exact_source_lineage_confirmed": false,
+  "smlg_v2_measurement_products_approved": 0,
+  "smlg_v2_software_tests_passed": 177,
+  "smlg_v2_software_tests_optimized_passed": 177
 }
