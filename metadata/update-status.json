@@ -1,7 +1,7 @@
 {
   "status": "manual_reference_scope_approved_production_collection_blocked",
   "last_success": null,
-  "reviewed_on": "2026-12-30",
+  "reviewed_on": "2026-12-31",
   "source_count": 106,
   "original_106_list_recovered": false,
   "approved_sources": 3,
@@ -226,5 +226,15 @@
   "smartlagoon_original_private_saturation_monthly_records": 61,
   "priority_four_private_monthly_records": 327,
   "priority_four_software_tests_passed": 160,
-  "priority_four_software_tests_optimized_passed": 160
+  "priority_four_software_tests_optimized_passed": 160,
+  "smlg_upstream_audit": "metadata/smlg-upstream-audit.json",
+  "smlg_upstream_review": "metadata/smlg-upstream-review.md",
+  "smlg_members_crosschecked": 18,
+  "smlg_keyed_matches_passed": 12,
+  "smlg_quarantined_members": 3,
+  "smlg_v2_unresolved_members": 3,
+  "smlg_original_conductivity_private_monthly_records": 112,
+  "smlg_earlier_conductivity_private_monthly_records_quarantined": 126,
+  "smlg_software_tests_passed": 169,
+  "smlg_software_tests_optimized_passed": 169
 }
