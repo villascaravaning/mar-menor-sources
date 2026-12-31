@@ -1,5 +1,5 @@
 {
-  "reviewed_on": "2026-12-30",
+  "reviewed_on": "2026-12-31",
   "source_review": {
     "scope": "Offline consolidation of existing evidence; priority is project sequence, not approval. No new endpoint tests or external permissions.",
     "source_count": 106,
@@ -28,6 +28,8 @@
       "CATCHMENT_BOUNDARY_NOT_INDEPENDENTLY_VERIFIED": 1,
       "PRODUCT_SPATIAL_SCOPE_REVIEW_REQUIRED": 1,
       "UPSTREAM_SATURATION_TIME_DEPTH_MISALIGNMENT_CONFIRMED": 1,
+      "UPSTREAM_CONDUCTIVITY_TIME_DEPTH_MISALIGNMENT_CONFIRMED": 1,
+      "SMARTLAGOON_V2_ORIGINAL_TIMEBASE_UNRESOLVED": 1,
       "MACHINE_ENDPOINT_UNKNOWN": 42,
       "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED": 54,
       "REUSE_SCOPE_INCOMPLETE": 46,
@@ -284,7 +286,9 @@
           "UPSTREAM_RIGHTS_AND_PUBLIC_SCOPE_UNVERIFIED",
           "CATCHMENT_BOUNDARY_NOT_INDEPENDENTLY_VERIFIED",
           "PRODUCT_SPATIAL_SCOPE_REVIEW_REQUIRED",
-          "UPSTREAM_SATURATION_TIME_DEPTH_MISALIGNMENT_CONFIRMED"
+          "UPSTREAM_SATURATION_TIME_DEPTH_MISALIGNMENT_CONFIRMED",
+          "UPSTREAM_CONDUCTIVITY_TIME_DEPTH_MISALIGNMENT_CONFIRMED",
+          "SMARTLAGOON_V2_ORIGINAL_TIMEBASE_UNRESOLVED"
         ],
         "diagnostic_actions": [
           "Verify exact BELICH upstream/product reuse scope, source station mapping, sampling representativeness and metadata; confirm salinity accuracy at hypersaline levels.",
@@ -293,7 +297,8 @@
           "Confirm actual nutrient depth, source rounding and NPR formula, LOD/censoring semantics and upstream rights; keep external Albujon concentration/flow separate, no load estimate without validated alignment and coverage.",
           "Resolve complete terrestrial and groundwater catchment geometry (CHS named partial polygons not equivalent); SIAM missing hours/timezone/zero semantics, CHS daily-hourly discrepancy; keep atmospheric, P99 and river gauge products separate.",
           "Confirm pH QC and scale, redox reference, conductivity normalization, CTD derived profiles, current height/axis and directional semantics, VENOM datum and processing; assess explicitly scoped private candidates before approval.",
-          "Quarantine harmonized SMLG_OXY_SAT and prior private summaries; use independently verified original SMARTLAGOON QC workbook only after separate scoped approval. Notify publisher only on owner instruction. Check other harmonized products against original source axes and values."
+          "Quarantine harmonized SMLG_OXY_SAT and prior private summaries; use independently verified original SMARTLAGOON QC workbook only after separate scoped approval. Notify publisher only on owner instruction. Check other harmonized products against original source axes and values.",
+          "Quarantine both harmonized conductivity products and their earlier derived summaries. Original QC workbook only after separate scoped approval; do not reorder or shift. Obtain exact V2 source files and processing documentation."
         ],
         "next_action": "First resolve exact member-level use/attribution, station/depth methods and QC; private candidates below remain isolated. Confirm catchment and local time separately.",
         "allowed_mode": "review_only_no_values"
@@ -3224,8 +3229,8 @@
         "source_member": "Oceanography/COND/SMLG_COND.nc",
         "member_sha256": "ba839cc12b70eab3bcb3820a0021ab8b36dcc578508dcc112a542a43db869ad9",
         "unit": "S/m",
-        "display_mode": "private_historical_candidate_only",
-        "gate": "Confirm pH scale/QC and instrument change; conductivity raw vs 25°C not independent observations.",
+        "display_mode": "quarantined_original_required",
+        "gate": "Earlier Zenodo-derived private candidate has confirmed time/depth mismatch; never display. Original QC workbook candidate remains private. See metadata/smlg-upstream-audit.json.",
         "records": 63,
         "input_cells": 36816,
         "series_count": 3,
@@ -3244,8 +3249,8 @@
         "source_member": "Oceanography/COND/SMLG_COND_25C.nc",
         "member_sha256": "419b00c9c2b399a4dad5f246d8873d02bdfcad3a231ecc8e4c9cae9293d7f85b",
         "unit": "S/m",
-        "display_mode": "private_historical_candidate_only",
-        "gate": "Confirm pH scale/QC and instrument change; conductivity raw vs 25°C not independent observations.",
+        "display_mode": "quarantined_original_required",
+        "gate": "Earlier Zenodo-derived private candidate has confirmed time/depth mismatch; never display. Original QC workbook candidate remains private. See metadata/smlg-upstream-audit.json.",
         "records": 63,
         "input_cells": 36815,
         "series_count": 3,
