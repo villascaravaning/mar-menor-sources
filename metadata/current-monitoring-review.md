@@ -41,3 +41,8 @@ Anbefalet forespørgsel til IMIDA/CARM og IEO-CSIC (ikke afsendt): offentlige st
 ## 5. Reproduktion og status
 
 `python -m scripts.validators.probe_carm_ctd_datastore` foretager sekventielle, afgrænsede GET-forespørgsler; manifestet er kun metadata, checksums og optællinger. De supplerende dokumentkontroller er manuel webgennemgang. 110 lokale softwaretests bestået normalt og med -O; 106 kilderegisterposter strukturelt valideret. 3 manuelle referencegodkendelser, 31 betingede, 35 pending, 37 link-only, 0 miljømåle- eller produktionsgodkendelser. Ingen ændring i automatisering, website, rå- eller prototypedata. GitHub Actions-runner ikke verificeret. Se `metadata/carm-ctd-datastore-audit.json`.
+
+
+## DMMEM/BELICH upstream review — 2026-12-31
+
+2026-12-31 DMMEM/BELICH: 20 pinned members (17 station/3 satellite) checked; zero independent original matches. 72/136 station-pair coordinate agreements at 1e-5 degrees; other pairs cannot be silently joined. Reproduced DIN 261/261 strict arithmetic matches, NPR 16/261 at 1e-6 (rounding/underlying precision not resolved); hold NPR. Original observation exports, station/depth methods, 2022 instrument transition metrics and rights remain pending. NODC CSW catalogue responds but exact original measurement route not established. See metadata/belich-upstream-review.md. See [full review](belich-upstream-review.md) and [catalogue discovery](belich-upstream-discovery.json). No external requests sent. No data approval or website publication.
