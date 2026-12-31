@@ -28,3 +28,7 @@ For raw conductivity 4499 numeric cells only on each respective keyed side; norm
 V2 SAL uses SeaBird 37 at 6 m, file labels 2023-05-26 through 2024-05-07 at :30; V2 temperature series at :10 from 2022-10-14 through 2024-07-31; source time comment UTC+1. No exact common QC workbook timestamps. Official original repository lists earlier/later raw tables and separate hourly/combined workbooks; no exact V2 lineage established. Next obtain explicitly corresponding source export and processing/time definitions; do not shift by an assumed offset.
 
 Report: smlg-upstream-audit.json. No website publication, no automation, no environmental measurement approval.
+
+
+## SMARTLAGOON V2 lineage follow-up — 2026-12-31
+SMARTLAGOON V2 follow-up 2026-12-31: nine additional original v1.0.1 files (55,949,905 bytes) hash verified, seven data exports/two dictionaries. Three V2 files contain 126,298 numeric cells. No hourly label overlap; limited five-minute label overlap is not interval equivalence, zero strict thermistor matches among 56,945 common cells, not proof of errors. 6,542 temperature cells dated after article's 2024-06-15 end; BELICH confirms buoy removed November 2024, so not inherently invalid. SeaBird salinity original column absent; 6m/3m header and 6m/6.5m depth documentation conflicts. Exact V2 export, timestamp/aggregation/QC and deployment depth remain unresolved; hold out of all display, no repair, no additional approvals. See metadata/smlg-v2-review.md and metadata/smlg-v2-audit.json.
