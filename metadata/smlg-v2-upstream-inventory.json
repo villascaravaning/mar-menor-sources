@@ -1,0 +1,84 @@
+{
+  "repository": "SMARTLAGOON/SMLG_Buoy_Data",
+  "version": "v1.0.1",
+  "source_doi": "10.5281/zenodo.14959846",
+  "files": [
+    {
+      "directory": "BuoyDataBeforeMay7",
+      "name": "5minMeaning.csv",
+      "url": "https://raw.githubusercontent.com/SMARTLAGOON/SMLG_Buoy_Data/v1.0.1/BuoyDataBeforeMay7/5minMeaning.csv",
+      "bytes": 1253,
+      "git_blob_sha1": "896e5d3ba65386711ee0d7e7115876a96cd467ff",
+      "sha256": "aa62e4f978978823f236e76ffbbffaf9f0e856c2085ef4f28807cf98b5c7e7db"
+    },
+    {
+      "directory": "BuoyDataBeforeMay7",
+      "name": "60minMeaning.csv",
+      "url": "https://raw.githubusercontent.com/SMARTLAGOON/SMLG_Buoy_Data/v1.0.1/BuoyDataBeforeMay7/60minMeaning.csv",
+      "bytes": 1885,
+      "git_blob_sha1": "76141c902f1309aaa2018df2ffaeaab33d584a73",
+      "sha256": "7e8b1c556b7c116e89902cbebbadb9eb6cb6ccb37046414f182439066339623d"
+    },
+    {
+      "directory": "BuoyDataBeforeMay7",
+      "name": "MarMenorIP_Output5min.dat",
+      "url": "https://raw.githubusercontent.com/SMARTLAGOON/SMLG_Buoy_Data/v1.0.1/BuoyDataBeforeMay7/MarMenorIP_Output5min.dat",
+      "bytes": 15024788,
+      "git_blob_sha1": "0658c51092321437ec3b43d4a7ab79cf43b69b41",
+      "sha256": "69364e6b2dae1268c8815729b1eb3a8ecd71c761fe24151492312e6ef6fc14ab"
+    },
+    {
+      "directory": "BuoyDataBeforeMay7",
+      "name": "MarMenorIP_Output60min.dat",
+      "url": "https://raw.githubusercontent.com/SMARTLAGOON/SMLG_Buoy_Data/v1.0.1/BuoyDataBeforeMay7/MarMenorIP_Output60min.dat",
+      "bytes": 1725477,
+      "git_blob_sha1": "39a35e20e2a8e8820e2bdd6290f3637b0a2f6371",
+      "sha256": "7992e5a0e8bb1adc2312db9d6b3998abd46a324697bb8bc43e2d2df5de48bc41"
+    },
+    {
+      "directory": "BuoyDataAfterMay25",
+      "name": "MarMenorIP_Output5min.dat",
+      "url": "https://raw.githubusercontent.com/SMARTLAGOON/SMLG_Buoy_Data/v1.0.1/BuoyDataAfterMay25/MarMenorIP_Output5min.dat",
+      "bytes": 20218140,
+      "git_blob_sha1": "1b762360201bbcc5c6eabb4a773b4178f29b1900",
+      "sha256": "4ff70ca0f9635d570b6e8f2c01baa25c1137bfcd8f4667ec7b457dbce937ade1"
+    },
+    {
+      "directory": "BuoyDataAfterMay25",
+      "name": "MarMenorIP_Output60min.dat",
+      "url": "https://raw.githubusercontent.com/SMARTLAGOON/SMLG_Buoy_Data/v1.0.1/BuoyDataAfterMay25/MarMenorIP_Output60min.dat",
+      "bytes": 3581451,
+      "git_blob_sha1": "ef4c5858ab8fdb84525626cd477f65aaa50c7f5f",
+      "sha256": "9a890d7af72c28f8df502faff47826dedc4f4e5770afe5a2321f499de608b643"
+    },
+    {
+      "directory": "final",
+      "name": "2022-2023_60min.xlsx",
+      "url": "https://raw.githubusercontent.com/SMARTLAGOON/SMLG_Buoy_Data/v1.0.1/FinalBuoyData/2022-2023_60min.xlsx",
+      "bytes": 1743254,
+      "git_blob_sha1": "321b228f4b9cb51a20a13182000fea3a672b3397",
+      "sha256": "7548df41a682e8937e165d8da16186167af055e240c90d98bb726e36c82c5325"
+    },
+    {
+      "directory": "final",
+      "name": "2023-2024_60min.xlsx",
+      "url": "https://raw.githubusercontent.com/SMARTLAGOON/SMLG_Buoy_Data/v1.0.1/FinalBuoyData/2023-2024_60min.xlsx",
+      "bytes": 3729186,
+      "git_blob_sha1": "3b9cdd523a50ef6c9d959b2fadcb7420a5e91c2a",
+      "sha256": "b1332eac9d52a2e1ee0dbe91ab3260472ebdd427523067072f962001076fa6f4"
+    },
+    {
+      "directory": "final",
+      "name": "MarMenor_60min.xlsx",
+      "url": "https://raw.githubusercontent.com/SMARTLAGOON/SMLG_Buoy_Data/v1.0.1/FinalBuoyData/MarMenor_60min.xlsx",
+      "bytes": 9924471,
+      "git_blob_sha1": "e0fe06ec4d79084fcca076af0a853ecc2324ac23",
+      "sha256": "d3721a7031ade287f770155c80ba969ae740a2433b745e6c132d5aa906a6e980"
+    }
+  ],
+  "documentation": {
+    "readme_blob_sha1": "da6475f30487defc66fa53680ee10aec76994194",
+    "files_txt_blob_sha1": "fedf7f8508b61863a7f66999390421a5573138f1"
+  },
+  "production_approved": false
+}
