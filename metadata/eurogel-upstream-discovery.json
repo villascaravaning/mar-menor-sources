@@ -1,0 +1,216 @@
+{
+  "reviewed_on": "2026-12-31",
+  "scope": "Bounded public metadata tests, not exhaustive archive searches; no original measurement payload or independent reuse authorization established. Zero catalogue results are scoped to these queries.",
+  "grant": "EVK3-CT-2002-00074",
+  "probes": [
+    {
+      "name": "nodc-eurogel",
+      "url": "https://nodc.ieo.es/geonetwork/srv/eng/csw?request=GetRecords&service=CSW&version=2.0.2&namespace=xmlns%28csw%3Dhttp%3A%2F%2Fwww.opengis.net%2Fcat%2Fcsw%2F2.0.2%29&constraint=AnyText+LIKE+%27%25EUROGEL%25%27&constraintLanguage=CQL_TEXT&constraint_language_version=1.1.0&typeNames=csw%3ARecord&resultType=results&elementSetName=summary&maxRecords=50",
+      "status": 200,
+      "final_url": "https://nodc.ieo.es/geonetwork/srv/eng/csw?request=GetRecords&service=CSW&version=2.0.2&namespace=xmlns%28csw%3Dhttp%3A%2F%2Fwww.opengis.net%2Fcat%2Fcsw%2F2.0.2%29&constraint=AnyText+LIKE+%27%25EUROGEL%25%27&constraintLanguage=CQL_TEXT&constraint_language_version=1.1.0&typeNames=csw%3ARecord&resultType=results&elementSetName=summary&maxRecords=50",
+      "bytes": 491,
+      "sha256": "e381c01460bd952641dacd97f731e52c926b412c253a1e4d84941632f5e6b0a9",
+      "content_type": "application/xml;charset=UTF-8",
+      "search_results": {
+        "numberOfRecordsMatched": "0",
+        "numberOfRecordsReturned": "0",
+        "elementSet": "summary",
+        "nextRecord": "0"
+      },
+      "records": []
+    },
+    {
+      "name": "nodc-grant",
+      "url": "https://nodc.ieo.es/geonetwork/srv/eng/csw?request=GetRecords&service=CSW&version=2.0.2&namespace=xmlns%28csw%3Dhttp%3A%2F%2Fwww.opengis.net%2Fcat%2Fcsw%2F2.0.2%29&constraint=AnyText+LIKE+%27%25EVK3-CT-2002-00074%25%27&constraintLanguage=CQL_TEXT&constraint_language_version=1.1.0&typeNames=csw%3ARecord&resultType=results&elementSetName=summary&maxRecords=50",
+      "status": 200,
+      "final_url": "https://nodc.ieo.es/geonetwork/srv/eng/csw?request=GetRecords&service=CSW&version=2.0.2&namespace=xmlns%28csw%3Dhttp%3A%2F%2Fwww.opengis.net%2Fcat%2Fcsw%2F2.0.2%29&constraint=AnyText+LIKE+%27%25EVK3-CT-2002-00074%25%27&constraintLanguage=CQL_TEXT&constraint_language_version=1.1.0&typeNames=csw%3ARecord&resultType=results&elementSetName=summary&maxRecords=50",
+      "bytes": 491,
+      "sha256": "9755887c61b7098a39169dbe69c2e6364439c3067657842ec6634ab38f5af544",
+      "content_type": "application/xml;charset=UTF-8",
+      "search_results": {
+        "numberOfRecordsMatched": "0",
+        "numberOfRecordsReturned": "0",
+        "elementSet": "summary",
+        "nextRecord": "0"
+      },
+      "records": []
+    },
+    {
+      "name": "datacite-eurogel",
+      "url": "https://api.datacite.org/dois?query=EUROGEL+OR+%22EVK3-CT-2002-00074%22&page%5Bsize%5D=100",
+      "status": 200,
+      "final_url": "https://api.datacite.org/dois?query=EUROGEL+OR+%22EVK3-CT-2002-00074%22&page%5Bsize%5D=100",
+      "bytes": 169,
+      "sha256": "053c8b68d402c26028934910c55c69f97ef6d2f11a3de1a7a776eb14eb127e2b",
+      "content_type": "application/json; charset=utf-8",
+      "total": 0,
+      "records": []
+    },
+    {
+      "name": "crossref-integrated",
+      "url": "https://api.crossref.org/works/10.1038/s41597-026-09151-6",
+      "status": 200,
+      "final_url": "https://api.crossref.org/works/10.1038/s41597-026-09151-6",
+      "bytes": 21959,
+      "sha256": "2fd1ee28ea4ee93c7601b1a2c412608bd65f772c5fdd8e09208a2d09a6ee41cd",
+      "content_type": "application/json",
+      "title": [
+        "An integrated dataset of hydrological, meteorological, oceanographic and water-column biogeochemical observations in the Mar Menor coastal lagoon, south-eastern Spain"
+      ],
+      "reference_count": 45,
+      "references": [
+        {
+          "key": "9151_CR19",
+          "DOI": "10.1016/j.marpolbul.2021.111989",
+          "author": "JM Mercado",
+          "year": "2021",
+          "journal-title": "Mar. Pollut. Bull."
+        },
+        {
+          "key": "9151_CR22",
+          "DOI": "10.1016/j.scitotenv.2025.179391",
+          "author": "M Oosterbaan",
+          "year": "2025",
+          "journal-title": "Sci. Total Environ."
+        }
+      ]
+    },
+    {
+      "name": "cordis-project",
+      "url": "https://cordis.europa.eu/project/id/EVK3-CT-2002-00074",
+      "status": 200,
+      "final_url": "https://cordis.europa.eu/project/id/EVK3-CT-2002-00074",
+      "bytes": 133046,
+      "sha256": "40b99a421231751e01a7d998749234ae3d60b7cfc0b2f5e235f81b36a6539fbb",
+      "content_type": "text/html; charset=UTF-8"
+    },
+    {
+      "name": "cordis-results",
+      "url": "https://cordis.europa.eu/project/id/EVK3-CT-2002-00074/results",
+      "status": 200,
+      "final_url": "https://cordis.europa.eu/project/id/EVK3-CT-2002-00074/results",
+      "bytes": 91036,
+      "sha256": "093960844587e304f456fcd9d11a736f72c9a0b47ec53f27a33243c1bd9df333",
+      "content_type": "text/html; charset=UTF-8"
+    },
+    {
+      "name": "integrated-article",
+      "url": "https://www.nature.com/articles/s41597-026-09151-6",
+      "status": 200,
+      "bytes": 400971,
+      "sha256": "51378eea22c1ed5d89bbbc44a06145104de9f83347267c3e8207faf17dea5586",
+      "content_type": "text/html; charset=utf-8",
+      "note": "Publisher returned HTTP 200 after cookie-related redirect; HTTP status alone does not establish article or original payload access. Article independently checked via public indexed source."
+    },
+    {
+      "name": "openaire-grant",
+      "url": "https://api.openaire.eu/search/datasets?projectID=EVK3-CT-2002-00074&format=json&size=50",
+      "status": 405
+    },
+    {
+      "name": "marineinfo-project",
+      "url": "https://marineinfo.org/en/imis?module=project&proid=1465",
+      "status": 200,
+      "final_url": "https://marineinfo.org/en/imis?module=project&proid=1465",
+      "bytes": 32094,
+      "sha256": "8928b8494bcb61a93f090e2665f752516731ae54f1dcd8e3c60ca5a4f688c00c",
+      "content_type": "text/html; charset=UTF-8"
+    },
+    {
+      "name": "bergen-project",
+      "url": "https://www.ifm.uib.no/eurogel",
+      "status": 503
+    },
+    {
+      "name": "bergen-legacy-http",
+      "url": "http://www.ifm.uib.no/eurogel",
+      "status": 404
+    },
+    {
+      "name": "archive-availability",
+      "url": "https://archive.org/wayback/available?url=www.ifm.uib.no%2Feurogel&timestamp=20051031",
+      "status": 200,
+      "final_url": "https://archive.org/wayback/available?url=www.ifm.uib.no%2Feurogel&timestamp=20051031",
+      "bytes": 248,
+      "sha256": "7f1e6c0c33592b423d105af091e3488c014e09306661860a09e6a1d8c39bf380",
+      "content_type": "application/json",
+      "archived_snapshots": {
+        "closest": {
+          "status": "200",
+          "available": true,
+          "url": "http://web.archive.org/web/20051225151535/http://www.ifm.uib.no:80/eurogel/",
+          "timestamp": "20051225151535"
+        }
+      }
+    },
+    {
+      "name": "cordis-brief",
+      "url": "https://cordis.europa.eu/article/id/85139-major-advancements-in-jellyplankton-management",
+      "status": 200,
+      "final_url": "https://cordis.europa.eu/article/id/85139-major-advancements-in-jellyplankton-management",
+      "bytes": 78541,
+      "sha256": "60475a48a6b3d7ab4da9d49609792eae5e01a4b69c9369d34b4e2b02a63ade4f",
+      "content_type": "text/html; charset=UTF-8"
+    },
+    {
+      "name": "oosterbaan-publisher",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0048969725010289",
+      "status": 403
+    },
+    {
+      "name": "mercado-publisher",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0025326X21000230",
+      "status": 403
+    },
+    {
+      "name": "archived-project-home",
+      "url": "https://web.archive.org/web/20051225151535/http://www.ifm.uib.no:80/eurogel/",
+      "status": 200,
+      "final_url": "https://web.archive.org/web/20051225151535/http://www.ifm.uib.no:80/eurogel/",
+      "bytes": 13330,
+      "sha256": "873c6e459919a88a376356f2c8062bcbb357f6c044df6da4311be6ff40421d47",
+      "content_type": "text/html; charset=ISO-8859-1"
+    },
+    {
+      "name": "archived-overview.asp",
+      "url": "https://web.archive.org/web/20051225151535/http:/www.ifm.uib.no:80/eurogel/overview.asp",
+      "status": 200,
+      "final_url": "https://web.archive.org/web/20050914160148/http://www.ifm.uib.no/eurogel/overview.asp",
+      "bytes": 20141,
+      "sha256": "aeb727dbf6978621db32d74e6be7fb15ec9943d49b2937e2ccba1556b10394ef",
+      "content_type": "text/html"
+    },
+    {
+      "name": "archived-News.asp",
+      "url": "https://web.archive.org/web/20051225151535/http:/www.ifm.uib.no:80/eurogel/News.asp",
+      "status": 200,
+      "final_url": "https://web.archive.org/web/20051107094529/http://www.ifm.uib.no/eurogel/News.asp",
+      "bytes": 17765,
+      "sha256": "6be0891425367c289638c7e190a82d817c9f2319c3cfd8430dc9da943d4e799b",
+      "content_type": "text/html"
+    },
+    {
+      "name": "openaire-v4-grant-products",
+      "url": "https://api.openaire.eu/graph/v4/research-products?filter=projects.code%3AEVK3-CT-2002-00074&page_size=20",
+      "status": 200,
+      "final_url": "https://api.openaire.eu/graph/v4/research-products?filter=projects.code%3AEVK3-CT-2002-00074&page_size=20",
+      "bytes": 91,
+      "sha256": "f90c8e3133e2a47dd22577849ecf30ad276b4df221be801820d1b22af0ab1b3f",
+      "content_type": "application/json",
+      "keys": [
+        "header",
+        "results"
+      ],
+      "header": {
+        "numFound": 0,
+        "maxScore": 0.0,
+        "queryTime": 34,
+        "page": 1,
+        "pageSize": 20
+      }
+    }
+  ],
+  "original_payload_obtained": false,
+  "external_requests_sent": false,
+  "archived_public_pages_contain_identified_original_payload_link": false
+}
