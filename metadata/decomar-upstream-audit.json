@@ -1,0 +1,788 @@
+{
+  "reviewed_on": "2026-12-31",
+  "doi": "10.5281/zenodo.25014052",
+  "scope": "Pinned internal diagnostics and source-label comparisons only. No raw or derived measurement values; no station remapping or sampling depth inference.",
+  "summary": {
+    "members": 8,
+    "coordinate_member_pairs": 28,
+    "pairs_with_same_code_coordinate_disagreements": 12,
+    "finite_cells": 998,
+    "missing_cells": 238,
+    "missing_flagged_good": 42,
+    "conflicts_equal_declared_fill": 42,
+    "finite_flagged_missing": 0,
+    "finite_cells_after_2011": 36,
+    "distinct_conflict_station_time_keys_across_members": 34,
+    "independently_matched_members": 0
+  },
+  "members": [
+    {
+      "member": "Biogeochemical/NO2/DECOMAR_NO2.nc",
+      "sha256": "abde45e2375a5e8ec818f9a4e22fd38fbb6562f0e7c5291da15c25b021fd35d2",
+      "parameter": "nitrite",
+      "units": "umol L-1",
+      "measurement_dimensions": [
+        "time",
+        "station_name"
+      ],
+      "shape": [
+        3,
+        31
+      ],
+      "time_dimensions": [
+        "time"
+      ],
+      "station_count": 31,
+      "numeric_depth_available": false,
+      "source_calendar_declared": "standard",
+      "finite_date_span": [
+        "2010-02-03",
+        "2011-01-27"
+      ],
+      "distinct_finite_dates": 3,
+      "source_time_labels_at_midnight": 0,
+      "source_time_labels_not_midnight": 87,
+      "finite_cells_after_2011": 0,
+      "dates_after_2011": [],
+      "conflicts_by_calendar_date": {
+        "2010-02-03": 3,
+        "2010-02-09": 1,
+        "2011-01-27": 1
+      },
+      "conflicts_unique_station_codes": 4,
+      "finite_cells": 87,
+      "missing_cells": 6,
+      "missing_flagged_good": 5,
+      "conflicts_equal_declared_fill": 5,
+      "conflicts_equal_declared_missing": 5,
+      "finite_flagged_missing": 0,
+      "screenable_flag1_finite_cells": 87,
+      "independent_original_match": false,
+      "production_approved": false
+    },
+    {
+      "member": "Biogeochemical/NO3/DECOMAR_NO3.nc",
+      "sha256": "477f3a2536964980b1d9d25c1c4be80f08356e7dc4b71096c00be732f24f8551",
+      "parameter": "nitrate",
+      "units": "umol L-1",
+      "measurement_dimensions": [
+        "time",
+        "station_name"
+      ],
+      "shape": [
+        3,
+        31
+      ],
+      "time_dimensions": [
+        "time"
+      ],
+      "station_count": 31,
+      "numeric_depth_available": false,
+      "source_calendar_declared": "standard",
+      "finite_date_span": [
+        "2010-02-03",
+        "2011-01-27"
+      ],
+      "distinct_finite_dates": 3,
+      "source_time_labels_at_midnight": 0,
+      "source_time_labels_not_midnight": 74,
+      "finite_cells_after_2011": 0,
+      "dates_after_2011": [],
+      "conflicts_by_calendar_date": {
+        "2010-02-03": 3,
+        "2010-02-09": 4,
+        "2011-01-27": 11
+      },
+      "conflicts_unique_station_codes": 11,
+      "finite_cells": 74,
+      "missing_cells": 19,
+      "missing_flagged_good": 18,
+      "conflicts_equal_declared_fill": 18,
+      "conflicts_equal_declared_missing": 18,
+      "finite_flagged_missing": 0,
+      "screenable_flag1_finite_cells": 74,
+      "independent_original_match": false,
+      "production_approved": false
+    },
+    {
+      "member": "Biogeochemical/OXY/DECOMAR_OXY.nc",
+      "sha256": "d350ee19cfab869197de5c4daf18d7af6052ee58cd45b8fc321d71f50dd5309c",
+      "parameter": "oxygen",
+      "units": "mg L-1",
+      "measurement_dimensions": [
+        "station_name",
+        "obs"
+      ],
+      "shape": [
+        31,
+        7
+      ],
+      "time_dimensions": [
+        "station_name",
+        "obs"
+      ],
+      "station_count": 31,
+      "numeric_depth_available": false,
+      "source_calendar_declared": null,
+      "finite_date_span": [
+        "2009-04-23",
+        "2015-10-01"
+      ],
+      "distinct_finite_dates": 6,
+      "source_time_labels_at_midnight": 0,
+      "source_time_labels_not_midnight": 134,
+      "finite_cells_after_2011": 12,
+      "dates_after_2011": [
+        "2015-04-27",
+        "2015-10-01"
+      ],
+      "conflicts_by_calendar_date": {},
+      "conflicts_unique_station_codes": 0,
+      "finite_cells": 134,
+      "missing_cells": 83,
+      "missing_flagged_good": 0,
+      "conflicts_equal_declared_fill": 0,
+      "conflicts_equal_declared_missing": 0,
+      "finite_flagged_missing": 0,
+      "screenable_flag1_finite_cells": 134,
+      "independent_original_match": false,
+      "production_approved": false
+    },
+    {
+      "member": "Biogeochemical/PO4/DECOMAR_PO4.nc",
+      "sha256": "acdab6f1e48a59da8a019767369680c1cabf7669eb948eb050ee79dabdf1c315",
+      "parameter": "phosphate",
+      "units": "umol L-1",
+      "measurement_dimensions": [
+        "time",
+        "station_name"
+      ],
+      "shape": [
+        3,
+        31
+      ],
+      "time_dimensions": [
+        "time"
+      ],
+      "station_count": 31,
+      "numeric_depth_available": false,
+      "source_calendar_declared": "standard",
+      "finite_date_span": [
+        "2010-02-03",
+        "2011-01-27"
+      ],
+      "distinct_finite_dates": 3,
+      "source_time_labels_at_midnight": 0,
+      "source_time_labels_not_midnight": 91,
+      "finite_cells_after_2011": 0,
+      "dates_after_2011": [],
+      "conflicts_by_calendar_date": {
+        "2010-02-09": 1
+      },
+      "conflicts_unique_station_codes": 1,
+      "finite_cells": 91,
+      "missing_cells": 2,
+      "missing_flagged_good": 1,
+      "conflicts_equal_declared_fill": 1,
+      "conflicts_equal_declared_missing": 1,
+      "finite_flagged_missing": 0,
+      "screenable_flag1_finite_cells": 91,
+      "independent_original_match": false,
+      "production_approved": false
+    },
+    {
+      "member": "Biogeochemical/SiO4/DECOMAR_SiO4.nc",
+      "sha256": "4e0cd9f90532151e0166540715e3610d3175de568ceeb2603b597f18916976e3",
+      "parameter": "silicate",
+      "units": "umol L-1",
+      "measurement_dimensions": [
+        "time",
+        "station_name"
+      ],
+      "shape": [
+        2,
+        29
+      ],
+      "time_dimensions": [
+        "time"
+      ],
+      "station_count": 29,
+      "numeric_depth_available": false,
+      "source_calendar_declared": "standard",
+      "finite_date_span": [
+        "2010-02-09",
+        "2011-01-27"
+      ],
+      "distinct_finite_dates": 2,
+      "source_time_labels_at_midnight": 0,
+      "source_time_labels_not_midnight": 40,
+      "finite_cells_after_2011": 0,
+      "dates_after_2011": [],
+      "conflicts_by_calendar_date": {
+        "2010-02-09": 18
+      },
+      "conflicts_unique_station_codes": 18,
+      "finite_cells": 40,
+      "missing_cells": 18,
+      "missing_flagged_good": 18,
+      "conflicts_equal_declared_fill": 18,
+      "conflicts_equal_declared_missing": 18,
+      "finite_flagged_missing": 0,
+      "screenable_flag1_finite_cells": 40,
+      "independent_original_match": false,
+      "production_approved": false
+    },
+    {
+      "member": "Biogeochemical/pH/DECOMAR_pH.nc",
+      "sha256": "2e2c84f8fb35ab675fab113f7cf2d3fe58a9c4a11b83b098d8574b422534c0c2",
+      "parameter": "pH",
+      "units": "1",
+      "measurement_dimensions": [
+        "station_name",
+        "obs"
+      ],
+      "shape": [
+        31,
+        5
+      ],
+      "time_dimensions": [
+        "station_name",
+        "obs"
+      ],
+      "station_count": 31,
+      "numeric_depth_available": false,
+      "source_calendar_declared": null,
+      "finite_date_span": [
+        "2009-04-23",
+        "2010-10-15"
+      ],
+      "distinct_finite_dates": 5,
+      "source_time_labels_at_midnight": 0,
+      "source_time_labels_not_midnight": 153,
+      "finite_cells_after_2011": 0,
+      "dates_after_2011": [],
+      "conflicts_by_calendar_date": {},
+      "conflicts_unique_station_codes": 0,
+      "finite_cells": 153,
+      "missing_cells": 2,
+      "missing_flagged_good": 0,
+      "conflicts_equal_declared_fill": 0,
+      "conflicts_equal_declared_missing": 0,
+      "finite_flagged_missing": 0,
+      "screenable_flag1_finite_cells": 153,
+      "independent_original_match": false,
+      "production_approved": false
+    },
+    {
+      "member": "Oceanography/SAL/DECOMAR_SAL.nc",
+      "sha256": "7f616c20b1d012a846bb5e630edbe6bb6117352dc20d2c617bfc8814c9ca27ba",
+      "parameter": "seawater_salinity",
+      "units": "1",
+      "measurement_dimensions": [
+        "time",
+        "station_name"
+      ],
+      "shape": [
+        10,
+        31
+      ],
+      "time_dimensions": [
+        "time"
+      ],
+      "station_count": 31,
+      "numeric_depth_available": false,
+      "source_calendar_declared": "standard",
+      "finite_date_span": [
+        "2009-04-22",
+        "2015-10-01"
+      ],
+      "distinct_finite_dates": 10,
+      "source_time_labels_at_midnight": 256,
+      "source_time_labels_not_midnight": 0,
+      "finite_cells_after_2011": 12,
+      "dates_after_2011": [
+        "2015-04-27",
+        "2015-10-01"
+      ],
+      "conflicts_by_calendar_date": {},
+      "conflicts_unique_station_codes": 0,
+      "finite_cells": 256,
+      "missing_cells": 54,
+      "missing_flagged_good": 0,
+      "conflicts_equal_declared_fill": 0,
+      "conflicts_equal_declared_missing": 0,
+      "finite_flagged_missing": 0,
+      "screenable_flag1_finite_cells": 256,
+      "independent_original_match": false,
+      "production_approved": false
+    },
+    {
+      "member": "Oceanography/TEMP_SW/DECOMAR_TEMP_SW.nc",
+      "sha256": "3662502ed703bd7e093d8ab35ddf17cf467c1dcc2ec45f28114c2574278af9d8",
+      "parameter": "seawater_temperature",
+      "units": "degree_Celsius",
+      "measurement_dimensions": [
+        "station_name",
+        "obs"
+      ],
+      "shape": [
+        31,
+        7
+      ],
+      "time_dimensions": [
+        "station_name",
+        "obs"
+      ],
+      "station_count": 31,
+      "numeric_depth_available": false,
+      "source_calendar_declared": null,
+      "finite_date_span": [
+        "2009-04-23",
+        "2015-10-01"
+      ],
+      "distinct_finite_dates": 7,
+      "source_time_labels_at_midnight": 0,
+      "source_time_labels_not_midnight": 163,
+      "finite_cells_after_2011": 12,
+      "dates_after_2011": [
+        "2015-04-27",
+        "2015-10-01"
+      ],
+      "conflicts_by_calendar_date": {},
+      "conflicts_unique_station_codes": 0,
+      "finite_cells": 163,
+      "missing_cells": 54,
+      "missing_flagged_good": 0,
+      "conflicts_equal_declared_fill": 0,
+      "conflicts_equal_declared_missing": 0,
+      "finite_flagged_missing": 0,
+      "screenable_flag1_finite_cells": 163,
+      "independent_original_match": false,
+      "production_approved": false
+    }
+  ],
+  "pair_screens": [
+    {
+      "a": "DECOMAR_NO2",
+      "b": "DECOMAR_NO3",
+      "common_station_codes": 31,
+      "same_code_coordinate_agreements": 31,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_exact_source_time_and_station_keys": 74,
+      "common_exact_keys_with_same_code_coordinate_agreement": 74,
+      "common_calendar_date_station_labels_only": 74,
+      "common_calendar_date_station_labels_with_coordinate_agreement": 74,
+      "common_exact_time_station_keys_after_2011": 0,
+      "shared_missing_flag1_exact_keys": 5
+    },
+    {
+      "a": "DECOMAR_NO2",
+      "b": "DECOMAR_OXY",
+      "common_station_codes": 31,
+      "same_code_coordinate_agreements": 19,
+      "same_code_coordinate_disagreements": 12,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 12,
+      "unique_other_code_targets": 12,
+      "common_exact_source_time_and_station_keys": 0,
+      "common_exact_keys_with_same_code_coordinate_agreement": 0,
+      "common_calendar_date_station_labels_only": 0,
+      "common_calendar_date_station_labels_with_coordinate_agreement": 0,
+      "common_exact_time_station_keys_after_2011": 0,
+      "shared_missing_flag1_exact_keys": 0
+    },
+    {
+      "a": "DECOMAR_NO2",
+      "b": "DECOMAR_PO4",
+      "common_station_codes": 31,
+      "same_code_coordinate_agreements": 31,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_exact_source_time_and_station_keys": 87,
+      "common_exact_keys_with_same_code_coordinate_agreement": 87,
+      "common_calendar_date_station_labels_only": 87,
+      "common_calendar_date_station_labels_with_coordinate_agreement": 87,
+      "common_exact_time_station_keys_after_2011": 0,
+      "shared_missing_flag1_exact_keys": 1
+    },
+    {
+      "a": "DECOMAR_NO2",
+      "b": "DECOMAR_SAL",
+      "common_station_codes": 31,
+      "same_code_coordinate_agreements": 31,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_exact_source_time_and_station_keys": 0,
+      "common_exact_keys_with_same_code_coordinate_agreement": 0,
+      "common_calendar_date_station_labels_only": 0,
+      "common_calendar_date_station_labels_with_coordinate_agreement": 0,
+      "common_exact_time_station_keys_after_2011": 0,
+      "shared_missing_flag1_exact_keys": 0
+    },
+    {
+      "a": "DECOMAR_NO2",
+      "b": "DECOMAR_SiO4",
+      "common_station_codes": 29,
+      "same_code_coordinate_agreements": 29,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_exact_source_time_and_station_keys": 39,
+      "common_exact_keys_with_same_code_coordinate_agreement": 39,
+      "common_calendar_date_station_labels_only": 39,
+      "common_calendar_date_station_labels_with_coordinate_agreement": 39,
+      "common_exact_time_station_keys_after_2011": 0,
+      "shared_missing_flag1_exact_keys": 0
+    },
+    {
+      "a": "DECOMAR_NO2",
+      "b": "DECOMAR_TEMP_SW",
+      "common_station_codes": 31,
+      "same_code_coordinate_agreements": 31,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_exact_source_time_and_station_keys": 0,
+      "common_exact_keys_with_same_code_coordinate_agreement": 0,
+      "common_calendar_date_station_labels_only": 0,
+      "common_calendar_date_station_labels_with_coordinate_agreement": 0,
+      "common_exact_time_station_keys_after_2011": 0,
+      "shared_missing_flag1_exact_keys": 0
+    },
+    {
+      "a": "DECOMAR_NO2",
+      "b": "DECOMAR_pH",
+      "common_station_codes": 31,
+      "same_code_coordinate_agreements": 19,
+      "same_code_coordinate_disagreements": 12,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 12,
+      "unique_other_code_targets": 12,
+      "common_exact_source_time_and_station_keys": 0,
+      "common_exact_keys_with_same_code_coordinate_agreement": 0,
+      "common_calendar_date_station_labels_only": 0,
+      "common_calendar_date_station_labels_with_coordinate_agreement": 0,
+      "common_exact_time_station_keys_after_2011": 0,
+      "shared_missing_flag1_exact_keys": 0
+    },
+    {
+      "a": "DECOMAR_NO3",
+      "b": "DECOMAR_OXY",
+      "common_station_codes": 31,
+      "same_code_coordinate_agreements": 19,
+      "same_code_coordinate_disagreements": 12,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 12,
+      "unique_other_code_targets": 12,
+      "common_exact_source_time_and_station_keys": 0,
+      "common_exact_keys_with_same_code_coordinate_agreement": 0,
+      "common_calendar_date_station_labels_only": 0,
+      "common_calendar_date_station_labels_with_coordinate_agreement": 0,
+      "common_exact_time_station_keys_after_2011": 0,
+      "shared_missing_flag1_exact_keys": 0
+    },
+    {
+      "a": "DECOMAR_NO3",
+      "b": "DECOMAR_PO4",
+      "common_station_codes": 31,
+      "same_code_coordinate_agreements": 31,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_exact_source_time_and_station_keys": 74,
+      "common_exact_keys_with_same_code_coordinate_agreement": 74,
+      "common_calendar_date_station_labels_only": 74,
+      "common_calendar_date_station_labels_with_coordinate_agreement": 74,
+      "common_exact_time_station_keys_after_2011": 0,
+      "shared_missing_flag1_exact_keys": 1
+    },
+    {
+      "a": "DECOMAR_NO3",
+      "b": "DECOMAR_SAL",
+      "common_station_codes": 31,
+      "same_code_coordinate_agreements": 31,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_exact_source_time_and_station_keys": 0,
+      "common_exact_keys_with_same_code_coordinate_agreement": 0,
+      "common_calendar_date_station_labels_only": 0,
+      "common_calendar_date_station_labels_with_coordinate_agreement": 0,
+      "common_exact_time_station_keys_after_2011": 0,
+      "shared_missing_flag1_exact_keys": 0
+    },
+    {
+      "a": "DECOMAR_NO3",
+      "b": "DECOMAR_SiO4",
+      "common_station_codes": 29,
+      "same_code_coordinate_agreements": 29,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_exact_source_time_and_station_keys": 31,
+      "common_exact_keys_with_same_code_coordinate_agreement": 31,
+      "common_calendar_date_station_labels_only": 31,
+      "common_calendar_date_station_labels_with_coordinate_agreement": 31,
+      "common_exact_time_station_keys_after_2011": 0,
+      "shared_missing_flag1_exact_keys": 2
+    },
+    {
+      "a": "DECOMAR_NO3",
+      "b": "DECOMAR_TEMP_SW",
+      "common_station_codes": 31,
+      "same_code_coordinate_agreements": 31,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_exact_source_time_and_station_keys": 0,
+      "common_exact_keys_with_same_code_coordinate_agreement": 0,
+      "common_calendar_date_station_labels_only": 0,
+      "common_calendar_date_station_labels_with_coordinate_agreement": 0,
+      "common_exact_time_station_keys_after_2011": 0,
+      "shared_missing_flag1_exact_keys": 0
+    },
+    {
+      "a": "DECOMAR_NO3",
+      "b": "DECOMAR_pH",
+      "common_station_codes": 31,
+      "same_code_coordinate_agreements": 19,
+      "same_code_coordinate_disagreements": 12,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 12,
+      "unique_other_code_targets": 12,
+      "common_exact_source_time_and_station_keys": 0,
+      "common_exact_keys_with_same_code_coordinate_agreement": 0,
+      "common_calendar_date_station_labels_only": 0,
+      "common_calendar_date_station_labels_with_coordinate_agreement": 0,
+      "common_exact_time_station_keys_after_2011": 0,
+      "shared_missing_flag1_exact_keys": 0
+    },
+    {
+      "a": "DECOMAR_OXY",
+      "b": "DECOMAR_PO4",
+      "common_station_codes": 31,
+      "same_code_coordinate_agreements": 19,
+      "same_code_coordinate_disagreements": 12,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 12,
+      "unique_other_code_targets": 12,
+      "common_exact_source_time_and_station_keys": 0,
+      "common_exact_keys_with_same_code_coordinate_agreement": 0,
+      "common_calendar_date_station_labels_only": 0,
+      "common_calendar_date_station_labels_with_coordinate_agreement": 0,
+      "common_exact_time_station_keys_after_2011": 0,
+      "shared_missing_flag1_exact_keys": 0
+    },
+    {
+      "a": "DECOMAR_OXY",
+      "b": "DECOMAR_SAL",
+      "common_station_codes": 31,
+      "same_code_coordinate_agreements": 19,
+      "same_code_coordinate_disagreements": 12,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 12,
+      "unique_other_code_targets": 12,
+      "common_exact_source_time_and_station_keys": 0,
+      "common_exact_keys_with_same_code_coordinate_agreement": 0,
+      "common_calendar_date_station_labels_only": 37,
+      "common_calendar_date_station_labels_with_coordinate_agreement": 25,
+      "common_exact_time_station_keys_after_2011": 0,
+      "shared_missing_flag1_exact_keys": 0
+    },
+    {
+      "a": "DECOMAR_OXY",
+      "b": "DECOMAR_SiO4",
+      "common_station_codes": 29,
+      "same_code_coordinate_agreements": 17,
+      "same_code_coordinate_disagreements": 12,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 12,
+      "unique_other_code_targets": 12,
+      "common_exact_source_time_and_station_keys": 0,
+      "common_exact_keys_with_same_code_coordinate_agreement": 0,
+      "common_calendar_date_station_labels_only": 0,
+      "common_calendar_date_station_labels_with_coordinate_agreement": 0,
+      "common_exact_time_station_keys_after_2011": 0,
+      "shared_missing_flag1_exact_keys": 0
+    },
+    {
+      "a": "DECOMAR_OXY",
+      "b": "DECOMAR_TEMP_SW",
+      "common_station_codes": 31,
+      "same_code_coordinate_agreements": 19,
+      "same_code_coordinate_disagreements": 12,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 12,
+      "unique_other_code_targets": 12,
+      "common_exact_source_time_and_station_keys": 85,
+      "common_exact_keys_with_same_code_coordinate_agreement": 84,
+      "common_calendar_date_station_labels_only": 128,
+      "common_calendar_date_station_labels_with_coordinate_agreement": 84,
+      "common_exact_time_station_keys_after_2011": 8,
+      "shared_missing_flag1_exact_keys": 0
+    },
+    {
+      "a": "DECOMAR_OXY",
+      "b": "DECOMAR_pH",
+      "common_station_codes": 31,
+      "same_code_coordinate_agreements": 31,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_exact_source_time_and_station_keys": 122,
+      "common_exact_keys_with_same_code_coordinate_agreement": 122,
+      "common_calendar_date_station_labels_only": 122,
+      "common_calendar_date_station_labels_with_coordinate_agreement": 122,
+      "common_exact_time_station_keys_after_2011": 0,
+      "shared_missing_flag1_exact_keys": 0
+    },
+    {
+      "a": "DECOMAR_PO4",
+      "b": "DECOMAR_SAL",
+      "common_station_codes": 31,
+      "same_code_coordinate_agreements": 31,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_exact_source_time_and_station_keys": 0,
+      "common_exact_keys_with_same_code_coordinate_agreement": 0,
+      "common_calendar_date_station_labels_only": 0,
+      "common_calendar_date_station_labels_with_coordinate_agreement": 0,
+      "common_exact_time_station_keys_after_2011": 0,
+      "shared_missing_flag1_exact_keys": 0
+    },
+    {
+      "a": "DECOMAR_PO4",
+      "b": "DECOMAR_SiO4",
+      "common_station_codes": 29,
+      "same_code_coordinate_agreements": 29,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_exact_source_time_and_station_keys": 40,
+      "common_exact_keys_with_same_code_coordinate_agreement": 40,
+      "common_calendar_date_station_labels_only": 40,
+      "common_calendar_date_station_labels_with_coordinate_agreement": 40,
+      "common_exact_time_station_keys_after_2011": 0,
+      "shared_missing_flag1_exact_keys": 0
+    },
+    {
+      "a": "DECOMAR_PO4",
+      "b": "DECOMAR_TEMP_SW",
+      "common_station_codes": 31,
+      "same_code_coordinate_agreements": 31,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_exact_source_time_and_station_keys": 0,
+      "common_exact_keys_with_same_code_coordinate_agreement": 0,
+      "common_calendar_date_station_labels_only": 0,
+      "common_calendar_date_station_labels_with_coordinate_agreement": 0,
+      "common_exact_time_station_keys_after_2011": 0,
+      "shared_missing_flag1_exact_keys": 0
+    },
+    {
+      "a": "DECOMAR_PO4",
+      "b": "DECOMAR_pH",
+      "common_station_codes": 31,
+      "same_code_coordinate_agreements": 19,
+      "same_code_coordinate_disagreements": 12,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 12,
+      "unique_other_code_targets": 12,
+      "common_exact_source_time_and_station_keys": 0,
+      "common_exact_keys_with_same_code_coordinate_agreement": 0,
+      "common_calendar_date_station_labels_only": 0,
+      "common_calendar_date_station_labels_with_coordinate_agreement": 0,
+      "common_exact_time_station_keys_after_2011": 0,
+      "shared_missing_flag1_exact_keys": 0
+    },
+    {
+      "a": "DECOMAR_SAL",
+      "b": "DECOMAR_SiO4",
+      "common_station_codes": 29,
+      "same_code_coordinate_agreements": 29,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_exact_source_time_and_station_keys": 0,
+      "common_exact_keys_with_same_code_coordinate_agreement": 0,
+      "common_calendar_date_station_labels_only": 0,
+      "common_calendar_date_station_labels_with_coordinate_agreement": 0,
+      "common_exact_time_station_keys_after_2011": 0,
+      "shared_missing_flag1_exact_keys": 0
+    },
+    {
+      "a": "DECOMAR_SAL",
+      "b": "DECOMAR_TEMP_SW",
+      "common_station_codes": 31,
+      "same_code_coordinate_agreements": 31,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_exact_source_time_and_station_keys": 0,
+      "common_exact_keys_with_same_code_coordinate_agreement": 0,
+      "common_calendar_date_station_labels_only": 70,
+      "common_calendar_date_station_labels_with_coordinate_agreement": 70,
+      "common_exact_time_station_keys_after_2011": 0,
+      "shared_missing_flag1_exact_keys": 0
+    },
+    {
+      "a": "DECOMAR_SAL",
+      "b": "DECOMAR_pH",
+      "common_station_codes": 31,
+      "same_code_coordinate_agreements": 19,
+      "same_code_coordinate_disagreements": 12,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 12,
+      "unique_other_code_targets": 12,
+      "common_exact_source_time_and_station_keys": 0,
+      "common_exact_keys_with_same_code_coordinate_agreement": 0,
+      "common_calendar_date_station_labels_only": 60,
+      "common_calendar_date_station_labels_with_coordinate_agreement": 36,
+      "common_exact_time_station_keys_after_2011": 0,
+      "shared_missing_flag1_exact_keys": 0
+    },
+    {
+      "a": "DECOMAR_SiO4",
+      "b": "DECOMAR_TEMP_SW",
+      "common_station_codes": 29,
+      "same_code_coordinate_agreements": 29,
+      "same_code_coordinate_disagreements": 0,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 0,
+      "unique_other_code_targets": 0,
+      "common_exact_source_time_and_station_keys": 0,
+      "common_exact_keys_with_same_code_coordinate_agreement": 0,
+      "common_calendar_date_station_labels_only": 0,
+      "common_calendar_date_station_labels_with_coordinate_agreement": 0,
+      "common_exact_time_station_keys_after_2011": 0,
+      "shared_missing_flag1_exact_keys": 0
+    },
+    {
+      "a": "DECOMAR_SiO4",
+      "b": "DECOMAR_pH",
+      "common_station_codes": 29,
+      "same_code_coordinate_agreements": 17,
+      "same_code_coordinate_disagreements": 12,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 12,
+      "unique_other_code_targets": 12,
+      "common_exact_source_time_and_station_keys": 0,
+      "common_exact_keys_with_same_code_coordinate_agreement": 0,
+      "common_calendar_date_station_labels_only": 0,
+      "common_calendar_date_station_labels_with_coordinate_agreement": 0,
+      "common_exact_time_station_keys_after_2011": 0,
+      "shared_missing_flag1_exact_keys": 0
+    },
+    {
+      "a": "DECOMAR_TEMP_SW",
+      "b": "DECOMAR_pH",
+      "common_station_codes": 31,
+      "same_code_coordinate_agreements": 19,
+      "same_code_coordinate_disagreements": 12,
+      "disagreeing_codes_with_unique_other_code_coordinate_match": 12,
+      "unique_other_code_targets": 12,
+      "common_exact_source_time_and_station_keys": 97,
+      "common_exact_keys_with_same_code_coordinate_agreement": 95,
+      "common_calendar_date_station_labels_only": 149,
+      "common_calendar_date_station_labels_with_coordinate_agreement": 95,
+      "common_exact_time_station_keys_after_2011": 0,
+      "shared_missing_flag1_exact_keys": 0
+    }
+  ],
+  "original_payload_obtained": false,
+  "production_approved": false
+}
