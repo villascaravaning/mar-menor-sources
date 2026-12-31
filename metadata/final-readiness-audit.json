@@ -49,6 +49,10 @@
       "COMUHIST_PLACEHOLDER_DEPTHS_AND_SPM_DEPTH_DISAGREEMENTS": 1,
       "COMUHIST_KD_REPEATED_LEVELS": 1,
       "COMUHIST_ANALYTICAL_FRACTIONS_AND_METHODS_UNRESOLVED": 1,
+      "HOBO_ORIGINAL_LOGGER_EXPORT_UNVERIFIED": 1,
+      "HOBO_DEPLOYMENT_AND_DAILY_AGGREGATION_UNRESOLVED": 1,
+      "IEO_SST_EXACT_PRODUCT_VERSION_AND_FOOTPRINT_UNVERIFIED": 1,
+      "IEO_SST_CALIBRATION_NOT_REPRODUCED": 1,
       "MACHINE_ENDPOINT_UNKNOWN": 42,
       "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED": 54,
       "REUSE_SCOPE_INCOMPLETE": 46,
@@ -326,7 +330,11 @@
           "COMUHIST_HISTORICAL_STATION_COORDINATES_NOT_EQUIVALENT_TO_MODERN",
           "COMUHIST_PLACEHOLDER_DEPTHS_AND_SPM_DEPTH_DISAGREEMENTS",
           "COMUHIST_KD_REPEATED_LEVELS",
-          "COMUHIST_ANALYTICAL_FRACTIONS_AND_METHODS_UNRESOLVED"
+          "COMUHIST_ANALYTICAL_FRACTIONS_AND_METHODS_UNRESOLVED",
+          "HOBO_ORIGINAL_LOGGER_EXPORT_UNVERIFIED",
+          "HOBO_DEPLOYMENT_AND_DAILY_AGGREGATION_UNRESOLVED",
+          "IEO_SST_EXACT_PRODUCT_VERSION_AND_FOOTPRINT_UNVERIFIED",
+          "IEO_SST_CALIBRATION_NOT_REPRODUCED"
         ],
         "diagnostic_actions": [
           "Verify exact BELICH upstream/product reuse scope, source station mapping, sampling representativeness and metadata; confirm salinity accuracy at hypersaline levels.",
@@ -341,7 +349,8 @@
           "Request exact original IEO-CSIC/NODC export/version/checksum, sampling and instrument metadata, DIN/NPR unrounded inputs and permitted automated/public use. Do not merge coordinate groups or repair NPR.",
           "Request exact original DECOMAR COMU/IEO-CSIC export and station code coordinate history, source flag/fill explanation, true timestamps/depth, 2011/2015 campaign attribution, analytical methods and permitted automated/public display. No repair or inferred station mapping.",
           "Obtain exact EUROGEL original version/checksum, true sampling date/time/depth and sample identifiers, station coordinate/shoreline history (E16 and RAMBLA), analytical method/LOD/QC conventions, turbidity instrument and unit, and reuse/automated access scope. Keep profile and bottom and out-of-polygon data separate; no inferred repair; no contact sent.",
-          "Obtain exact historical COMU/IEO originals and version/checksum, true sampling event/station/time/depth metadata, history of A/B/C relocation or coordinate precision, Kd column method, direct/OX protocols and limits, pH scale and oxygen saturation derivation, instrument calibration and authorized reuse. Keep groups and categories separate. No contact sent."
+          "Obtain exact historical COMU/IEO originals and version/checksum, true sampling event/station/time/depth metadata, history of A/B/C relocation or coordinate precision, Kd column method, direct/OX protocols and limits, pH scale and oxygen saturation derivation, instrument calibration and authorized reuse. Keep groups and categories separate. No contact sent.",
+          "Obtain exact original HOBO/logger logs, depth and relocation time, sensor serials/calibration, native sampling and daily aggregation/timezone; obtain pre-correction satellite product version, mask/weights, day-of-year correction code/vector including leap day and independent validation, authorized scope. Do not merge or fill; no contact sent."
         ],
         "next_action": "First resolve exact member-level use/attribution, station/depth methods and QC; private candidates below remain isolated. Confirm catchment and local time separately.",
         "allowed_mode": "review_only_no_values"
@@ -1529,7 +1538,8 @@
           "Check provider-specific access terms, rate limits and authorization; verify in execution environment.",
           "Verify scoped licence, attribution, redistribution and permitted modifications.",
           "Retrieve a minimal authorized sample; parse schema and validate data before ingestion.",
-          "Select a product resolving lagoon geography, verify DOI and legally applicable licence; no open sea grid presented as lagoon measurement."
+          "Select a product resolving lagoon geography, verify DOI and legally applicable licence; no open sea grid presented as lagoon measurement.",
+          "For identified SST product, use owner-authorized Copernicus account and official Toolbox for exact version and minimal bounded payload; verify actual lagoon cell mask and legal attribution, compare only after corresponding IEO correction metadata. Do not treat modern catalogue asset as historical original."
         ],
         "next_action": "Verify product mask, model/observation kind, timing, resolution, licence and local scientific fitness; do not infer lagoon coverage.",
         "allowed_mode": "review_only_no_values"
