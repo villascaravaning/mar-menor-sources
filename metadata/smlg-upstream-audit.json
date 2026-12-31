@@ -1,0 +1,976 @@
+{
+  "source_doi": "10.5281/zenodo.25014052",
+  "upstream_workbook": {
+    "file": "MarMenor_60min_QC.xlsx",
+    "sha256": "5da0d22159b08f5db393c1cf5f611cd765a6effb05b8a39487c2f73e39c5dfb7",
+    "git_blob_sha1": "839120601add64d02b80b64ab861cbd8eaaae73d",
+    "doi": "10.5281/zenodo.14959846",
+    "version": "v1.0.1",
+    "rows": 13965
+  },
+  "members": {
+    "CHL": {
+      "member": "Biogeochemical/CHL/SMLG_CHL.nc",
+      "sha256": "a0b2692ad4e854965082ea996b2aa1fb3c5a84cec3d9bad94b8917be44566603",
+      "file_unit": "mg m-3",
+      "depth_labels_m": [
+        3
+      ],
+      "source_time_count": 13965,
+      "first_source_time_label": "2022-10-14T08:00:00",
+      "last_source_time_label": "2024-06-15T11:01:00",
+      "max_second_roundoff": 6.4373016357421875e-06,
+      "numeric_cells": 5987,
+      "qc_flag_mask_consistent": true,
+      "workbook_columns": [
+        "Mean_Chl_ugl"
+      ],
+      "workbook_unit": "ug/l",
+      "unit_factor": 1,
+      "workbook_time_column": "TIMESTAMP",
+      "numeric_netcdf": 5987,
+      "numeric_upstream": 5987,
+      "common_numeric": 5987,
+      "netcdf_only_numeric": 0,
+      "upstream_only_numeric": 0,
+      "missing_masks_exact": true,
+      "exact_numeric_matches": 5986,
+      "strict_matches": 5987,
+      "exact_common_time_labels": 13965,
+      "upstream_time_labels_omitted": 0,
+      "upstream_numeric_cells_on_omitted_labels": 0,
+      "sorted_numeric_multiset_matches": 5987,
+      "order_hypotheses": {
+        "F_to_C": {
+          "numeric_netcdf": 5987,
+          "numeric_upstream": 5987,
+          "common_numeric": 5987,
+          "netcdf_only_numeric": 0,
+          "upstream_only_numeric": 0,
+          "missing_masks_exact": true,
+          "exact_numeric_matches": 5986,
+          "strict_matches": 5987
+        },
+        "C_to_F": {
+          "numeric_netcdf": 5987,
+          "numeric_upstream": 5987,
+          "common_numeric": 5987,
+          "netcdf_only_numeric": 0,
+          "upstream_only_numeric": 0,
+          "missing_masks_exact": true,
+          "exact_numeric_matches": 5986,
+          "strict_matches": 5987
+        }
+      },
+      "keyed_match_pass": true,
+      "decision": "upstream_keyed_match_private_review_only"
+    },
+    "OXY": {
+      "member": "Biogeochemical/OXY/SMLG_OXY.nc",
+      "sha256": "757887409c012e39a5414ab4a5d1ae5071fd7804fce9d5b2aa2be729c4d40328",
+      "file_unit": "mg/l",
+      "depth_labels_m": [
+        1,
+        3,
+        6.5
+      ],
+      "source_time_count": 13965,
+      "first_source_time_label": "2022-10-14T08:00:00",
+      "last_source_time_label": "2024-06-15T11:01:00",
+      "max_second_roundoff": 6.4373016357421875e-06,
+      "numeric_cells": 39712,
+      "qc_flag_mask_consistent": true,
+      "workbook_columns": [
+        "O2_conc1_Avg",
+        "O2_conc2_Avg",
+        "O2_conc3_Avg"
+      ],
+      "workbook_unit": "mg/l",
+      "unit_factor": 1,
+      "workbook_time_column": "TIMESTAMP",
+      "numeric_netcdf": 39712,
+      "numeric_upstream": 39712,
+      "common_numeric": 39712,
+      "netcdf_only_numeric": 0,
+      "upstream_only_numeric": 0,
+      "missing_masks_exact": true,
+      "exact_numeric_matches": 39704,
+      "strict_matches": 39712,
+      "exact_common_time_labels": 13965,
+      "upstream_time_labels_omitted": 0,
+      "upstream_numeric_cells_on_omitted_labels": 0,
+      "sorted_numeric_multiset_matches": 39712,
+      "order_hypotheses": {
+        "F_to_C": {
+          "numeric_netcdf": 39712,
+          "numeric_upstream": 39712,
+          "common_numeric": 37605,
+          "netcdf_only_numeric": 2107,
+          "upstream_only_numeric": 2107,
+          "missing_masks_exact": false,
+          "exact_numeric_matches": 3,
+          "strict_matches": 3
+        },
+        "C_to_F": {
+          "numeric_netcdf": 39712,
+          "numeric_upstream": 39712,
+          "common_numeric": 37605,
+          "netcdf_only_numeric": 2107,
+          "upstream_only_numeric": 2107,
+          "missing_masks_exact": false,
+          "exact_numeric_matches": 3,
+          "strict_matches": 3
+        }
+      },
+      "keyed_match_pass": true,
+      "decision": "upstream_keyed_match_private_review_only"
+    },
+    "OXY_SAT": {
+      "member": "Biogeochemical/OXY_SAT/SMLG_OXY_SAT.nc",
+      "sha256": "bb66e0ccc6729052a1424d161bed7f5d9121148565f4266687cb003e8c8f9ab2",
+      "file_unit": "%",
+      "depth_labels_m": [
+        1,
+        3,
+        6.5
+      ],
+      "source_time_count": 13965,
+      "first_source_time_label": "2022-10-14T08:00:00",
+      "last_source_time_label": "2024-06-15T11:01:00",
+      "max_second_roundoff": 6.4373016357421875e-06,
+      "numeric_cells": 39712,
+      "qc_flag_mask_consistent": true,
+      "workbook_columns": [
+        "O2_sat1_Avg",
+        "O2_sat2_Avg",
+        "O2_sat3_Avg"
+      ],
+      "workbook_unit": "Percent",
+      "unit_factor": 1,
+      "workbook_time_column": "TIMESTAMP",
+      "numeric_netcdf": 39712,
+      "numeric_upstream": 39712,
+      "common_numeric": 37605,
+      "netcdf_only_numeric": 2107,
+      "upstream_only_numeric": 2107,
+      "missing_masks_exact": false,
+      "exact_numeric_matches": 3,
+      "strict_matches": 3,
+      "exact_common_time_labels": 13965,
+      "upstream_time_labels_omitted": 0,
+      "upstream_numeric_cells_on_omitted_labels": 0,
+      "sorted_numeric_multiset_matches": 39712,
+      "order_hypotheses": {
+        "F_to_C": {
+          "numeric_netcdf": 39712,
+          "numeric_upstream": 39712,
+          "common_numeric": 39712,
+          "netcdf_only_numeric": 0,
+          "upstream_only_numeric": 0,
+          "missing_masks_exact": true,
+          "exact_numeric_matches": 39712,
+          "strict_matches": 39712
+        },
+        "C_to_F": {
+          "numeric_netcdf": 39712,
+          "numeric_upstream": 39712,
+          "common_numeric": 37721,
+          "netcdf_only_numeric": 1991,
+          "upstream_only_numeric": 1991,
+          "missing_masks_exact": false,
+          "exact_numeric_matches": 3,
+          "strict_matches": 3
+        }
+      },
+      "keyed_match_pass": false,
+      "decision": "quarantine_netcdf_and_derived_candidate",
+      "original_private_summary_counts": {
+        "monthly_records": 61,
+        "input_samples": 39712,
+        "single_sample_month_records": 0,
+        "at_most_two_sample_month_records": 0,
+        "above_screen_affected_month_records": null,
+        "first_month": "2022-10",
+        "last_month": "2024-06"
+      }
+    },
+    "ATM_TEMP": {
+      "member": "Meteorology/ATM_TEMP/SMLG_ATM_TEMP.nc",
+      "sha256": "4cb4c068108234da7171f279f845d83dffcb27a18853dcd0e622fe16263d0c06",
+      "file_unit": "degree_Celsius",
+      "depth_labels_m": [],
+      "source_time_count": 13965,
+      "first_source_time_label": "2022-10-14T08:00:00",
+      "last_source_time_label": "2024-06-15T11:01:00",
+      "max_second_roundoff": 6.4373016357421875e-06,
+      "numeric_cells": 13965,
+      "qc_flag_mask_consistent": true,
+      "workbook_columns": [
+        "Air_Temp_HS_Avg"
+      ],
+      "workbook_unit": "Deg C",
+      "unit_factor": 1,
+      "workbook_time_column": "TIMESTAMP",
+      "numeric_netcdf": 13965,
+      "numeric_upstream": 13965,
+      "common_numeric": 13965,
+      "netcdf_only_numeric": 0,
+      "upstream_only_numeric": 0,
+      "missing_masks_exact": true,
+      "exact_numeric_matches": 13965,
+      "strict_matches": 13965,
+      "exact_common_time_labels": 13965,
+      "upstream_time_labels_omitted": 0,
+      "upstream_numeric_cells_on_omitted_labels": 0,
+      "sorted_numeric_multiset_matches": 13965,
+      "order_hypotheses": {
+        "F_to_C": {
+          "numeric_netcdf": 13965,
+          "numeric_upstream": 13965,
+          "common_numeric": 13965,
+          "netcdf_only_numeric": 0,
+          "upstream_only_numeric": 0,
+          "missing_masks_exact": true,
+          "exact_numeric_matches": 13965,
+          "strict_matches": 13965
+        },
+        "C_to_F": {
+          "numeric_netcdf": 13965,
+          "numeric_upstream": 13965,
+          "common_numeric": 13965,
+          "netcdf_only_numeric": 0,
+          "upstream_only_numeric": 0,
+          "missing_masks_exact": true,
+          "exact_numeric_matches": 13965,
+          "strict_matches": 13965
+        }
+      },
+      "keyed_match_pass": true,
+      "decision": "upstream_keyed_match_private_review_only"
+    },
+    "RH": {
+      "member": "Meteorology/RH/SMLG_RH.nc",
+      "sha256": "e2d7c0d782b0f249962834e8f4f1fe1bd9f0353523efd633a05d040b00346420",
+      "file_unit": "%",
+      "depth_labels_m": [],
+      "source_time_count": 13965,
+      "first_source_time_label": "2022-10-14T08:00:00",
+      "last_source_time_label": "2024-06-15T11:01:00",
+      "max_second_roundoff": 6.4373016357421875e-06,
+      "numeric_cells": 13965,
+      "qc_flag_mask_consistent": true,
+      "workbook_columns": [
+        "RelHumidity_Avg"
+      ],
+      "workbook_unit": "Percent",
+      "unit_factor": 1,
+      "workbook_time_column": "TIMESTAMP",
+      "numeric_netcdf": 13965,
+      "numeric_upstream": 13965,
+      "common_numeric": 13965,
+      "netcdf_only_numeric": 0,
+      "upstream_only_numeric": 0,
+      "missing_masks_exact": true,
+      "exact_numeric_matches": 13965,
+      "strict_matches": 13965,
+      "exact_common_time_labels": 13965,
+      "upstream_time_labels_omitted": 0,
+      "upstream_numeric_cells_on_omitted_labels": 0,
+      "sorted_numeric_multiset_matches": 13965,
+      "order_hypotheses": {
+        "F_to_C": {
+          "numeric_netcdf": 13965,
+          "numeric_upstream": 13965,
+          "common_numeric": 13965,
+          "netcdf_only_numeric": 0,
+          "upstream_only_numeric": 0,
+          "missing_masks_exact": true,
+          "exact_numeric_matches": 13965,
+          "strict_matches": 13965
+        },
+        "C_to_F": {
+          "numeric_netcdf": 13965,
+          "numeric_upstream": 13965,
+          "common_numeric": 13965,
+          "netcdf_only_numeric": 0,
+          "upstream_only_numeric": 0,
+          "missing_masks_exact": true,
+          "exact_numeric_matches": 13965,
+          "strict_matches": 13965
+        }
+      },
+      "keyed_match_pass": true,
+      "decision": "upstream_keyed_match_private_review_only"
+    },
+    "VP": {
+      "member": "Meteorology/VP/SMLG_VP.nc",
+      "sha256": "fe58a165e7b09befa79973688b04c27718184b769dfed2854c27a29430812124",
+      "file_unit": "kPa",
+      "depth_labels_m": [],
+      "source_time_count": 13965,
+      "first_source_time_label": "2022-10-14T08:00:00",
+      "last_source_time_label": "2024-06-15T11:01:00",
+      "max_second_roundoff": 6.4373016357421875e-06,
+      "numeric_cells": 13965,
+      "qc_flag_mask_consistent": true,
+      "workbook_columns": [
+        "Vapor_Pressure_Avg"
+      ],
+      "workbook_unit": "kPa",
+      "unit_factor": 1,
+      "workbook_time_column": "TIMESTAMP",
+      "numeric_netcdf": 13965,
+      "numeric_upstream": 13965,
+      "common_numeric": 13965,
+      "netcdf_only_numeric": 0,
+      "upstream_only_numeric": 0,
+      "missing_masks_exact": true,
+      "exact_numeric_matches": 13960,
+      "strict_matches": 13965,
+      "exact_common_time_labels": 13965,
+      "upstream_time_labels_omitted": 0,
+      "upstream_numeric_cells_on_omitted_labels": 0,
+      "sorted_numeric_multiset_matches": 13965,
+      "order_hypotheses": {
+        "F_to_C": {
+          "numeric_netcdf": 13965,
+          "numeric_upstream": 13965,
+          "common_numeric": 13965,
+          "netcdf_only_numeric": 0,
+          "upstream_only_numeric": 0,
+          "missing_masks_exact": true,
+          "exact_numeric_matches": 13960,
+          "strict_matches": 13965
+        },
+        "C_to_F": {
+          "numeric_netcdf": 13965,
+          "numeric_upstream": 13965,
+          "common_numeric": 13965,
+          "netcdf_only_numeric": 0,
+          "upstream_only_numeric": 0,
+          "missing_masks_exact": true,
+          "exact_numeric_matches": 13960,
+          "strict_matches": 13965
+        }
+      },
+      "keyed_match_pass": true,
+      "decision": "upstream_keyed_match_private_review_only"
+    },
+    "WS": {
+      "member": "Meteorology/WS/SMLG_WS.nc",
+      "sha256": "25994a11a9302cb1f9cff8e5f3aa6b95898a0b33cc6854d84b93fcd0b8ccd0f4",
+      "file_unit": "m s-1",
+      "depth_labels_m": [],
+      "source_time_count": 13965,
+      "first_source_time_label": "2022-10-14T08:00:00",
+      "last_source_time_label": "2024-06-15T11:01:00",
+      "max_second_roundoff": 6.4373016357421875e-06,
+      "numeric_cells": 13965,
+      "qc_flag_mask_consistent": true,
+      "workbook_columns": [
+        "WS_ms_Avg"
+      ],
+      "workbook_unit": "meters/second",
+      "unit_factor": 1,
+      "workbook_time_column": "TIMESTAMP",
+      "numeric_netcdf": 13965,
+      "numeric_upstream": 13965,
+      "common_numeric": 13965,
+      "netcdf_only_numeric": 0,
+      "upstream_only_numeric": 0,
+      "missing_masks_exact": true,
+      "exact_numeric_matches": 13965,
+      "strict_matches": 13965,
+      "exact_common_time_labels": 13965,
+      "upstream_time_labels_omitted": 0,
+      "upstream_numeric_cells_on_omitted_labels": 0,
+      "sorted_numeric_multiset_matches": 13965,
+      "order_hypotheses": {
+        "F_to_C": {
+          "numeric_netcdf": 13965,
+          "numeric_upstream": 13965,
+          "common_numeric": 13965,
+          "netcdf_only_numeric": 0,
+          "upstream_only_numeric": 0,
+          "missing_masks_exact": true,
+          "exact_numeric_matches": 13965,
+          "strict_matches": 13965
+        },
+        "C_to_F": {
+          "numeric_netcdf": 13965,
+          "numeric_upstream": 13965,
+          "common_numeric": 13965,
+          "netcdf_only_numeric": 0,
+          "upstream_only_numeric": 0,
+          "missing_masks_exact": true,
+          "exact_numeric_matches": 13965,
+          "strict_matches": 13965
+        }
+      },
+      "keyed_match_pass": true,
+      "decision": "upstream_keyed_match_private_review_only"
+    },
+    "WS_MAX": {
+      "member": "Meteorology/WS_MAX/SMLG_WS_MAX.nc",
+      "sha256": "8a1d6d214b81bfecadb7d69a1818f4f7b0bcf684648c8d6755fb1286f7742574",
+      "file_unit": "m s-1",
+      "depth_labels_m": [],
+      "source_time_count": 13965,
+      "first_source_time_label": "2022-10-14T07:01:00",
+      "last_source_time_label": "2024-06-15T10:05:00",
+      "max_second_roundoff": 6.4373016357421875e-06,
+      "numeric_cells": 13965,
+      "qc_flag_mask_consistent": true,
+      "workbook_columns": [
+        "WS_ms_Max"
+      ],
+      "workbook_unit": "meters/second",
+      "unit_factor": 1,
+      "workbook_time_column": "WS_ms_TMx",
+      "numeric_netcdf": 13965,
+      "numeric_upstream": 13965,
+      "common_numeric": 13965,
+      "netcdf_only_numeric": 0,
+      "upstream_only_numeric": 0,
+      "missing_masks_exact": true,
+      "exact_numeric_matches": 13965,
+      "strict_matches": 13965,
+      "exact_common_time_labels": 13965,
+      "upstream_time_labels_omitted": 0,
+      "upstream_numeric_cells_on_omitted_labels": 0,
+      "sorted_numeric_multiset_matches": 13965,
+      "order_hypotheses": {
+        "F_to_C": {
+          "numeric_netcdf": 13965,
+          "numeric_upstream": 13965,
+          "common_numeric": 13965,
+          "netcdf_only_numeric": 0,
+          "upstream_only_numeric": 0,
+          "missing_masks_exact": true,
+          "exact_numeric_matches": 13965,
+          "strict_matches": 13965
+        },
+        "C_to_F": {
+          "numeric_netcdf": 13965,
+          "numeric_upstream": 13965,
+          "common_numeric": 13965,
+          "netcdf_only_numeric": 0,
+          "upstream_only_numeric": 0,
+          "missing_masks_exact": true,
+          "exact_numeric_matches": 13965,
+          "strict_matches": 13965
+        }
+      },
+      "keyed_match_pass": true,
+      "decision": "upstream_keyed_match_private_review_only"
+    },
+    "COND": {
+      "member": "Oceanography/COND/SMLG_COND.nc",
+      "sha256": "ba839cc12b70eab3bcb3820a0021ab8b36dcc578508dcc112a542a43db869ad9",
+      "file_unit": "S m-1",
+      "depth_labels_m": [
+        1,
+        3,
+        6
+      ],
+      "source_time_count": 13965,
+      "first_source_time_label": "2022-10-14T08:00:00",
+      "last_source_time_label": "2024-06-15T11:01:00",
+      "max_second_roundoff": 6.4373016357421875e-06,
+      "numeric_cells": 36816,
+      "qc_flag_mask_consistent": true,
+      "workbook_columns": [
+        "SDI_Cond_1m",
+        "SDI_Cond_3m",
+        "SDI_Cond_6m"
+      ],
+      "workbook_unit": "uS/cm",
+      "unit_factor": 0.0001,
+      "workbook_time_column": "TIMESTAMP",
+      "numeric_netcdf": 36816,
+      "numeric_upstream": 36816,
+      "common_numeric": 32317,
+      "netcdf_only_numeric": 4499,
+      "upstream_only_numeric": 4499,
+      "missing_masks_exact": false,
+      "exact_numeric_matches": 3,
+      "strict_matches": 3,
+      "exact_common_time_labels": 13965,
+      "upstream_time_labels_omitted": 0,
+      "upstream_numeric_cells_on_omitted_labels": 0,
+      "sorted_numeric_multiset_matches": 36816,
+      "order_hypotheses": {
+        "F_to_C": {
+          "numeric_netcdf": 36816,
+          "numeric_upstream": 36816,
+          "common_numeric": 32138,
+          "netcdf_only_numeric": 4678,
+          "upstream_only_numeric": 4678,
+          "missing_masks_exact": false,
+          "exact_numeric_matches": 3,
+          "strict_matches": 3
+        },
+        "C_to_F": {
+          "numeric_netcdf": 36816,
+          "numeric_upstream": 36816,
+          "common_numeric": 32303,
+          "netcdf_only_numeric": 4513,
+          "upstream_only_numeric": 4513,
+          "missing_masks_exact": false,
+          "exact_numeric_matches": 3,
+          "strict_matches": 3
+        }
+      },
+      "keyed_match_pass": false,
+      "decision": "quarantine_netcdf_and_derived_candidate",
+      "original_private_summary_counts": {
+        "monthly_records": 56,
+        "input_samples": 36816,
+        "single_sample_month_records": 0,
+        "at_most_two_sample_month_records": 0,
+        "above_screen_affected_month_records": null,
+        "first_month": "2022-10",
+        "last_month": "2024-06"
+      }
+    },
+    "COND_25C": {
+      "member": "Oceanography/COND/SMLG_COND_25C.nc",
+      "sha256": "419b00c9c2b399a4dad5f246d8873d02bdfcad3a231ecc8e4c9cae9293d7f85b",
+      "file_unit": "S m-1",
+      "depth_labels_m": [
+        1,
+        3,
+        6
+      ],
+      "source_time_count": 13965,
+      "first_source_time_label": "2022-10-14T08:00:00",
+      "last_source_time_label": "2024-06-15T11:01:00",
+      "max_second_roundoff": 6.4373016357421875e-06,
+      "numeric_cells": 36815,
+      "qc_flag_mask_consistent": true,
+      "workbook_columns": [
+        "SDI_TempCorrCond_1m",
+        "SDI_TempCorrCond_3m",
+        "SDI_TempCorrCond_6m"
+      ],
+      "workbook_unit": "uS/cm 25C",
+      "unit_factor": 0.0001,
+      "workbook_time_column": "TIMESTAMP",
+      "numeric_netcdf": 36815,
+      "numeric_upstream": 36815,
+      "common_numeric": 32317,
+      "netcdf_only_numeric": 4498,
+      "upstream_only_numeric": 4498,
+      "missing_masks_exact": false,
+      "exact_numeric_matches": 3,
+      "strict_matches": 5,
+      "exact_common_time_labels": 13965,
+      "upstream_time_labels_omitted": 0,
+      "upstream_numeric_cells_on_omitted_labels": 0,
+      "sorted_numeric_multiset_matches": 36815,
+      "order_hypotheses": {
+        "F_to_C": {
+          "numeric_netcdf": 36815,
+          "numeric_upstream": 36815,
+          "common_numeric": 32134,
+          "netcdf_only_numeric": 4681,
+          "upstream_only_numeric": 4681,
+          "missing_masks_exact": false,
+          "exact_numeric_matches": 3,
+          "strict_matches": 3
+        },
+        "C_to_F": {
+          "numeric_netcdf": 36815,
+          "numeric_upstream": 36815,
+          "common_numeric": 32301,
+          "netcdf_only_numeric": 4514,
+          "upstream_only_numeric": 4514,
+          "missing_masks_exact": false,
+          "exact_numeric_matches": 3,
+          "strict_matches": 3
+        }
+      },
+      "keyed_match_pass": false,
+      "decision": "quarantine_netcdf_and_derived_candidate",
+      "original_private_summary_counts": {
+        "monthly_records": 56,
+        "input_samples": 36815,
+        "single_sample_month_records": 0,
+        "at_most_two_sample_month_records": 0,
+        "above_screen_affected_month_records": null,
+        "first_month": "2022-10",
+        "last_month": "2024-06"
+      }
+    },
+    "SAL": {
+      "member": "Oceanography/SAL/SMLG_SAL.nc",
+      "sha256": "4d19ddd1912a68b741a028bcb99d4d291aa1429633527628a386c8e9d88fbef4",
+      "file_unit": "1",
+      "depth_labels_m": [
+        1,
+        3,
+        6
+      ],
+      "source_time_count": 13965,
+      "first_source_time_label": "2022-10-14T08:00:00",
+      "last_source_time_label": "2024-06-15T11:01:00",
+      "max_second_roundoff": 6.4373016357421875e-06,
+      "numeric_cells": 21980,
+      "qc_flag_mask_consistent": true,
+      "workbook_columns": [
+        "SDI_Salinity_1m",
+        "SDI_Salinity_3m",
+        "SDI_Salinity_6m"
+      ],
+      "workbook_unit": null,
+      "unit_factor": 1,
+      "workbook_time_column": "TIMESTAMP",
+      "numeric_netcdf": 21980,
+      "numeric_upstream": 21980,
+      "common_numeric": 21980,
+      "netcdf_only_numeric": 0,
+      "upstream_only_numeric": 0,
+      "missing_masks_exact": true,
+      "exact_numeric_matches": 21980,
+      "strict_matches": 21980,
+      "exact_common_time_labels": 13965,
+      "upstream_time_labels_omitted": 0,
+      "upstream_numeric_cells_on_omitted_labels": 0,
+      "sorted_numeric_multiset_matches": 21980,
+      "order_hypotheses": {
+        "F_to_C": {
+          "numeric_netcdf": 21980,
+          "numeric_upstream": 21980,
+          "common_numeric": 9964,
+          "netcdf_only_numeric": 12016,
+          "upstream_only_numeric": 12016,
+          "missing_masks_exact": false,
+          "exact_numeric_matches": 2,
+          "strict_matches": 2
+        },
+        "C_to_F": {
+          "numeric_netcdf": 21980,
+          "numeric_upstream": 21980,
+          "common_numeric": 9964,
+          "netcdf_only_numeric": 12016,
+          "upstream_only_numeric": 12016,
+          "missing_masks_exact": false,
+          "exact_numeric_matches": 2,
+          "strict_matches": 2
+        }
+      },
+      "keyed_match_pass": true,
+      "decision": "upstream_keyed_match_private_review_only"
+    },
+    "SAL_V2": {
+      "member": "Oceanography/SAL/SMLG_SAL_V2.nc",
+      "sha256": "e13ff5d052131d0450ced569e40bbccec3a54600213ae09ca58aad3463e6787d",
+      "file_unit": "1",
+      "depth_labels_m": [
+        6
+      ],
+      "source_time_count": 8352,
+      "first_source_time_label": "2023-05-26T00:30:00",
+      "last_source_time_label": "2024-05-07T23:30:00",
+      "max_second_roundoff": 3.337860107421875e-06,
+      "numeric_cells": 7959,
+      "qc_flag_mask_consistent": true,
+      "common_qc_workbook_timestamp_labels": 0,
+      "source_time_comment": "Source timestamps are reported in UTC+1.",
+      "decision": "unresolved_distinct_source_timebase",
+      "note": "No exact upstream measurement mapping established. No time shift or merge."
+    },
+    "CND_TEMP_SW": {
+      "member": "Oceanography/TEMP_SW/SMLG_CND_TEMP_SW.nc",
+      "sha256": "d53ab0ec71ea305ebd89f15eb897b4a1e920d9dd31df6427d47535e43d2b2241",
+      "file_unit": "degree_Celsius",
+      "depth_labels_m": [
+        1,
+        3,
+        6
+      ],
+      "source_time_count": 13965,
+      "first_source_time_label": "2022-10-14T08:00:00",
+      "last_source_time_label": "2024-06-15T11:01:00",
+      "max_second_roundoff": 6.4373016357421875e-06,
+      "numeric_cells": 41892,
+      "qc_flag_mask_consistent": true,
+      "workbook_columns": [
+        "SDI_Temp_1m",
+        "SDI_Temp_3m",
+        "SDI_Temp_6m"
+      ],
+      "workbook_unit": "Deg C",
+      "unit_factor": 1,
+      "workbook_time_column": "TIMESTAMP",
+      "numeric_netcdf": 41892,
+      "numeric_upstream": 41892,
+      "common_numeric": 41892,
+      "netcdf_only_numeric": 0,
+      "upstream_only_numeric": 0,
+      "missing_masks_exact": true,
+      "exact_numeric_matches": 41892,
+      "strict_matches": 41892,
+      "exact_common_time_labels": 13965,
+      "upstream_time_labels_omitted": 0,
+      "upstream_numeric_cells_on_omitted_labels": 0,
+      "sorted_numeric_multiset_matches": 41892,
+      "order_hypotheses": {
+        "F_to_C": {
+          "numeric_netcdf": 41892,
+          "numeric_upstream": 41892,
+          "common_numeric": 41889,
+          "netcdf_only_numeric": 3,
+          "upstream_only_numeric": 3,
+          "missing_masks_exact": false,
+          "exact_numeric_matches": 35,
+          "strict_matches": 35
+        },
+        "C_to_F": {
+          "numeric_netcdf": 41892,
+          "numeric_upstream": 41892,
+          "common_numeric": 41889,
+          "netcdf_only_numeric": 3,
+          "upstream_only_numeric": 3,
+          "missing_masks_exact": false,
+          "exact_numeric_matches": 35,
+          "strict_matches": 35
+        }
+      },
+      "keyed_match_pass": true,
+      "decision": "upstream_keyed_match_private_review_only"
+    },
+    "CND_TEMP_SW_V2": {
+      "member": "Oceanography/TEMP_SW/SMLG_CND_TEMP_SW_V2.nc",
+      "sha256": "2efb5d56ed7733b8d0a00f4d682d1c27a2e946732a036ed3fd5ccceda623e4af",
+      "file_unit": "degree_Celsius",
+      "depth_labels_m": [
+        1,
+        3,
+        6
+      ],
+      "source_time_count": 15756,
+      "first_source_time_label": "2022-10-14T12:10:00",
+      "last_source_time_label": "2024-07-31T23:10:00",
+      "max_second_roundoff": 4.5299530029296875e-06,
+      "numeric_cells": 44589,
+      "qc_flag_mask_consistent": true,
+      "common_qc_workbook_timestamp_labels": 0,
+      "source_time_comment": "Source timestamps are reported in UTC+1.",
+      "decision": "unresolved_distinct_source_timebase",
+      "note": "No exact upstream measurement mapping established. No time shift or merge."
+    },
+    "DOX_TEMP_SW": {
+      "member": "Oceanography/TEMP_SW/SMLG_DOX_TEMP_SW.nc",
+      "sha256": "dcd3a4f331a1cc7795dca207625cce77dbcefb55f37a8871ad44febb0646e9e3",
+      "file_unit": "degree_Celsius",
+      "depth_labels_m": [
+        1,
+        3,
+        6.5
+      ],
+      "source_time_count": 13965,
+      "first_source_time_label": "2022-10-14T08:00:00",
+      "last_source_time_label": "2024-06-15T11:01:00",
+      "max_second_roundoff": 6.4373016357421875e-06,
+      "numeric_cells": 33890,
+      "qc_flag_mask_consistent": true,
+      "workbook_columns": [
+        "WTemp_C1_Avg",
+        "WTemp_C2_Avg",
+        "WTemp_C3_Avg"
+      ],
+      "workbook_unit": "Deg C",
+      "unit_factor": 1,
+      "workbook_time_column": "TIMESTAMP",
+      "numeric_netcdf": 33890,
+      "numeric_upstream": 33890,
+      "common_numeric": 33890,
+      "netcdf_only_numeric": 0,
+      "upstream_only_numeric": 0,
+      "missing_masks_exact": true,
+      "exact_numeric_matches": 33890,
+      "strict_matches": 33890,
+      "exact_common_time_labels": 13965,
+      "upstream_time_labels_omitted": 0,
+      "upstream_numeric_cells_on_omitted_labels": 0,
+      "sorted_numeric_multiset_matches": 33890,
+      "order_hypotheses": {
+        "F_to_C": {
+          "numeric_netcdf": 33890,
+          "numeric_upstream": 33890,
+          "common_numeric": 26330,
+          "netcdf_only_numeric": 7560,
+          "upstream_only_numeric": 7560,
+          "missing_masks_exact": false,
+          "exact_numeric_matches": 3,
+          "strict_matches": 3
+        },
+        "C_to_F": {
+          "numeric_netcdf": 33890,
+          "numeric_upstream": 33890,
+          "common_numeric": 26330,
+          "netcdf_only_numeric": 7560,
+          "upstream_only_numeric": 7560,
+          "missing_masks_exact": false,
+          "exact_numeric_matches": 3,
+          "strict_matches": 3
+        }
+      },
+      "keyed_match_pass": true,
+      "decision": "upstream_keyed_match_private_review_only"
+    },
+    "THM_TEMP_SW": {
+      "member": "Oceanography/TEMP_SW/SMLG_THM_TEMP_SW.nc",
+      "sha256": "c4e607da67d3b59d212ed117e79b73910525f19220a4b069921f67abc4cf547a",
+      "file_unit": "degree_Celsius",
+      "depth_labels_m": [
+        0.5,
+        1.5,
+        2,
+        2.5,
+        4,
+        5
+      ],
+      "source_time_count": 13965,
+      "first_source_time_label": "2022-10-14T08:00:00",
+      "last_source_time_label": "2024-06-15T11:01:00",
+      "max_second_roundoff": 6.4373016357421875e-06,
+      "numeric_cells": 72076,
+      "qc_flag_mask_consistent": true,
+      "workbook_columns": [
+        "ThermTemp1_Avg",
+        "ThermTemp2_Avg",
+        "ThermTemp3_Avg",
+        "ThermTemp4_Avg",
+        "ThermTemp5_Avg",
+        "ThermTemp6_Avg"
+      ],
+      "workbook_unit": "Deg C",
+      "unit_factor": 1,
+      "workbook_time_column": "TIMESTAMP",
+      "numeric_netcdf": 72076,
+      "numeric_upstream": 72076,
+      "common_numeric": 72076,
+      "netcdf_only_numeric": 0,
+      "upstream_only_numeric": 0,
+      "missing_masks_exact": true,
+      "exact_numeric_matches": 72076,
+      "strict_matches": 72076,
+      "exact_common_time_labels": 13965,
+      "upstream_time_labels_omitted": 0,
+      "upstream_numeric_cells_on_omitted_labels": 0,
+      "sorted_numeric_multiset_matches": 72076,
+      "order_hypotheses": {
+        "F_to_C": {
+          "numeric_netcdf": 72076,
+          "numeric_upstream": 72076,
+          "common_numeric": 63167,
+          "netcdf_only_numeric": 8909,
+          "upstream_only_numeric": 8909,
+          "missing_masks_exact": false,
+          "exact_numeric_matches": 1,
+          "strict_matches": 1
+        },
+        "C_to_F": {
+          "numeric_netcdf": 72076,
+          "numeric_upstream": 72076,
+          "common_numeric": 63167,
+          "netcdf_only_numeric": 8909,
+          "upstream_only_numeric": 8909,
+          "missing_masks_exact": false,
+          "exact_numeric_matches": 1,
+          "strict_matches": 1
+        }
+      },
+      "keyed_match_pass": true,
+      "decision": "upstream_keyed_match_private_review_only"
+    },
+    "THM_TEMP_SW_V2": {
+      "member": "Oceanography/TEMP_SW/SMLG_THM_TEMP_SW_V2.nc",
+      "sha256": "c5590e832584364ea5c11330d6403269bc1ed1e90a81fd028c789f6572af0546",
+      "file_unit": "degree_Celsius",
+      "depth_labels_m": [
+        0.5,
+        1.5,
+        2,
+        2.5,
+        4,
+        5
+      ],
+      "source_time_count": 15756,
+      "first_source_time_label": "2022-10-14T12:10:00",
+      "last_source_time_label": "2024-07-31T23:10:00",
+      "max_second_roundoff": 4.5299530029296875e-06,
+      "numeric_cells": 73750,
+      "qc_flag_mask_consistent": true,
+      "common_qc_workbook_timestamp_labels": 0,
+      "source_time_comment": "Source timestamps are reported in UTC+1.",
+      "decision": "unresolved_distinct_source_timebase",
+      "note": "No exact upstream measurement mapping established. No time shift or merge."
+    },
+    "TURB": {
+      "member": "Particles and Optics/TURB/SMLG_TURB.nc",
+      "sha256": "b9bf542a7adbea1a07ccf5692661cc94b5ab2559e2224984eaaddf3d8d708e6a",
+      "file_unit": "1",
+      "depth_labels_m": [
+        3
+      ],
+      "source_time_count": 5687,
+      "first_source_time_label": "2022-10-14T08:00:00",
+      "last_source_time_label": "2023-06-25T00:00:00",
+      "max_second_roundoff": 3.337860107421875e-06,
+      "numeric_cells": 5676,
+      "qc_flag_mask_consistent": true,
+      "workbook_columns": [
+        "Mean_Turb_NTU"
+      ],
+      "workbook_unit": "NTU",
+      "unit_factor": 1,
+      "workbook_time_column": "TIMESTAMP",
+      "numeric_netcdf": 5676,
+      "numeric_upstream": 5676,
+      "common_numeric": 5676,
+      "netcdf_only_numeric": 0,
+      "upstream_only_numeric": 0,
+      "missing_masks_exact": true,
+      "exact_numeric_matches": 5674,
+      "strict_matches": 5676,
+      "exact_common_time_labels": 5687,
+      "upstream_time_labels_omitted": 8278,
+      "upstream_numeric_cells_on_omitted_labels": 0,
+      "sorted_numeric_multiset_matches": 5676,
+      "order_hypotheses": {
+        "F_to_C": {
+          "numeric_netcdf": 5676,
+          "numeric_upstream": 5676,
+          "common_numeric": 5676,
+          "netcdf_only_numeric": 0,
+          "upstream_only_numeric": 0,
+          "missing_masks_exact": true,
+          "exact_numeric_matches": 5674,
+          "strict_matches": 5676
+        },
+        "C_to_F": {
+          "numeric_netcdf": 5676,
+          "numeric_upstream": 5676,
+          "common_numeric": 5676,
+          "netcdf_only_numeric": 0,
+          "upstream_only_numeric": 0,
+          "missing_masks_exact": true,
+          "exact_numeric_matches": 5674,
+          "strict_matches": 5676
+        }
+      },
+      "keyed_match_pass": true,
+      "decision": "upstream_keyed_match_private_review_only"
+    }
+  },
+  "member_count": 18,
+  "keyed_pass_count": 12,
+  "quarantined_count": 3,
+  "unresolved_count": 3,
+  "note": "Strict tolerance 1e-6 absolute and relative; numeric multiset agreement does not imply correct time/depth association. No repairs, imputation, time-zone assignment or scientific calibration. Turbidity units NTU per file comment, salinity original unit header blank. Distinct instruments and raw vs corrected conductivity preserved.",
+  "production_approved": false,
+  "public_measurement_products_approved": 0
+}
