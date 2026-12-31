@@ -1,0 +1,1070 @@
+{
+  "schema_version": 1,
+  "registry_kind": "reconstructed",
+  "repository": "https://github.com/villascaravaning/mar-menor-sources",
+  "snapshot": "2026-12-30",
+  "source_registry_blob_sha": "a043c76a133a4328355fa6e05ce5f83d4140c9bd",
+  "approved_environmental_products": 0,
+  "sources": [
+    {
+      "source_id": "upct-l4-temperature",
+      "category": "regional_monitoring",
+      "name": "Parámetros físico-químicos-biológicos del Mar Menor (Temperatura)",
+      "institution": "Región de Murcia / UPCT / Servicio de Pesca y Acuicultura",
+      "source_url": "https://datos.gob.es/es/catalogo/a14002961-parametros-fisico-quimicos-biologicos-del-mar-menor-temperatura",
+      "resource_type": "dataset",
+      "access_type": "CSV",
+      "approval_status": "conditional"
+    },
+    {
+      "source_id": "upct-l4-salinity",
+      "category": "regional_monitoring",
+      "name": "Parámetros físico-químicos-biológicos del Mar Menor (Salinidad)",
+      "institution": "Región de Murcia / UPCT / Servicio de Pesca y Acuicultura",
+      "source_url": "https://datos.gob.es/es/catalogo/a14002961-parametros-fisico-quimicos-biologicos-del-mar-menor-salinidad",
+      "resource_type": "dataset",
+      "access_type": "CSV",
+      "approval_status": "conditional"
+    },
+    {
+      "source_id": "upct-l4-oxygen",
+      "category": "regional_monitoring",
+      "name": "Parámetros físico-químicos-biológicos del Mar Menor (Oxígeno)",
+      "institution": "Región de Murcia / UPCT / Servicio de Pesca y Acuicultura",
+      "source_url": "https://datos.gob.es/es/catalogo/a14002961-parametros-fisico-quimicos-biologicos-del-mar-menor-oxigeno",
+      "resource_type": "dataset",
+      "access_type": "CSV",
+      "approval_status": "conditional"
+    },
+    {
+      "source_id": "upct-l4-turbidity",
+      "category": "regional_monitoring",
+      "name": "Parámetros físico-químicos-biológicos del Mar Menor (Turbidez)",
+      "institution": "Región de Murcia / UPCT / Servicio de Pesca y Acuicultura",
+      "source_url": "https://datos.gob.es/es/catalogo/a14002961-parametros-fisico-quimicos-biologicos-del-mar-menor-turbidez",
+      "resource_type": "dataset",
+      "access_type": "CSV",
+      "approval_status": "conditional"
+    },
+    {
+      "source_id": "upct-l4-transparency",
+      "category": "regional_monitoring",
+      "name": "Parámetros físico-químicos-biológicos del Mar Menor (Transparencia)",
+      "institution": "Región de Murcia / UPCT / Servicio de Pesca y Acuicultura",
+      "source_url": "https://datos.gob.es/es/catalogo/a14002961-parametros-fisico-quimicos-biologicos-del-mar-menor-transparencia",
+      "resource_type": "dataset",
+      "access_type": "CSV",
+      "approval_status": "conditional"
+    },
+    {
+      "source_id": "upct-l4-chlorophyll",
+      "category": "regional_monitoring",
+      "name": "Parámetros físico-químicos-biológicos del Mar Menor (Clorofila)",
+      "institution": "Región de Murcia / UPCT / Servicio de Pesca y Acuicultura",
+      "source_url": "https://datos.gob.es/es/catalogo/a14002961-parametros-fisico-quimicos-biologicos-del-mar-menor-clorofila",
+      "resource_type": "dataset",
+      "access_type": "CSV",
+      "approval_status": "conditional"
+    },
+    {
+      "source_id": "historical-integrated-24086446",
+      "category": "historical_science",
+      "name": "An integrated dataset of hydrological, meteorological, oceanographic and water-column biogeochemical observations in the Mar Menor coastal lagoon",
+      "institution": "IEO-CSIC / BELICH research authors",
+      "source_url": "https://zenodo.org/records/25014052",
+      "resource_type": "dataset",
+      "access_type": "Zenodo REST metadata, ZIP / CF-1.8 NetCDF",
+      "approval_status": "conditional"
+    },
+    {
+      "source_id": "zenodo-nautilus-11359174",
+      "category": "historical_science",
+      "name": "s-Nautilus profiler at La Isleta yacht club",
+      "institution": "UPCT",
+      "source_url": "https://zenodo.org/records/11359174",
+      "resource_type": "dataset",
+      "access_type": "TXT",
+      "approval_status": "conditional"
+    },
+    {
+      "source_id": "upct-l1",
+      "category": "historical_science",
+      "name": "UPCT L1 quality-controlled data",
+      "institution": "UPCT",
+      "source_url": "https://marmenor.upct.es/thredds/catalog/L1/catalog.html",
+      "resource_type": "collection",
+      "access_type": "NetCDF",
+      "approval_status": "pending"
+    },
+    {
+      "source_id": "upct-l2",
+      "category": "historical_science",
+      "name": "UPCT L2 interpolated data",
+      "institution": "UPCT",
+      "source_url": "https://marmenor.upct.es/thredds/catalog/L2/catalog.html",
+      "resource_type": "collection",
+      "access_type": "NetCDF / ASCII / THREDDS / OPeNDAP",
+      "approval_status": "pending"
+    },
+    {
+      "source_id": "upct-l3",
+      "category": "historical_science",
+      "name": "UPCT L3 maps",
+      "institution": "UPCT",
+      "source_url": "https://marmenor.upct.es/docs/",
+      "resource_type": "service",
+      "access_type": "Map viewer / GIS service",
+      "approval_status": "link_only"
+    },
+    {
+      "source_id": "belich-2024-08",
+      "category": "historical_science",
+      "name": "BELICH report August 2024",
+      "institution": "IEO-CSIC",
+      "source_url": "https://www.ieo.es/documents/10640/7712843/informe%2BAGOSTO%2B2024.pdf/7f68d4a5-cc0d-414f-bc38-240c7ea3a0b0#page=10",
+      "resource_type": "document",
+      "access_type": "PDF",
+      "approval_status": "link_only"
+    },
+    {
+      "source_id": "belich-2023-12",
+      "category": "historical_science",
+      "name": "BELICH report December 2023",
+      "institution": "IEO-CSIC",
+      "source_url": "https://www.ieo.es/documents/10640/7712843/Informe_BELICH_DICIEMBRE_2023.pdf/c0e3a04e-d96c-4203-bcda-46cf3befee82#page=8",
+      "resource_type": "document",
+      "access_type": "PDF",
+      "approval_status": "link_only"
+    },
+    {
+      "source_id": "smartlagoon-swatplus-14929893",
+      "category": "historical_science",
+      "name": "Model files – SWATPlus Mar Menor",
+      "institution": "SMARTLAGOON / Adrián López-Ballesteros",
+      "source_url": "https://zenodo.org/records/14929893",
+      "resource_type": "dataset",
+      "access_type": "ZIP / SWAT+ model",
+      "approval_status": "conditional"
+    },
+    {
+      "source_id": "nereidas",
+      "category": "historical_science",
+      "name": "NEREIDAS marine data space",
+      "institution": "Universidad de Murcia",
+      "source_url": "https://nereidas.um.es/",
+      "resource_type": "portal",
+      "access_type": "Web portal / digital twin",
+      "approval_status": "link_only"
+    },
+    {
+      "source_id": "canal-dashboard",
+      "category": "regional_monitoring",
+      "name": "Canal Mar Menor – environmental monitoring",
+      "institution": "Región de Murcia",
+      "source_url": "https://canalmarmenor.carm.es/",
+      "resource_type": "portal",
+      "access_type": "Web dashboard",
+      "approval_status": "link_only"
+    },
+    {
+      "source_id": "canal-ctd",
+      "category": "regional_monitoring",
+      "name": "Canal Mar Menor CTD parameters",
+      "institution": "Región de Murcia",
+      "source_url": "https://canalmarmenor.carm.es/informacion-actualizada-sobre-los-parametros-ctd/",
+      "resource_type": "document",
+      "access_type": "Web report",
+      "approval_status": "link_only"
+    },
+    {
+      "source_id": "murcia-annual-2025",
+      "category": "regional_monitoring",
+      "name": "Informe anual Mar Menor 2025",
+      "institution": "Región de Murcia",
+      "source_url": "https://transparencia.carm.es/wres/transparencia/doc/Consejo_Gobierno/2026-09-17/punto_19_Informe_anual_Mar_Menor_2025.pdf#page=35",
+      "resource_type": "document",
+      "access_type": "PDF",
+      "approval_status": "link_only"
+    },
+    {
+      "source_id": "econet-environment",
+      "category": "regional_monitoring",
+      "name": "ECONET environmental statistics – protected areas",
+      "institution": "CREM / Región de Murcia",
+      "source_url": "https://econet.carm.es/inicio/-/crem/anuario/actual/TomoI/pdf/R1.pdf#page=43",
+      "resource_type": "document",
+      "access_type": "PDF table",
+      "approval_status": "link_only"
+    },
+    {
+      "source_id": "mapmm",
+      "category": "restoration",
+      "name": "Marco de Actuaciones Prioritarias",
+      "institution": "MITECO",
+      "source_url": "https://www.miteco.gob.es/es/ministerio/planes-estrategias/mar-menor/marco-actuaciones-prioritarias.html",
+      "resource_type": "portal",
+      "access_type": "Web / documents",
+      "approval_status": "link_only"
+    },
+    {
+      "source_id": "miteco-buoys",
+      "category": "restoration",
+      "name": "Mar Menor buoy and sensor network",
+      "institution": "MITECO / IEO-CSIC",
+      "source_url": "https://www.miteco.gob.es/es/prensa/ultimas-noticias/2025/enero/el-gobierno-de-espana-instala-y-pone-en-marcha-la-red-de-boyas--.html",
+      "resource_type": "document",
+      "access_type": "Web",
+      "approval_status": "link_only"
+    },
+    {
+      "source_id": "miteco-evaluation",
+      "category": "restoration",
+      "name": "MAPMM evaluation agreement with universities",
+      "institution": "MITECO",
+      "source_url": "https://www.miteco.gob.es/es/prensa/ultimas-noticias/2026/abril/el-miteco-suscribe-un-convenio-con-las-universidades-de-murcia-y.html",
+      "resource_type": "document",
+      "access_type": "Web",
+      "approval_status": "link_only"
+    },
+    {
+      "source_id": "chs-nitrates-2021",
+      "category": "hydrology",
+      "name": "Campo de Cartagena groundwater nitrate report",
+      "institution": "CHS / UPV",
+      "source_url": "https://www.chsegura.es/export/sites/chs/descargas/cuenca/marmenor/docsdescarga/InformeUPVSeguraCampoCartagena_20210914.pdf#page=37",
+      "resource_type": "document",
+      "access_type": "PDF",
+      "approval_status": "link_only"
+    },
+    {
+      "source_id": "chs-groundwater-2021",
+      "category": "hydrology",
+      "name": "Groundwater monitoring annual report 2021",
+      "institution": "CHS",
+      "source_url": "https://www.chsegura.es/export/sites/chs/descargas/cuenca/redesdecontrol/calidadenaguassubterraneas/docsdescarga/Informe_Anual_MASub_Segura_2021.pdf#page=100",
+      "resource_type": "document",
+      "access_type": "PDF",
+      "approval_status": "link_only"
+    },
+    {
+      "source_id": "chs-groundwater-2022",
+      "category": "hydrology",
+      "name": "Groundwater monitoring annual report 2022",
+      "institution": "CHS",
+      "source_url": "https://chsegura.es/export/sites/chs/descargas/cuenca/redesdecontrol/calidadenaguassubterraneas/docsdescarga/Informe_Anual_MASub_Segura_2022.pdf#page=104",
+      "resource_type": "document",
+      "access_type": "PDF",
+      "approval_status": "link_only"
+    },
+    {
+      "source_id": "chs-piezometry",
+      "category": "hydrology",
+      "name": "Campo de Cartagena groundwater characterisation",
+      "institution": "CHS / IGME",
+      "source_url": "https://www.chsegura.es/export/sites/chs/descargas/planificacionydma/planificacion21-27/docsdescarga/docplan2227BOE/A12_caracterizacion_masas_de_agua/Anexos/Anexo_I_Masub_IGME/070.052_Campo_de_Cartagena_2227.pdf#page=54",
+      "resource_type": "document",
+      "access_type": "PDF",
+      "approval_status": "link_only"
+    },
+    {
+      "source_id": "chs-saih",
+      "category": "hydrology",
+      "name": "SAIH coastal stream monitoring network",
+      "institution": "CHS",
+      "source_url": "https://www.chsegura.es/va/confederacion/prensa-publicaciones-y-difusion/noticias/La-CHS-amplia-la-vigilancia-del-SAIH-en-las-ramblas-costeras-de-la-Region-de-Murcia/",
+      "resource_type": "document",
+      "access_type": "Web",
+      "approval_status": "link_only"
+    },
+    {
+      "source_id": "chs-albujon-2025",
+      "category": "hydrology",
+      "name": "Albujón discharge monitoring report October 2025",
+      "institution": "CHS",
+      "source_url": "https://www.chsegura.es/export/sites/chs/descargas/cuenca/redesdecontrol/manantialesyhumedales/docsdescarga/ManantialesHumedales_202510.pdf#page=96",
+      "resource_type": "document",
+      "access_type": "PDF",
+      "approval_status": "link_only"
+    },
+    {
+      "source_id": "igme-gr009",
+      "category": "hydrology",
+      "name": "IELIG GR009 – Manga del Mar Menor",
+      "institution": "IGME-CSIC",
+      "source_url": "https://info.igme.es/ielig/LIGInfo.aspx?Codigo=GR009",
+      "resource_type": "document",
+      "access_type": "Web inventory",
+      "approval_status": "link_only"
+    },
+    {
+      "source_id": "igme-isopiezas",
+      "category": "hydrology",
+      "name": "Hydrogeological map Murcia–Cartagena and Mar Menor",
+      "institution": "IGME",
+      "source_url": "https://info.igme.es/SidPDF%5C067000%5C228%5CTomo%201%20Memoria%5C67228_0001.pdf#page=23",
+      "resource_type": "document",
+      "access_type": "PDF",
+      "approval_status": "link_only"
+    },
+    {
+      "source_id": "zenodo-nitrate-14865102",
+      "category": "hydrology",
+      "name": "Digital map of nitrate concentration in groundwater in the Segura Hydrological District",
+      "institution": "CSIC / UCM",
+      "source_url": "https://zenodo.org/records/14865102",
+      "resource_type": "dataset",
+      "access_type": "GeoTIFF / ZIP",
+      "approval_status": "pending"
+    },
+    {
+      "source_id": "eea-waterbase",
+      "category": "hydrology",
+      "name": "Waterbase – Water Quality ICM",
+      "institution": "EEA",
+      "source_url": "https://www.eea.europa.eu/en/datahub/datahubitem-view/fbf3717c-cd7b-4785-933a-d0cf510542e1",
+      "resource_type": "dataset",
+      "access_type": "DataHub download",
+      "approval_status": "pending"
+    },
+    {
+      "source_id": "wise-freshwater",
+      "category": "hydrology",
+      "name": "WISE freshwater policy and reporting",
+      "institution": "EEA / European Commission",
+      "source_url": "https://water.europa.eu/freshwater/policy-and-reporting/environmental-legislations/",
+      "resource_type": "portal",
+      "access_type": "Web",
+      "approval_status": "link_only"
+    },
+    {
+      "source_id": "boe-ley-3-2020",
+      "category": "legislation",
+      "name": "Ley 3/2020 de recuperación y protección del Mar Menor",
+      "institution": "BOE",
+      "source_url": "https://www.boe.es/eli/es-mc/l/2020/07/27/3/con",
+      "resource_type": "document",
+      "access_type": "HTML / ELI",
+      "approval_status": "link_only"
+    },
+    {
+      "source_id": "boe-ley-19-2022",
+      "category": "legislation",
+      "name": "Ley 19/2022 para el reconocimiento de personalidad jurídica",
+      "institution": "BOE",
+      "source_url": "https://boe.es/buscar/act.php?id=BOE-A-2022-16019",
+      "resource_type": "document",
+      "access_type": "HTML / ELI",
+      "approval_status": "link_only"
+    },
+    {
+      "source_id": "boe-rd-90-2025",
+      "category": "legislation",
+      "name": "Real Decreto 90/2025 – governance of Mar Menor",
+      "institution": "BOE",
+      "source_url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2025-2577",
+      "resource_type": "document",
+      "access_type": "HTML",
+      "approval_status": "link_only"
+    },
+    {
+      "source_id": "boe-api",
+      "category": "legislation",
+      "name": "BOE API – consolidated legislation",
+      "institution": "AEBOE",
+      "source_url": "https://www.boe.es/datosabiertos/api/api.php?lang=es",
+      "resource_type": "service",
+      "access_type": "API / XML",
+      "approval_status": "approved"
+    },
+    {
+      "source_id": "borm-ley-3-2020",
+      "category": "legislation",
+      "name": "BORM official publication of Ley 3/2020",
+      "institution": "BORM",
+      "source_url": "https://www.borm.es/services/anuncio/ano/2020/numero/4172/pdf?id=786682#page=1",
+      "resource_type": "document",
+      "access_type": "PDF",
+      "approval_status": "link_only"
+    },
+    {
+      "source_id": "assembly-sidi-0962",
+      "category": "legislation",
+      "name": "Asamblea Regional initiative 11L/SIDI-0962",
+      "institution": "Asamblea Regional de Murcia",
+      "source_url": "https://www.asambleamurcia.es/iniciativas/11lsidi-0962?language=es",
+      "resource_type": "document",
+      "access_type": "HTML",
+      "approval_status": "link_only"
+    },
+    {
+      "source_id": "tc-2024-115",
+      "category": "legislation",
+      "name": "Constitutional Court press note 115/2024",
+      "institution": "Tribunal Constitucional",
+      "source_url": "https://www.tribunalconstitucional.es/NotasDePrensaDocumentos/NP_2024_115/NOTA%20INFORMATIVA%20N%C2%BA%20115-2024.pdf#page=1",
+      "resource_type": "document",
+      "access_type": "PDF",
+      "approval_status": "link_only"
+    },
+    {
+      "source_id": "cendoj",
+      "category": "legislation",
+      "name": "CENDOJ judicial search documentation",
+      "institution": "CGPJ / CENDOJ",
+      "source_url": "https://www.poderjudicial.es/stfls/EXTRANET/AN%C3%81LISIS%20DE%20JURISPRUDENCIA/Manual%20de%20Usuario%20-%20Analisis%20CENDOJ%2020191118%20v%208%200.pdf#page=45",
+      "resource_type": "portal",
+      "access_type": "PDF manual",
+      "approval_status": "pending"
+    },
+    {
+      "source_id": "sigpac-mapa-fega",
+      "category": "agriculture",
+      "name": "SIGPAC agricultural parcel geographic dataset",
+      "institution": "MAPA / FEGA",
+      "source_url": "https://datos.gob.es/es/catalogo/e05024401-sistema-de-informacion-geografica-de-parcelas-agricolas-sigpac",
+      "resource_type": "dataset",
+      "access_type": "GIS / catalogue",
+      "approval_status": "pending"
+    },
+    {
+      "source_id": "mapa-wms",
+      "category": "agriculture",
+      "name": "MAPA INSPIRE agriculture visualisation services",
+      "institution": "MAPA",
+      "source_url": "https://www.mapa.gob.es/en/cartografia-y-sig/ide/directorio_datos_servicios/agricultura/wms-inspire-agricultura",
+      "resource_type": "service",
+      "access_type": "WMS",
+      "approval_status": "pending"
+    },
+    {
+      "source_id": "imida-siam",
+      "category": "agriculture",
+      "name": "SIAM agrometeorological station network",
+      "institution": "IMIDA",
+      "source_url": "https://www.imida.es/siam/",
+      "resource_type": "portal",
+      "access_type": "Web / station data",
+      "approval_status": "pending"
+    },
+    {
+      "source_id": "catastro-inspire",
+      "category": "agriculture",
+      "name": "INSPIRE cadastral cartography",
+      "institution": "Dirección General del Catastro",
+      "source_url": "https://www.catastro.hacienda.gob.es/webinspire/",
+      "resource_type": "service",
+      "access_type": "WMS / INSPIRE",
+      "approval_status": "pending"
+    },
+    {
+      "source_id": "ign-siose",
+      "category": "agriculture",
+      "name": "SIOSE land-cover data",
+      "institution": "IGN / CNIG",
+      "source_url": "https://centrodedescargas.cnig.es/CentroDescargas/siose",
+      "resource_type": "dataset",
+      "access_type": "GIS download",
+      "approval_status": "conditional"
+    },
+    {
+      "source_id": "aemet-opendata",
+      "category": "meteorology",
+      "name": "AEMET OpenData observations and climatology",
+      "institution": "AEMET",
+      "source_url": "https://opendata.aemet.es/",
+      "resource_type": "service",
+      "access_type": "REST API",
+      "approval_status": "conditional"
+    },
+    {
+      "source_id": "open-meteo-historical",
+      "category": "meteorology",
+      "name": "Open-Meteo Historical Weather API",
+      "institution": "Open-Meteo",
+      "source_url": "https://open-meteo.com/en/docs/historical-weather-api",
+      "resource_type": "service",
+      "access_type": "REST JSON",
+      "approval_status": "conditional"
+    },
+    {
+      "source_id": "cds-era5",
+      "category": "meteorology",
+      "name": "ERA5 hourly time-series on single levels",
+      "institution": "Copernicus Climate Change Service / ECMWF",
+      "source_url": "https://cds.climate.copernicus.eu/datasets/reanalysis-era5-single-levels-timeseries?tab=download",
+      "resource_type": "dataset",
+      "access_type": "Climate Data Store / NetCDF",
+      "approval_status": "conditional"
+    },
+    {
+      "source_id": "cds-agromet",
+      "category": "meteorology",
+      "name": "Agrometeorological indicators from reanalysis",
+      "institution": "Copernicus CDS",
+      "source_url": "https://cds.climate.copernicus.eu/datasets/sis-agrometeorological-indicators-timeseries?tab=overview",
+      "resource_type": "dataset",
+      "access_type": "CDS",
+      "approval_status": "conditional"
+    },
+    {
+      "source_id": "copernicus-dataspace",
+      "category": "satellite_marine",
+      "name": "Copernicus Data Space – satellite catalogue",
+      "institution": "Copernicus Data Space Ecosystem",
+      "source_url": "https://dataspace.copernicus.eu/terms-and-conditions",
+      "resource_type": "service",
+      "access_type": "STAC / S3 / catalogue",
+      "approval_status": "conditional"
+    },
+    {
+      "source_id": "copernicus-marine",
+      "category": "satellite_marine",
+      "name": "Copernicus Marine data products",
+      "institution": "Copernicus Marine Service",
+      "source_url": "https://data.marine.copernicus.eu/products",
+      "resource_type": "service",
+      "access_type": "NetCDF / Zarr / subset / maps",
+      "approval_status": "pending"
+    },
+    {
+      "source_id": "emodnet-bathymetry",
+      "category": "satellite_marine",
+      "name": "EMODnet Bathymetry",
+      "institution": "EMODnet",
+      "source_url": "https://emodnet.ec.europa.eu/en/bathymetry",
+      "resource_type": "dataset",
+      "access_type": "GIS / bathymetric products",
+      "approval_status": "pending"
+    },
+    {
+      "source_id": "portuscopia",
+      "category": "satellite_marine",
+      "name": "Portuscopia oceanographic time series",
+      "institution": "Puertos del Estado",
+      "source_url": "https://portuscopia.puertos.es/",
+      "resource_type": "portal",
+      "access_type": "Web / downloads",
+      "approval_status": "pending"
+    },
+    {
+      "source_id": "socib-data",
+      "category": "satellite_marine",
+      "name": "SOCIB data catalogue and API",
+      "institution": "SOCIB",
+      "source_url": "https://apps.socib.es/data-catalog/",
+      "resource_type": "service",
+      "access_type": "API / catalogue",
+      "approval_status": "pending"
+    },
+    {
+      "source_id": "gbif-seahorse",
+      "category": "biodiversity",
+      "name": "Seguimiento de la población de Caballito de mar (Hippocampus guttulatus)",
+      "institution": "GBIF dataset publisher (confirm exact provider)",
+      "source_url": "https://www.gbif.org/dataset/cfe86372-1ca4-45f0-a828-b2c4b7758c02",
+      "resource_type": "dataset",
+      "access_type": "GBIF occurrence",
+      "approval_status": "conditional"
+    },
+    {
+      "source_id": "gbif-occurrences",
+      "category": "biodiversity",
+      "name": "GBIF occurrence download API",
+      "institution": "GBIF",
+      "source_url": "https://techdocs.gbif.org/en/data-use/api-downloads",
+      "resource_type": "service",
+      "access_type": "API / Darwin Core",
+      "approval_status": "conditional"
+    },
+    {
+      "source_id": "obis-occurrences",
+      "category": "biodiversity",
+      "name": "OBIS occurrence data",
+      "institution": "OBIS",
+      "source_url": "https://manual.obis.org/policy.html",
+      "resource_type": "service",
+      "access_type": "API / occurrence data",
+      "approval_status": "conditional"
+    },
+    {
+      "source_id": "worms-taxonomy",
+      "category": "biodiversity",
+      "name": "WoRMS marine taxonomy webservice",
+      "institution": "WoRMS / VLIZ",
+      "source_url": "https://www.marinespecies.org/aphia.php?p=webservice",
+      "resource_type": "service",
+      "access_type": "Webservice",
+      "approval_status": "pending"
+    },
+    {
+      "source_id": "iucn-redlist",
+      "category": "biodiversity",
+      "name": "IUCN Red List API",
+      "institution": "IUCN",
+      "source_url": "https://api.iucnredlist.org/",
+      "resource_type": "service",
+      "access_type": "API",
+      "approval_status": "pending"
+    },
+    {
+      "source_id": "openalex-works",
+      "category": "research",
+      "name": "OpenAlex research metadata",
+      "institution": "OpenAlex",
+      "source_url": "https://help.openalex.org/access/pricing/",
+      "resource_type": "service",
+      "access_type": "API / snapshot",
+      "approval_status": "conditional"
+    },
+    {
+      "source_id": "crossref-works",
+      "category": "research",
+      "name": "Crossref REST API bibliographic metadata",
+      "institution": "Crossref",
+      "source_url": "https://www.crossref.org/documentation/retrieve-metadata/rest-api/",
+      "resource_type": "service",
+      "access_type": "JSON API",
+      "approval_status": "approved"
+    },
+    {
+      "source_id": "datacite-metadata",
+      "category": "research",
+      "name": "DataCite public DOI metadata",
+      "institution": "DataCite",
+      "source_url": "https://support.datacite.org/docs/datacite-public-data-file",
+      "resource_type": "service",
+      "access_type": "Annual data file / REST API",
+      "approval_status": "approved"
+    },
+    {
+      "source_id": "openaire-graph",
+      "category": "research",
+      "name": "OpenAIRE Graph",
+      "institution": "OpenAIRE",
+      "source_url": "https://graph.openaire.eu/docs/8.0.0/license/",
+      "resource_type": "service",
+      "access_type": "Graph API / downloads",
+      "approval_status": "conditional"
+    },
+    {
+      "source_id": "digital-csic-pfas-study",
+      "category": "research",
+      "name": "Phthalates, organotin compounds and PFAS in semiconfined Spanish coastal areas",
+      "institution": "DIGITAL.CSIC",
+      "source_url": "https://digital.csic.es/bitstream/10261/321065/4/STOTEN%20Phthatales%20OTCs%20and%20PFAS%20in%20coastal%20areas%20Concha-Grana%20et%20al%202021%201pag.pdf#page=3",
+      "resource_type": "document",
+      "access_type": "PDF",
+      "approval_status": "link_only"
+    },
+    {
+      "source_id": "pubmed-eutils",
+      "category": "research",
+      "name": "PubMed E-utilities",
+      "institution": "NCBI / NLM",
+      "source_url": "https://www.ncbi.nlm.nih.gov/books/NBK25501/",
+      "resource_type": "service",
+      "access_type": "API / XML",
+      "approval_status": "conditional"
+    },
+    {
+      "source_id": "ine-statistics",
+      "category": "economy_funding",
+      "name": "INE official statistics",
+      "institution": "INE",
+      "source_url": "https://www.ine.es/dyngs/AYU/es/index.htm?cid=125",
+      "resource_type": "portal",
+      "access_type": "Statistics / downloads",
+      "approval_status": "pending"
+    },
+    {
+      "source_id": "eurostat-data",
+      "category": "economy_funding",
+      "name": "Eurostat API",
+      "institution": "Eurostat",
+      "source_url": "https://ec.europa.eu/eurostat/en/web/user-guides/data-browser/api-data-access/api-introduction",
+      "resource_type": "service",
+      "access_type": "API",
+      "approval_status": "conditional"
+    },
+    {
+      "source_id": "placsp-open-data",
+      "category": "economy_funding",
+      "name": "Plataforma de Contratación del Sector Público – open datasets",
+      "institution": "Ministerio de Hacienda / PLACSP",
+      "source_url": "https://contrataciondelestado.es/datosabiertos/DGPE_PLACSP_ResumenDatosAbiertos.pdf#page=1",
+      "resource_type": "collection",
+      "access_type": "Open-data files / documentation",
+      "approval_status": "pending"
+    },
+    {
+      "source_id": "bdns-api",
+      "category": "economy_funding",
+      "name": "SNPSAP / BDNS subsidies API",
+      "institution": "IGAE",
+      "source_url": "https://www.infosubvenciones.es/bdnstrans/doc/swagger",
+      "resource_type": "service",
+      "access_type": "REST API",
+      "approval_status": "conditional"
+    },
+    {
+      "source_id": "cordis-smartlagoon",
+      "category": "economy_funding",
+      "name": "SMARTLAGOON grant 101017861",
+      "institution": "European Commission / CORDIS",
+      "source_url": "https://cordis.europa.eu/project/id/101017861",
+      "resource_type": "document",
+      "access_type": "Web fact sheet",
+      "approval_status": "link_only"
+    },
+    {
+      "source_id": "cordis-services",
+      "category": "economy_funding",
+      "name": "CORDIS research project catalogue",
+      "institution": "European Commission",
+      "source_url": "https://cordis.europa.eu/about/services/en",
+      "resource_type": "service",
+      "access_type": "XML / JSON / CSV / SPARQL",
+      "approval_status": "conditional"
+    },
+    {
+      "source_id": "datos-gob-catalogue",
+      "category": "economy_funding",
+      "name": "Datos.gob.es catalogue API",
+      "institution": "Gobierno de España",
+      "source_url": "https://datos.gob.es/es/apidata",
+      "resource_type": "service",
+      "access_type": "API / semantic catalogue",
+      "approval_status": "conditional"
+    },
+    {
+      "source_id": "upct-l2-cdom",
+      "category": "historical_science",
+      "name": "UPCT L2 Chromophoric dissolved organic matter",
+      "institution": "UPCT",
+      "source_url": "https://marmenor.upct.es/thredds/catalog/L2/catalog.html?dataset=datal2/CDOM.nc",
+      "resource_type": "dataset",
+      "access_type": "NetCDF / OPeNDAP",
+      "approval_status": "pending"
+    },
+    {
+      "source_id": "upct-l2-clorofila",
+      "category": "historical_science",
+      "name": "UPCT L2 Chlorophyll",
+      "institution": "UPCT",
+      "source_url": "https://marmenor.upct.es/thredds/catalog/L2/catalog.html?dataset=datal2/Clorofila.nc",
+      "resource_type": "dataset",
+      "access_type": "NetCDF / OPeNDAP",
+      "approval_status": "pending"
+    },
+    {
+      "source_id": "upct-l2-oxigeno",
+      "category": "historical_science",
+      "name": "UPCT L2 Dissolved oxygen",
+      "institution": "UPCT",
+      "source_url": "https://marmenor.upct.es/thredds/catalog/L2/catalog.html?dataset=datal2/Oxigeno.nc",
+      "resource_type": "dataset",
+      "access_type": "NetCDF / OPeNDAP",
+      "approval_status": "pending"
+    },
+    {
+      "source_id": "upct-l2-pe",
+      "category": "historical_science",
+      "name": "UPCT L2 PE (definition pending)",
+      "institution": "UPCT",
+      "source_url": "https://marmenor.upct.es/thredds/catalog/L2/catalog.html?dataset=datal2/PE.nc",
+      "resource_type": "dataset",
+      "access_type": "NetCDF / OPeNDAP",
+      "approval_status": "pending"
+    },
+    {
+      "source_id": "upct-l2-salinidad",
+      "category": "historical_science",
+      "name": "UPCT L2 Salinity",
+      "institution": "UPCT",
+      "source_url": "https://marmenor.upct.es/thredds/catalog/L2/catalog.html?dataset=datal2/Salinidad.nc",
+      "resource_type": "dataset",
+      "access_type": "NetCDF / OPeNDAP",
+      "approval_status": "pending"
+    },
+    {
+      "source_id": "upct-l2-temperatura",
+      "category": "historical_science",
+      "name": "UPCT L2 Temperature",
+      "institution": "UPCT",
+      "source_url": "https://marmenor.upct.es/thredds/catalog/L2/catalog.html?dataset=datal2/Temperatura.nc",
+      "resource_type": "dataset",
+      "access_type": "NetCDF / OPeNDAP",
+      "approval_status": "pending"
+    },
+    {
+      "source_id": "upct-l2-transparency",
+      "category": "historical_science",
+      "name": "UPCT L2 Transparency",
+      "institution": "UPCT",
+      "source_url": "https://marmenor.upct.es/thredds/catalog/L2/catalog.html?dataset=datal2/Transparency.nc",
+      "resource_type": "dataset",
+      "access_type": "NetCDF / OPeNDAP",
+      "approval_status": "pending"
+    },
+    {
+      "source_id": "upct-l2-turbidez",
+      "category": "historical_science",
+      "name": "UPCT L2 Turbidity",
+      "institution": "UPCT",
+      "source_url": "https://marmenor.upct.es/thredds/catalog/L2/catalog.html?dataset=datal2/Turbidez.nc",
+      "resource_type": "dataset",
+      "access_type": "NetCDF / OPeNDAP",
+      "approval_status": "pending"
+    },
+    {
+      "source_id": "upct-l4-pe",
+      "category": "regional_monitoring",
+      "name": "UPCT L4 PE (definition pending)",
+      "institution": "UPCT",
+      "source_url": "https://marmenor.upct.es/thredds/catalog/L4/catalog.html?dataset=datal4/PE.csv",
+      "resource_type": "dataset",
+      "access_type": "CSV",
+      "approval_status": "pending"
+    },
+    {
+      "source_id": "upct-l4-cdom",
+      "category": "regional_monitoring",
+      "name": "UPCT L4 Chromophoric dissolved organic matter",
+      "institution": "UPCT",
+      "source_url": "https://marmenor.upct.es/thredds/catalog/L4/catalog.html?dataset=datal4/CDOM.csv",
+      "resource_type": "dataset",
+      "access_type": "CSV",
+      "approval_status": "pending"
+    },
+    {
+      "source_id": "upct-l1-serviciodepesca",
+      "category": "historical_science",
+      "name": "UPCT L1 Servicio de Pesca catalogue",
+      "institution": "UPCT / sampling institution",
+      "source_url": "https://marmenor.upct.es/thredds/catalog/L1/SERVICIODEPESCA/catalog.html",
+      "resource_type": "collection",
+      "access_type": "NetCDF catalog",
+      "approval_status": "pending"
+    },
+    {
+      "source_id": "upct-l1-secchi",
+      "category": "historical_science",
+      "name": "UPCT L1 Secchi measurements catalogue",
+      "institution": "UPCT / sampling institution",
+      "source_url": "https://marmenor.upct.es/thredds/catalog/L1/SECCHI/catalog.html",
+      "resource_type": "collection",
+      "access_type": "NetCDF catalog",
+      "approval_status": "pending"
+    },
+    {
+      "source_id": "upct-l1-oisma",
+      "category": "historical_science",
+      "name": "UPCT L1 OISMA catalogue",
+      "institution": "UPCT / sampling institution",
+      "source_url": "https://marmenor.upct.es/thredds/catalog/L1/OISMA/catalog.html",
+      "resource_type": "collection",
+      "access_type": "NetCDF catalog",
+      "approval_status": "pending"
+    },
+    {
+      "source_id": "upct-current-model",
+      "category": "satellite_marine",
+      "name": "UPCT current model catalogue",
+      "institution": "UPCT",
+      "source_url": "https://marmenor.upct.es/thredds/catalog/modelo/catalog.html",
+      "resource_type": "collection",
+      "access_type": "NetCDF",
+      "approval_status": "pending"
+    },
+    {
+      "source_id": "csic-sgd-general",
+      "category": "hydrology",
+      "name": "Hydrological, physicochemical, and microbial characterization of the Mar Menor lagoon and its groundwater sources – general dataset",
+      "institution": "CSIC / DIGITAL.CSIC",
+      "source_url": "https://datos.gob.es/es/catalogo/ea0041268-hydrological-physicochemical-and-microbial-characterization-of-the-mar-menor-lagoon-and-its-groundwater-sources-general-dataset-dataset",
+      "resource_type": "dataset",
+      "access_type": "ZIP",
+      "approval_status": "conditional"
+    },
+    {
+      "source_id": "zenodo-ect-track-6798292",
+      "category": "historical_science",
+      "name": "EC+T Track – Mar Menor citizen science CSV",
+      "institution": "Zenodo / project authors",
+      "source_url": "https://zenodo.org/records/6798292",
+      "resource_type": "dataset",
+      "access_type": "CSV",
+      "approval_status": "conditional"
+    },
+    {
+      "source_id": "cora-sediment-metals",
+      "category": "historical_science",
+      "name": "Replication Data: A Century of Sediment Metal Contamination of Mar Menor",
+      "institution": "UAB / CORA",
+      "source_url": "https://portalrecerca.uab.cat/en/datasets/replication-data-for-a-century-of-sediment-metal-contamination-of/",
+      "resource_type": "dataset",
+      "access_type": "CSV",
+      "approval_status": "pending"
+    },
+    {
+      "source_id": "zenodo-sediment-carbon-23170105",
+      "category": "historical_science",
+      "name": "Sediment carbon, nitrogen and stable isotopes results in Mar Menor",
+      "institution": "UPCT / Zenodo",
+      "source_url": "https://portalinvestigacion.upct.es/documentos/6ac91d28050abc2326aaa7b9",
+      "resource_type": "dataset",
+      "access_type": "Research archive",
+      "approval_status": "conditional"
+    },
+    {
+      "source_id": "csic-sgd-microbial-supplement",
+      "category": "hydrology",
+      "name": "Supporting information: Impact of Submarine Groundwater Discharge on Microbial Communities",
+      "institution": "CSIC",
+      "source_url": "https://datos.gob.es/en/catalogo/ea0041268-informacion-de-apoyo-impacto-de-la-descarga-submarina-de-aguas-subterraneas-en-comunidades-microbianas-en-una-laguna-costera-altamente-antropizada-mar-menor-se-espana-dataset-traduccion-automatica",
+      "resource_type": "dataset",
+      "access_type": "Research archive",
+      "approval_status": "pending"
+    },
+    {
+      "source_id": "zenodo-system-dynamics-7142764",
+      "category": "historical_science",
+      "name": "System Dynamics model of Mar Menor – Campo de Cartagena socio-ecosystem",
+      "institution": "Zenodo / authors",
+      "source_url": "https://zenodo.org/records/7142764",
+      "resource_type": "dataset",
+      "access_type": "Model archive",
+      "approval_status": "pending"
+    },
+    {
+      "source_id": "zenodo-sentinel-chl-18769187",
+      "category": "satellite_marine",
+      "name": "Chlorophyll-a mapping and prediction from Sentinel-2 and buoy data",
+      "institution": "Universidad de Murcia / Zenodo",
+      "source_url": "https://zenodo.org/records/18769187",
+      "resource_type": "document",
+      "access_type": "Preprint / ZIP",
+      "approval_status": "conditional"
+    },
+    {
+      "source_id": "chs-piezometry-series",
+      "category": "hydrology",
+      "name": "Consulta de series de piezometría",
+      "institution": "CHS",
+      "source_url": "https://www.chsegura.es/es/cuenca/redes-de-control/piezometria/series-piezometria/",
+      "resource_type": "service",
+      "access_type": "Interactive query",
+      "approval_status": "conditional"
+    },
+    {
+      "source_id": "chs-coastal-groundwater",
+      "category": "hydrology",
+      "name": "Red de control de aguas subterráneas en la franja costera del Mar Menor",
+      "institution": "CHS",
+      "source_url": "https://www.chsegura.es/descargas/enlacesexternos/Red-de-control-aguas-subterraneas-Mar-Menor",
+      "resource_type": "portal",
+      "access_type": "Interactive viewer / CSV",
+      "approval_status": "conditional"
+    },
+    {
+      "source_id": "canal-imida-nutrients",
+      "category": "regional_monitoring",
+      "name": "IMIDA weekly lagoon nutrient monitoring reports",
+      "institution": "Región de Murcia / IMIDA",
+      "source_url": "https://canalmarmenor.carm.es/laguna/informe-de-monitorizacion-del-imida-2/",
+      "resource_type": "collection",
+      "access_type": "PDF reports",
+      "approval_status": "link_only"
+    },
+    {
+      "source_id": "miteco-mapmm-projects",
+      "category": "restoration",
+      "name": "MAPMM project map and intervention index",
+      "institution": "MITECO",
+      "source_url": "https://www.miteco.gob.es/gl/ministerio/planes-estrategias/mar-menor/mapa-actuaciones-prioritarias.html",
+      "resource_type": "portal",
+      "access_type": "Project map",
+      "approval_status": "link_only"
+    },
+    {
+      "source_id": "miteco-mapmm-progress",
+      "category": "restoration",
+      "name": "MAPMM official progress reports",
+      "institution": "MITECO",
+      "source_url": "https://www.miteco.gob.es/es/ministerio/planes-estrategias/mar-menor/novedades-avances.html",
+      "resource_type": "collection",
+      "access_type": "Reports / portal",
+      "approval_status": "link_only"
+    },
+    {
+      "source_id": "iepnb-marmenor-geoportal",
+      "category": "biodiversity",
+      "name": "IEPNB Mar Menor geospatial viewer",
+      "institution": "MITECO / IEPNB",
+      "source_url": "https://pro.iepnb.gob.es/visores/geoportales",
+      "resource_type": "portal",
+      "access_type": "GIS viewer",
+      "approval_status": "pending"
+    },
+    {
+      "source_id": "boe-stc-142-2024",
+      "category": "legislation",
+      "name": "Sentencia 142/2024 – Ley 19/2022",
+      "institution": "Boletín Oficial del Estado / issuing authority",
+      "source_url": "https://boe.es/diario_boe/txt.php?id=BOE-A-2024-27140",
+      "resource_type": "document",
+      "access_type": "Official legal publication",
+      "approval_status": "link_only"
+    },
+    {
+      "source_id": "boe-stc-126-2023",
+      "category": "legislation",
+      "name": "Sentencia 126/2023 – Decreto-ley 5/2021",
+      "institution": "Boletín Oficial del Estado / issuing authority",
+      "source_url": "https://boe.es/diario_boe/txt.php?id=BOE-A-2023-22421&lang=es",
+      "resource_type": "document",
+      "access_type": "Official legal publication",
+      "approval_status": "link_only"
+    },
+    {
+      "source_id": "boe-stc-112-2021",
+      "category": "legislation",
+      "name": "Sentencia 112/2021 – Ley 3/2020",
+      "institution": "Boletín Oficial del Estado / issuing authority",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2021-10025",
+      "resource_type": "document",
+      "access_type": "Official legal publication",
+      "approval_status": "link_only"
+    },
+    {
+      "source_id": "boe-rd-118-2024",
+      "category": "legislation",
+      "name": "Real Decreto 118/2024 – navigation restrictions",
+      "institution": "Boletín Oficial del Estado / issuing authority",
+      "source_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-2850",
+      "resource_type": "document",
+      "access_type": "Official legal publication",
+      "approval_status": "link_only"
+    },
+    {
+      "source_id": "borm-repeal-dl-3-2023",
+      "category": "legislation",
+      "name": "Repeal of Decreto-Ley 3/2023",
+      "institution": "Boletín Oficial del Estado / issuing authority",
+      "source_url": "https://boe.es/buscar/doc.php?id=BORM-s-2023-90262&lang=es",
+      "resource_type": "document",
+      "access_type": "Official legal publication",
+      "approval_status": "link_only"
+    },
+    {
+      "source_id": "umu-monitoring-2023",
+      "category": "historical_science",
+      "name": "Universidad de Murcia final monitoring report 2023",
+      "institution": "Universidad de Murcia / Región de Murcia",
+      "source_url": "https://canalmarmenor.carm.es/wp-content/uploads/Seguimiento-Mar-Menor_Informe_final_2023.pdf",
+      "resource_type": "document",
+      "access_type": "PDF",
+      "approval_status": "link_only"
+    }
+  ]
+}
