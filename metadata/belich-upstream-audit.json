@@ -1,0 +1,1616 @@
+{
+  "reviewed_on": "2026-12-31",
+  "doi": "10.5281/zenodo.25014052",
+  "scope": "Pinned archive internal screening only; not an independent upstream match or publication gate.",
+  "summary": {
+    "total_members": 20,
+    "fixed_station_members": 17,
+    "satellite_members": 3,
+    "station_pair_coordinate_agreements": 72,
+    "station_pair_comparisons": 136,
+    "independently_matched_members": 0,
+    "missing_flagged_good": 0,
+    "finite_flagged_missing": 0
+  },
+  "members": [
+    {
+      "member": "Biogeochemical/CHL/BELICH_SAT_BELA_MAPS_CHL.nc",
+      "sha256": "729d35247ac40dd07489e0a20f370c24d9ff0e811cc6ee7b779faee56a84e8c4",
+      "parameter": "chlorophyll",
+      "unit": "mg m-3",
+      "dimensions": [
+        "time",
+        "points"
+      ],
+      "shape": [
+        389,
+        1556
+      ],
+      "numeric_cells": 381255,
+      "missing_cells": 224029,
+      "missing_flagged_good": 0,
+      "finite_flagged_missing": 0,
+      "finite_observation_label_span": [
+        "2023-01-05",
+        "2025-04-23"
+      ],
+      "independent_original_match": false,
+      "production_approved": false,
+      "kind": "satellite_derived_separate"
+    },
+    {
+      "member": "Biogeochemical/CHL/BELICH_SAT_BELA_TS_CHL.nc",
+      "sha256": "75e7bb0eca3701ef90555cf9921dca56956bd6e416e37d3a7d4d731da5a11500",
+      "parameter": "chlorophyll",
+      "unit": "mg m-3",
+      "dimensions": [
+        "time",
+        "station"
+      ],
+      "shape": [
+        8583,
+        26
+      ],
+      "numeric_cells": 50820,
+      "missing_cells": 172338,
+      "missing_flagged_good": 0,
+      "finite_flagged_missing": 0,
+      "finite_observation_label_span": [
+        "2000-03-02",
+        "2023-08-31"
+      ],
+      "independent_original_match": false,
+      "production_approved": false,
+      "kind": "satellite_derived_separate"
+    },
+    {
+      "member": "Biogeochemical/CHL/DMMEM_BELICH_CHL.nc",
+      "sha256": "60770280b8b0daace75b8badb0c2b25f40ce7aa38e26c17ecbf8feba4c9a96d2",
+      "parameter": "chlorophyll",
+      "unit": "mg m-3",
+      "dimensions": [
+        "time",
+        "station_name"
+      ],
+      "shape": [
+        126,
+        4
+      ],
+      "numeric_cells": 419,
+      "missing_cells": 85,
+      "missing_flagged_good": 0,
+      "finite_flagged_missing": 0,
+      "finite_observation_label_span": [
+        "2016-05-15",
+        "2025-02-04"
+      ],
+      "independent_original_match": false,
+      "production_approved": false,
+      "kind": "fixed_station_export",
+      "station_codes": [
+        "A",
+        "B",
+        "C",
+        "M"
+      ],
+      "depth_labels_m": [
+        4.0
+      ],
+      "unique_time_labels": 126,
+      "distinct_calendar_dates": 126,
+      "largest_gap_days_between_axis_labels": 83.0,
+      "pre_2022_10_26_finite_cells": 221
+    },
+    {
+      "member": "Biogeochemical/DIN/DMMEM_BELICH_DIN.nc",
+      "sha256": "85c526004afc2d96c32a968dcb0f06611dc387328289bed9c3df0e3417c8e2e2",
+      "parameter": "din",
+      "unit": "umol L-1",
+      "dimensions": [
+        "time",
+        "station_name"
+      ],
+      "shape": [
+        83,
+        4
+      ],
+      "numeric_cells": 261,
+      "missing_cells": 71,
+      "missing_flagged_good": 0,
+      "finite_flagged_missing": 0,
+      "finite_observation_label_span": [
+        "2016-06-15",
+        "2023-10-25"
+      ],
+      "independent_original_match": false,
+      "production_approved": false,
+      "kind": "fixed_station_export",
+      "station_codes": [
+        "A",
+        "B",
+        "C",
+        "M"
+      ],
+      "depth_labels_m": [
+        4.0
+      ],
+      "unique_time_labels": 83,
+      "distinct_calendar_dates": 83,
+      "largest_gap_days_between_axis_labels": 200.0,
+      "pre_2022_10_26_finite_cells": 198
+    },
+    {
+      "member": "Biogeochemical/NH4/DMMEM_BELICH_NH4.nc",
+      "sha256": "7d88651ff315350427a6e2d192814ba563d779c530aeeed6bc0e567a049b2a8a",
+      "parameter": "ammonium",
+      "unit": "umol L-1",
+      "dimensions": [
+        "time",
+        "station_name"
+      ],
+      "shape": [
+        83,
+        4
+      ],
+      "numeric_cells": 261,
+      "missing_cells": 71,
+      "missing_flagged_good": 0,
+      "finite_flagged_missing": 0,
+      "finite_observation_label_span": [
+        "2016-06-15",
+        "2023-10-25"
+      ],
+      "independent_original_match": false,
+      "production_approved": false,
+      "kind": "fixed_station_export",
+      "station_codes": [
+        "A",
+        "B",
+        "C",
+        "M"
+      ],
+      "depth_labels_m": [
+        4.0
+      ],
+      "unique_time_labels": 83,
+      "distinct_calendar_dates": 83,
+      "largest_gap_days_between_axis_labels": 200.0,
+      "pre_2022_10_26_finite_cells": 198
+    },
+    {
+      "member": "Biogeochemical/NO2/DMMEM_BELICH_NO2.nc",
+      "sha256": "679c75f1783f49878f8ef416e33f60ff1484fee89dcb144db782cef91408f8bc",
+      "parameter": "nitrite",
+      "unit": "umol L-1",
+      "dimensions": [
+        "time",
+        "station_name"
+      ],
+      "shape": [
+        86,
+        4
+      ],
+      "numeric_cells": 270,
+      "missing_cells": 74,
+      "missing_flagged_good": 0,
+      "finite_flagged_missing": 0,
+      "finite_observation_label_span": [
+        "2016-06-15",
+        "2023-10-25"
+      ],
+      "independent_original_match": false,
+      "production_approved": false,
+      "kind": "fixed_station_export",
+      "station_codes": [
+        "A",
+        "B",
+        "C",
+        "M"
+      ],
+      "depth_labels_m": [
+        4.0
+      ],
+      "unique_time_labels": 86,
+      "distinct_calendar_dates": 86,
+      "largest_gap_days_between_axis_labels": 80.0,
+      "pre_2022_10_26_finite_cells": 207
+    },
+    {
+      "member": "Biogeochemical/NO3/DMMEM_BELICH_NO3.nc",
+      "sha256": "24caa5d36bb3e111061f11773319308180ced61e02200fa30699bbf768859b13",
+      "parameter": "nitrate",
+      "unit": "umol L-1",
+      "dimensions": [
+        "time",
+        "station_name"
+      ],
+      "shape": [
+        86,
+        4
+      ],
+      "numeric_cells": 270,
+      "missing_cells": 74,
+      "missing_flagged_good": 0,
+      "finite_flagged_missing": 0,
+      "finite_observation_label_span": [
+        "2016-06-15",
+        "2023-10-25"
+      ],
+      "independent_original_match": false,
+      "production_approved": false,
+      "kind": "fixed_station_export",
+      "station_codes": [
+        "A",
+        "B",
+        "C",
+        "M"
+      ],
+      "depth_labels_m": [
+        4.0
+      ],
+      "unique_time_labels": 86,
+      "distinct_calendar_dates": 86,
+      "largest_gap_days_between_axis_labels": 80.0,
+      "pre_2022_10_26_finite_cells": 207
+    },
+    {
+      "member": "Biogeochemical/NPR/DMMEM_BELICH_NPR.nc",
+      "sha256": "63b1c8402d88bd55dc4eb20bb5c588899f3cfaf9280fdbe0bad563d08b401e73",
+      "parameter": "NPrelation",
+      "unit": "1",
+      "dimensions": [
+        "time",
+        "station_name"
+      ],
+      "shape": [
+        83,
+        4
+      ],
+      "numeric_cells": 261,
+      "missing_cells": 71,
+      "missing_flagged_good": 0,
+      "finite_flagged_missing": 0,
+      "finite_observation_label_span": [
+        "2016-06-15",
+        "2023-10-25"
+      ],
+      "independent_original_match": false,
+      "production_approved": false,
+      "kind": "fixed_station_export",
+      "station_codes": [
+        "A",
+        "B",
+        "C",
+        "M"
+      ],
+      "depth_labels_m": [
+        4.0
+      ],
+      "unique_time_labels": 83,
+      "distinct_calendar_dates": 83,
+      "largest_gap_days_between_axis_labels": 200.0,
+      "pre_2022_10_26_finite_cells": 198
+    },
+    {
+      "member": "Biogeochemical/OXY/DMMEM_BELICH_OXY.nc",
+      "sha256": "be8cf6302777db5b23aafa3563dbc43fcaaf0545a34f13d9197d87cab1f1b585",
+      "parameter": "oxygen",
+      "unit": "mg L-1",
+      "dimensions": [
+        "time",
+        "depth",
+        "station"
+      ],
+      "shape": [
+        130,
+        3,
+        4
+      ],
+      "numeric_cells": 1062,
+      "missing_cells": 498,
+      "missing_flagged_good": 0,
+      "finite_flagged_missing": 0,
+      "finite_observation_label_span": [
+        "2016-06-15",
+        "2024-11-19"
+      ],
+      "independent_original_match": false,
+      "production_approved": false,
+      "kind": "fixed_station_export",
+      "station_codes": [
+        "A",
+        "B",
+        "C",
+        "M"
+      ],
+      "depth_labels_m": [
+        0.0,
+        2.75,
+        5.5
+      ],
+      "unique_time_labels": 130,
+      "distinct_calendar_dates": 130,
+      "largest_gap_days_between_axis_labels": 83.0,
+      "pre_2022_10_26_finite_cells": 468
+    },
+    {
+      "member": "Biogeochemical/PO4/DMMEM_BELICH_PO4.nc",
+      "sha256": "ac5d4ff8d86679f5b7e565af11b6e437fa9c42b073ed62b8ef9723bd8f7b68c4",
+      "parameter": "phosphate",
+      "unit": "umol L-1",
+      "dimensions": [
+        "time",
+        "station_name"
+      ],
+      "shape": [
+        86,
+        4
+      ],
+      "numeric_cells": 270,
+      "missing_cells": 74,
+      "missing_flagged_good": 0,
+      "finite_flagged_missing": 0,
+      "finite_observation_label_span": [
+        "2016-06-15",
+        "2023-10-25"
+      ],
+      "independent_original_match": false,
+      "production_approved": false,
+      "kind": "fixed_station_export",
+      "station_codes": [
+        "A",
+        "B",
+        "C",
+        "M"
+      ],
+      "depth_labels_m": [
+        4.0
+      ],
+      "unique_time_labels": 86,
+      "distinct_calendar_dates": 86,
+      "largest_gap_days_between_axis_labels": 80.0,
+      "pre_2022_10_26_finite_cells": 207
+    },
+    {
+      "member": "Biogeochemical/REDOX/DMMEM_BELICH_REDOX.nc",
+      "sha256": "c5405e874c28da4f78eb1d0f1a94bea75e8d5fcffd2e883642de138f628152ad",
+      "parameter": "oxidation_reduction_potential",
+      "unit": "mV",
+      "dimensions": [
+        "time",
+        "depth",
+        "station"
+      ],
+      "shape": [
+        130,
+        3,
+        4
+      ],
+      "numeric_cells": 387,
+      "missing_cells": 1173,
+      "missing_flagged_good": 0,
+      "finite_flagged_missing": 0,
+      "finite_observation_label_span": [
+        "2019-10-16",
+        "2024-11-19"
+      ],
+      "independent_original_match": false,
+      "production_approved": false,
+      "kind": "fixed_station_export",
+      "station_codes": [
+        "A",
+        "B",
+        "C",
+        "M"
+      ],
+      "depth_labels_m": [
+        0.0,
+        2.75,
+        5.5
+      ],
+      "unique_time_labels": 130,
+      "distinct_calendar_dates": 130,
+      "largest_gap_days_between_axis_labels": 83.0,
+      "pre_2022_10_26_finite_cells": 96
+    },
+    {
+      "member": "Biogeochemical/SiO4/DMMEM_BELICH_SiO4.nc",
+      "sha256": "6fe44241f0edcdc00e89ec7e7c7c6758b2293ecac71572c6af792b4e4e586573",
+      "parameter": "silicate",
+      "unit": "umol L-1",
+      "dimensions": [
+        "time",
+        "station_name"
+      ],
+      "shape": [
+        86,
+        4
+      ],
+      "numeric_cells": 270,
+      "missing_cells": 74,
+      "missing_flagged_good": 0,
+      "finite_flagged_missing": 0,
+      "finite_observation_label_span": [
+        "2016-06-15",
+        "2023-10-25"
+      ],
+      "independent_original_match": false,
+      "production_approved": false,
+      "kind": "fixed_station_export",
+      "station_codes": [
+        "A",
+        "B",
+        "C",
+        "M"
+      ],
+      "depth_labels_m": [
+        4.0
+      ],
+      "unique_time_labels": 86,
+      "distinct_calendar_dates": 86,
+      "largest_gap_days_between_axis_labels": 80.0,
+      "pre_2022_10_26_finite_cells": 207
+    },
+    {
+      "member": "Biogeochemical/pH/DMMEM_BELICH_pH.nc",
+      "sha256": "c6addc8b5e655a2c631d9758c3d71299ecd01ce1edf844104ae277270fdbfa6c",
+      "parameter": "pH",
+      "unit": "1",
+      "dimensions": [
+        "time",
+        "depth",
+        "station"
+      ],
+      "shape": [
+        130,
+        3,
+        4
+      ],
+      "numeric_cells": 1059,
+      "missing_cells": 501,
+      "missing_flagged_good": 0,
+      "finite_flagged_missing": 0,
+      "finite_observation_label_span": [
+        "2016-06-15",
+        "2024-11-19"
+      ],
+      "independent_original_match": false,
+      "production_approved": false,
+      "kind": "fixed_station_export",
+      "station_codes": [
+        "A",
+        "B",
+        "C",
+        "M"
+      ],
+      "depth_labels_m": [
+        0.0,
+        2.75,
+        5.5
+      ],
+      "unique_time_labels": 130,
+      "distinct_calendar_dates": 130,
+      "largest_gap_days_between_axis_labels": 83.0,
+      "pre_2022_10_26_finite_cells": 465
+    },
+    {
+      "member": "Oceanography/SAL/DMMEM_BELICH_SAL.nc",
+      "sha256": "39e36ecfb45d871fabeafa2fcd7847509890f63811cdecfbb6fabd7f2b3efcef",
+      "parameter": "seawater_salinity",
+      "unit": "1",
+      "dimensions": [
+        "time",
+        "station_name",
+        "depth"
+      ],
+      "shape": [
+        131,
+        4,
+        3
+      ],
+      "numeric_cells": 1058,
+      "missing_cells": 514,
+      "missing_flagged_good": 0,
+      "finite_flagged_missing": 0,
+      "finite_observation_label_span": [
+        "2016-06-15",
+        "2024-11-19"
+      ],
+      "independent_original_match": false,
+      "production_approved": false,
+      "kind": "fixed_station_export",
+      "station_codes": [
+        "A",
+        "B",
+        "C",
+        "M"
+      ],
+      "depth_labels_m": [
+        0.5,
+        2.0,
+        4.0
+      ],
+      "unique_time_labels": 131,
+      "distinct_calendar_dates": 130,
+      "largest_gap_days_between_axis_labels": 83.0,
+      "pre_2022_10_26_finite_cells": 462
+    },
+    {
+      "member": "Oceanography/TEMP_SW/DMMEM_BELICH_TEMP_SW.nc",
+      "sha256": "43eda236cb2330b26b1fd6c10a11d2f99ebe6305afa2c39eae7730a760481701",
+      "parameter": "seawater_temperature",
+      "unit": "degree_Celsius",
+      "dimensions": [
+        "time",
+        "station_name",
+        "depth"
+      ],
+      "shape": [
+        132,
+        4,
+        3
+      ],
+      "numeric_cells": 1056,
+      "missing_cells": 528,
+      "missing_flagged_good": 0,
+      "finite_flagged_missing": 0,
+      "finite_observation_label_span": [
+        "2016-06-15",
+        "2025-02-18"
+      ],
+      "independent_original_match": false,
+      "production_approved": false,
+      "kind": "fixed_station_export",
+      "station_codes": [
+        "A",
+        "B",
+        "C",
+        "M"
+      ],
+      "depth_labels_m": [
+        0.5,
+        2.0,
+        4.0
+      ],
+      "unique_time_labels": 132,
+      "distinct_calendar_dates": 131,
+      "largest_gap_days_between_axis_labels": 91.44532407407408,
+      "pre_2022_10_26_finite_cells": 459
+    },
+    {
+      "member": "Particles and Optics/IO_PERCENTAGE/DMMEM_BELICH_IO_PERCENTAGE.nc",
+      "sha256": "24bac0f6b63424d8365fc07e8fe893a554ee24746284359f3d17d75a3c659b9e",
+      "parameter": "I0_percentage",
+      "unit": "%",
+      "dimensions": [
+        "time",
+        "station"
+      ],
+      "shape": [
+        109,
+        4
+      ],
+      "numeric_cells": 358,
+      "missing_cells": 78,
+      "missing_flagged_good": 0,
+      "finite_flagged_missing": 0,
+      "finite_observation_label_span": [
+        "2016-06-15",
+        "2024-06-11"
+      ],
+      "independent_original_match": false,
+      "production_approved": false,
+      "kind": "fixed_station_export",
+      "station_codes": [
+        "A",
+        "B",
+        "C",
+        "M"
+      ],
+      "depth_labels_m": [
+        null
+      ],
+      "unique_time_labels": 109,
+      "distinct_calendar_dates": 109,
+      "largest_gap_days_between_axis_labels": 156.0,
+      "pre_2022_10_26_finite_cells": 204
+    },
+    {
+      "member": "Particles and Optics/KD/DMMEM_BELICH_KD.nc",
+      "sha256": "7c09513803c03e33d8be2259b46cb7cb7517619b3aa66c822123222ef6d5a2b5",
+      "parameter": "diffuse_attenuation_coefficient",
+      "unit": "m-1",
+      "dimensions": [
+        "time",
+        "station"
+      ],
+      "shape": [
+        130,
+        4
+      ],
+      "numeric_cells": 419,
+      "missing_cells": 101,
+      "missing_flagged_good": 0,
+      "finite_flagged_missing": 0,
+      "finite_observation_label_span": [
+        "2016-06-15",
+        "2024-11-19"
+      ],
+      "independent_original_match": false,
+      "production_approved": false,
+      "kind": "fixed_station_export",
+      "station_codes": [
+        "A",
+        "B",
+        "C",
+        "M"
+      ],
+      "depth_labels_m": [
+        null
+      ],
+      "unique_time_labels": 130,
+      "distinct_calendar_dates": 130,
+      "largest_gap_days_between_axis_labels": 83.0,
+      "pre_2022_10_26_finite_cells": 221
+    },
+    {
+      "member": "Particles and Optics/PAR/BELICH_PAR.nc",
+      "sha256": "368fe4ad9de49d25cdbe7493221bb51d87295686f8a5f98bebbcad985a87aa1e",
+      "parameter": "PAR",
+      "unit": "umol m-2 s-1",
+      "dimensions": [
+        "time",
+        "depth",
+        "station"
+      ],
+      "shape": [
+        62,
+        2,
+        4
+      ],
+      "numeric_cells": 469,
+      "missing_cells": 27,
+      "missing_flagged_good": 0,
+      "finite_flagged_missing": 0,
+      "finite_observation_label_span": [
+        "2022-10-26",
+        "2025-02-18"
+      ],
+      "independent_original_match": false,
+      "production_approved": false,
+      "kind": "fixed_station_export",
+      "station_codes": [
+        "A",
+        "B",
+        "C",
+        "M"
+      ],
+      "depth_labels_m": [
+        0.5,
+        4.0
+      ],
+      "unique_time_labels": 62,
+      "distinct_calendar_dates": 62,
+      "largest_gap_days_between_axis_labels": 31.0,
+      "pre_2022_10_26_finite_cells": 0
+    },
+    {
+      "member": "Particles and Optics/TURB/BELICH_SAT_TURB.nc",
+      "sha256": "79c8ae1a3c159d3126f532fe5c0b0d165f09d5ad6ff1bf559e071af189676730",
+      "parameter": "turbidity",
+      "unit": "1",
+      "dimensions": [
+        "points",
+        "time"
+      ],
+      "shape": [
+        1556,
+        1350
+      ],
+      "numeric_cells": 1430373,
+      "missing_cells": 670227,
+      "missing_flagged_good": 0,
+      "finite_flagged_missing": 0,
+      "finite_observation_label_span": [
+        "2016-05-03",
+        "2025-01-19"
+      ],
+      "independent_original_match": false,
+      "production_approved": false,
+      "kind": "satellite_derived_separate"
+    },
+    {
+      "member": "Particles and Optics/TURB/BELICH_TURB.nc",
+      "sha256": "58addff95bbaf494c11a04f1d6e6605aecd5130a1b6e73ef7633f30017a8985a",
+      "parameter": "turbidity",
+      "unit": "1",
+      "dimensions": [
+        "time",
+        "depth",
+        "station"
+      ],
+      "shape": [
+        62,
+        2,
+        4
+      ],
+      "numeric_cells": 470,
+      "missing_cells": 26,
+      "missing_flagged_good": 0,
+      "finite_flagged_missing": 0,
+      "finite_observation_label_span": [
+        "2022-10-26",
+        "2025-02-18"
+      ],
+      "independent_original_match": false,
+      "production_approved": false,
+      "kind": "fixed_station_export",
+      "station_codes": [
+        "A",
+        "B",
+        "C",
+        "M"
+      ],
+      "depth_labels_m": [
+        0.5,
+        4.0
+      ],
+      "unique_time_labels": 62,
+      "distinct_calendar_dates": 62,
+      "largest_gap_days_between_axis_labels": 31.0,
+      "pre_2022_10_26_finite_cells": 0
+    }
+  ],
+  "station_pair_key_screen": [
+    {
+      "a": "BELICH_PAR",
+      "b": "BELICH_TURB",
+      "coordinates_agree_within_1e_5_degrees": true,
+      "common_finite_exact_time_station_depth_keys": 469
+    },
+    {
+      "a": "BELICH_PAR",
+      "b": "DMMEM_BELICH_CHL",
+      "coordinates_agree_within_1e_5_degrees": true,
+      "common_finite_exact_time_station_depth_keys": 0
+    },
+    {
+      "a": "BELICH_PAR",
+      "b": "DMMEM_BELICH_DIN",
+      "coordinates_agree_within_1e_5_degrees": true,
+      "common_finite_exact_time_station_depth_keys": 59
+    },
+    {
+      "a": "BELICH_PAR",
+      "b": "DMMEM_BELICH_IO_PERCENTAGE",
+      "coordinates_agree_within_1e_5_degrees": false,
+      "common_finite_exact_time_station_depth_keys": 0
+    },
+    {
+      "a": "BELICH_PAR",
+      "b": "DMMEM_BELICH_KD",
+      "coordinates_agree_within_1e_5_degrees": false,
+      "common_finite_exact_time_station_depth_keys": 0
+    },
+    {
+      "a": "BELICH_PAR",
+      "b": "DMMEM_BELICH_NH4",
+      "coordinates_agree_within_1e_5_degrees": true,
+      "common_finite_exact_time_station_depth_keys": 59
+    },
+    {
+      "a": "BELICH_PAR",
+      "b": "DMMEM_BELICH_NO2",
+      "coordinates_agree_within_1e_5_degrees": true,
+      "common_finite_exact_time_station_depth_keys": 59
+    },
+    {
+      "a": "BELICH_PAR",
+      "b": "DMMEM_BELICH_NO3",
+      "coordinates_agree_within_1e_5_degrees": true,
+      "common_finite_exact_time_station_depth_keys": 59
+    },
+    {
+      "a": "BELICH_PAR",
+      "b": "DMMEM_BELICH_NPR",
+      "coordinates_agree_within_1e_5_degrees": true,
+      "common_finite_exact_time_station_depth_keys": 59
+    },
+    {
+      "a": "BELICH_PAR",
+      "b": "DMMEM_BELICH_OXY",
+      "coordinates_agree_within_1e_5_degrees": false,
+      "common_finite_exact_time_station_depth_keys": 0
+    },
+    {
+      "a": "BELICH_PAR",
+      "b": "DMMEM_BELICH_PO4",
+      "coordinates_agree_within_1e_5_degrees": true,
+      "common_finite_exact_time_station_depth_keys": 59
+    },
+    {
+      "a": "BELICH_PAR",
+      "b": "DMMEM_BELICH_REDOX",
+      "coordinates_agree_within_1e_5_degrees": false,
+      "common_finite_exact_time_station_depth_keys": 0
+    },
+    {
+      "a": "BELICH_PAR",
+      "b": "DMMEM_BELICH_SAL",
+      "coordinates_agree_within_1e_5_degrees": true,
+      "common_finite_exact_time_station_depth_keys": 396
+    },
+    {
+      "a": "BELICH_PAR",
+      "b": "DMMEM_BELICH_SiO4",
+      "coordinates_agree_within_1e_5_degrees": true,
+      "common_finite_exact_time_station_depth_keys": 59
+    },
+    {
+      "a": "BELICH_PAR",
+      "b": "DMMEM_BELICH_TEMP_SW",
+      "coordinates_agree_within_1e_5_degrees": true,
+      "common_finite_exact_time_station_depth_keys": 396
+    },
+    {
+      "a": "BELICH_PAR",
+      "b": "DMMEM_BELICH_pH",
+      "coordinates_agree_within_1e_5_degrees": false,
+      "common_finite_exact_time_station_depth_keys": 0
+    },
+    {
+      "a": "BELICH_TURB",
+      "b": "DMMEM_BELICH_CHL",
+      "coordinates_agree_within_1e_5_degrees": true,
+      "common_finite_exact_time_station_depth_keys": 0
+    },
+    {
+      "a": "BELICH_TURB",
+      "b": "DMMEM_BELICH_DIN",
+      "coordinates_agree_within_1e_5_degrees": true,
+      "common_finite_exact_time_station_depth_keys": 59
+    },
+    {
+      "a": "BELICH_TURB",
+      "b": "DMMEM_BELICH_IO_PERCENTAGE",
+      "coordinates_agree_within_1e_5_degrees": false,
+      "common_finite_exact_time_station_depth_keys": 0
+    },
+    {
+      "a": "BELICH_TURB",
+      "b": "DMMEM_BELICH_KD",
+      "coordinates_agree_within_1e_5_degrees": false,
+      "common_finite_exact_time_station_depth_keys": 0
+    },
+    {
+      "a": "BELICH_TURB",
+      "b": "DMMEM_BELICH_NH4",
+      "coordinates_agree_within_1e_5_degrees": true,
+      "common_finite_exact_time_station_depth_keys": 59
+    },
+    {
+      "a": "BELICH_TURB",
+      "b": "DMMEM_BELICH_NO2",
+      "coordinates_agree_within_1e_5_degrees": true,
+      "common_finite_exact_time_station_depth_keys": 59
+    },
+    {
+      "a": "BELICH_TURB",
+      "b": "DMMEM_BELICH_NO3",
+      "coordinates_agree_within_1e_5_degrees": true,
+      "common_finite_exact_time_station_depth_keys": 59
+    },
+    {
+      "a": "BELICH_TURB",
+      "b": "DMMEM_BELICH_NPR",
+      "coordinates_agree_within_1e_5_degrees": true,
+      "common_finite_exact_time_station_depth_keys": 59
+    },
+    {
+      "a": "BELICH_TURB",
+      "b": "DMMEM_BELICH_OXY",
+      "coordinates_agree_within_1e_5_degrees": false,
+      "common_finite_exact_time_station_depth_keys": 0
+    },
+    {
+      "a": "BELICH_TURB",
+      "b": "DMMEM_BELICH_PO4",
+      "coordinates_agree_within_1e_5_degrees": true,
+      "common_finite_exact_time_station_depth_keys": 59
+    },
+    {
+      "a": "BELICH_TURB",
+      "b": "DMMEM_BELICH_REDOX",
+      "coordinates_agree_within_1e_5_degrees": false,
+      "common_finite_exact_time_station_depth_keys": 0
+    },
+    {
+      "a": "BELICH_TURB",
+      "b": "DMMEM_BELICH_SAL",
+      "coordinates_agree_within_1e_5_degrees": true,
+      "common_finite_exact_time_station_depth_keys": 396
+    },
+    {
+      "a": "BELICH_TURB",
+      "b": "DMMEM_BELICH_SiO4",
+      "coordinates_agree_within_1e_5_degrees": true,
+      "common_finite_exact_time_station_depth_keys": 59
+    },
+    {
+      "a": "BELICH_TURB",
+      "b": "DMMEM_BELICH_TEMP_SW",
+      "coordinates_agree_within_1e_5_degrees": true,
+      "common_finite_exact_time_station_depth_keys": 396
+    },
+    {
+      "a": "BELICH_TURB",
+      "b": "DMMEM_BELICH_pH",
+      "coordinates_agree_within_1e_5_degrees": false,
+      "common_finite_exact_time_station_depth_keys": 0
+    },
+    {
+      "a": "DMMEM_BELICH_CHL",
+      "b": "DMMEM_BELICH_DIN",
+      "coordinates_agree_within_1e_5_degrees": true,
+      "common_finite_exact_time_station_depth_keys": 0
+    },
+    {
+      "a": "DMMEM_BELICH_CHL",
+      "b": "DMMEM_BELICH_IO_PERCENTAGE",
+      "coordinates_agree_within_1e_5_degrees": false,
+      "common_finite_exact_time_station_depth_keys": 0
+    },
+    {
+      "a": "DMMEM_BELICH_CHL",
+      "b": "DMMEM_BELICH_KD",
+      "coordinates_agree_within_1e_5_degrees": false,
+      "common_finite_exact_time_station_depth_keys": 0
+    },
+    {
+      "a": "DMMEM_BELICH_CHL",
+      "b": "DMMEM_BELICH_NH4",
+      "coordinates_agree_within_1e_5_degrees": true,
+      "common_finite_exact_time_station_depth_keys": 0
+    },
+    {
+      "a": "DMMEM_BELICH_CHL",
+      "b": "DMMEM_BELICH_NO2",
+      "coordinates_agree_within_1e_5_degrees": true,
+      "common_finite_exact_time_station_depth_keys": 0
+    },
+    {
+      "a": "DMMEM_BELICH_CHL",
+      "b": "DMMEM_BELICH_NO3",
+      "coordinates_agree_within_1e_5_degrees": true,
+      "common_finite_exact_time_station_depth_keys": 0
+    },
+    {
+      "a": "DMMEM_BELICH_CHL",
+      "b": "DMMEM_BELICH_NPR",
+      "coordinates_agree_within_1e_5_degrees": true,
+      "common_finite_exact_time_station_depth_keys": 0
+    },
+    {
+      "a": "DMMEM_BELICH_CHL",
+      "b": "DMMEM_BELICH_OXY",
+      "coordinates_agree_within_1e_5_degrees": false,
+      "common_finite_exact_time_station_depth_keys": 0
+    },
+    {
+      "a": "DMMEM_BELICH_CHL",
+      "b": "DMMEM_BELICH_PO4",
+      "coordinates_agree_within_1e_5_degrees": true,
+      "common_finite_exact_time_station_depth_keys": 0
+    },
+    {
+      "a": "DMMEM_BELICH_CHL",
+      "b": "DMMEM_BELICH_REDOX",
+      "coordinates_agree_within_1e_5_degrees": false,
+      "common_finite_exact_time_station_depth_keys": 0
+    },
+    {
+      "a": "DMMEM_BELICH_CHL",
+      "b": "DMMEM_BELICH_SAL",
+      "coordinates_agree_within_1e_5_degrees": true,
+      "common_finite_exact_time_station_depth_keys": 0
+    },
+    {
+      "a": "DMMEM_BELICH_CHL",
+      "b": "DMMEM_BELICH_SiO4",
+      "coordinates_agree_within_1e_5_degrees": true,
+      "common_finite_exact_time_station_depth_keys": 0
+    },
+    {
+      "a": "DMMEM_BELICH_CHL",
+      "b": "DMMEM_BELICH_TEMP_SW",
+      "coordinates_agree_within_1e_5_degrees": true,
+      "common_finite_exact_time_station_depth_keys": 0
+    },
+    {
+      "a": "DMMEM_BELICH_CHL",
+      "b": "DMMEM_BELICH_pH",
+      "coordinates_agree_within_1e_5_degrees": false,
+      "common_finite_exact_time_station_depth_keys": 0
+    },
+    {
+      "a": "DMMEM_BELICH_DIN",
+      "b": "DMMEM_BELICH_IO_PERCENTAGE",
+      "coordinates_agree_within_1e_5_degrees": false,
+      "common_finite_exact_time_station_depth_keys": 0
+    },
+    {
+      "a": "DMMEM_BELICH_DIN",
+      "b": "DMMEM_BELICH_KD",
+      "coordinates_agree_within_1e_5_degrees": false,
+      "common_finite_exact_time_station_depth_keys": 0
+    },
+    {
+      "a": "DMMEM_BELICH_DIN",
+      "b": "DMMEM_BELICH_NH4",
+      "coordinates_agree_within_1e_5_degrees": true,
+      "common_finite_exact_time_station_depth_keys": 261
+    },
+    {
+      "a": "DMMEM_BELICH_DIN",
+      "b": "DMMEM_BELICH_NO2",
+      "coordinates_agree_within_1e_5_degrees": true,
+      "common_finite_exact_time_station_depth_keys": 261
+    },
+    {
+      "a": "DMMEM_BELICH_DIN",
+      "b": "DMMEM_BELICH_NO3",
+      "coordinates_agree_within_1e_5_degrees": true,
+      "common_finite_exact_time_station_depth_keys": 261
+    },
+    {
+      "a": "DMMEM_BELICH_DIN",
+      "b": "DMMEM_BELICH_NPR",
+      "coordinates_agree_within_1e_5_degrees": true,
+      "common_finite_exact_time_station_depth_keys": 261
+    },
+    {
+      "a": "DMMEM_BELICH_DIN",
+      "b": "DMMEM_BELICH_OXY",
+      "coordinates_agree_within_1e_5_degrees": false,
+      "common_finite_exact_time_station_depth_keys": 0
+    },
+    {
+      "a": "DMMEM_BELICH_DIN",
+      "b": "DMMEM_BELICH_PO4",
+      "coordinates_agree_within_1e_5_degrees": true,
+      "common_finite_exact_time_station_depth_keys": 261
+    },
+    {
+      "a": "DMMEM_BELICH_DIN",
+      "b": "DMMEM_BELICH_REDOX",
+      "coordinates_agree_within_1e_5_degrees": false,
+      "common_finite_exact_time_station_depth_keys": 0
+    },
+    {
+      "a": "DMMEM_BELICH_DIN",
+      "b": "DMMEM_BELICH_SAL",
+      "coordinates_agree_within_1e_5_degrees": true,
+      "common_finite_exact_time_station_depth_keys": 161
+    },
+    {
+      "a": "DMMEM_BELICH_DIN",
+      "b": "DMMEM_BELICH_SiO4",
+      "coordinates_agree_within_1e_5_degrees": true,
+      "common_finite_exact_time_station_depth_keys": 261
+    },
+    {
+      "a": "DMMEM_BELICH_DIN",
+      "b": "DMMEM_BELICH_TEMP_SW",
+      "coordinates_agree_within_1e_5_degrees": true,
+      "common_finite_exact_time_station_depth_keys": 161
+    },
+    {
+      "a": "DMMEM_BELICH_DIN",
+      "b": "DMMEM_BELICH_pH",
+      "coordinates_agree_within_1e_5_degrees": false,
+      "common_finite_exact_time_station_depth_keys": 0
+    },
+    {
+      "a": "DMMEM_BELICH_IO_PERCENTAGE",
+      "b": "DMMEM_BELICH_KD",
+      "coordinates_agree_within_1e_5_degrees": false,
+      "common_finite_exact_time_station_depth_keys": 355
+    },
+    {
+      "a": "DMMEM_BELICH_IO_PERCENTAGE",
+      "b": "DMMEM_BELICH_NH4",
+      "coordinates_agree_within_1e_5_degrees": false,
+      "common_finite_exact_time_station_depth_keys": 0
+    },
+    {
+      "a": "DMMEM_BELICH_IO_PERCENTAGE",
+      "b": "DMMEM_BELICH_NO2",
+      "coordinates_agree_within_1e_5_degrees": false,
+      "common_finite_exact_time_station_depth_keys": 0
+    },
+    {
+      "a": "DMMEM_BELICH_IO_PERCENTAGE",
+      "b": "DMMEM_BELICH_NO3",
+      "coordinates_agree_within_1e_5_degrees": false,
+      "common_finite_exact_time_station_depth_keys": 0
+    },
+    {
+      "a": "DMMEM_BELICH_IO_PERCENTAGE",
+      "b": "DMMEM_BELICH_NPR",
+      "coordinates_agree_within_1e_5_degrees": false,
+      "common_finite_exact_time_station_depth_keys": 0
+    },
+    {
+      "a": "DMMEM_BELICH_IO_PERCENTAGE",
+      "b": "DMMEM_BELICH_OXY",
+      "coordinates_agree_within_1e_5_degrees": false,
+      "common_finite_exact_time_station_depth_keys": 0
+    },
+    {
+      "a": "DMMEM_BELICH_IO_PERCENTAGE",
+      "b": "DMMEM_BELICH_PO4",
+      "coordinates_agree_within_1e_5_degrees": false,
+      "common_finite_exact_time_station_depth_keys": 0
+    },
+    {
+      "a": "DMMEM_BELICH_IO_PERCENTAGE",
+      "b": "DMMEM_BELICH_REDOX",
+      "coordinates_agree_within_1e_5_degrees": false,
+      "common_finite_exact_time_station_depth_keys": 0
+    },
+    {
+      "a": "DMMEM_BELICH_IO_PERCENTAGE",
+      "b": "DMMEM_BELICH_SAL",
+      "coordinates_agree_within_1e_5_degrees": false,
+      "common_finite_exact_time_station_depth_keys": 0
+    },
+    {
+      "a": "DMMEM_BELICH_IO_PERCENTAGE",
+      "b": "DMMEM_BELICH_SiO4",
+      "coordinates_agree_within_1e_5_degrees": false,
+      "common_finite_exact_time_station_depth_keys": 0
+    },
+    {
+      "a": "DMMEM_BELICH_IO_PERCENTAGE",
+      "b": "DMMEM_BELICH_TEMP_SW",
+      "coordinates_agree_within_1e_5_degrees": false,
+      "common_finite_exact_time_station_depth_keys": 0
+    },
+    {
+      "a": "DMMEM_BELICH_IO_PERCENTAGE",
+      "b": "DMMEM_BELICH_pH",
+      "coordinates_agree_within_1e_5_degrees": false,
+      "common_finite_exact_time_station_depth_keys": 0
+    },
+    {
+      "a": "DMMEM_BELICH_KD",
+      "b": "DMMEM_BELICH_NH4",
+      "coordinates_agree_within_1e_5_degrees": false,
+      "common_finite_exact_time_station_depth_keys": 0
+    },
+    {
+      "a": "DMMEM_BELICH_KD",
+      "b": "DMMEM_BELICH_NO2",
+      "coordinates_agree_within_1e_5_degrees": false,
+      "common_finite_exact_time_station_depth_keys": 0
+    },
+    {
+      "a": "DMMEM_BELICH_KD",
+      "b": "DMMEM_BELICH_NO3",
+      "coordinates_agree_within_1e_5_degrees": false,
+      "common_finite_exact_time_station_depth_keys": 0
+    },
+    {
+      "a": "DMMEM_BELICH_KD",
+      "b": "DMMEM_BELICH_NPR",
+      "coordinates_agree_within_1e_5_degrees": false,
+      "common_finite_exact_time_station_depth_keys": 0
+    },
+    {
+      "a": "DMMEM_BELICH_KD",
+      "b": "DMMEM_BELICH_OXY",
+      "coordinates_agree_within_1e_5_degrees": true,
+      "common_finite_exact_time_station_depth_keys": 0
+    },
+    {
+      "a": "DMMEM_BELICH_KD",
+      "b": "DMMEM_BELICH_PO4",
+      "coordinates_agree_within_1e_5_degrees": false,
+      "common_finite_exact_time_station_depth_keys": 0
+    },
+    {
+      "a": "DMMEM_BELICH_KD",
+      "b": "DMMEM_BELICH_REDOX",
+      "coordinates_agree_within_1e_5_degrees": true,
+      "common_finite_exact_time_station_depth_keys": 0
+    },
+    {
+      "a": "DMMEM_BELICH_KD",
+      "b": "DMMEM_BELICH_SAL",
+      "coordinates_agree_within_1e_5_degrees": false,
+      "common_finite_exact_time_station_depth_keys": 0
+    },
+    {
+      "a": "DMMEM_BELICH_KD",
+      "b": "DMMEM_BELICH_SiO4",
+      "coordinates_agree_within_1e_5_degrees": false,
+      "common_finite_exact_time_station_depth_keys": 0
+    },
+    {
+      "a": "DMMEM_BELICH_KD",
+      "b": "DMMEM_BELICH_TEMP_SW",
+      "coordinates_agree_within_1e_5_degrees": false,
+      "common_finite_exact_time_station_depth_keys": 0
+    },
+    {
+      "a": "DMMEM_BELICH_KD",
+      "b": "DMMEM_BELICH_pH",
+      "coordinates_agree_within_1e_5_degrees": true,
+      "common_finite_exact_time_station_depth_keys": 0
+    },
+    {
+      "a": "DMMEM_BELICH_NH4",
+      "b": "DMMEM_BELICH_NO2",
+      "coordinates_agree_within_1e_5_degrees": true,
+      "common_finite_exact_time_station_depth_keys": 261
+    },
+    {
+      "a": "DMMEM_BELICH_NH4",
+      "b": "DMMEM_BELICH_NO3",
+      "coordinates_agree_within_1e_5_degrees": true,
+      "common_finite_exact_time_station_depth_keys": 261
+    },
+    {
+      "a": "DMMEM_BELICH_NH4",
+      "b": "DMMEM_BELICH_NPR",
+      "coordinates_agree_within_1e_5_degrees": true,
+      "common_finite_exact_time_station_depth_keys": 261
+    },
+    {
+      "a": "DMMEM_BELICH_NH4",
+      "b": "DMMEM_BELICH_OXY",
+      "coordinates_agree_within_1e_5_degrees": false,
+      "common_finite_exact_time_station_depth_keys": 0
+    },
+    {
+      "a": "DMMEM_BELICH_NH4",
+      "b": "DMMEM_BELICH_PO4",
+      "coordinates_agree_within_1e_5_degrees": true,
+      "common_finite_exact_time_station_depth_keys": 261
+    },
+    {
+      "a": "DMMEM_BELICH_NH4",
+      "b": "DMMEM_BELICH_REDOX",
+      "coordinates_agree_within_1e_5_degrees": false,
+      "common_finite_exact_time_station_depth_keys": 0
+    },
+    {
+      "a": "DMMEM_BELICH_NH4",
+      "b": "DMMEM_BELICH_SAL",
+      "coordinates_agree_within_1e_5_degrees": true,
+      "common_finite_exact_time_station_depth_keys": 161
+    },
+    {
+      "a": "DMMEM_BELICH_NH4",
+      "b": "DMMEM_BELICH_SiO4",
+      "coordinates_agree_within_1e_5_degrees": true,
+      "common_finite_exact_time_station_depth_keys": 261
+    },
+    {
+      "a": "DMMEM_BELICH_NH4",
+      "b": "DMMEM_BELICH_TEMP_SW",
+      "coordinates_agree_within_1e_5_degrees": true,
+      "common_finite_exact_time_station_depth_keys": 161
+    },
+    {
+      "a": "DMMEM_BELICH_NH4",
+      "b": "DMMEM_BELICH_pH",
+      "coordinates_agree_within_1e_5_degrees": false,
+      "common_finite_exact_time_station_depth_keys": 0
+    },
+    {
+      "a": "DMMEM_BELICH_NO2",
+      "b": "DMMEM_BELICH_NO3",
+      "coordinates_agree_within_1e_5_degrees": true,
+      "common_finite_exact_time_station_depth_keys": 270
+    },
+    {
+      "a": "DMMEM_BELICH_NO2",
+      "b": "DMMEM_BELICH_NPR",
+      "coordinates_agree_within_1e_5_degrees": true,
+      "common_finite_exact_time_station_depth_keys": 261
+    },
+    {
+      "a": "DMMEM_BELICH_NO2",
+      "b": "DMMEM_BELICH_OXY",
+      "coordinates_agree_within_1e_5_degrees": false,
+      "common_finite_exact_time_station_depth_keys": 0
+    },
+    {
+      "a": "DMMEM_BELICH_NO2",
+      "b": "DMMEM_BELICH_PO4",
+      "coordinates_agree_within_1e_5_degrees": true,
+      "common_finite_exact_time_station_depth_keys": 270
+    },
+    {
+      "a": "DMMEM_BELICH_NO2",
+      "b": "DMMEM_BELICH_REDOX",
+      "coordinates_agree_within_1e_5_degrees": false,
+      "common_finite_exact_time_station_depth_keys": 0
+    },
+    {
+      "a": "DMMEM_BELICH_NO2",
+      "b": "DMMEM_BELICH_SAL",
+      "coordinates_agree_within_1e_5_degrees": true,
+      "common_finite_exact_time_station_depth_keys": 167
+    },
+    {
+      "a": "DMMEM_BELICH_NO2",
+      "b": "DMMEM_BELICH_SiO4",
+      "coordinates_agree_within_1e_5_degrees": true,
+      "common_finite_exact_time_station_depth_keys": 270
+    },
+    {
+      "a": "DMMEM_BELICH_NO2",
+      "b": "DMMEM_BELICH_TEMP_SW",
+      "coordinates_agree_within_1e_5_degrees": true,
+      "common_finite_exact_time_station_depth_keys": 167
+    },
+    {
+      "a": "DMMEM_BELICH_NO2",
+      "b": "DMMEM_BELICH_pH",
+      "coordinates_agree_within_1e_5_degrees": false,
+      "common_finite_exact_time_station_depth_keys": 0
+    },
+    {
+      "a": "DMMEM_BELICH_NO3",
+      "b": "DMMEM_BELICH_NPR",
+      "coordinates_agree_within_1e_5_degrees": true,
+      "common_finite_exact_time_station_depth_keys": 261
+    },
+    {
+      "a": "DMMEM_BELICH_NO3",
+      "b": "DMMEM_BELICH_OXY",
+      "coordinates_agree_within_1e_5_degrees": false,
+      "common_finite_exact_time_station_depth_keys": 0
+    },
+    {
+      "a": "DMMEM_BELICH_NO3",
+      "b": "DMMEM_BELICH_PO4",
+      "coordinates_agree_within_1e_5_degrees": true,
+      "common_finite_exact_time_station_depth_keys": 270
+    },
+    {
+      "a": "DMMEM_BELICH_NO3",
+      "b": "DMMEM_BELICH_REDOX",
+      "coordinates_agree_within_1e_5_degrees": false,
+      "common_finite_exact_time_station_depth_keys": 0
+    },
+    {
+      "a": "DMMEM_BELICH_NO3",
+      "b": "DMMEM_BELICH_SAL",
+      "coordinates_agree_within_1e_5_degrees": true,
+      "common_finite_exact_time_station_depth_keys": 167
+    },
+    {
+      "a": "DMMEM_BELICH_NO3",
+      "b": "DMMEM_BELICH_SiO4",
+      "coordinates_agree_within_1e_5_degrees": true,
+      "common_finite_exact_time_station_depth_keys": 270
+    },
+    {
+      "a": "DMMEM_BELICH_NO3",
+      "b": "DMMEM_BELICH_TEMP_SW",
+      "coordinates_agree_within_1e_5_degrees": true,
+      "common_finite_exact_time_station_depth_keys": 167
+    },
+    {
+      "a": "DMMEM_BELICH_NO3",
+      "b": "DMMEM_BELICH_pH",
+      "coordinates_agree_within_1e_5_degrees": false,
+      "common_finite_exact_time_station_depth_keys": 0
+    },
+    {
+      "a": "DMMEM_BELICH_NPR",
+      "b": "DMMEM_BELICH_OXY",
+      "coordinates_agree_within_1e_5_degrees": false,
+      "common_finite_exact_time_station_depth_keys": 0
+    },
+    {
+      "a": "DMMEM_BELICH_NPR",
+      "b": "DMMEM_BELICH_PO4",
+      "coordinates_agree_within_1e_5_degrees": true,
+      "common_finite_exact_time_station_depth_keys": 261
+    },
+    {
+      "a": "DMMEM_BELICH_NPR",
+      "b": "DMMEM_BELICH_REDOX",
+      "coordinates_agree_within_1e_5_degrees": false,
+      "common_finite_exact_time_station_depth_keys": 0
+    },
+    {
+      "a": "DMMEM_BELICH_NPR",
+      "b": "DMMEM_BELICH_SAL",
+      "coordinates_agree_within_1e_5_degrees": true,
+      "common_finite_exact_time_station_depth_keys": 161
+    },
+    {
+      "a": "DMMEM_BELICH_NPR",
+      "b": "DMMEM_BELICH_SiO4",
+      "coordinates_agree_within_1e_5_degrees": true,
+      "common_finite_exact_time_station_depth_keys": 261
+    },
+    {
+      "a": "DMMEM_BELICH_NPR",
+      "b": "DMMEM_BELICH_TEMP_SW",
+      "coordinates_agree_within_1e_5_degrees": true,
+      "common_finite_exact_time_station_depth_keys": 161
+    },
+    {
+      "a": "DMMEM_BELICH_NPR",
+      "b": "DMMEM_BELICH_pH",
+      "coordinates_agree_within_1e_5_degrees": false,
+      "common_finite_exact_time_station_depth_keys": 0
+    },
+    {
+      "a": "DMMEM_BELICH_OXY",
+      "b": "DMMEM_BELICH_PO4",
+      "coordinates_agree_within_1e_5_degrees": false,
+      "common_finite_exact_time_station_depth_keys": 0
+    },
+    {
+      "a": "DMMEM_BELICH_OXY",
+      "b": "DMMEM_BELICH_REDOX",
+      "coordinates_agree_within_1e_5_degrees": true,
+      "common_finite_exact_time_station_depth_keys": 387
+    },
+    {
+      "a": "DMMEM_BELICH_OXY",
+      "b": "DMMEM_BELICH_SAL",
+      "coordinates_agree_within_1e_5_degrees": false,
+      "common_finite_exact_time_station_depth_keys": 0
+    },
+    {
+      "a": "DMMEM_BELICH_OXY",
+      "b": "DMMEM_BELICH_SiO4",
+      "coordinates_agree_within_1e_5_degrees": false,
+      "common_finite_exact_time_station_depth_keys": 0
+    },
+    {
+      "a": "DMMEM_BELICH_OXY",
+      "b": "DMMEM_BELICH_TEMP_SW",
+      "coordinates_agree_within_1e_5_degrees": false,
+      "common_finite_exact_time_station_depth_keys": 0
+    },
+    {
+      "a": "DMMEM_BELICH_OXY",
+      "b": "DMMEM_BELICH_pH",
+      "coordinates_agree_within_1e_5_degrees": true,
+      "common_finite_exact_time_station_depth_keys": 1053
+    },
+    {
+      "a": "DMMEM_BELICH_PO4",
+      "b": "DMMEM_BELICH_REDOX",
+      "coordinates_agree_within_1e_5_degrees": false,
+      "common_finite_exact_time_station_depth_keys": 0
+    },
+    {
+      "a": "DMMEM_BELICH_PO4",
+      "b": "DMMEM_BELICH_SAL",
+      "coordinates_agree_within_1e_5_degrees": true,
+      "common_finite_exact_time_station_depth_keys": 167
+    },
+    {
+      "a": "DMMEM_BELICH_PO4",
+      "b": "DMMEM_BELICH_SiO4",
+      "coordinates_agree_within_1e_5_degrees": true,
+      "common_finite_exact_time_station_depth_keys": 270
+    },
+    {
+      "a": "DMMEM_BELICH_PO4",
+      "b": "DMMEM_BELICH_TEMP_SW",
+      "coordinates_agree_within_1e_5_degrees": true,
+      "common_finite_exact_time_station_depth_keys": 167
+    },
+    {
+      "a": "DMMEM_BELICH_PO4",
+      "b": "DMMEM_BELICH_pH",
+      "coordinates_agree_within_1e_5_degrees": false,
+      "common_finite_exact_time_station_depth_keys": 0
+    },
+    {
+      "a": "DMMEM_BELICH_REDOX",
+      "b": "DMMEM_BELICH_SAL",
+      "coordinates_agree_within_1e_5_degrees": false,
+      "common_finite_exact_time_station_depth_keys": 0
+    },
+    {
+      "a": "DMMEM_BELICH_REDOX",
+      "b": "DMMEM_BELICH_SiO4",
+      "coordinates_agree_within_1e_5_degrees": false,
+      "common_finite_exact_time_station_depth_keys": 0
+    },
+    {
+      "a": "DMMEM_BELICH_REDOX",
+      "b": "DMMEM_BELICH_TEMP_SW",
+      "coordinates_agree_within_1e_5_degrees": false,
+      "common_finite_exact_time_station_depth_keys": 0
+    },
+    {
+      "a": "DMMEM_BELICH_REDOX",
+      "b": "DMMEM_BELICH_pH",
+      "coordinates_agree_within_1e_5_degrees": true,
+      "common_finite_exact_time_station_depth_keys": 387
+    },
+    {
+      "a": "DMMEM_BELICH_SAL",
+      "b": "DMMEM_BELICH_SiO4",
+      "coordinates_agree_within_1e_5_degrees": true,
+      "common_finite_exact_time_station_depth_keys": 167
+    },
+    {
+      "a": "DMMEM_BELICH_SAL",
+      "b": "DMMEM_BELICH_TEMP_SW",
+      "coordinates_agree_within_1e_5_degrees": true,
+      "common_finite_exact_time_station_depth_keys": 1055
+    },
+    {
+      "a": "DMMEM_BELICH_SAL",
+      "b": "DMMEM_BELICH_pH",
+      "coordinates_agree_within_1e_5_degrees": false,
+      "common_finite_exact_time_station_depth_keys": 0
+    },
+    {
+      "a": "DMMEM_BELICH_SiO4",
+      "b": "DMMEM_BELICH_TEMP_SW",
+      "coordinates_agree_within_1e_5_degrees": true,
+      "common_finite_exact_time_station_depth_keys": 167
+    },
+    {
+      "a": "DMMEM_BELICH_SiO4",
+      "b": "DMMEM_BELICH_pH",
+      "coordinates_agree_within_1e_5_degrees": false,
+      "common_finite_exact_time_station_depth_keys": 0
+    },
+    {
+      "a": "DMMEM_BELICH_TEMP_SW",
+      "b": "DMMEM_BELICH_pH",
+      "coordinates_agree_within_1e_5_degrees": false,
+      "common_finite_exact_time_station_depth_keys": 0
+    }
+  ],
+  "formula_screens": {
+    "DIN_vs_NO3_NO2_NH4_sum_screen_not_confirmed_producer_formula": {
+      "target_finite_cells": 261,
+      "common_complete_keys": 261,
+      "undefined_formula_keys": 0,
+      "compared": 261,
+      "strict_matches": 261,
+      "sensitivity_matches_by_relative_tolerance": {
+        "0.001": 261,
+        "0.01": 261,
+        "0.05": 261,
+        "0.1": 261
+      },
+      "target_without_all_components": 0,
+      "component_complete_without_target": 0
+    },
+    "NPR_vs_DIN_div_PO4_documented_definition_screen": {
+      "target_finite_cells": 261,
+      "common_complete_keys": 261,
+      "undefined_formula_keys": 0,
+      "compared": 261,
+      "strict_matches": 16,
+      "sensitivity_matches_by_relative_tolerance": {
+        "0.001": 110,
+        "0.01": 197,
+        "0.05": 240,
+        "0.1": 249
+      },
+      "target_without_all_components": 0,
+      "component_complete_without_target": 0
+    }
+  },
+  "original_payload_obtained": false,
+  "production_approved": false
+}
