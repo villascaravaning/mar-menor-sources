@@ -247,5 +247,21 @@
   "smlg_v2_exact_source_lineage_confirmed": false,
   "smlg_v2_measurement_products_approved": 0,
   "smlg_v2_software_tests_passed": 177,
-  "smlg_v2_software_tests_optimized_passed": 177
+  "smlg_v2_software_tests_optimized_passed": 177,
+  "belich_upstream_audit": "metadata/belich-upstream-audit.json",
+  "belich_upstream_discovery": "metadata/belich-upstream-discovery.json",
+  "belich_upstream_review": "metadata/belich-upstream-review.md",
+  "belich_members_checked": 20,
+  "belich_fixed_station_members": 17,
+  "belich_satellite_members": 3,
+  "belich_independent_original_matches": 0,
+  "belich_station_coordinate_pair_agreements": 72,
+  "belich_station_coordinate_pairs": 136,
+  "belich_npr_strict_matches": 16,
+  "belich_npr_compared": 261,
+  "belich_nodc_catalogue_api_verified": true,
+  "belich_original_measurement_payload_obtained": false,
+  "belich_external_requests_sent": false,
+  "belich_software_tests_passed": 183,
+  "belich_software_tests_optimized_passed": 183
 }
