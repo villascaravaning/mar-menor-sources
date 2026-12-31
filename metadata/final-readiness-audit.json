@@ -39,6 +39,11 @@
       "DECOMAR_STATION_CODE_COORDINATE_ALIGNMENT_UNRESOLVED": 1,
       "DECOMAR_2015_CAMPAIGN_ATTRIBUTION_UNRESOLVED": 1,
       "DECOMAR_TIME_DEPTH_METHOD_UNVERIFIED": 1,
+      "EUROGEL_ORIGINAL_PAYLOAD_UNVERIFIED": 1,
+      "EUROGEL_NONLAGOON_AND_SHORELINE_SCOPE_UNRESOLVED": 1,
+      "EUROGEL_PROFILE_BOTTOM_REPEATED_OBSERVATION_RISK": 1,
+      "EUROGEL_TURBIDITY_UNIT_AND_NEGATIVE_VALUES_UNRESOLVED": 1,
+      "EUROGEL_CHL_SAMPLE_DEPTH_UNSPECIFIED": 1,
       "MACHINE_ENDPOINT_UNKNOWN": 42,
       "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED": 54,
       "REUSE_SCOPE_INCOMPLETE": 46,
@@ -306,7 +311,12 @@
           "DECOMAR_DECLARED_FILL_FLAG_CONFLICTS",
           "DECOMAR_STATION_CODE_COORDINATE_ALIGNMENT_UNRESOLVED",
           "DECOMAR_2015_CAMPAIGN_ATTRIBUTION_UNRESOLVED",
-          "DECOMAR_TIME_DEPTH_METHOD_UNVERIFIED"
+          "DECOMAR_TIME_DEPTH_METHOD_UNVERIFIED",
+          "EUROGEL_ORIGINAL_PAYLOAD_UNVERIFIED",
+          "EUROGEL_NONLAGOON_AND_SHORELINE_SCOPE_UNRESOLVED",
+          "EUROGEL_PROFILE_BOTTOM_REPEATED_OBSERVATION_RISK",
+          "EUROGEL_TURBIDITY_UNIT_AND_NEGATIVE_VALUES_UNRESOLVED",
+          "EUROGEL_CHL_SAMPLE_DEPTH_UNSPECIFIED"
         ],
         "diagnostic_actions": [
           "Verify exact BELICH upstream/product reuse scope, source station mapping, sampling representativeness and metadata; confirm salinity accuracy at hypersaline levels.",
@@ -319,7 +329,8 @@
           "Quarantine both harmonized conductivity products and their earlier derived summaries. Original QC workbook only after separate scoped approval; do not reorder or shift. Obtain exact V2 source files and processing documentation.",
           "Request exact three SMARTLAGOON V2 source files and checksum, post-15-June 2024 export, source-time-zone and sampling interval, duplicate handling, calibrated SeaBird salinity and sensor/depth mapping from responsible publisher; direct raw 5-minute comparison is not equivalent to hourly V2. No external message sent.",
           "Request exact original IEO-CSIC/NODC export/version/checksum, sampling and instrument metadata, DIN/NPR unrounded inputs and permitted automated/public use. Do not merge coordinate groups or repair NPR.",
-          "Request exact original DECOMAR COMU/IEO-CSIC export and station code coordinate history, source flag/fill explanation, true timestamps/depth, 2011/2015 campaign attribution, analytical methods and permitted automated/public display. No repair or inferred station mapping."
+          "Request exact original DECOMAR COMU/IEO-CSIC export and station code coordinate history, source flag/fill explanation, true timestamps/depth, 2011/2015 campaign attribution, analytical methods and permitted automated/public display. No repair or inferred station mapping.",
+          "Obtain exact EUROGEL original version/checksum, true sampling date/time/depth and sample identifiers, station coordinate/shoreline history (E16 and RAMBLA), analytical method/LOD/QC conventions, turbidity instrument and unit, and reuse/automated access scope. Keep profile and bottom and out-of-polygon data separate; no inferred repair; no contact sent."
         ],
         "next_action": "First resolve exact member-level use/attribution, station/depth methods and QC; private candidates below remain isolated. Confirm catchment and local time separately.",
         "allowed_mode": "review_only_no_values"
