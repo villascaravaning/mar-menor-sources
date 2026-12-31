@@ -1,4 +1,4 @@
-"""Audit pinned monthly satellite chlorophyll; publish aggregate QA only.
+"""Audit pinned monthly satellite chlorophyll; private aggregate QA only.
 
 Monthly coincidences with station means are not spatial, depth, time, or
 independent model validation. Missing cells are never imputed.
@@ -171,6 +171,7 @@ def audit(directory, geometry):
             # Sensitivity only, not source alteration or an approved quality rule.
             comparisons[stem+"_ABC_nonnegative_sensitivity"]=compare(mm,sat,months,np.where(abc<0,np.nan,abc))
     return {"reviewed_on":"2026-12-31","doi":manifest["version_doi"],
+            "private_diagnostic_only":True,"public_release_authorized":False,
             "scope":"Pinned chlorophyll audit only. Monthly comparison uses an unweighted mean of each station's available readings, then an unweighted mean across chosen inside stations; only months with all chosen stations present. No area/time weighting, matched samples, fitted model, or measurement series published.",
             "geometry":{"water_body_id":meta["water_body_id"],"version":meta["version"],"archive_sha256":meta["archive_sha256"],"scale":meta["scale"],"calculation_crs":"EPSG:25830"},
             "method_workbook_sha256":doc["sha256"],"members":records,"monthly_coincidence_screens":comparisons,
@@ -179,9 +180,16 @@ def audit(directory, geometry):
             "original_payload_obtained":False,"production_approved":False}
 
 
+def private_output(path):
+    path=Path(path).resolve()
+    require(path != ROOT and ROOT not in path.parents, "private audit must not be written within repository")
+    require(not path.exists(), "refusing to overwrite an existing diagnostic")
+    return path
+
 def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument("--archive-dir",required=True,type=Path);p.add_argument("--geometry",required=True,type=Path)
     p.add_argument("--output",required=True,type=Path);a=p.parse_args()
-    a.output.write_text(json.dumps(audit(a.archive_dir,a.geometry),ensure_ascii=False,indent=2)+"\n")
+    output=private_output(a.output)
+    output.write_text(json.dumps(audit(a.archive_dir,a.geometry),ensure_ascii=False,indent=2)+"\n")
 if __name__=="__main__":main()
