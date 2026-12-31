@@ -30,3 +30,7 @@ Den checksum-pinnede Zenodo-version [25014052](https://zenodo.org/records/250140
 
 ## Gate
 Ingen ændringer i godkendelsesstatus (3 manuelle, afgrænsede referencegodkendelser; 31 conditional; 35 pending; 37 link-only). 0 godkendte miljømålekilder, ingen planlagt indsamling, ingen website-publicering. Næste trin: samlet prioriteret godkendelses- og blockerreview på konkrete produkter, ikke blanketgodkendelse af udgivere.
+
+
+## SMARTLAGOON original-source follow-up — 2026-12-31
+SMARTLAGOON all-member crosscheck 2026-12-31: 18 pinned files compared against original QC workbook (DOI 10.5281/zenodo.14959846); 12 exact-key/mask tolerance passes, three quarantined (oxygen saturation and both conductivity variants), three V2 distinct timebases unresolved. Conductivity raw and 25C only 3/32317 and 5/32317 common numeric keys match; sorted numeric multisets match 36816 and 36815, but tested flatten/reshape permutations do not explain conductivity. Earlier 126 private conductivity summaries quarantined; original-source 56+56 new local month/depth records, not approved. No time shifting, repair or public measurements. See metadata/smlg-upstream-audit.json.
