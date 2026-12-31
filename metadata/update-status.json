@@ -295,5 +295,20 @@
   "eurogel_original_payload_obtained": false,
   "eurogel_external_requests_sent": false,
   "eurogel_software_tests_passed": 198,
-  "eurogel_software_tests_optimized_passed": 198
+  "eurogel_software_tests_optimized_passed": 198,
+  "comuhist_upstream_audit": "metadata/comuhist-upstream-audit.json",
+  "comuhist_upstream_discovery": "metadata/comuhist-upstream-discovery.json",
+  "comuhist_upstream_review": "metadata/comuhist-upstream-review.md",
+  "comuhist_members_checked": 23,
+  "comuhist_finite_cells_screened": 5980,
+  "comuhist_missing_cells_screened": 609,
+  "comuhist_finite_inside": 5980,
+  "comuhist_group2_distinct_depth_disagreement_keys": 2,
+  "comuhist_group2_common_finite_depth_keys": 2331,
+  "comuhist_group2_strict_depth_matches": 2319,
+  "comuhist_independent_original_matches": 0,
+  "comuhist_original_payload_obtained": false,
+  "comuhist_external_requests_sent": false,
+  "comuhist_software_tests_passed": 207,
+  "comuhist_software_tests_optimized_passed": 207
 }
