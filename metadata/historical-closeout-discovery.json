@@ -1,0 +1,597 @@
+{
+  "reviewed_on": "2026-12-31",
+  "scope": "Public source metadata and literature only. Private audit and private bounded daily comparison excluded. No credentials, protected-page bypass, measurement rows or derived diagnostic data published.",
+  "probes": [
+    {
+      "name": "datacite-OSMOGRASS",
+      "url": "https://api.datacite.org/dois?query=OSMOGRASS+AND+%22Mar+Menor%22&page%5Bsize%5D=30",
+      "status": 200,
+      "bytes": 162,
+      "sha256": "cb9742bc0d1bb6af506480257bdaee978c9300f5218d74dce86e96cd62a60220",
+      "content_type": "application/json; charset=utf-8",
+      "total": 0,
+      "interpretation": "Bounded metadata query, no exact original export identified; not proof of unavailability"
+    },
+    {
+      "name": "nodc-OSMOGRASS",
+      "url": "https://nodc.ieo.es/geonetwork/srv/eng/csw?request=GetRecords&service=CSW&version=2.0.2&namespace=xmlns%28csw%3Dhttp%3A%2F%2Fwww.opengis.net%2Fcat%2Fcsw%2F2.0.2%29&constraint=AnyText+LIKE+%27%25OSMOGRASS%25%27&constraintLanguage=CQL_TEXT&constraint_language_version=1.1.0&typeNames=csw%3ARecord&resultType=results&elementSetName=summary&maxRecords=30",
+      "status": 200,
+      "bytes": 490,
+      "sha256": "1a802993b1a37c8e27eaa44c8fc3071034d9e0c1b7788e2a85e7a210bea6bf89",
+      "content_type": "application/xml;charset=UTF-8",
+      "search_results": {
+        "numberOfRecordsMatched": "0",
+        "numberOfRecordsReturned": "0",
+        "elementSet": "summary",
+        "nextRecord": "0"
+      },
+      "titles": [],
+      "interpretation": "Bounded metadata query, no exact original export identified; not proof of unavailability"
+    },
+    {
+      "name": "datacite-VENOM",
+      "url": "https://api.datacite.org/dois?query=VENOM+AND+%22Mar+Menor%22&page%5Bsize%5D=30",
+      "status": 200,
+      "bytes": 158,
+      "sha256": "8f0e45ed0c62cd3d53ed6185ddc270dcbdaaba4d02ba444b23d81bf2278fd66b",
+      "content_type": "application/json; charset=utf-8",
+      "total": 0,
+      "interpretation": "Bounded metadata query, no exact original export identified; not proof of unavailability"
+    },
+    {
+      "name": "nodc-VENOM",
+      "url": "https://nodc.ieo.es/geonetwork/srv/eng/csw?request=GetRecords&service=CSW&version=2.0.2&namespace=xmlns%28csw%3Dhttp%3A%2F%2Fwww.opengis.net%2Fcat%2Fcsw%2F2.0.2%29&constraint=AnyText+LIKE+%27%25VENOM%25%27&constraintLanguage=CQL_TEXT&constraint_language_version=1.1.0&typeNames=csw%3ARecord&resultType=results&elementSetName=summary&maxRecords=30",
+      "status": 200,
+      "bytes": 491,
+      "sha256": "34ba2124908e72fb5da7a8535b44070df90c26de80f7aa14710263eeb58f1ac8",
+      "content_type": "application/xml;charset=UTF-8",
+      "search_results": {
+        "numberOfRecordsMatched": "0",
+        "numberOfRecordsReturned": "0",
+        "elementSet": "summary",
+        "nextRecord": "0"
+      },
+      "titles": [],
+      "interpretation": "Bounded metadata query, no exact original export identified; not proof of unavailability"
+    },
+    {
+      "name": "datacite-IMIDA_CTD",
+      "url": "https://api.datacite.org/dois?query=IMIDA_CTD+AND+%22Mar+Menor%22&page%5Bsize%5D=30",
+      "status": 200,
+      "bytes": 162,
+      "sha256": "b7a12943b654f0deba0a303c96b034476153f452f6b8ba3389e42746a33840d9",
+      "content_type": "application/json; charset=utf-8",
+      "total": 0,
+      "interpretation": "Bounded metadata query, no exact original export identified; not proof of unavailability"
+    },
+    {
+      "name": "nodc-IMIDA_CTD",
+      "url": "https://nodc.ieo.es/geonetwork/srv/eng/csw?request=GetRecords&service=CSW&version=2.0.2&namespace=xmlns%28csw%3Dhttp%3A%2F%2Fwww.opengis.net%2Fcat%2Fcsw%2F2.0.2%29&constraint=AnyText+LIKE+%27%25IMIDA_CTD%25%27&constraintLanguage=CQL_TEXT&constraint_language_version=1.1.0&typeNames=csw%3ARecord&resultType=results&elementSetName=summary&maxRecords=30",
+      "status": 200,
+      "bytes": 491,
+      "sha256": "ceee6137b7202a433c9bc4306479cf691d9a080c90d41666c183952847a0626d",
+      "content_type": "application/xml;charset=UTF-8",
+      "search_results": {
+        "numberOfRecordsMatched": "0",
+        "numberOfRecordsReturned": "0",
+        "elementSet": "summary",
+        "nextRecord": "0"
+      },
+      "titles": [],
+      "interpretation": "Bounded metadata query, no exact original export identified; not proof of unavailability"
+    },
+    {
+      "name": "carm-portal",
+      "url": "https://canalmarmenor.carm.es/mar-menor-en-directo/",
+      "status": 200,
+      "access_result": "HTTP 200 bot-protection loader, not source content; no bypass attempted"
+    },
+    {
+      "name": "imida-publication",
+      "url": "https://www.imida.es/-/lopez-andreu-francisco-jose-et-al-monitoring-system-of-the-mar-menor-coastal-lagoon-spain-and-its-watershed-basin-using-the-integration-of-massive-het",
+      "status": 200,
+      "bytes": 73471,
+      "sha256": "f46ad84cd30719ab378ca9746a1387a30cdfcd83bacd928f67861413bbd5c650",
+      "content_type": "text/html;charset=UTF-8"
+    },
+    {
+      "name": "venom-network",
+      "url": "https://mareografo.ieo.es/",
+      "status": 200,
+      "bytes": 56396,
+      "sha256": "b3fac4e890116730a71ade633b1a2201f3fbf5fc6aa2f086759ab95b3610a073",
+      "content_type": "text/html; charset=UTF-8",
+      "access_result": "Public network page; no verified direct Lo Pagán series link in inspected HTML"
+    },
+    {
+      "name": "siam-imida",
+      "url": "https://www.imida.es/siam/",
+      "status": 200,
+      "access_result": "CAPTCHA challenge after redirect; no bypass attempted; indexed institute description used"
+    },
+    {
+      "name": "siam-portal",
+      "url": "https://siam.imida.es/",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "name": "siam-ckan-day",
+      "url": "https://datosabiertos.regiondemurcia.es/admin/api/3/action/package_show?id=informe-meteorologico-de-datos-medios-para-el-dia-en-curso",
+      "status": 200,
+      "bytes": 6471,
+      "sha256": "bf63a43a8b882791798e83441943d05027c865e6b471aad05d8f0784f42f52ec",
+      "content_type": "application/json;charset=utf-8",
+      "success": true,
+      "packages": [
+        {
+          "name": "informe-meteorologico-de-datos-medios-para-el-dia-en-curso",
+          "title": "Informe meteorológico de datos medios para el día en curso",
+          "license_id": null,
+          "metadata_modified": "2025-04-06T03:24:02.375557",
+          "resources": [
+            {
+              "id": "89640fe0-af82-4936-92a3-a0574c747dd0",
+              "format": "CSV",
+              "name": "Informe Meteorológico dia en curso",
+              "datastore_active": true
+            },
+            {
+              "id": "7de953f6-2756-47e2-aadb-cbe1b2f19069",
+              "format": "JSON",
+              "name": "Informe Meteorológico dia en curso",
+              "datastore_active": false
+            },
+            {
+              "id": "7933faae-ea98-4c38-85cd-bb981ca59237",
+              "format": "XML",
+              "name": "Informe Meteorológico dia en curso",
+              "datastore_active": false
+            },
+            {
+              "id": "038a6464-5e23-41f5-8918-3949dcfaf022",
+              "format": "TXT",
+              "name": "Informe Meteorológico dia en curso",
+              "datastore_active": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "siam-ckan-search",
+      "url": "https://datosabiertos.regiondemurcia.es/admin/api/3/action/package_search?q=meteorol%C3%B3gico&rows=50",
+      "status": 200,
+      "bytes": 227807,
+      "sha256": "ce06464665f88014f81dca20d768f472000588a138ab2917558549625e3063ac",
+      "content_type": "application/json;charset=utf-8",
+      "success": true,
+      "packages": [
+        {
+          "name": "informe-meteorologico-diario-carm-ano-2012",
+          "title": "Informe meteorológico Diario CARM. Año 2012",
+          "license_id": null,
+          "metadata_modified": "2024-02-14T07:11:52.140162",
+          "resources": [
+            {
+              "id": "f6fc4b88-18f2-4ba0-9ded-f6e80401e099",
+              "format": "CSV",
+              "name": "Informe meteorológico Diario CARM. Año 2012",
+              "datastore_active": true
+            }
+          ]
+        },
+        {
+          "name": "informe-meteorologico-del-ultimo-dato-horario-registrado",
+          "title": "Informe meteorológico del último dato horario registrado",
+          "license_id": null,
+          "metadata_modified": "2025-05-14T04:06:30.849982",
+          "resources": [
+            {
+              "id": "66682ed2-89b5-4d3c-a53b-f08e0166c7c0",
+              "format": "CSV",
+              "name": "Informe Meteorológico Horario",
+              "datastore_active": true
+            },
+            {
+              "id": "303b26c8-3bcc-4ce3-8053-9c8191f8d6ba",
+              "format": "JSON",
+              "name": "Informe Meteorológico Horario",
+              "datastore_active": false
+            },
+            {
+              "id": "7674668e-113a-489b-8c8e-b7c63149926f",
+              "format": "XML",
+              "name": "Informe Meteorológico Horario",
+              "datastore_active": false
+            },
+            {
+              "id": "05c94617-f6fd-4a83-88b9-f0a63f8635b2",
+              "format": "TXT",
+              "name": "Informe Meteorológico Horario",
+              "datastore_active": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "carm-legal",
+      "url": "https://datosabiertos.regiondemurcia.es/avisolegal",
+      "status": 200,
+      "bytes": 20843,
+      "sha256": "5aa720858a03e4b1bc176a84b6f6c971b04b42db2816f38cc3bfeeed8906abbb",
+      "content_type": "text/html;charset=ISO-8859-1"
+    },
+    {
+      "name": "chs-saih-portal",
+      "url": "https://saihweb.chsegura.es",
+      "status": 200,
+      "access_result": "CAS sign-in page; no authentication attempted"
+    },
+    {
+      "name": "chs-alb1-portal",
+      "url": "https://www.chsegura.es/es/cuenca/redes-de-control/calidad-en-aguas-superficiales/acceso-a-los-datos/?punto=ALB1",
+      "status": 200,
+      "bytes": 64967,
+      "sha256": "7f40120e5334fdd08b71fc48bc1289b3252c425fa4f66a364427840de360b006",
+      "content_type": "text/html;charset=UTF-8",
+      "access_result": "Public form HTML, no numeric series requested in this check; earlier documented requests returned 404"
+    },
+    {
+      "name": "siam-ckan-daily-2021",
+      "url": "https://datosabiertos.regiondemurcia.es/admin/api/3/action/package_show?id=informe-meteorologico-diario-carm-ano-2021",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "name": "siam-ckan-daily-2022",
+      "url": "https://datosabiertos.regiondemurcia.es/admin/api/3/action/package_show?id=informe-meteorologico-diario-carm-ano-2022",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "name": "siam-ckan-daily-2023",
+      "url": "https://datosabiertos.regiondemurcia.es/admin/api/3/action/package_show?id=informe-meteorologico-diario-carm-ano-2023",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "name": "siam-ckan-daily-2024",
+      "url": "https://datosabiertos.regiondemurcia.es/admin/api/3/action/package_show?id=informe-meteorologico-diario-carm-ano-2024",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "name": "siam-ckan-daily-2025",
+      "url": "https://datosabiertos.regiondemurcia.es/admin/api/3/action/package_show?id=informe-meteorologico-diario-carm-ano-2025",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "name": "siam-ckan-hourly-search",
+      "url": "https://datosabiertos.regiondemurcia.es/admin/api/3/action/package_search?q=meteorol%C3%B3gico+horario&rows=30",
+      "status": 200,
+      "bytes": 35301,
+      "sha256": "9da86d45ce43effacde0a7f85dc0da7ac015049f022a2ab209970f30e9ffa522",
+      "content_type": "application/json;charset=utf-8",
+      "success": true,
+      "packages": [
+        {
+          "name": "informe-meteorologico-del-ultimo-dato-horario-registrado",
+          "title": "Informe meteorológico del último dato horario registrado",
+          "license_id": null,
+          "metadata_modified": "2025-05-14T04:06:30.849982",
+          "resources": [
+            {
+              "id": "66682ed2-89b5-4d3c-a53b-f08e0166c7c0",
+              "format": "CSV",
+              "name": "Informe Meteorológico Horario",
+              "datastore_active": true
+            },
+            {
+              "id": "303b26c8-3bcc-4ce3-8053-9c8191f8d6ba",
+              "format": "JSON",
+              "name": "Informe Meteorológico Horario",
+              "datastore_active": false
+            },
+            {
+              "id": "7674668e-113a-489b-8c8e-b7c63149926f",
+              "format": "XML",
+              "name": "Informe Meteorológico Horario",
+              "datastore_active": false
+            },
+            {
+              "id": "05c94617-f6fd-4a83-88b9-f0a63f8635b2",
+              "format": "TXT",
+              "name": "Informe Meteorológico Horario",
+              "datastore_active": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "siam-ckan-day-schema",
+      "url": "https://datosabiertos.regiondemurcia.es/admin/api/3/action/datastore_search?resource_id=89640fe0-af82-4936-92a3-a0574c747dd0&limit=0",
+      "status": 200,
+      "bytes": 607,
+      "sha256": "8d381bc1e728bc8e7a9a0633d77f00090033cfc91242b424b1bc616f49fc0dd6",
+      "content_type": "application/json;charset=utf-8",
+      "success": true,
+      "packages": [],
+      "access_result": "HTTP response valid; no populated measurement schema verified"
+    },
+    {
+      "name": "siam-2012-daily-schema",
+      "url": "https://datosabiertos.regiondemurcia.es/admin/api/3/action/datastore_search?resource_id=f6fc4b88-18f2-4ba0-9ded-f6e80401e099&limit=0",
+      "status": 200,
+      "bytes": 1137,
+      "sha256": "8bc2ca229dd13115ea1c9855e239112391a6501307fa719549e4dc68f2f87027",
+      "success": true,
+      "fields": [
+        {
+          "id": "_id",
+          "type": "int"
+        },
+        {
+          "id": "FECHA",
+          "type": "text"
+        },
+        {
+          "id": "EST",
+          "type": "text"
+        },
+        {
+          "id": "MUNICIPIO",
+          "type": "text"
+        },
+        {
+          "id": "PARAJE",
+          "type": "text"
+        },
+        {
+          "id": "TMED",
+          "type": "text"
+        },
+        {
+          "id": "TMAX",
+          "type": "text"
+        },
+        {
+          "id": "TMIN",
+          "type": "text"
+        },
+        {
+          "id": "HRMED",
+          "type": "text"
+        },
+        {
+          "id": "HRMAX",
+          "type": "text"
+        },
+        {
+          "id": "HRMIN",
+          "type": "text"
+        },
+        {
+          "id": "PREC",
+          "type": "text"
+        },
+        {
+          "id": "RADMED",
+          "type": "text"
+        },
+        {
+          "id": "VVMED",
+          "type": "text"
+        },
+        {
+          "id": "VVMAX",
+          "type": "text"
+        },
+        {
+          "id": "DVMED",
+          "type": "text"
+        },
+        {
+          "id": "ETO",
+          "type": "text"
+        }
+      ],
+      "access_result": "Public schema identified; FECHA, EST, PREC; package daily description and annual wording in data dictionary require clarification"
+    },
+    {
+      "name": "siam-latest-hourly-schema",
+      "url": "https://datosabiertos.regiondemurcia.es/admin/api/3/action/datastore_search?resource_id=66682ed2-89b5-4d3c-a53b-f08e0166c7c0&limit=0",
+      "status": 200,
+      "bytes": 607,
+      "sha256": "927c31fe6676bd07b49a2957c214ddfd6090fcd74a2719f608d37a8256fae92f",
+      "success": true,
+      "fields": [
+        {
+          "id": "_id",
+          "type": "int"
+        }
+      ],
+      "access_result": "HTTP response valid, only identifier field reported; no populated measurement schema verified"
+    },
+    {
+      "name": "nodc-DMMEM_LAGOON",
+      "url": "https://nodc.ieo.es/geonetwork/srv/eng/csw?request=GetRecords&service=CSW&version=2.0.2&namespace=xmlns%28csw%3Dhttp%3A%2F%2Fwww.opengis.net%2Fcat%2Fcsw%2F2.0.2%29&constraint=AnyText+LIKE+%27%25DMMEM_LAGOON%25%27&constraintLanguage=CQL_TEXT&constraint_language_version=1.1.0&typeNames=csw%3ARecord&resultType=results&elementSetName=summary&maxRecords=30",
+      "status": 200,
+      "bytes": 490,
+      "sha256": "d04f83a71c83d31f0992eeec5b8af716eb642375eba1fbc617c0cca4d83436b4",
+      "content_type": "application/xml;charset=UTF-8",
+      "search_results": {
+        "numberOfRecordsMatched": "0",
+        "numberOfRecordsReturned": "0",
+        "elementSet": "summary",
+        "nextRecord": "0"
+      },
+      "titles": [],
+      "interpretation": "Bounded metadata query, no exact original export identified; not proof of unavailability"
+    },
+    {
+      "name": "datacite-DMMEM_LAGOON",
+      "url": "https://api.datacite.org/dois?query=DMMEM_LAGOON+AND+%22Mar+Menor%22&page%5Bsize%5D=30",
+      "status": 200,
+      "bytes": 165,
+      "sha256": "6a4888b7d7e07dfd9f73258e9a7cb0ae8d8a7af415f33286a04a9f00d1cc70c4",
+      "content_type": "application/json; charset=utf-8",
+      "total": 0,
+      "interpretation": "Bounded metadata query, no exact original export identified; not proof of unavailability"
+    },
+    {
+      "name": "nodc-DMMEM_ESTACIO",
+      "url": "https://nodc.ieo.es/geonetwork/srv/eng/csw?request=GetRecords&service=CSW&version=2.0.2&namespace=xmlns%28csw%3Dhttp%3A%2F%2Fwww.opengis.net%2Fcat%2Fcsw%2F2.0.2%29&constraint=AnyText+LIKE+%27%25DMMEM_ESTACIO%25%27&constraintLanguage=CQL_TEXT&constraint_language_version=1.1.0&typeNames=csw%3ARecord&resultType=results&elementSetName=summary&maxRecords=30",
+      "status": 200,
+      "bytes": 491,
+      "sha256": "6ff7f121427589d68ce08e0e776621f6493e9af75e5d2c1f0721eecc6be16f05",
+      "content_type": "application/xml;charset=UTF-8",
+      "search_results": {
+        "numberOfRecordsMatched": "0",
+        "numberOfRecordsReturned": "0",
+        "elementSet": "summary",
+        "nextRecord": "0"
+      },
+      "titles": [],
+      "interpretation": "Bounded metadata query, no exact original export identified; not proof of unavailability"
+    },
+    {
+      "name": "datacite-DMMEM_ESTACIO",
+      "url": "https://api.datacite.org/dois?query=DMMEM_ESTACIO+AND+%22Mar+Menor%22&page%5Bsize%5D=30",
+      "status": 200,
+      "bytes": 166,
+      "sha256": "b332c7df0576d51571d2dde53d7e79952c546edc9b869c2f4c51f1c1adb341fe",
+      "content_type": "application/json; charset=utf-8",
+      "total": 0,
+      "interpretation": "Bounded metadata query, no exact original export identified; not proof of unavailability"
+    },
+    {
+      "name": "nodc-IEO_PR_ANNUAL",
+      "url": "https://nodc.ieo.es/geonetwork/srv/eng/csw?request=GetRecords&service=CSW&version=2.0.2&namespace=xmlns%28csw%3Dhttp%3A%2F%2Fwww.opengis.net%2Fcat%2Fcsw%2F2.0.2%29&constraint=AnyText+LIKE+%27%25IEO_PR_ANNUAL%25%27&constraintLanguage=CQL_TEXT&constraint_language_version=1.1.0&typeNames=csw%3ARecord&resultType=results&elementSetName=summary&maxRecords=30",
+      "status": 200,
+      "bytes": 491,
+      "sha256": "d8c50c63701dba7be72fcb242d37752a9e8c06feafea022eae3338ab30e1965d",
+      "content_type": "application/xml;charset=UTF-8",
+      "search_results": {
+        "numberOfRecordsMatched": "0",
+        "numberOfRecordsReturned": "0",
+        "elementSet": "summary",
+        "nextRecord": "0"
+      },
+      "titles": [],
+      "interpretation": "Bounded metadata query, no exact original export identified; not proof of unavailability"
+    },
+    {
+      "name": "datacite-IEO_PR_ANNUAL",
+      "url": "https://api.datacite.org/dois?query=IEO_PR_ANNUAL+AND+%22Mar+Menor%22&page%5Bsize%5D=30",
+      "status": 200,
+      "bytes": 166,
+      "sha256": "1552e534781a845a3f2f95673677a1186cdcf6ee10b03a1d50b96619d640aa85",
+      "content_type": "application/json; charset=utf-8",
+      "total": 0,
+      "interpretation": "Bounded metadata query, no exact original export identified; not proof of unavailability"
+    },
+    {
+      "name": "iepn-campaigns",
+      "url": "https://pro.iepnb.gob.es/catalogo/en/dataset/0ddc1380-5ab5-553b-a06d-8a3b5053810b",
+      "status": 200,
+      "bytes": 66467,
+      "sha256": "915b2d7d5bb494384d9d2b0d0cc5ee6bafb27ec54e1c2cf4960227436dfe0090",
+      "content_type": "text/html; charset=utf-8",
+      "access_result": "Public catalogue entry verified; distribution is PDF report, not original numeric observations"
+    },
+    {
+      "name": "ieo-first-campaign-report",
+      "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/noticia/2017/Feb/estudio-ieo-mar-menor.pdf",
+      "error": "HTTP Error 403: Forbidden",
+      "access_result": "Direct PDF request blocked; indexed first-campaign report pages used only"
+    }
+  ],
+  "references": [
+    {
+      "group": "integrated",
+      "url": "https://doi.org/10.1038/s41597-026-09151-6",
+      "finding": "Peer-reviewed early accepted descriptor, published 22 December 2026; source program and harmonisation descriptions. Exact original files not proven by a citation."
+    },
+    {
+      "group": "IMIDA",
+      "url": "https://doi.org/10.3390/s22176507",
+      "finding": "IMIDA CTD program described in 2022 technical article, Sea-Bird SBE 19 plus and sensor types, sampling and field sheets. Data-sharing statement does not provide original export. Exact file mapping not proven."
+    },
+    {
+      "group": "IMIDA",
+      "url": "https://canalmarmenor.carm.es/wp-content/uploads/informe_marmenor_comisiongobierno_imida_2024-04-15-final-copia-3.pdf#page=6",
+      "finding": "Official report describes IMIDA SDC processing and sampling locations; not exact 2022–23 observation export."
+    },
+    {
+      "group": "OSMOGRASS",
+      "url": "https://doi.org/10.1016/j.ecss.2012.09.008",
+      "finding": "Related seagrass hypersalinity research; not original logger payload."
+    },
+    {
+      "group": "OSMOGRASS",
+      "url": "https://doi.org/10.1007/s00227-012-1892-y",
+      "finding": "Related seagrass physiological study; no verified original logger data."
+    },
+    {
+      "group": "VENOM",
+      "url": "https://mareografo.ieo.es/",
+      "finding": "Network website; exact original Lo Pagán deployment export and datum unverified."
+    },
+    {
+      "group": "VENOM",
+      "url": "https://upcommons.upc.edu/server/api/core/bitstreams/6eaac406-b062-4029-a100-2c59c0c3f6f7/content#page=1",
+      "finding": "Low-cost acoustic tide gauge network instrumentation; generic validation not exact Lo Pagán deployment validation."
+    },
+    {
+      "group": "CARM",
+      "url": "https://canalmarmenor.carm.es/mar-menor-en-directo/",
+      "finding": "Named data portal in integrated descriptor; direct access yielded protection loader, not verified payload."
+    },
+    {
+      "group": "CHS",
+      "url": "https://www.chsegura.es/es/cuenca/redes-de-control/calidad-en-aguas-superficiales/acceso-a-los-datos/?punto=ALB1",
+      "finding": "ALB1 form route; actual historical data access unresolved."
+    },
+    {
+      "group": "CHS",
+      "url": "https://saihweb.chsegura.es",
+      "finding": "Authorised data download in descriptor; CAS login observed."
+    },
+    {
+      "group": "SIAM",
+      "url": "https://www.imida.es/siam/",
+      "finding": "Indexed operator documentation describes different owners of automatic stations and hourly provider validation."
+    },
+    {
+      "group": "SIAM",
+      "url": "https://datosabiertos.regiondemurcia.es/ayuda-soporte/terminos-de-uso-3750/terminos-de-licencia-3661",
+      "finding": "Catalog default CC BY 3.0 unless exceptions, preserve meaning, identify source and last update; verify actual dataset and conditions individually."
+    },
+    {
+      "group": "SIAM",
+      "url": "https://datosabiertos.regiondemurcia.es/avisolegal",
+      "finding": "General and specific conditions of regional open data; not blanket rights for all IMIDA or CARM portals."
+    },
+    {
+      "group": "SIAM",
+      "url": "https://www.miteco.gob.es/content/dam/miteco/es/ministerio/planes-estrategias/mar-menor/marco-actuaciones-prioritarias/MAP%20MAR%20MENOR%20ACT%20DIGITAL%20DEF.pdf#page=9",
+      "finding": "Official MAPMM definition of catchment differs in published area from December 2026 report; exact boundary dataset/version unresolved."
+    },
+    {
+      "group": "SIAM",
+      "url": "https://www.miteco.gob.es/content/dam/miteco/es/ministerio/planes-estrategias/mar-menor/IA_interactivo_dic%202026_web.pdf#page=9",
+      "finding": "Latest reported terrestrial catchment extent does not identify a verified shared vector boundary."
+    },
+    {
+      "group": "DMMEM_LAGOON / DMMEM_ESTACIO",
+      "url": "https://pro.iepnb.gob.es/catalogo/en/dataset/0ddc1380-5ab5-553b-a06d-8a3b5053810b",
+      "finding": "IEPNB catalog entry for oceanographic campaign report, resource PDF only. Not raw station/ADCP exports."
+    },
+    {
+      "group": "DMMEM_LAGOON / DMMEM_ESTACIO",
+      "url": "https://www.ieo.es/documents/10640/7712860/Informe%2Bcientifico%2Btecnico_HYDROGRAFIA%2BE%2BHIDRODINAMICA.pdf/90ffc39c-8c9d-4c22-99be-4ecf0105d90b#page=1",
+      "finding": "Indexed integrated hydrography/hydrodynamics campaign report 2016–17."
+    }
+  ],
+  "original_source_level_approval_changed": false,
+  "public_measurement_series_approved": false,
+  "external_correspondence_sent": false
+}
