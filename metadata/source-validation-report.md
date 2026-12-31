@@ -210,3 +210,8 @@ SMARTLAGOON all-member crosscheck 2026-12-31: 18 pinned files compared against o
 
 ## SMARTLAGOON V2 lineage follow-up — 2026-12-31
 SMARTLAGOON V2 follow-up 2026-12-31: nine additional original v1.0.1 files (55,949,905 bytes) hash verified, seven data exports/two dictionaries. Three V2 files contain 126,298 numeric cells. No hourly label overlap; limited five-minute label overlap is not interval equivalence, zero strict thermistor matches among 56,945 common cells, not proof of errors. 6,542 temperature cells dated after article's 2024-06-15 end; BELICH confirms buoy removed November 2024, so not inherently invalid. SeaBird salinity original column absent; 6m/3m header and 6m/6.5m depth documentation conflicts. Exact V2 export, timestamp/aggregation/QC and deployment depth remain unresolved; hold out of all display, no repair, no additional approvals. See metadata/smlg-v2-review.md and metadata/smlg-v2-audit.json.
+
+
+## DMMEM/BELICH upstream review — 2026-12-31
+
+2026-12-31 DMMEM/BELICH: 20 pinned members (17 station/3 satellite) checked; zero independent original matches. 72/136 station-pair coordinate agreements at 1e-5 degrees; other pairs cannot be silently joined. Reproduced DIN 261/261 strict arithmetic matches, NPR 16/261 at 1e-6 (rounding/underlying precision not resolved); hold NPR. Original observation exports, station/depth methods, 2022 instrument transition metrics and rights remain pending. NODC CSW catalogue responds but exact original measurement route not established. See metadata/belich-upstream-review.md. See [full review](belich-upstream-review.md) and [catalogue discovery](belich-upstream-discovery.json). No external requests sent. No data approval or website publication.
