@@ -26,3 +26,7 @@ Disse spørgsmål er forberedt til senere autoriseret kontakt med de respektive 
 
 ## Fælles kort forklaring til senere henvendelse
 Somos un proyecto personal, de carácter informativo, sin financiación externa, centrado en facilitar la consulta de información verificable relativa al Mar Menor. Solo pretendemos presentar series debidamente documentadas, con indicación de la fuente, el periodo, la unidad y las limitaciones correspondientes, respetando las condiciones de reutilización de cada proveedor. Agradeceríamos información sobre los recursos oficiales y sus condiciones de acceso y uso.
+
+
+## SMARTLAGOON original-source follow-up — 2026-12-31
+SMARTLAGOON all-member crosscheck 2026-12-31: 18 pinned files compared against original QC workbook (DOI 10.5281/zenodo.14959846); 12 exact-key/mask tolerance passes, three quarantined (oxygen saturation and both conductivity variants), three V2 distinct timebases unresolved. Conductivity raw and 25C only 3/32317 and 5/32317 common numeric keys match; sorted numeric multisets match 36816 and 36815, but tested flatten/reshape permutations do not explain conductivity. Earlier 126 private conductivity summaries quarantined; original-source 56+56 new local month/depth records, not approved. No time shifting, repair or public measurements. See metadata/smlg-upstream-audit.json.
