@@ -44,6 +44,11 @@
       "EUROGEL_PROFILE_BOTTOM_REPEATED_OBSERVATION_RISK": 1,
       "EUROGEL_TURBIDITY_UNIT_AND_NEGATIVE_VALUES_UNRESOLVED": 1,
       "EUROGEL_CHL_SAMPLE_DEPTH_UNSPECIFIED": 1,
+      "COMUHIST_ORIGINAL_PAYLOAD_UNVERIFIED": 1,
+      "COMUHIST_HISTORICAL_STATION_COORDINATES_NOT_EQUIVALENT_TO_MODERN": 1,
+      "COMUHIST_PLACEHOLDER_DEPTHS_AND_SPM_DEPTH_DISAGREEMENTS": 1,
+      "COMUHIST_KD_REPEATED_LEVELS": 1,
+      "COMUHIST_ANALYTICAL_FRACTIONS_AND_METHODS_UNRESOLVED": 1,
       "MACHINE_ENDPOINT_UNKNOWN": 42,
       "MEASUREMENT_OR_DATA_PAYLOAD_NOT_VALIDATED": 54,
       "REUSE_SCOPE_INCOMPLETE": 46,
@@ -316,7 +321,12 @@
           "EUROGEL_NONLAGOON_AND_SHORELINE_SCOPE_UNRESOLVED",
           "EUROGEL_PROFILE_BOTTOM_REPEATED_OBSERVATION_RISK",
           "EUROGEL_TURBIDITY_UNIT_AND_NEGATIVE_VALUES_UNRESOLVED",
-          "EUROGEL_CHL_SAMPLE_DEPTH_UNSPECIFIED"
+          "EUROGEL_CHL_SAMPLE_DEPTH_UNSPECIFIED",
+          "COMUHIST_ORIGINAL_PAYLOAD_UNVERIFIED",
+          "COMUHIST_HISTORICAL_STATION_COORDINATES_NOT_EQUIVALENT_TO_MODERN",
+          "COMUHIST_PLACEHOLDER_DEPTHS_AND_SPM_DEPTH_DISAGREEMENTS",
+          "COMUHIST_KD_REPEATED_LEVELS",
+          "COMUHIST_ANALYTICAL_FRACTIONS_AND_METHODS_UNRESOLVED"
         ],
         "diagnostic_actions": [
           "Verify exact BELICH upstream/product reuse scope, source station mapping, sampling representativeness and metadata; confirm salinity accuracy at hypersaline levels.",
@@ -330,7 +340,8 @@
           "Request exact three SMARTLAGOON V2 source files and checksum, post-15-June 2024 export, source-time-zone and sampling interval, duplicate handling, calibrated SeaBird salinity and sensor/depth mapping from responsible publisher; direct raw 5-minute comparison is not equivalent to hourly V2. No external message sent.",
           "Request exact original IEO-CSIC/NODC export/version/checksum, sampling and instrument metadata, DIN/NPR unrounded inputs and permitted automated/public use. Do not merge coordinate groups or repair NPR.",
           "Request exact original DECOMAR COMU/IEO-CSIC export and station code coordinate history, source flag/fill explanation, true timestamps/depth, 2011/2015 campaign attribution, analytical methods and permitted automated/public display. No repair or inferred station mapping.",
-          "Obtain exact EUROGEL original version/checksum, true sampling date/time/depth and sample identifiers, station coordinate/shoreline history (E16 and RAMBLA), analytical method/LOD/QC conventions, turbidity instrument and unit, and reuse/automated access scope. Keep profile and bottom and out-of-polygon data separate; no inferred repair; no contact sent."
+          "Obtain exact EUROGEL original version/checksum, true sampling date/time/depth and sample identifiers, station coordinate/shoreline history (E16 and RAMBLA), analytical method/LOD/QC conventions, turbidity instrument and unit, and reuse/automated access scope. Keep profile and bottom and out-of-polygon data separate; no inferred repair; no contact sent.",
+          "Obtain exact historical COMU/IEO originals and version/checksum, true sampling event/station/time/depth metadata, history of A/B/C relocation or coordinate precision, Kd column method, direct/OX protocols and limits, pH scale and oxygen saturation derivation, instrument calibration and authorized reuse. Keep groups and categories separate. No contact sent."
         ],
         "next_action": "First resolve exact member-level use/attribution, station/depth methods and QC; private candidates below remain isolated. Confirm catchment and local time separately.",
         "allowed_mode": "review_only_no_values"
