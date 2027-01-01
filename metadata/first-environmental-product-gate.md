@@ -34,3 +34,6 @@ The official IEO June 2024 report, section 7.2.4, documents calibration against 
 
 ### Further documentary check, 2027-01-01
 [IEO June 2023 report, Annex I](https://www.miteco.gob.es/content/dam/miteco/es/ministerio/planes-estrategias/mar-menor/230717_informe%20IEO_junio_2023_web.pdf#page=33) documents CTD-based temperature calibration, split around the May 2023 maintenance. The Aanderaa oxygen sensors' **temperature** calibration is not their dissolved-oxygen concentration calibration. This partially narrows the temperature method question, but does not establish how the exact v1.0.1 workbook applied these coefficients or establish oxygen correction, QC, timezone/window, or complete derivative release rights. No coefficients or report values copied. Both product gates remain closed.
+
+### Original daily-source check, 2027-01-01
+New [daily and hourly lineage review](smlg-daily-review.md) confirms exact-key agreement for all 111,159 comparable hourly thermistor and dissolved-oxygen cells relative to original logger tables; this does not establish applied calibration. The original daily QC file also has pre-deployment date labels, a triplicated timestamp and two distinct daily time labels. Do not use daily QC as a shortcut around the time/deployment/method gates or copy its values into the public projection. The distinct daily product remains blocked.

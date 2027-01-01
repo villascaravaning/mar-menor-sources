@@ -1,0 +1,1092 @@
+{
+  "reviewed_on": "2027-01-01",
+  "source_doi": "10.5281/zenodo.14959846",
+  "version": "v1.0.1",
+  "inventory": [
+    {
+      "file": "FinalBuoyData--MarMenor_Daily_QC.xlsx",
+      "bytes": 650401,
+      "git_blob_sha1": "66b2fd2222af21e623bd2e17bee4fb3cdad95f61",
+      "sha256": "c7353e76205a0013245a38a144270c350e59f09261f6db0dcde79beea043c726"
+    },
+    {
+      "file": "FinalBuoyData--MarMenor_Daily.xlsx",
+      "bytes": 683925,
+      "git_blob_sha1": "09a08a85a9dbf0ee72a4d4b3ce5c8b320b9a845d",
+      "sha256": "296d97e336efc5b8875e8cd9099767ffabf1eaa9be3cad6e1cb6c7de03d902be"
+    },
+    {
+      "file": "BuoyDataBeforeMay7--MarMenorIP_OutputDaily.dat",
+      "bytes": 124085,
+      "git_blob_sha1": "80057e9078b608de0f20e68110837546730dac6e",
+      "sha256": "5f30d044cb58a8a77634884e93fd34681b1d73ba4c46fd4e5d09bbf99c48bc6f"
+    },
+    {
+      "file": "BuoyDataAfterMay25--MarMenorIP_OutputDaily.dat",
+      "bytes": 237209,
+      "git_blob_sha1": "1e1f2f6f58f6fab79248cc0c2555e9e09670d4fb",
+      "sha256": "5a56e5e7edf16c5684b5138fea83c12597444527873b3b4596301716d223ca72"
+    },
+    {
+      "file": "MarMenor_60min_QC.xlsx",
+      "bytes": 9425824,
+      "git_blob_sha1": "839120601add64d02b80b64ab861cbd8eaaae73d",
+      "sha256": "5da0d22159b08f5db393c1cf5f611cd765a6effb05b8a39487c2f73e39c5dfb7"
+    },
+    {
+      "file": "BuoyDataBeforeMay7--MarMenorIP_Output60min.dat",
+      "bytes": 1725477,
+      "git_blob_sha1": "39a35e20e2a8e8820e2bdd6290f3637b0a2f6371",
+      "sha256": "7992e5a0e8bb1adc2312db9d6b3998abd46a324697bb8bc43e2d2df5de48bc41"
+    },
+    {
+      "file": "BuoyDataAfterMay25--MarMenorIP_Output60min.dat",
+      "bytes": 3581451,
+      "git_blob_sha1": "ef4c5858ab8fdb84525626cd477f65aaa50c7f5f",
+      "sha256": "9a890d7af72c28f8df502faff47826dedc4f4e5770afe5a2321f499de608b643"
+    }
+  ],
+  "daily_qc_row_screen": {
+    "physical_rows": 599,
+    "blank_rows": 0,
+    "malformed_rows": 0,
+    "extra_duplicate_rows": 2,
+    "ambiguous_time_labels": 1,
+    "rows_excluded_for_duplicate_labels": 3,
+    "unique_usable_time_labels": 596,
+    "first_unique_source_label": "2022-10-01T00:00:00",
+    "last_unique_source_label": "2024-06-15T00:01:00",
+    "duplicate_groups": [
+      {
+        "label": "2023-05-29T00:00:00",
+        "rows": 3,
+        "identical_selected_raw_fields": true
+      }
+    ]
+  },
+  "daily_merged_row_screen": {
+    "physical_rows": 599,
+    "blank_rows": 0,
+    "malformed_rows": 0,
+    "extra_duplicate_rows": 2,
+    "ambiguous_time_labels": 1,
+    "rows_excluded_for_duplicate_labels": 3,
+    "unique_usable_time_labels": 596,
+    "first_unique_source_label": "2022-10-01T00:00:00",
+    "last_unique_source_label": "2024-06-15T00:01:00",
+    "duplicate_groups": [
+      {
+        "label": "2023-05-29T00:00:00",
+        "rows": 3,
+        "identical_selected_raw_fields": true
+      }
+    ]
+  },
+  "hourly_qc_row_screen": {
+    "physical_rows": 13966,
+    "blank_rows": 1,
+    "malformed_rows": 0,
+    "extra_duplicate_rows": 0,
+    "ambiguous_time_labels": 0,
+    "rows_excluded_for_duplicate_labels": 0,
+    "unique_usable_time_labels": 13965,
+    "first_unique_source_label": "2022-10-14T08:00:00",
+    "last_unique_source_label": "2024-06-15T11:01:00"
+  },
+  "daily_qc_labels": {
+    "first_label": "2022-10-01T00:00:00",
+    "last_label": "2024-06-15T00:01:00",
+    "unique_labels": 596,
+    "unique_calendar_labels": 596,
+    "time_labels": {
+      "00:00:00": 465,
+      "00:01:00": 131
+    },
+    "columns": {
+      "ThermTemp1_Avg": {
+        "finite": 596,
+        "missing": 0,
+        "before_deployment": 13,
+        "after_descriptor_end": 0,
+        "inside_source_date_span": 583,
+        "maintenance_gap": 3
+      },
+      "ThermTemp2_Avg": {
+        "finite": 587,
+        "missing": 9,
+        "before_deployment": 13,
+        "after_descriptor_end": 0,
+        "inside_source_date_span": 574,
+        "maintenance_gap": 3
+      },
+      "ThermTemp3_Avg": {
+        "finite": 596,
+        "missing": 0,
+        "before_deployment": 13,
+        "after_descriptor_end": 0,
+        "inside_source_date_span": 583,
+        "maintenance_gap": 3
+      },
+      "ThermTemp4_Avg": {
+        "finite": 520,
+        "missing": 76,
+        "before_deployment": 13,
+        "after_descriptor_end": 0,
+        "inside_source_date_span": 507,
+        "maintenance_gap": 3
+      },
+      "ThermTemp5_Avg": {
+        "finite": 596,
+        "missing": 0,
+        "before_deployment": 13,
+        "after_descriptor_end": 0,
+        "inside_source_date_span": 583,
+        "maintenance_gap": 3
+      },
+      "ThermTemp6_Avg": {
+        "finite": 197,
+        "missing": 399,
+        "before_deployment": 13,
+        "after_descriptor_end": 0,
+        "inside_source_date_span": 184,
+        "maintenance_gap": 0
+      },
+      "O2_conc1_Avg": {
+        "finite": 594,
+        "missing": 2,
+        "before_deployment": 13,
+        "after_descriptor_end": 0,
+        "inside_source_date_span": 581,
+        "maintenance_gap": 1,
+        "above_default_optode_guide_screen": 0,
+        "negative_screen": 0
+      },
+      "O2_conc1_Min": {
+        "finite": 594,
+        "missing": 2,
+        "before_deployment": 13,
+        "after_descriptor_end": 0,
+        "inside_source_date_span": 581,
+        "maintenance_gap": 1,
+        "above_default_optode_guide_screen": 0,
+        "negative_screen": 0
+      },
+      "O2_conc1_Max": {
+        "finite": 594,
+        "missing": 2,
+        "before_deployment": 13,
+        "after_descriptor_end": 0,
+        "inside_source_date_span": 581,
+        "maintenance_gap": 1,
+        "above_default_optode_guide_screen": 23,
+        "negative_screen": 0
+      },
+      "O2_conc1_Std": {
+        "finite": 594,
+        "missing": 2,
+        "before_deployment": 13,
+        "after_descriptor_end": 0,
+        "inside_source_date_span": 581,
+        "maintenance_gap": 1
+      },
+      "O2_conc2_Avg": {
+        "finite": 594,
+        "missing": 2,
+        "before_deployment": 13,
+        "after_descriptor_end": 0,
+        "inside_source_date_span": 581,
+        "maintenance_gap": 1,
+        "above_default_optode_guide_screen": 0,
+        "negative_screen": 0
+      },
+      "O2_conc2_Min": {
+        "finite": 594,
+        "missing": 2,
+        "before_deployment": 13,
+        "after_descriptor_end": 0,
+        "inside_source_date_span": 581,
+        "maintenance_gap": 1,
+        "above_default_optode_guide_screen": 0,
+        "negative_screen": 0
+      },
+      "O2_conc2_Max": {
+        "finite": 594,
+        "missing": 2,
+        "before_deployment": 13,
+        "after_descriptor_end": 0,
+        "inside_source_date_span": 581,
+        "maintenance_gap": 1,
+        "above_default_optode_guide_screen": 35,
+        "negative_screen": 0
+      },
+      "O2_conc2_Std": {
+        "finite": 594,
+        "missing": 2,
+        "before_deployment": 13,
+        "after_descriptor_end": 0,
+        "inside_source_date_span": 581,
+        "maintenance_gap": 1
+      },
+      "O2_conc3_Avg": {
+        "finite": 583,
+        "missing": 13,
+        "before_deployment": 13,
+        "after_descriptor_end": 0,
+        "inside_source_date_span": 570,
+        "maintenance_gap": 0,
+        "above_default_optode_guide_screen": 2,
+        "negative_screen": 0
+      },
+      "O2_conc3_Min": {
+        "finite": 583,
+        "missing": 13,
+        "before_deployment": 13,
+        "after_descriptor_end": 0,
+        "inside_source_date_span": 570,
+        "maintenance_gap": 0,
+        "above_default_optode_guide_screen": 0,
+        "negative_screen": 1
+      },
+      "O2_conc3_Max": {
+        "finite": 583,
+        "missing": 13,
+        "before_deployment": 13,
+        "after_descriptor_end": 0,
+        "inside_source_date_span": 570,
+        "maintenance_gap": 0,
+        "above_default_optode_guide_screen": 57,
+        "negative_screen": 0
+      },
+      "O2_conc3_Std": {
+        "finite": 583,
+        "missing": 13,
+        "before_deployment": 13,
+        "after_descriptor_end": 0,
+        "inside_source_date_span": 570,
+        "maintenance_gap": 0
+      }
+    }
+  },
+  "qc_vs_merged_daily": {
+    "exact_common_labels": 596,
+    "columns": {
+      "ThermTemp1_Avg": {
+        "common_numeric": 596,
+        "strict_matches": 596,
+        "exact_matches": 596,
+        "qc_only_numeric_common_label": 0,
+        "other_only_numeric_common_label": 0,
+        "both_missing": 0,
+        "qc_numeric_outside_common_labels": 0,
+        "other_numeric_outside_common_labels": 0
+      },
+      "ThermTemp2_Avg": {
+        "common_numeric": 587,
+        "strict_matches": 587,
+        "exact_matches": 587,
+        "qc_only_numeric_common_label": 0,
+        "other_only_numeric_common_label": 9,
+        "both_missing": 0,
+        "qc_numeric_outside_common_labels": 0,
+        "other_numeric_outside_common_labels": 0
+      },
+      "ThermTemp3_Avg": {
+        "common_numeric": 596,
+        "strict_matches": 596,
+        "exact_matches": 596,
+        "qc_only_numeric_common_label": 0,
+        "other_only_numeric_common_label": 0,
+        "both_missing": 0,
+        "qc_numeric_outside_common_labels": 0,
+        "other_numeric_outside_common_labels": 0
+      },
+      "ThermTemp4_Avg": {
+        "common_numeric": 520,
+        "strict_matches": 520,
+        "exact_matches": 520,
+        "qc_only_numeric_common_label": 0,
+        "other_only_numeric_common_label": 76,
+        "both_missing": 0,
+        "qc_numeric_outside_common_labels": 0,
+        "other_numeric_outside_common_labels": 0
+      },
+      "ThermTemp5_Avg": {
+        "common_numeric": 596,
+        "strict_matches": 596,
+        "exact_matches": 596,
+        "qc_only_numeric_common_label": 0,
+        "other_only_numeric_common_label": 0,
+        "both_missing": 0,
+        "qc_numeric_outside_common_labels": 0,
+        "other_numeric_outside_common_labels": 0
+      },
+      "ThermTemp6_Avg": {
+        "common_numeric": 197,
+        "strict_matches": 197,
+        "exact_matches": 197,
+        "qc_only_numeric_common_label": 0,
+        "other_only_numeric_common_label": 5,
+        "both_missing": 394,
+        "qc_numeric_outside_common_labels": 0,
+        "other_numeric_outside_common_labels": 0
+      },
+      "O2_conc1_Avg": {
+        "common_numeric": 594,
+        "strict_matches": 594,
+        "exact_matches": 594,
+        "qc_only_numeric_common_label": 0,
+        "other_only_numeric_common_label": 2,
+        "both_missing": 0,
+        "qc_numeric_outside_common_labels": 0,
+        "other_numeric_outside_common_labels": 0
+      },
+      "O2_conc1_Min": {
+        "common_numeric": 594,
+        "strict_matches": 594,
+        "exact_matches": 594,
+        "qc_only_numeric_common_label": 0,
+        "other_only_numeric_common_label": 2,
+        "both_missing": 0,
+        "qc_numeric_outside_common_labels": 0,
+        "other_numeric_outside_common_labels": 0
+      },
+      "O2_conc1_Max": {
+        "common_numeric": 594,
+        "strict_matches": 594,
+        "exact_matches": 594,
+        "qc_only_numeric_common_label": 0,
+        "other_only_numeric_common_label": 2,
+        "both_missing": 0,
+        "qc_numeric_outside_common_labels": 0,
+        "other_numeric_outside_common_labels": 0
+      },
+      "O2_conc1_Std": {
+        "common_numeric": 594,
+        "strict_matches": 594,
+        "exact_matches": 594,
+        "qc_only_numeric_common_label": 0,
+        "other_only_numeric_common_label": 2,
+        "both_missing": 0,
+        "qc_numeric_outside_common_labels": 0,
+        "other_numeric_outside_common_labels": 0
+      },
+      "O2_conc2_Avg": {
+        "common_numeric": 594,
+        "strict_matches": 594,
+        "exact_matches": 594,
+        "qc_only_numeric_common_label": 0,
+        "other_only_numeric_common_label": 2,
+        "both_missing": 0,
+        "qc_numeric_outside_common_labels": 0,
+        "other_numeric_outside_common_labels": 0
+      },
+      "O2_conc2_Min": {
+        "common_numeric": 594,
+        "strict_matches": 594,
+        "exact_matches": 594,
+        "qc_only_numeric_common_label": 0,
+        "other_only_numeric_common_label": 2,
+        "both_missing": 0,
+        "qc_numeric_outside_common_labels": 0,
+        "other_numeric_outside_common_labels": 0
+      },
+      "O2_conc2_Max": {
+        "common_numeric": 594,
+        "strict_matches": 594,
+        "exact_matches": 594,
+        "qc_only_numeric_common_label": 0,
+        "other_only_numeric_common_label": 2,
+        "both_missing": 0,
+        "qc_numeric_outside_common_labels": 0,
+        "other_numeric_outside_common_labels": 0
+      },
+      "O2_conc2_Std": {
+        "common_numeric": 594,
+        "strict_matches": 594,
+        "exact_matches": 594,
+        "qc_only_numeric_common_label": 0,
+        "other_only_numeric_common_label": 2,
+        "both_missing": 0,
+        "qc_numeric_outside_common_labels": 0,
+        "other_numeric_outside_common_labels": 0
+      },
+      "O2_conc3_Avg": {
+        "common_numeric": 583,
+        "strict_matches": 583,
+        "exact_matches": 583,
+        "qc_only_numeric_common_label": 0,
+        "other_only_numeric_common_label": 0,
+        "both_missing": 13,
+        "qc_numeric_outside_common_labels": 0,
+        "other_numeric_outside_common_labels": 0
+      },
+      "O2_conc3_Min": {
+        "common_numeric": 583,
+        "strict_matches": 583,
+        "exact_matches": 583,
+        "qc_only_numeric_common_label": 0,
+        "other_only_numeric_common_label": 0,
+        "both_missing": 13,
+        "qc_numeric_outside_common_labels": 0,
+        "other_numeric_outside_common_labels": 0
+      },
+      "O2_conc3_Max": {
+        "common_numeric": 583,
+        "strict_matches": 583,
+        "exact_matches": 583,
+        "qc_only_numeric_common_label": 0,
+        "other_only_numeric_common_label": 0,
+        "both_missing": 13,
+        "qc_numeric_outside_common_labels": 0,
+        "other_numeric_outside_common_labels": 0
+      },
+      "O2_conc3_Std": {
+        "common_numeric": 583,
+        "strict_matches": 583,
+        "exact_matches": 583,
+        "qc_only_numeric_common_label": 0,
+        "other_only_numeric_common_label": 0,
+        "both_missing": 13,
+        "qc_numeric_outside_common_labels": 0,
+        "other_numeric_outside_common_labels": 0
+      }
+    }
+  },
+  "daily_logger_comparisons": [
+    {
+      "phase": "BuoyDataBeforeMay7",
+      "logger_row_screen": {
+        "physical_rows": 221,
+        "blank_rows": 0,
+        "malformed_rows": 1,
+        "extra_duplicate_rows": 0,
+        "ambiguous_time_labels": 0,
+        "rows_excluded_for_duplicate_labels": 0,
+        "unique_usable_time_labels": 220,
+        "first_unique_source_label": "2022-09-29T00:00:00",
+        "last_unique_source_label": "2023-05-07T00:00:00"
+      },
+      "comparison": {
+        "exact_common_labels": 218,
+        "columns": {
+          "ThermTemp1_Avg": {
+            "common_numeric": 218,
+            "strict_matches": 218,
+            "exact_matches": 218,
+            "qc_only_numeric_common_label": 0,
+            "other_only_numeric_common_label": 0,
+            "both_missing": 0,
+            "qc_numeric_outside_common_labels": 378,
+            "other_numeric_outside_common_labels": 2
+          },
+          "ThermTemp2_Avg": {
+            "common_numeric": 218,
+            "strict_matches": 218,
+            "exact_matches": 218,
+            "qc_only_numeric_common_label": 0,
+            "other_only_numeric_common_label": 0,
+            "both_missing": 0,
+            "qc_numeric_outside_common_labels": 369,
+            "other_numeric_outside_common_labels": 2
+          },
+          "ThermTemp3_Avg": {
+            "common_numeric": 218,
+            "strict_matches": 218,
+            "exact_matches": 218,
+            "qc_only_numeric_common_label": 0,
+            "other_only_numeric_common_label": 0,
+            "both_missing": 0,
+            "qc_numeric_outside_common_labels": 378,
+            "other_numeric_outside_common_labels": 2
+          },
+          "ThermTemp4_Avg": {
+            "common_numeric": 218,
+            "strict_matches": 218,
+            "exact_matches": 218,
+            "qc_only_numeric_common_label": 0,
+            "other_only_numeric_common_label": 0,
+            "both_missing": 0,
+            "qc_numeric_outside_common_labels": 302,
+            "other_numeric_outside_common_labels": 2
+          },
+          "ThermTemp5_Avg": {
+            "common_numeric": 218,
+            "strict_matches": 218,
+            "exact_matches": 218,
+            "qc_only_numeric_common_label": 0,
+            "other_only_numeric_common_label": 0,
+            "both_missing": 0,
+            "qc_numeric_outside_common_labels": 378,
+            "other_numeric_outside_common_labels": 2
+          },
+          "ThermTemp6_Avg": {
+            "common_numeric": 148,
+            "strict_matches": 148,
+            "exact_matches": 148,
+            "qc_only_numeric_common_label": 0,
+            "other_only_numeric_common_label": 0,
+            "both_missing": 70,
+            "qc_numeric_outside_common_labels": 49,
+            "other_numeric_outside_common_labels": 2
+          },
+          "O2_conc1_Avg": {
+            "common_numeric": 218,
+            "strict_matches": 218,
+            "exact_matches": 218,
+            "qc_only_numeric_common_label": 0,
+            "other_only_numeric_common_label": 0,
+            "both_missing": 0,
+            "qc_numeric_outside_common_labels": 376,
+            "other_numeric_outside_common_labels": 2
+          },
+          "O2_conc1_Min": {
+            "common_numeric": 218,
+            "strict_matches": 218,
+            "exact_matches": 218,
+            "qc_only_numeric_common_label": 0,
+            "other_only_numeric_common_label": 0,
+            "both_missing": 0,
+            "qc_numeric_outside_common_labels": 376,
+            "other_numeric_outside_common_labels": 2
+          },
+          "O2_conc1_Max": {
+            "common_numeric": 218,
+            "strict_matches": 218,
+            "exact_matches": 218,
+            "qc_only_numeric_common_label": 0,
+            "other_only_numeric_common_label": 0,
+            "both_missing": 0,
+            "qc_numeric_outside_common_labels": 376,
+            "other_numeric_outside_common_labels": 2
+          },
+          "O2_conc1_Std": {
+            "common_numeric": 218,
+            "strict_matches": 218,
+            "exact_matches": 218,
+            "qc_only_numeric_common_label": 0,
+            "other_only_numeric_common_label": 0,
+            "both_missing": 0,
+            "qc_numeric_outside_common_labels": 376,
+            "other_numeric_outside_common_labels": 2
+          },
+          "O2_conc2_Avg": {
+            "common_numeric": 218,
+            "strict_matches": 218,
+            "exact_matches": 218,
+            "qc_only_numeric_common_label": 0,
+            "other_only_numeric_common_label": 0,
+            "both_missing": 0,
+            "qc_numeric_outside_common_labels": 376,
+            "other_numeric_outside_common_labels": 2
+          },
+          "O2_conc2_Min": {
+            "common_numeric": 218,
+            "strict_matches": 218,
+            "exact_matches": 218,
+            "qc_only_numeric_common_label": 0,
+            "other_only_numeric_common_label": 0,
+            "both_missing": 0,
+            "qc_numeric_outside_common_labels": 376,
+            "other_numeric_outside_common_labels": 2
+          },
+          "O2_conc2_Max": {
+            "common_numeric": 218,
+            "strict_matches": 218,
+            "exact_matches": 218,
+            "qc_only_numeric_common_label": 0,
+            "other_only_numeric_common_label": 0,
+            "both_missing": 0,
+            "qc_numeric_outside_common_labels": 376,
+            "other_numeric_outside_common_labels": 2
+          },
+          "O2_conc2_Std": {
+            "common_numeric": 218,
+            "strict_matches": 218,
+            "exact_matches": 218,
+            "qc_only_numeric_common_label": 0,
+            "other_only_numeric_common_label": 0,
+            "both_missing": 0,
+            "qc_numeric_outside_common_labels": 376,
+            "other_numeric_outside_common_labels": 2
+          },
+          "O2_conc3_Avg": {
+            "common_numeric": 208,
+            "strict_matches": 208,
+            "exact_matches": 208,
+            "qc_only_numeric_common_label": 0,
+            "other_only_numeric_common_label": 0,
+            "both_missing": 10,
+            "qc_numeric_outside_common_labels": 375,
+            "other_numeric_outside_common_labels": 2
+          },
+          "O2_conc3_Min": {
+            "common_numeric": 208,
+            "strict_matches": 208,
+            "exact_matches": 208,
+            "qc_only_numeric_common_label": 0,
+            "other_only_numeric_common_label": 0,
+            "both_missing": 10,
+            "qc_numeric_outside_common_labels": 375,
+            "other_numeric_outside_common_labels": 2
+          },
+          "O2_conc3_Max": {
+            "common_numeric": 208,
+            "strict_matches": 208,
+            "exact_matches": 208,
+            "qc_only_numeric_common_label": 0,
+            "other_only_numeric_common_label": 0,
+            "both_missing": 10,
+            "qc_numeric_outside_common_labels": 375,
+            "other_numeric_outside_common_labels": 2
+          },
+          "O2_conc3_Std": {
+            "common_numeric": 208,
+            "strict_matches": 208,
+            "exact_matches": 208,
+            "qc_only_numeric_common_label": 0,
+            "other_only_numeric_common_label": 0,
+            "both_missing": 10,
+            "qc_numeric_outside_common_labels": 375,
+            "other_numeric_outside_common_labels": 2
+          }
+        }
+      }
+    },
+    {
+      "phase": "BuoyDataAfterMay25",
+      "logger_row_screen": {
+        "physical_rows": 380,
+        "blank_rows": 0,
+        "malformed_rows": 0,
+        "extra_duplicate_rows": 0,
+        "ambiguous_time_labels": 0,
+        "rows_excluded_for_duplicate_labels": 0,
+        "unique_usable_time_labels": 380,
+        "first_unique_source_label": "2023-05-18T00:00:00",
+        "last_unique_source_label": "2024-06-12T00:01:00"
+      },
+      "comparison": {
+        "exact_common_labels": 371,
+        "columns": {
+          "ThermTemp1_Avg": {
+            "common_numeric": 371,
+            "strict_matches": 371,
+            "exact_matches": 371,
+            "qc_only_numeric_common_label": 0,
+            "other_only_numeric_common_label": 0,
+            "both_missing": 0,
+            "qc_numeric_outside_common_labels": 225,
+            "other_numeric_outside_common_labels": 9
+          },
+          "ThermTemp2_Avg": {
+            "common_numeric": 365,
+            "strict_matches": 365,
+            "exact_matches": 365,
+            "qc_only_numeric_common_label": 0,
+            "other_only_numeric_common_label": 6,
+            "both_missing": 0,
+            "qc_numeric_outside_common_labels": 222,
+            "other_numeric_outside_common_labels": 9
+          },
+          "ThermTemp3_Avg": {
+            "common_numeric": 371,
+            "strict_matches": 371,
+            "exact_matches": 371,
+            "qc_only_numeric_common_label": 0,
+            "other_only_numeric_common_label": 0,
+            "both_missing": 0,
+            "qc_numeric_outside_common_labels": 225,
+            "other_numeric_outside_common_labels": 9
+          },
+          "ThermTemp4_Avg": {
+            "common_numeric": 298,
+            "strict_matches": 298,
+            "exact_matches": 298,
+            "qc_only_numeric_common_label": 0,
+            "other_only_numeric_common_label": 73,
+            "both_missing": 0,
+            "qc_numeric_outside_common_labels": 222,
+            "other_numeric_outside_common_labels": 9
+          },
+          "ThermTemp5_Avg": {
+            "common_numeric": 371,
+            "strict_matches": 371,
+            "exact_matches": 371,
+            "qc_only_numeric_common_label": 0,
+            "other_only_numeric_common_label": 0,
+            "both_missing": 0,
+            "qc_numeric_outside_common_labels": 225,
+            "other_numeric_outside_common_labels": 9
+          },
+          "ThermTemp6_Avg": {
+            "common_numeric": 49,
+            "strict_matches": 49,
+            "exact_matches": 49,
+            "qc_only_numeric_common_label": 0,
+            "other_only_numeric_common_label": 5,
+            "both_missing": 317,
+            "qc_numeric_outside_common_labels": 148,
+            "other_numeric_outside_common_labels": 8
+          },
+          "O2_conc1_Avg": {
+            "common_numeric": 371,
+            "strict_matches": 371,
+            "exact_matches": 371,
+            "qc_only_numeric_common_label": 0,
+            "other_only_numeric_common_label": 0,
+            "both_missing": 0,
+            "qc_numeric_outside_common_labels": 223,
+            "other_numeric_outside_common_labels": 9
+          },
+          "O2_conc1_Min": {
+            "common_numeric": 371,
+            "strict_matches": 371,
+            "exact_matches": 371,
+            "qc_only_numeric_common_label": 0,
+            "other_only_numeric_common_label": 0,
+            "both_missing": 0,
+            "qc_numeric_outside_common_labels": 223,
+            "other_numeric_outside_common_labels": 9
+          },
+          "O2_conc1_Max": {
+            "common_numeric": 371,
+            "strict_matches": 371,
+            "exact_matches": 371,
+            "qc_only_numeric_common_label": 0,
+            "other_only_numeric_common_label": 0,
+            "both_missing": 0,
+            "qc_numeric_outside_common_labels": 223,
+            "other_numeric_outside_common_labels": 9
+          },
+          "O2_conc1_Std": {
+            "common_numeric": 371,
+            "strict_matches": 371,
+            "exact_matches": 371,
+            "qc_only_numeric_common_label": 0,
+            "other_only_numeric_common_label": 0,
+            "both_missing": 0,
+            "qc_numeric_outside_common_labels": 223,
+            "other_numeric_outside_common_labels": 9
+          },
+          "O2_conc2_Avg": {
+            "common_numeric": 371,
+            "strict_matches": 371,
+            "exact_matches": 371,
+            "qc_only_numeric_common_label": 0,
+            "other_only_numeric_common_label": 0,
+            "both_missing": 0,
+            "qc_numeric_outside_common_labels": 223,
+            "other_numeric_outside_common_labels": 9
+          },
+          "O2_conc2_Min": {
+            "common_numeric": 371,
+            "strict_matches": 371,
+            "exact_matches": 371,
+            "qc_only_numeric_common_label": 0,
+            "other_only_numeric_common_label": 0,
+            "both_missing": 0,
+            "qc_numeric_outside_common_labels": 223,
+            "other_numeric_outside_common_labels": 9
+          },
+          "O2_conc2_Max": {
+            "common_numeric": 371,
+            "strict_matches": 371,
+            "exact_matches": 371,
+            "qc_only_numeric_common_label": 0,
+            "other_only_numeric_common_label": 0,
+            "both_missing": 0,
+            "qc_numeric_outside_common_labels": 223,
+            "other_numeric_outside_common_labels": 9
+          },
+          "O2_conc2_Std": {
+            "common_numeric": 371,
+            "strict_matches": 371,
+            "exact_matches": 371,
+            "qc_only_numeric_common_label": 0,
+            "other_only_numeric_common_label": 0,
+            "both_missing": 0,
+            "qc_numeric_outside_common_labels": 223,
+            "other_numeric_outside_common_labels": 9
+          },
+          "O2_conc3_Avg": {
+            "common_numeric": 371,
+            "strict_matches": 371,
+            "exact_matches": 371,
+            "qc_only_numeric_common_label": 0,
+            "other_only_numeric_common_label": 0,
+            "both_missing": 0,
+            "qc_numeric_outside_common_labels": 212,
+            "other_numeric_outside_common_labels": 9
+          },
+          "O2_conc3_Min": {
+            "common_numeric": 371,
+            "strict_matches": 371,
+            "exact_matches": 371,
+            "qc_only_numeric_common_label": 0,
+            "other_only_numeric_common_label": 0,
+            "both_missing": 0,
+            "qc_numeric_outside_common_labels": 212,
+            "other_numeric_outside_common_labels": 9
+          },
+          "O2_conc3_Max": {
+            "common_numeric": 371,
+            "strict_matches": 371,
+            "exact_matches": 371,
+            "qc_only_numeric_common_label": 0,
+            "other_only_numeric_common_label": 0,
+            "both_missing": 0,
+            "qc_numeric_outside_common_labels": 212,
+            "other_numeric_outside_common_labels": 9
+          },
+          "O2_conc3_Std": {
+            "common_numeric": 371,
+            "strict_matches": 371,
+            "exact_matches": 371,
+            "qc_only_numeric_common_label": 0,
+            "other_only_numeric_common_label": 0,
+            "both_missing": 0,
+            "qc_numeric_outside_common_labels": 212,
+            "other_numeric_outside_common_labels": 9
+          }
+        }
+      }
+    }
+  ],
+  "hourly_logger_comparisons": [
+    {
+      "phase": "BuoyDataBeforeMay7",
+      "logger_row_screen": {
+        "physical_rows": 5321,
+        "blank_rows": 0,
+        "malformed_rows": 1,
+        "extra_duplicate_rows": 10,
+        "ambiguous_time_labels": 10,
+        "rows_excluded_for_duplicate_labels": 20,
+        "unique_usable_time_labels": 5300,
+        "first_unique_source_label": "2022-09-28T13:00:00",
+        "last_unique_source_label": "2023-05-07T20:00:00"
+      },
+      "comparison": {
+        "exact_common_labels": 4922,
+        "columns": {
+          "ThermTemp1_Avg": {
+            "common_numeric": 4922,
+            "strict_matches": 4922,
+            "exact_matches": 4922,
+            "qc_only_numeric_common_label": 0,
+            "other_only_numeric_common_label": 0,
+            "both_missing": 0,
+            "qc_numeric_outside_common_labels": 9043,
+            "other_numeric_outside_common_labels": 374
+          },
+          "ThermTemp2_Avg": {
+            "common_numeric": 4922,
+            "strict_matches": 4922,
+            "exact_matches": 4922,
+            "qc_only_numeric_common_label": 0,
+            "other_only_numeric_common_label": 0,
+            "both_missing": 0,
+            "qc_numeric_outside_common_labels": 8814,
+            "other_numeric_outside_common_labels": 376
+          },
+          "ThermTemp3_Avg": {
+            "common_numeric": 4922,
+            "strict_matches": 4922,
+            "exact_matches": 4922,
+            "qc_only_numeric_common_label": 0,
+            "other_only_numeric_common_label": 0,
+            "both_missing": 0,
+            "qc_numeric_outside_common_labels": 9043,
+            "other_numeric_outside_common_labels": 374
+          },
+          "ThermTemp4_Avg": {
+            "common_numeric": 4922,
+            "strict_matches": 4922,
+            "exact_matches": 4922,
+            "qc_only_numeric_common_label": 0,
+            "other_only_numeric_common_label": 0,
+            "both_missing": 0,
+            "qc_numeric_outside_common_labels": 7037,
+            "other_numeric_outside_common_labels": 374
+          },
+          "ThermTemp5_Avg": {
+            "common_numeric": 4922,
+            "strict_matches": 4922,
+            "exact_matches": 4922,
+            "qc_only_numeric_common_label": 0,
+            "other_only_numeric_common_label": 0,
+            "both_missing": 0,
+            "qc_numeric_outside_common_labels": 9043,
+            "other_numeric_outside_common_labels": 375
+          },
+          "ThermTemp6_Avg": {
+            "common_numeric": 3189,
+            "strict_matches": 3189,
+            "exact_matches": 3189,
+            "qc_only_numeric_common_label": 0,
+            "other_only_numeric_common_label": 0,
+            "both_missing": 1733,
+            "qc_numeric_outside_common_labels": 1297,
+            "other_numeric_outside_common_labels": 375
+          },
+          "O2_conc1_Avg": {
+            "common_numeric": 4922,
+            "strict_matches": 4922,
+            "exact_matches": 4922,
+            "qc_only_numeric_common_label": 0,
+            "other_only_numeric_common_label": 0,
+            "both_missing": 0,
+            "qc_numeric_outside_common_labels": 9043,
+            "other_numeric_outside_common_labels": 378
+          },
+          "O2_conc2_Avg": {
+            "common_numeric": 4484,
+            "strict_matches": 4484,
+            "exact_matches": 4483,
+            "qc_only_numeric_common_label": 0,
+            "other_only_numeric_common_label": 438,
+            "both_missing": 0,
+            "qc_numeric_outside_common_labels": 9022,
+            "other_numeric_outside_common_labels": 378
+          },
+          "O2_conc3_Avg": {
+            "common_numeric": 3220,
+            "strict_matches": 3220,
+            "exact_matches": 3220,
+            "qc_only_numeric_common_label": 0,
+            "other_only_numeric_common_label": 1278,
+            "both_missing": 424,
+            "qc_numeric_outside_common_labels": 9021,
+            "other_numeric_outside_common_labels": 378
+          }
+        }
+      }
+    },
+    {
+      "phase": "BuoyDataAfterMay25",
+      "logger_row_screen": {
+        "physical_rows": 9068,
+        "blank_rows": 0,
+        "malformed_rows": 0,
+        "extra_duplicate_rows": 0,
+        "ambiguous_time_labels": 0,
+        "rows_excluded_for_duplicate_labels": 0,
+        "unique_usable_time_labels": 9068,
+        "first_unique_source_label": "2023-05-16T16:00:00",
+        "last_unique_source_label": "2024-06-12T15:01:00"
+      },
+      "comparison": {
+        "exact_common_labels": 8943,
+        "columns": {
+          "ThermTemp1_Avg": {
+            "common_numeric": 8943,
+            "strict_matches": 8943,
+            "exact_matches": 8943,
+            "qc_only_numeric_common_label": 0,
+            "other_only_numeric_common_label": 0,
+            "both_missing": 0,
+            "qc_numeric_outside_common_labels": 5022,
+            "other_numeric_outside_common_labels": 125
+          },
+          "ThermTemp2_Avg": {
+            "common_numeric": 8782,
+            "strict_matches": 8782,
+            "exact_matches": 8782,
+            "qc_only_numeric_common_label": 0,
+            "other_only_numeric_common_label": 161,
+            "both_missing": 0,
+            "qc_numeric_outside_common_labels": 4954,
+            "other_numeric_outside_common_labels": 125
+          },
+          "ThermTemp3_Avg": {
+            "common_numeric": 8943,
+            "strict_matches": 8943,
+            "exact_matches": 8943,
+            "qc_only_numeric_common_label": 0,
+            "other_only_numeric_common_label": 0,
+            "both_missing": 0,
+            "qc_numeric_outside_common_labels": 5022,
+            "other_numeric_outside_common_labels": 125
+          },
+          "ThermTemp4_Avg": {
+            "common_numeric": 7007,
+            "strict_matches": 7007,
+            "exact_matches": 7007,
+            "qc_only_numeric_common_label": 0,
+            "other_only_numeric_common_label": 1936,
+            "both_missing": 0,
+            "qc_numeric_outside_common_labels": 4952,
+            "other_numeric_outside_common_labels": 125
+          },
+          "ThermTemp5_Avg": {
+            "common_numeric": 8943,
+            "strict_matches": 8943,
+            "exact_matches": 8943,
+            "qc_only_numeric_common_label": 0,
+            "other_only_numeric_common_label": 0,
+            "both_missing": 0,
+            "qc_numeric_outside_common_labels": 5022,
+            "other_numeric_outside_common_labels": 125
+          },
+          "ThermTemp6_Avg": {
+            "common_numeric": 1287,
+            "strict_matches": 1287,
+            "exact_matches": 1287,
+            "qc_only_numeric_common_label": 0,
+            "other_only_numeric_common_label": 15,
+            "both_missing": 7641,
+            "qc_numeric_outside_common_labels": 3199,
+            "other_numeric_outside_common_labels": 125
+          },
+          "O2_conc1_Avg": {
+            "common_numeric": 8943,
+            "strict_matches": 8943,
+            "exact_matches": 8940,
+            "qc_only_numeric_common_label": 0,
+            "other_only_numeric_common_label": 0,
+            "both_missing": 0,
+            "qc_numeric_outside_common_labels": 5022,
+            "other_numeric_outside_common_labels": 125
+          },
+          "O2_conc2_Avg": {
+            "common_numeric": 8943,
+            "strict_matches": 8943,
+            "exact_matches": 8942,
+            "qc_only_numeric_common_label": 0,
+            "other_only_numeric_common_label": 0,
+            "both_missing": 0,
+            "qc_numeric_outside_common_labels": 4563,
+            "other_numeric_outside_common_labels": 125
+          },
+          "O2_conc3_Avg": {
+            "common_numeric": 8943,
+            "strict_matches": 8943,
+            "exact_matches": 8940,
+            "qc_only_numeric_common_label": 0,
+            "other_only_numeric_common_label": 0,
+            "both_missing": 0,
+            "qc_numeric_outside_common_labels": 3298,
+            "other_numeric_outside_common_labels": 125
+          }
+        }
+      }
+    }
+  ],
+  "daily_oxygen_triple_screen": {
+    "1": {
+      "complete_min_mean_max_triples": 594,
+      "min_mean_max_order_conflicts": 0
+    },
+    "2": {
+      "complete_min_mean_max_triples": 594,
+      "min_mean_max_order_conflicts": 0
+    },
+    "3": {
+      "complete_min_mean_max_triples": 583,
+      "min_mean_max_order_conflicts": 0
+    }
+  },
+  "decision": "blocked_no_deployment_time_basis_calibration_and_qc_release",
+  "production_approved": false,
+  "public_measurement_products_approved": 0
+}
