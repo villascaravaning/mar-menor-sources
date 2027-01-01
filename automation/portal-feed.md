@@ -74,7 +74,7 @@ environmental release to the reviewed bytes; mismatch or unavailability must fai
 closed. No scheduled production collection or deployment is enabled.
 
 ## Read-only CI quality gate (2027-01-01)
-`python -m scripts.validators.verify_public_release` checks the exact four
+`python -m scripts.validators.verify_public_release` checks the exact reviewed
 public projections, reviewed map digest, registry and metadata references, plus
 an empty observation approval ledger. It intentionally fails if a nonempty
 release is introduced; that change requires an explicit reviewed policy revision
@@ -98,3 +98,27 @@ the aggregate read-only verifier. Public sources only; no external outreach.
 The private site may read the exact release with the matching registry revision
 and use the bundled reviewed reference snapshot if transport fails, labelled
 with its review date. No observation approval or production schedule changes.
+
+## Dated economic references (2027-01-01)
+A sixth projection, `data/portal/funding_references.json`, contains six original
+MAPMM report snapshots (million EUR) and three separately identified funding
+references (EUR). These are manually reviewed factual extracts, not payment
+transactions, audited accounts, complete historical series or an environmental
+release. Never aggregate cumulative snapshots or sum individual project references
+with the MAPMM framework. Amounts preserve the original report precision; null
+means not extracted (2022 plan). December 2024 uses the original table rather than
+a later chart; May 2025 is the report month, with its graph labelled March 2025;
+December 2026 amounts are rounded in the original summary. December 2022 uses its
+contemporaneous 97.307 rather than the later chart's 97.306. The CORDIS grant is
+whole-project funding (not lagoon restoration expenditure), dated by grant signature
+and separately identifies project duration. The award reference is the announced
+contract value; agreement contributions are components, not additional totals.
+Source rights: MITECO [legal notice](https://www.miteco.gob.es/es/atencion-al-ciudadano/aviso-legal.html)
+allows reuse with source attribution except third-party rights; [CORDIS legal
+notice](https://cordis.europa.eu/about/legal/es) generally permits reuse of EU-owned
+editorial content under CC BY 4.0 with attribution and modifications indicated.
+Only financial facts have been manually reformatted, not report text, images or
+third-party content. Original dates, direct PDF pages and source identity retained.
+No change to the link-only source statuses or to the observation release ledger.
+Run `python -m scripts.processors.build_funding_references --check` and the
+aggregate verifier; future report changes require review and a new site pin.
