@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "kind": "dated_official_references_only",
+  "source_registry_blob_sha": "a043c76a133a4328355fa6e05ce5f83d4140c9bd",
+  "reviewed_on": "2027-01-01",
+  "events": [
+    {
+      "source_id": "boe-ley-3-2020",
+      "kind": "boe_publication",
+      "publication_date": "2020-08-17",
+      "identifier": "BOE-A-2020-9793",
+      "source_link": "https://www.boe.es/buscar/doc.php?id=BOE-A-2020-9793"
+    },
+    {
+      "source_id": "boe-stc-112-2021",
+      "kind": "boe_publication",
+      "publication_date": "2021-06-15",
+      "identifier": "BOE-A-2021-10025",
+      "source_link": "https://www.boe.es/buscar/doc.php?id=BOE-A-2021-10025"
+    },
+    {
+      "source_id": "boe-ley-19-2022",
+      "kind": "boe_publication",
+      "publication_date": "2022-10-03",
+      "identifier": "BOE-A-2022-16019",
+      "source_link": "https://www.boe.es/buscar/doc.php?id=BOE-A-2022-16019"
+    },
+    {
+      "source_id": "boe-stc-126-2023",
+      "kind": "boe_publication",
+      "publication_date": "2023-11-01",
+      "identifier": "BOE-A-2023-22421",
+      "source_link": "https://www.boe.es/buscar/doc.php?id=BOE-A-2023-22421"
+    },
+    {
+      "source_id": "boe-rd-118-2024",
+      "kind": "boe_publication",
+      "publication_date": "2024-02-15",
+      "identifier": "BOE-A-2024-2850",
+      "source_link": "https://www.boe.es/buscar/doc.php?id=BOE-A-2024-2850"
+    },
+    {
+      "source_id": "boe-stc-142-2024",
+      "kind": "boe_publication",
+      "publication_date": "2024-12-26",
+      "identifier": "BOE-A-2024-27140",
+      "source_link": "https://www.boe.es/buscar/doc.php?id=BOE-A-2024-27140"
+    },
+    {
+      "source_id": "miteco-buoys",
+      "kind": "miteco_announcement",
+      "publication_date": "2025-01-24",
+      "identifier": null,
+      "source_link": "https://www.miteco.gob.es/es/prensa/ultimas-noticias/2025/enero/el-gobierno-de-espana-instala-y-pone-en-marcha-la-red-de-boyas--.html"
+    },
+    {
+      "source_id": "boe-rd-90-2025",
+      "kind": "boe_publication",
+      "publication_date": "2025-02-12",
+      "identifier": "BOE-A-2025-2577",
+      "source_link": "https://www.boe.es/buscar/doc.php?id=BOE-A-2025-2577"
+    },
+    {
+      "source_id": "miteco-evaluation",
+      "kind": "miteco_announcement",
+      "publication_date": "2026-04-30",
+      "identifier": null,
+      "source_link": "https://www.miteco.gob.es/es/prensa/ultimas-noticias/2026/abril/el-miteco-suscribe-un-convenio-con-las-universidades-de-murcia-y.html"
+    }
+  ]
+}

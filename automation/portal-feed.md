@@ -85,3 +85,16 @@ read permission, exact public commit checkout, OS test dependencies, and offline
 checks (normal and optimized Python). No credentials, uploads, writes, data
 provider calls, or site deployment. It runs on pushes to main or manual dispatch
 if installed and permitted. Local archive-backed checks remain separate.
+
+## Dated official references (2027-01-01)
+A fifth public projection, `data/portal/timeline_references.json`, contains
+nine manually verified bibliographic references to existing link-only entries:
+seven BOE publication dates and two MITECO press-release publication dates.
+These are not dates of entry into force, actual project completion, performance,
+financial amounts, station data or approval of automated source ingestion.
+The exact metadata tuple and registry links are pinned by
+`scripts.processors.build_timeline_references`; run it with `--check` and
+the aggregate read-only verifier. Public sources only; no external outreach.
+The private site may read the exact release with the matching registry revision
+and use the bundled reviewed reference snapshot if transport fails, labelled
+with its review date. No observation approval or production schedule changes.
