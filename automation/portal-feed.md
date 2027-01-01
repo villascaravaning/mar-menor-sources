@@ -122,3 +122,44 @@ third-party content. Original dates, direct PDF pages and source identity retain
 No change to the link-only source statuses or to the observation release ledger.
 Run `python -m scripts.processors.build_funding_references --check` and the
 aggregate verifier; future report changes require review and a new site pin.
+
+## Curated bibliography (2027-01-01)
+A seventh projection, `data/portal/research_references.json`, contains 16
+individually reviewed citation records: 13 journal articles, two dataset
+references, and one model-setup archive. This is a finite editorial selection,
+not a systematic literature review or a complete publication count. Only
+bibliographic identifiers, titles, publication labels, resource type, venue,
+portal subject/scope labels, and evidence/original links are stored. No author
+contact details, abstracts, full text, figures, underlying observations, model
+results or automated API expansion. Study scopes include the lagoon, its
+watershed/adjacent waters and one explicitly marked comparative study (Ría de
+Vigo and Mar Menor). No counts, effects or findings generalized from studies.
+
+The selected issue publication dates are taken from PubMed and publisher
+citation pages; online or archive dates are explicitly labelled. A year or month
+is not an invented exact day. Jan 2027 Polychaeta study was already indexed on
+review (article date 2026-11-06; issue month 2027-01).
+The rainfall/flooding article DOI 10.3390/jmse10101521 uses the actual publisher
+date 2022-10-18 rather than CORDIS's inconsistent year 2024. SMARTLAGOON project
+associations: [CORDIS results](https://cordis.europa.eu/project/id/101017861/results)
+and [project publication list](https://www.smartlagoon.eu/es/project/).
+The two previously approved single-record Crossref/DataCite DOI/date references
+are crosschecked against the existing manual projection. For Nautilus, version
+DOI 10.5281/zenodo.11359174 (not concept DOI 11359173) matches the previous
+secondary API audit and its record. Version DOI 25014052 remains conditional
+for measurements, including all documented exclusions.
+The public register revision and all exact referenced source statuses are pinned.
+PubMed links are manually inspected citation pages, not approved E-utilities
+ingestion. SMARTLAGOON direct publisher metadata is not a Crossref API fetch.
+The current web lookup could not retrieve the Crossref, OpenAlex or DataCite API
+responses; prior bounded audit evidence is retained, no new API approvals.
+[Crossref metadata rights](https://www.crossref.org/documentation/retrieve-metadata/rest-api/rest-api-metadata-license-information/)
+distinguish bibliographic facts from copyrighted abstracts; [DataCite metadata
+rights](https://support.datacite.org/docs/harvesting-datacite-doi-metadata);
+[NLM rights terms](https://www.nlm.nih.gov/databases/download.html) distinguish
+citation information from protected material. OpenAlex's [access policy](https://help.openalex.org/access/pricing/)
+describes CC0 metadata and limited keyless/key-based service budgets.
+No credentials, registration, outreach, automated runtime, or new observations.
+New items require explicit review, regenerated exact projection and Site pin.
+Run `python -m scripts.processors.build_research_references --check` and the
+public release verifier. Source statuses and original register are unchanged.

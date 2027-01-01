@@ -10,11 +10,13 @@ from scripts.processors.build_timeline_references import project as build_timeli
 
 from scripts.processors.build_funding_references import project as build_funding
 
+from scripts.processors.build_research_references import project as build_research
+
 MAP_SHA256='2b7cd8467a4759842394e4455cdb9752fa0b7ee321fb78c718db9e097388347d'
 
 def check(root):
     root=Path(root);d=root/'data/portal'
-    expected={'environmental_release.json','kilderegister.json','lagoon_map.json','manual_references.json','timeline_references.json','funding_references.json'}
+    expected={'environmental_release.json','kilderegister.json','lagoon_map.json','manual_references.json','timeline_references.json','funding_references.json','research_references.json'}
     require({x.name for x in d.iterdir()}==expected,'unexpected public projection file; review required')
     require(all((d/n).is_file() and not (d/n).is_symlink() for n in expected),'invalid projection path')
     # Index builder also checks canonical released observations against exact approval digests.
@@ -28,6 +30,9 @@ def check(root):
     funding=build_funding(index)
     require((d/'funding_references.json').read_bytes()==encode(funding).encode(),
             'funding references differ from reviewed projection')
+    research=build_research(index,refs)
+    require((d/'research_references.json').read_bytes()==encode(research).encode(),
+            'research references differ from reviewed projection')
     require(hashlib.sha256((d/'lagoon_map.json').read_bytes()).hexdigest()==MAP_SHA256,
             'map snapshot changed; archive-backed review and pin update required')
     approvals=load_approvals(root)
@@ -37,7 +42,7 @@ def check(root):
     require(not approvals['approved'] and not release['products'],
             'nonempty observation release requires separate archive-backed verification and CI policy revision')
     return {'registry_entries':len(index['sources']),'manual_references':len(refs['references']),
-            'dated_official_references':len(timeline['events']), 'funding_report_references':len(funding['reports']), 'funding_project_references':len(funding['projects']), 'approved_observation_products':0,'reviewed_map_sha256':MAP_SHA256}
+            'dated_official_references':len(timeline['events']), 'funding_report_references':len(funding['reports']), 'funding_project_references':len(funding['projects']), 'research_references':len(research['references']), 'approved_observation_products':0,'reviewed_map_sha256':MAP_SHA256}
 
 def main():
     p=argparse.ArgumentParser(description=__doc__);p.add_argument('--root',type=Path,default=Path(__file__).resolve().parents[2]);a=p.parse_args()
