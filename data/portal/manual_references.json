@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "kind": "manual_reference_only",
+  "source_registry_blob_sha": "a043c76a133a4328355fa6e05ce5f83d4140c9bd",
+  "references": [
+    {
+      "source_id": "boe-api",
+      "payload_sha256": "eceb65c2dc68ad35512ebe6489414d632451baab11967f00b6dab0c794b10794",
+      "reviewed_on": "2026-12-30",
+      "fields": {
+        "identifier": "BOE-A-2022-16019",
+        "number": "19/2022",
+        "publication_date": "2022-10-03",
+        "provider_metadata_updated": "2025-12-20T15:14:04Z",
+        "source_link": "https://www.boe.es/buscar/doc.php?id=BOE-A-2022-16019"
+      }
+    },
+    {
+      "source_id": "crossref-works",
+      "payload_sha256": "2b52584073b8819f18ccba453ea9589e1913b6de69d43a0c4870d21ebabec3ab",
+      "reviewed_on": "2026-12-30",
+      "fields": {
+        "doi": "10.1016/j.marpolbul.2025.118347",
+        "publication_month": "2025-11",
+        "type": "journal-article",
+        "source_link": "https://doi.org/10.1016/j.marpolbul.2025.118347"
+      }
+    },
+    {
+      "source_id": "datacite-metadata",
+      "payload_sha256": "8b599f580f7b699afc2864a5159f77166ec4aff42f463968216d813eb06314f2",
+      "reviewed_on": "2026-12-30",
+      "fields": {
+        "doi": "10.5281/zenodo.25014052",
+        "publication_date": "2026-12-09",
+        "type": "Dataset",
+        "source_link": "https://doi.org/10.5281/zenodo.25014052"
+      }
+    }
+  ]
+}

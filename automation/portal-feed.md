@@ -22,3 +22,18 @@ raw GitHub endpoint; fail-closed validation rejects unexpected fields/new approv
 scopes and falls back to an explicitly dated local reference snapshot if needed.
 The fallback is not current environmental information. A change to this schema,
 source count or identities requires explicit frontend review.
+
+## Manually approved reference details
+The separate `data/portal/manual_references.json` contains only the three
+previously approved, exact factual extracts (BOE, Crossref and DataCite), sourced
+from the pinned 30 December 2026 audit and the reviewed registry. Build with
+`python -m scripts.processors.build_manual_references` and check with
+`python -m scripts.processors.build_manual_references --check`. The builder
+rejects changed identity, digest, fields or scope, omits revoked references,
+requires the matching registry projection and never contacts the providers.
+The browser may read the exact released snapshot after terms acceptance and
+only while the online registry has the same revision and the reference is
+approved. If either check fails, hide the extracts and retain original source
+links. New reference snapshots require review, and do not authorize any
+environmental measurement or collection. Dates identify publication metadata
+(not measurement periods, legal effectiveness dates, or current conditions).

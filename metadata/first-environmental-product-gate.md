@@ -1,0 +1,30 @@
+# First environmental product gate — 2027-01-01
+Status: NOT RELEASED. No change to source approvals or automation.
+
+The highest-priority historical candidate remains the SMARTLAGOON direct
+dissolved oxygen concentration (mg/L), as distinct from the quarantined
+oxygen saturation and conductivity harmonized exports. The exact upstream
+QC workbook v1.0.1 and the harmonized member have been compared previously;
+see smlg-upstream-audit.json and priority-four-audit.json. The project paper
+describes sensors at nominal 1, 3 and 6.5 m, and the original deployment
+announcement confirms the central basin, not a lagoon-wide spatial mean.
+
+- Method source: https://www.smartlagoon.eu/wp-content/uploads/2025/01/engproc-68-00065.pdf
+- Original project deployment: https://www.smartlagoon.eu/2022/11/24/16853/
+- Original version: https://doi.org/10.5281/zenodo.14959846
+- Integrated archive: https://doi.org/10.5281/zenodo.25014052
+
+Still require: exact original timestamp timezone/window convention, deployed
+optode calibration/configuration and treatment of salinity/pressure, documented
+handling of values above the default manufacturer guide screen, sample coverage
+and appropriate summary method, precise station/depth metadata and rights and
+attribution applicable to the intended derivative. Source presence flags are
+not independent scientific quality certification. No values are to be displayed,
+time shifted, averaged across depths, substituted with saturation, extrapolated,
+or characterized as a current lagoon-wide condition. On receipt of publisher
+evidence, review the exact product, not the entire repository or archive.
+
+This step instead releases the already approved three factual reference extracts
+in data/portal/manual_references.json. They are metadata only, not measurement
+data, and the source register approval statuses are unchanged. No external
+correspondence was sent.
