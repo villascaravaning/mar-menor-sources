@@ -65,13 +65,16 @@ def build(root):
         rows.append(row)
     require(len({s["source_id"] for s in rows}) == len(rows), "duplicate source id")
     reviewed = max(date.fromisoformat(s["reviewed_on"]) for s in register["sources"]).isoformat()
+    revision = hashlib.sha1(f"blob {len(raw)}\x00".encode() + raw).hexdigest()
+    from scripts.processors.build_environmental_release import release_count
+    approved_product_count = release_count(root, register, revision)
     result = {
         "schema_version": 1,
         "registry_kind": "reconstructed",
         "repository": REPOSITORY,
         "snapshot": reviewed,
-        "source_registry_blob_sha": hashlib.sha1(f"blob {len(raw)}\x00".encode() + raw).hexdigest(),
-        "approved_environmental_products": 0,
+        "source_registry_blob_sha": revision,
+        "approved_environmental_products": approved_product_count,
         "sources": rows,
     }
     return result

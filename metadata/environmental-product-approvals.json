@@ -1,0 +1,6 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2027-01-01",
+  "policy": "Exact product-specific historical approvals only; no source-wide approval, current-state claims or unattended collection.",
+  "approved": []
+}

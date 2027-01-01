@@ -1,0 +1,16 @@
+# Combined release checklist — 2027-01-01
+
+## Completed technical preparation
+- The 106 numbered registry entries and existing approval statuses are preserved (3 manual-reference approvals, 31 conditional, 35 pending, 37 link-only).
+- A separate MITECO cartographic product is approved for the specific dated derivative, with explicit attribution and source metadata. It adds no measurement series or registry entry.
+- Product-level pipeline and explicit approval ledger gate historical observations. Empty approval ledger = zero products. Reject unapproved changed bytes, geography, date precision, incompatible units and invalid missing/count combinations. No interpolation or inferred observations.
+- Browser contract: exact reviewed map and environmental-release pins, registry revision binding, historical-only period selection, no UI export. GitHub files remain openly accessible.
+
+## Remaining evidence before *any* environmental measurement release
+Ask the producer for the exact dataset/version and station/sensor mapping; calibration coefficients and dates, calibration traceability and validity window; dissolved-oxygen reporting basis, salinity/pressure corrections and valid range; timezone/aggregation and sampling cadence; quality flags, rejection rules and missing-value handling; explicit licence for the exact derivative, required attribution and permitted automated access. Establish any spatial/sensitive-location restrictions. Document replies and uncertainty privately; do not commit contact data, raw payloads or unapproved numeric series. Follow the product gate and archive-backed verification in automation/portal-feed.md. The June 2024 IEO methodology report is corroboration, not a substitute for these missing product-specific facts. No external correspondence has been sent.
+
+## Before public launch
+- Confirm privacy/hosting, retention, identification and applicable legal terms with the operator; review all translated terms.
+- Final owner design sign-off, original logo confirmation and real mobile-device browser QA.
+- For any future production collection, review API access, rate limits and data-specific reuse before enabling it; verify runner and fail-closed behaviour in GitHub Actions. No production schedule has been activated.
+- Verify exact approved public release snapshots, desktop and mobile, and explicitly obtain owner publication approval. The site remains unpublished. Technical preparation does not establish that measurement data are legally or scientifically cleared.

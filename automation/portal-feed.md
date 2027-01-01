@@ -37,3 +37,38 @@ approved. If either check fails, hide the extracts and retain original source
 links. New reference snapshots require review, and do not authorize any
 environmental measurement or collection. Dates identify publication metadata
 (not measurement periods, legal effectiveness dates, or current conditions).
+
+## Combined cartography and historical release gate (2027-01-01)
+`data/portal/lagoon_map.json` is a separately approved, supplemental official
+cartographic reference, not an environmental measurement and not a new numbered
+registry entry. MITECO's source page expressly permits free use with attribution
+for the downloaded 2022–2027 surface-water polygon layer. The approved extract
+contains exactly ES070MSPF010300050; the display outline is simplified 25 m,
+reprojected and transformed to screen coordinates. The original source reports
+135.128 km²; this is a plan reference, not a current measured area. See
+`DATA_LICENSES.md` and the manifest for precise provenance and required credit.
+
+For every subsequent controlled release, use the reviewed original archive in
+private storage and reviewed canonical candidates (never commit these inputs):
+
+```sh
+python -m scripts.processors.build_lagoon_map --archive "$REVIEWED_MAP_ZIP" --check
+python -m scripts.processors.build_environmental_release --candidate-dir "$PRIVATE_CANDIDATES" --archive "$REVIEWED_MAP_ZIP"
+python -m scripts.processors.build_environmental_release --candidate-dir "$PRIVATE_CANDIDATES" --archive "$REVIEWED_MAP_ZIP" --check
+python -m scripts.processors.build_portal_feed
+python -m scripts.processors.build_manual_references
+python -m scripts.processors.build_portal_feed --check
+python -m scripts.processors.build_manual_references --check
+python -m unittest discover -s tests
+```
+
+Require documented product-specific rights, quality/calibration, unit, period,
+missing-value rules, geographic verification and approval digest before adding an
+entry to `metadata/environmental-product-approvals.json`. The archive-backed
+check is mandatory for nonempty environmental releases and establishes geographic
+containment and the derived map display point. The current approval list is empty.
+The site's private release must then regenerate reviewed product pins and map
+fallback, regenerate registry/reference baselines if changed, run frontend tests,
+review the diff and visually test actual inputs. Exact SHA-256 pins bind map and
+environmental release to the reviewed bytes; mismatch or unavailability must fail
+closed. No scheduled production collection or deployment is enabled.

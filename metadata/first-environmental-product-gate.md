@@ -28,3 +28,6 @@ This step instead releases the already approved three factual reference extracts
 in data/portal/manual_references.json. They are metadata only, not measurement
 data, and the source register approval statuses are unchanged. No external
 correspondence was sent.
+
+### Follow-up, 2027-01-01
+The official IEO June 2024 report, section 7.2.4, documents calibration against field probes. That is useful corroboration of methodology, but does not establish exact calibration coefficients/configuration for the deployed SMARTLAGOON sensor, pressure/salinity correction, time reference, valid operating ranges, QC flags and exclusions, or derivative reuse terms for the exact release. Exact-key matching is not a measurement-accuracy test. Product approval remains blocked; no producer contact was sent and no observation values were released. The separate MITECO plan map is a cartographic reference, not a measurement-series approval.
