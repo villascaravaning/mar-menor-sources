@@ -1,0 +1,40 @@
+name: Validate reviewed public projections
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: verify-public-release-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  verification:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - name: Fetch exact public commit (read only)
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init .
+          git remote add origin "https://github.com/${GITHUB_REPOSITORY}.git"
+          git fetch --depth=1 origin "$GITHUB_SHA"
+          git checkout --detach FETCH_HEAD
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+      - name: Install system test dependencies
+        shell: bash
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -y --no-install-recommends python3-gdal python3-numpy python3-openpyxl libnetcdf-dev
+      - name: Verify published projections and run offline tests
+        shell: bash
+        env:
+          PYTHONDONTWRITEBYTECODE: '1'
+        run: |
+          set -euo pipefail
+          /usr/bin/python3 -m scripts.validators.verify_public_release
+          /usr/bin/python3 -m unittest discover -s tests
+          /usr/bin/python3 -O -m unittest discover -s tests
+          git diff --exit-code
+          test -z "$(git status --porcelain)"

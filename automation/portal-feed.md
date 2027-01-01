@@ -72,3 +72,16 @@ fallback, regenerate registry/reference baselines if changed, run frontend tests
 review the diff and visually test actual inputs. Exact SHA-256 pins bind map and
 environmental release to the reviewed bytes; mismatch or unavailability must fail
 closed. No scheduled production collection or deployment is enabled.
+
+## Read-only CI quality gate (2027-01-01)
+`python -m scripts.validators.verify_public_release` checks the exact four
+public projections, reviewed map digest, registry and metadata references, plus
+an empty observation approval ledger. It intentionally fails if a nonempty
+release is introduced; that change requires an explicit reviewed policy revision
+and archive-backed verification of candidate evidence. The CI quality check is
+not a scheduler for provider access, nor a data release, nor legal sign-off.
+The workflow `verify-public-release.yml` uses a standard Ubuntu runner, only
+read permission, exact public commit checkout, OS test dependencies, and offline
+checks (normal and optimized Python). No credentials, uploads, writes, data
+provider calls, or site deployment. It runs on pushes to main or manual dispatch
+if installed and permitted. Local archive-backed checks remain separate.

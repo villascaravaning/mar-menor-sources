@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2027-01-01",
+  "source_id": "csic-sgd-general",
+  "source_archive_sha256": "a22316e2ffc87c03499c96875b330a0c41e9d9f1290ba0cf11f1b75efbbc67ae",
+  "publisher_version_doi": "10.5281/zenodo.17045205",
+  "publisher_rights": "cc-by-4.0",
+  "geometry_archive_sha256": "1acb66a18a4e25c383942badee403da565ed4e39eac4239f7696dbe48aa1e06e",
+  "method_reference": "https://doi.org/10.1016/j.jhydrol.2025.133616",
+  "secondary_method_reference": "https://doi.org/10.1111/mec.70201",
+  "geographic_assumption": "Decimal degree coordinates provisionally treated as WGS84; not verified datum.",
+  "method_scope": "Primary article section 2.4 documents 0.5 m surface sampling and in-situ multiparameter probe; workbook Study field links scope.",
+  "result": {
+    "strict_documented_depth_rows": 112,
+    "primary_study_rows": 112,
+    "surface_half_metre_rows": 92,
+    "surface_station_labels": 21,
+    "surface_sample_days": 17,
+    "surface_start": "2021-03-10",
+    "surface_end": "2022-05-10",
+    "surface_also_microbiology_study_rows": 21,
+    "surface_numeric_cells_by_parameter": {
+      "TEMP": {
+        "numeric": 90,
+        "missing": 2,
+        "other": 0
+      },
+      "SAL": {
+        "numeric": 90,
+        "missing": 2,
+        "other": 0
+      },
+      "DO_mgL": {
+        "numeric": 22,
+        "missing": 70,
+        "other": 0
+      }
+    },
+    "monitoring_station_surface_rows": 59,
+    "monitoring_station_surface_cells": {
+      "TEMP": {
+        "numeric": 57,
+        "missing": 2,
+        "other": 0
+      },
+      "SAL": {
+        "numeric": 57,
+        "missing": 2,
+        "other": 0
+      },
+      "DO_mgL": {
+        "numeric": 5,
+        "missing": 54,
+        "other": 0
+      }
+    },
+    "repeated_station_day_keys": 0,
+    "distinct_coordinate_pairs_per_station_label_distribution": {
+      "1": 2,
+      "2": 14,
+      "3": 4,
+      "4": 1
+    },
+    "unresolved": [
+      "source coordinate datum",
+      "station position convention for repeated campaigns",
+      "calibration and campaign quality/exclusion policy",
+      "exact source day/time convention"
+    ],
+    "approved": false
+  },
+  "release_policy": "Counts only; no measurements, sample IDs or coordinates; approval remains empty."
+}
