@@ -29,3 +29,5 @@ Verify from publicly available producer documentation the exact dataset/version 
   useful without admitting measurements, live collection or current
   project-completion claims. Publication dates are not dates of legal effect.
   The 106 register entries and all source approval statuses are unchanged.
+## Follow-up — exact s-Nautilus archive audit (2027-01-02)
+- Zenodo version 11359174: all 1,281 original records parsed; file length and published MD5 match, with SHA-256 independently recorded. Audit found duplicate rows/time labels, unresolved raw depth scale and simultaneous EC/temperature zero values. The linked paper identifies a prototype comparison and a remaining calibration requirement. The README was not retrievable; timezone, flag/zero semantics, full calibration and depth units remain unresolved. Record stays conditional; no environmental products approved. See `nautilus-original-review.md` and `nautilus-original-audit.json`.

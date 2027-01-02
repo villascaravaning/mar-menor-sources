@@ -1,0 +1,56 @@
+{
+  "approved_environmental_products": 0,
+  "counts": {
+    "backward_adjacent_time_labels": 3,
+    "columns": [
+      "Time",
+      "Depth",
+      "DO",
+      "EC",
+      "T",
+      "TBox",
+      "Batt3"
+    ],
+    "date_labels_inclusive_span_days": 74,
+    "dates_represented": 66,
+    "depth_raw_above_stated_metres_screen_7": 499,
+    "distinct_time_labels": 1278,
+    "duplicate_time_labels_excess": 3,
+    "equal_adjacent_time_labels": 2,
+    "exact_duplicate_rows_excess": 3,
+    "first_label_date": "2022-06-07",
+    "last_label_date": "2022-08-19",
+    "maximum_adjacent_distinct_time_label_gap_seconds": 784840,
+    "negative_counts": {
+      "Batt3": 0,
+      "DO": 0,
+      "Depth": 0,
+      "EC": 0,
+      "T": 0,
+      "TBox": 0
+    },
+    "paired_ec_and_temperature_zero_rows": 347,
+    "rows": 1281,
+    "strict_shape_and_finite_numeric_parse": true,
+    "zero_counts": {
+      "Batt3": 1,
+      "DO": 1,
+      "Depth": 1,
+      "EC": 347,
+      "T": 347,
+      "TBox": 774
+    }
+  },
+  "filename": "s-Nautilus_Dataset.txt",
+  "integrity": {
+    "audit_sha256": "7fbaa0408962ee14028cb8b8554e1befcbccd286559d936bd46db93a3346cdf4",
+    "bytes": 59233,
+    "publisher_md5": "196038133807187cadcb72d2aa5c2b30"
+  },
+  "observed_date_format": "day/month/year hour:minute:second",
+  "record_url": "https://zenodo.org/records/11359174",
+  "release_status": "blocked",
+  "source_id": "zenodo-nautilus-11359174",
+  "timezone_verified": false,
+  "version_doi": "10.5281/zenodo.11359174"
+}
